@@ -15,6 +15,9 @@
     li { margin-bottom: 4px; }
     a { color: #2563eb; word-break: break-all; }
     code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    .docs li { margin-bottom: 10px; }
+    .docs .desc { color: #6b7280; font-size: 0.88rem; display: block; }
+    .note { background: #fffbeb; border: 1px solid #fde68a; color: #78350f; border-radius: 8px; padding: 10px 12px; font-size: 0.88rem; margin-top: 10px; }
   </style>
 </head>
 <body>
@@ -44,6 +47,11 @@
         <div class="card">
           <h2>최신 상태 업데이트</h2>
           <ul>${d.latest_updates.map(u => `<li><strong>[${u.date}] ${u.topic}</strong> (<code>${u.status}</code>): ${u.detail}</li>`).join('')}</ul>
+        </div>
+        <div class="card docs">
+          <h2>공유 자료 (docs/)</h2>
+          <ul>${(d.shared_docs?.items || []).map(x => `<li><a href="${x.path}" target="_blank">${x.title}</a><span class="desc">${x.desc}</span></li>`).join('')}</ul>
+          <div class="note">${d.shared_docs?.note || '실명·연락처·주소·계좌·아동/보호자 정보·상담/치료 기록은 마스킹하거나 제외했습니다.'}</div>
         </div>
         <div class="card">
           <h2>활성 링크</h2>
