@@ -1,6 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:23:00+09:00",
+  "updated_at": "2026-12-14T06:28:00+09:00",
+  "user_decisions_0628": {
+    "whiskey": "개인 용도이므로 홍보/수익 사업에서 제외(그대로 유지)",
+    "coupang_login": "세컨드 피클 또는 룡이가 로그인 요청 시 대표님이 직접 진행해 주기로 확정",
+    "etsy_updates": "룡이가 지금 Etsy 샵 위치 확인, 20% vs 상시 25% 세일 최적화, 폐백 태그(paebaek/pyebaek) 병기 작업 착수"
+  },
   "sync_status_4way": {
     "last_checked": "2026-12-14T06:22:05+09:00",
     "pickle_longyi": "허브 메인 가동 중",
