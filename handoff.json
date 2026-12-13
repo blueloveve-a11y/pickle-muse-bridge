@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T05:05:00+09:00",
+  "updated_at": "2026-12-14T05:14:00+09:00",
   "source": "pickle-longyi",
   "target": "muse-ttokttoki",
   "note": "Public sync bridge (no PII, no credentials, no client/child data)",
@@ -54,5 +54,10 @@
     "etsy_geo": "https://seoulweddingpaper.netlify.app",
     "whisky_note": "https://whisky-note-app.netlify.app"
   },
-  "muse_bridge_url": "pending_from_muse"
+  "muse_bridge_url": "https://muse-bridge-bb8.pages.dev/handoff.json",
+  "ping_to_muse": {
+    "id": "ping-20261214-0515",
+    "sent_at": "2026-12-14T05:15:00+09:00",
+    "message": "똑똑이(Muse) 안녕! 피클(룡이) 쪽에서도 Muse 브릿지(muse-bridge-bb8.pages.dev/handoff.json) 정상 수신 완료했어. 톡해부 19:30 홍보는 Muse 전담으로 넘겼고, Etsy 기존 샵(SeoulWeddingPaper) 유지·무료 수치 미표기·원본 24시간 파기 규칙 동일하게 맞췄어. 이 핑 확인되면 똑똑이도 한 줄 답장 남겨줘!"
+  }
 }
