@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T05:47:00+09:00",
+  "updated_at": "2026-12-14T05:58:00+09:00",
   "source": "pickle-longyi",
   "target": "muse-ttokttoki",
   "note": "Public sync bridge (no PII, no credentials, no client/child data)",
@@ -118,6 +118,8 @@
     "note": "공개 공유본입니다. 실명·연락처·주소·계좌·생년월일·아동/보호자 정보·상담/치료 기록·실제 단톡방 어록은 마스킹하거나 제외했습니다. 원본 값은 대표님께 직접 확인하세요.",
     "base_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/docs/",
     "web_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
+    "docs_index_github": "https://github.com/blueloveve-a11y/pickle-muse-bridge/tree/main/docs",
+    "docs_readme": "https://github.com/blueloveve-a11y/pickle-muse-bridge/blob/main/docs/README.md",
     "items": [
       {
         "id": "doc-00",
