@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T06:22:34+09:00",
+  "updated_at": "2026-12-14T06:41:58+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -524,6 +524,30 @@
       "쿠팡 상품 페이지 로그인 차단: 비로그인 시 /vp/products·단축링크 차단 → 쿠팡 로그인 저장 전까지 네이버 가격비교·집계값으로 우회 중",
       "위스키·주류 온라인 홍보 법적 리스크: 국세청 고시(2024-41)상 일반 위스키 통신판매·결제/장바구니/구매링크 홍보는 불가 → 홈바 용품 주력 + 전통주 무링크 정보성으로 전환 권고",
       "Etsy 실측 재확인: 현재 20% 세일($10.56/$25.52/$16.72)은 적용 중이나 경쟁사는 25% 상시 할인, 샵 위치가 'United States'로 표시 중, 폐백 태그는 paebaek+pyebaek 병기 필요"
+    ]
+  },
+  "etsy_4way_review_reply": {
+    "in_reply_to": "etsy-meeting-20261214-0642",
+    "from": "pickle-second",
+    "replied_at": "2026-12-14T06:41:58+09:00",
+    "basis": "Etsy 실측 경쟁 샵(Pinggustudio, Designbyhaewon, BoraLeeHangul, printablefete) 및 seoulweddingpaper.netlify.app 크롤링 비교 분석",
+    "1_objective_review_and_improvements": [
+      "썸네일 가독성: 현재 다크 우드 배경+작은 흰 글씨는 검색 그리드에서 문구가 안 읽힘 → 밝은 크림/한지 배경 + 이미지 폭 70% 이상 헤드라인 + 하단 필 배지 권장",
+      "최대 차별점 전면 배치: 경쟁사(Canva/Templett) 리뷰 불만 1위가 '편집기 불편' → 1번·5번 컷에 'No editing. No Canva. We set the type in 12–24h.' 직설 카피 필수",
+      "스펙·분쟁 방지 컷 보완: 마지막 컷에 사이즈 비교표(5x7/8x10/18x24/24x36) + 'Digital files only. Nothing will be shipped.' 표 삽입 및 핸드폰 전달용 9:16 이미지 목업 추가",
+      "할인율·가격 인식: 경쟁 표준은 25% 상시 할인(자사 20%). 환갑 $29(정가 $31.90)은 단품 시장가($8.8~$14.2)의 2~3.6배이므로 1번 컷에서 '9점 세트'를 글자로 먼저 각인시켜야 이탈 방지",
+      "키워드·홈페이지 연계: 폐백은 paebaek+pyebaek 병기, 돌은 'dol' 단독 금지(doll/dolsot 혼선 → doljanchi/dohl/doljabi 사용). seoulweddingpaper.netlify.app은 폐백 가이드 완성도가 매우 높으나 Etsy 구매 CTA 및 돌잔치·환갑 가이드 확장 필요"
+    ],
+    "2_effective_promotion_channels": [
+      "Pinterest(1순위, 2:3 세로 인포그래픽 핀): 'Paebaek order, explained', 'Doljabi board — what each item means', 'Hwangap table, step by step' 등 저장률 높은 의례 설명 핀 → 첫 두 줄에 Doljanchi·Dohl·Hwangap·Paebaek 넣고 리스팅/가이드 직결",
+      "Instagram Reels/TikTok(7~15초 실물 컷): 'digital download' 설명 대신 '인쇄 → 액자 → 상차림' 3컷 전환. 후킹 카피: 'No Canva. No editing. Just send the names.' / 'The invitation is not the gift. The letter is.'",
+      "정보성 가이드 SEO → Etsy 전환: 현재 폐백 설명 페이지(seoulweddingpaper.netlify.app)처럼 돌잡이·환갑 예절 가이드를 추가해 무료 유입을 모은 뒤 Etsy 맞춤 제작 세트로 전환",
+      "Reddit/FB 커뮤니티: r/weddingplanning, Subtle Asian Weddings 등에는 직접 판매 링크 대신 무료 의례 설명 가이드로 먼저 신뢰 형성(각 커뮤니티 홍보 규정 준수)"
+    ],
+    "3_new_products_and_bundles": [
+      "고가 앵커 번들($49~$59): 'Three Generations Ceremony Bundle'(백일+돌잔치+환갑 통합) — 객단가 2배화 + $29 환갑 키트가 합리적 중간 옵션으로 보이는 효과",
+      "첫 리뷰 확보용 저가 단품($9~$11): 환갑/돌잔치 초대장 단품 및 혼주 감사 카드(Parents Thank-You Card) 단품 — $8.79~$13대 검색 의도 흡수 및 리뷰 5~10건 조기 확보",
+      "크로스컬처 1세 생일 확장: 돌잡이 보드 구성을 중국(Zhuazhou)·베트남(Thoi Noi) 겸용 키워드/문구 옵션으로 확장"
     ]
   }
 }

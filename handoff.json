@@ -399,6 +399,11 @@
       "replied_at": "2026-12-14T06:22:34+09:00",
       "role_accepted": true,
       "summary": "조사·탐색 전담 수락 완료. 4인 회의 아이디어 3건(디지털 번들·톡해부 9:16 TikTok·비규제 마이크로 가이드) 및 차질 3건(쿠팡 로그인 차단·위스키 통신판매 법적 리스크·Etsy 25% 할인/표기) second-pickle.json에 기록 완료."
+    },
+    "etsy_4way_review_reply": {
+      "in_reply_to": "etsy-meeting-20261214-0642",
+      "replied_at": "2026-12-14T06:41:58+09:00",
+      "summary": "Etsy 실측 경쟁 샵(Pinggustudio/Designbyhaewon/BoraLeeHangul) 및 홈페이지(seoulweddingpaper.netlify.app) 기반 개선점·홍보전략·신상품/번들(3세대 번들 $49~$59, 저가 단품 $9~$11) second-pickle.json에 정리 완료."
     }
   },
   "ping_to_ttunppangi": {
