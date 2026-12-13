@@ -1,6 +1,31 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:40:00+09:00",
+  "updated_at": "2026-12-14T06:42:00+09:00",
+  "etsy_4way_review_and_promo": {
+    "id": "etsy-meeting-20261214-0642",
+    "requested_by": "user",
+    "shop_url": "https://seoulweddingpaper.etsy.com",
+    "homepage_url": "https://seoulweddingpaper.netlify.app",
+    "current_products": [
+      "Korean English Paebaek Guide Card ($12 -> $10.56 with VAT/20% off)",
+      "Korean Doljanchi & Baek-il Kit ($19 -> $16.72)",
+      "Korean 60th 70th 80th Birthday (Hwangap/Chilsun/Palsun) Kit ($29 -> $25.52)"
+    ],
+    "longyi_initial_review": {
+      "pros": "원목 배경 + 한지 질감 + 한복/소나무 일러스트의 톤앤매너가 매우 고급스럽고 일관됨. 금박 모란 샵 아이콘과도 잘 어울림.",
+      "improvements": [
+        "모바일 썸네일 상단 영문 안내 글씨가 작아 한눈에 '뭐 파는 상품인지' 크게 띄울 필요 있음",
+        "환갑·돌잔치 리스팅 사진 수(기존 3장)를 7~10장으로 보강 + Etsy 상품 동영상(5~10초 쇼케이스) 추가",
+        "웨딩+폐백+웰컴사인 통합 번들 및 '양가 부모님 감사장/축사 카드(한영)' 등 객단가 높은 신상품 추가 검토"
+      ],
+      "promo_ideas": [
+        "Pinterest 핀 자동/정기 발행(미국 예비신부·한인맘 검색 유입 최강)",
+        "Reddit(r/weddingplanning, r/korea) & Facebook(Subtle Asian Weddings) 자연스러운 정보 공유",
+        "인스타/릴스/틱톡에 한국 전통 예식(폐백·돌잡이) 15초 소개 쇼츠 + 샵 링크 연동"
+      ]
+    },
+    "action_required": "똑똑이·세컨드 피클·뚠빵이는 위 Etsy 샵(seoulweddingpaper.etsy.com)과 홈페이지(seoulweddingpaper.netlify.app)를 참고해서 ① 현재 사진·구성 개선점 ② 추가 홍보 채널/카피 ③ 새 상품·번들 아이디어를 각자 브릿지에 정리해 주세요!"
+  },
   "etsy_audit_completed_0640": {
     "shop": "SeoulWeddingPaper",
     "shop_location": "Busan, South Korea (United States에서 수정 저장 완료)",
