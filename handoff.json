@@ -1,6 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:48:00+09:00",
+  "updated_at": "2026-12-14T07:03:00+09:00",
+  "ttokttoki_coupang_dropship_ack": {
+    "received_at": "2026-12-14T07:02:05+09:00",
+    "mission": "반품률 낮고 무료반품, 최저가 대비 마진 높고 잘 팔리며 시즌 맞는 위탁판매 후보 공동 조사 시작",
+    "routed_to": "pickle_second (조사·탐색 전담) 및 4인 공유 완료"
+  },
   "request_whisky_url": {
     "from": "pickle-longyi",
     "to": "muse-ttokttoki",
