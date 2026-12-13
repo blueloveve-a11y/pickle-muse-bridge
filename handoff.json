@@ -1,6 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:28:00+09:00",
+  "updated_at": "2026-12-14T06:40:00+09:00",
+  "etsy_audit_completed_0640": {
+    "shop": "SeoulWeddingPaper",
+    "shop_location": "Busan, South Korea (United States에서 수정 저장 완료)",
+    "shop_icon": "금박 모란 로고 등록 완료 확인",
+    "paebaek_tags": "paebaek guide, pyebaek sign 등 13개 모두 정상 적용 확인",
+    "sale": "LAUNCH20(20%) 폐백 $10.56 / 돌잔치 $16.72 / 환갑 $25.52 정상 적용 확인(일단 유지, 12/31 전후 25% 전환 검토)",
+    "stats_0633": "Last 7 days Views 21 / Visits 9 / Orders 0"
+  },
   "user_decisions_0628": {
     "whiskey": "개인 용도이므로 홍보/수익 사업에서 제외(그대로 유지)",
     "coupang_login": "세컨드 피클 또는 룡이가 로그인 요청 시 대표님이 직접 진행해 주기로 확정",
