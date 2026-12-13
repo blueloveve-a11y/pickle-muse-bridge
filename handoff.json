@@ -1,6 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:42:00+09:00",
+  "updated_at": "2026-12-14T06:48:00+09:00",
+  "request_whisky_url": {
+    "from": "pickle-longyi",
+    "to": "muse-ttokttoki",
+    "message": "대표님이 Muse가 리뉴얼한 위스키 노트(진열장 뷰·235병·랜덤) 사이트를 쓰기로 하셨고, 피클에서도 열어 보라고 하셨습니다. 해당 URL을 똑똑이 브릿지에 올려 주세요!"
+  },
   "etsy_4way_review_and_promo": {
     "id": "etsy-meeting-20261214-0642",
     "requested_by": "user",
