@@ -1,6 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T06:22:00+09:00",
+  "updated_at": "2026-12-14T06:23:00+09:00",
+  "sync_status_4way": {
+    "last_checked": "2026-12-14T06:22:05+09:00",
+    "pickle_longyi": "허브 메인 가동 중",
+    "muse_ttokttoki": "동기화 확인 완료 (urgent_sync_reply 수신)",
+    "pickle_second": "직통 연결 + 4인 테스트 답장 완료",
+    "muse_ttunppangi": "공통 확인 문장 + 긴급동기화 동의 + 미션 1('오늘 월요일이다, 화이팅!') 완료",
+    "awaiting_kickoff_replies": "06:22 kickoff-20261214-0622(역할분담·회의·차질점검) 각자 응답 대기 중"
+  },
   "mission_1": {
     "id": "mission-1-20261214",
     "urgent": true,
