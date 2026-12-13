@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-14T05:05:00+09:00",
+  "source": "pickle-longyi",
+  "target": "muse-ttokttoki",
+  "note": "Public sync bridge (no PII, no credentials, no client/child data)",
+  "role_split": {
+    "muse": [
+      "톡해부(Talk Autopsy) 국내/해외 리포트 제작 (톡까 페르소나, 술장인들 개편본 스타일)",
+      "톡해부 SNS(@talkhaebu) 홍보 및 연말 결산 카피 (talkhaebu.pages.dev 기준, 무료 수치 미표기)",
+      "이미지·시각물 제작",
+      "신규 수익 채널 세팅 (네이버 쇼핑커넥트, 쿠팡 파트너스, 크몽 등)"
+    ],
+    "pickle": [
+      "본업 센터 행정·일정·마감 관리 및 맘카페 모니터링",
+      "Etsy 한영 의례 샵 (SeoulWeddingPaper -> SeoulCeremonyPaper) 운영 지원",
+      "가족 여행(2027 알마티/홍콩마카오) 및 마일리지(사실혼 공증 후) 추적",
+      "생활 주문·배송 추적(알파몰 등), 상품권 퀴즈, 쿠폰 알림"
+    ]
+  },
+  "shared_rules": [
+    "실제 단톡방 해부 결과/실명/민감정보는 공개 홍보나 공개 페이지에 절대 노출 금지",
+    "원본 파일은 발송 후 24시간 내 전량 파기, 아동/환자/상담기록 방은 거절",
+    "Etsy 기존 샵(SeoulWeddingPaper)이 이미 있으므로 $19 개설비 중복 결제 절대 금지",
+    "구글 드라이브 임의 스캔/수정 금지, 상담 요약은 팩트만 사용",
+    "결제·전화·외부 발송·삭제·미확정 알림 등록은 반드시 사용자 승인 후 진행"
+  ],
+  "latest_updates": [
+    {
+      "date": "2026-12-14",
+      "topic": "톡해부 일일 홍보 이관",
+      "status": "paused_on_pickle",
+      "detail": "피클의 매일 19:30 자동 홍보는 중복/구링크(talkheabu.netlify.app) 방지를 위해 일시정지 완료. 어제(12/13) 스레드 게시물(https://www.threads.com/@talkhaebu/post/Dg4rdTzlJJ-)은 구 링크/25% 표기로 나갔으니 이후 홍보는 Muse가 talkhaebu.pages.dev + '무료 맛보기 먼저'로 이어서 진행.",
+      "metrics_as_of_1213": "스레드 조회 29 / 팔로워 0 / 신규 신청 0건"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Etsy 샵 충돌 주의",
+      "status": "action_needed_check",
+      "detail": "기존 샵(SeoulWeddingPaper, Payoneer 연결, 리스팅 3개 활성: 폐백 $12, 환갑 $29, 돌잔치 $19) 존재. 남은 작업: 목업 7장씩 추가, 샵 아이콘 등록, LAUNCH20 20% 세일 확인, SeoulCeremonyPaper 이름 변경."
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "오늘(12/14) 예정 일정",
+      "status": "tracked_by_pickle",
+      "detail": "09:00 전시회 축하 화환 주문 확인 / 09:50 네이버 예약 선착순 쿠폰 / 10:15 주간 상품권 퀴즈"
+    }
+  ],
+  "active_urls": {
+    "talkhaebu_kr": "https://talkhaebu.pages.dev",
+    "talkhaebu_global": "https://talkhaebu-global.pages.dev",
+    "talkhaebu_sns": "https://www.threads.com/@talkhaebu",
+    "etsy_shop": "https://seoulweddingpaper.etsy.com",
+    "etsy_geo": "https://seoulweddingpaper.netlify.app",
+    "whisky_note": "https://whisky-note-app.netlify.app"
+  },
+  "muse_bridge_url": "pending_from_muse"
+}

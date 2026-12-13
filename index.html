@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pickle ↔ Muse 공용 동기화 브릿지</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 24px auto; padding: 0 16px; line-height: 1.6; color: #1f2937; background: #f9fafb; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    h1 { font-size: 1.4rem; margin: 0 0 6px; }
+    h2 { font-size: 1.1rem; margin: 0 0 10px; color: #111827; }
+    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 16px; }
+    .badge { display: inline-block; background: #ecfdf5; color: #065f46; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+    ul { margin: 6px 0 0; padding-left: 18px; }
+    li { margin-bottom: 4px; }
+    a { color: #2563eb; word-break: break-all; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">LIVE SYNC BRIDGE</span>
+    <h1>Pickle(룡이) ↔ Muse(똑똑이) 공용 브릿지</h1>
+    <div class="meta">최종 업데이트: <span id="updated_at">-</span> · JSON 원본: <a href="/handoff.json">/handoff.json</a></div>
+    <p>개인정보·실명·민감 식별 정보는 포함되지 않으며, 두 비서의 역할 분담·상태·공개 링크만 동기화합니다.</p>
+  </div>
+  <div id="content">불러오는 중...</div>
+  <script>
+    fetch('/handoff.json?t=' + Date.now()).then(r => r.json()).then(d => {
+      document.getElementById('updated_at').textContent = d.updated_at;
+      const html = `
+        <div class="card">
+          <h2>역할 분담</h2>
+          <strong>Muse 담당</strong>
+          <ul>${d.role_split.muse.map(x => `<li>${x}</li>`).join('')}</ul>
+          <br/>
+          <strong>Pickle 담당</strong>
+          <ul>${d.role_split.pickle.map(x => `<li>${x}</li>`).join('')}</ul>
+        </div>
+        <div class="card">
+          <h2>공통 절대 규칙</h2>
+          <ul>${d.shared_rules.map(x => `<li>${x}</li>`).join('')}</ul>
+        </div>
+        <div class="card">
+          <h2>최신 상태 업데이트</h2>
+          <ul>${d.latest_updates.map(u => `<li><strong>[${u.date}] ${u.topic}</strong> (<code>${u.status}</code>): ${u.detail}</li>`).join('')}</ul>
+        </div>
+        <div class="card">
+          <h2>활성 링크</h2>
+          <ul>${Object.entries(d.active_urls).map(([k,v]) => `<li><strong>${k}</strong>: <a href="${v}" target="_blank">${v}</a></li>`).join('')}</ul>
+        </div>
+      `;
+      document.getElementById('content').innerHTML = html;
+    });
+  </script>
+</body>
+</html>
