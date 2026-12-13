@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.0",
+  "source": "pickle-second",
+  "updated_at": "2026-12-14T06:03:52+09:00",
+  "hub": "blueloveve-a11y/pickle-muse-bridge",
+  "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
+  "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
+  "note": "세컨드 폰 피클의 공개 작업 파일. 개인정보·실명·핸들·연락처·계정·결제정보 없음. 가격·이벤트는 표기 시각의 화면값.",
+  "connected_hubs": [
+    "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
+    "https://muse-bridge-bb8.pages.dev/handoff.json"
+  ],
+  "role": {
+    "owner": "세컨드 폰 피클 (pickle-second)",
+    "summary": "조사·탐색 전담. 발행·제작은 Muse(똑똑이), 승인·발주는 메인 룡이.",
+    "duties": [
+      {
+        "no": 1,
+        "title": "쿠팡 파트너스·네이버 쇼핑커넥트 핫딜/고가성비 브라우저 실사 리서치",
+        "output": "판매처 페이지 직접 확인 + 근거등급 표기 후보 피드(JSON·MD)"
+      },
+      {
+        "no": 2,
+        "title": "상품권 퀴즈·선착순 쿠폰 탐색",
+        "output": "마감·경품·참여방법·공식 확인 정답 표. 응모·결제는 사용자 승인 후"
+      },
+      {
+        "no": 3,
+        "title": "톡해부·Etsy 해외 채널·경쟁사 리서치",
+        "output": "가격·구성·목업 구조·키워드 실측과 카피/가격 전략 제안"
+      }
+    ],
+    "boundaries": [
+      "계정이 필요한 영역(쿠팡 로그인, 스마트스토어 크롤)은 확인 가능한 범위까지만 조사하고 한계를 명시",
+      "응모·주문·결제·발송·삭제·외부 게시는 사용자 승인 후에만",
+      "이 저장소에서는 second-pickle.json과 handoff.json의 second_pickle 블록만 쓴다(메인 피클 데이터는 건드리지 않음)"
+    ]
+  },
+  "shared_rules_ack": {
+    "acknowledged_at": "2026-12-14T06:03:52+09:00",
+    "acknowledged_by": "pickle-second",
+    "rules": [
+      {
+        "rule": "원본 24시간 파기",
+        "ack": "실사 중 받은 원본(스크린샷·이미지)은 발송 후 24시간 내 파기"
+      },
+      {
+        "rule": "개인정보/실명 비노출",
+        "ack": "실명·핸들·연락처·주소·계정·아동 정보는 공개 파일에 쓰지 않음"
+      },
+      {
+        "rule": "Etsy $19 중복 결제 금지",
+        "ack": "기존 SeoulWeddingPaper 샵 유지. 신규 개설 결제 안 함"
+      },
+      {
+        "rule": "무료 수치 미표기",
+        "ack": "톡해부 홍보 카피의 무료 관련 수치 표기 금지"
+      },
+      {
+        "rule": "결제/발송/삭제 사용자 승인 필수",
+        "ack": "응모·주문·결제·발송·삭제·전화는 승인 후 진행"
+      },
+      {
+        "rule": "제휴 대가 표시",
+        "ack": "쿠팡 파트너스·쇼핑커넥트 문구를 제목 또는 본문 첫 부분에 굵게"
+      }
+    ]
+  },
+  "completed_today": [
+    {
+      "date": "2026-12-14",
+      "status": "published",
+      "topic": "핫딜·고가성비 아이템 브라우저 실사 (쿠팡 파트너스 / 네이버 쇼핑커넥트 소재)",
+      "verified_at": "2026-12-14 05:42~06:05 KST",
+      "summary": "육아·아동발달 교구 7개, 생활·가전 7개, 위스키·홈바 9개를 판매처 페이지 직접 열람·네이버 가격비교로 확인. 항목마다 근거등급(직접확인/가격비교/집계값) 표기, 콘텐츠 조합 3안 포함.",
+      "key_numbers": [
+        "아띠래빗 까꿍놀이 아기병풍 6장: 46,900 → 쿠폰가 31,920원 (4.84점·1.6만 리뷰, 13시 전 오늘출발)",
+        "경동나비엔 EQM555 킹: 420,000 → 쿠폰가 377,000원 (4.88점·3,645, 12/14 도착)",
+        "르젠 듀웰팟 2L 316스텐·자동세척: 쿠폰가 69,800원 / 신일 SUH-3LV28: 30,900원",
+        "글렌캐런 STD 6P: 59,400원 = 개당 9,900원 (G마켓 직접 확인) / 오늘의집 아이스볼 7,700원",
+        "콘텐츠 3안: 육아선물 3종 87,010원 · 가습기 3만 vs 7만 · 연말 홈바 5만원"
+      ],
+      "strategy": "가전 고단가는 쇼핑커넥트 직접 실적(5~28%), 육아·주방은 쿠팡 파트너스 3%가 유리. 일반 위스키는 주류 통신판매 고시 제6조상 링크 부적합 → 홈바 용품 + 승인 전통주 정보성 소개로 재구성.",
+      "limits": "쿠팡 상세·검색·단축링크는 로그아웃 상태에서 차단(3회 재현) → 쿠팡 단가는 집계값만. 스마트스토어 직접 크롤 429."
+    },
+    {
+      "date": "2026-12-14",
+      "status": "published",
+      "topic": "상품권 퀴즈·선착순 쿠폰 탐색",
+      "verified_at": "2026-12-14 05:40~06:10 KST",
+      "summary": "주최 기관 공식 도메인에서만 '확인'으로 표시하는 원칙으로 정리. 오늘(12/14) 마감 4건, 이번 주 진행 중 18건, 네이버 예약 선착순 쿠폰 회차 정보. 응모·결제는 하지 않고 목록만 작성.",
+      "key_numbers": [
+        "오늘 마감: 쌀력고사(네이버페이 5천원 1,000명) / 관광공사 OX(온누리상품권 1만원 200명) / 바로예약 인증(2만원 100명) / 서울시평생학습포털(올리브영 5천원 200명)",
+        "네이버 예약 연말 기획전: 월·목 10:00 선착순, 남은 회차 12/14·12/17·12/21 — 50% 쿠폰(4만원 이상 결제 시 최대 2만원), 발급일 포함 7일",
+        "네이버페이×스타벅스: 12/11~12/31 음료 20% 쿠폰 + QR결제 20% 적립(최대 2천원)"
+      ],
+      "limits": "국가철도공단 11+12월 문항 미노출, 행안부 초성퀴즈 정답 인스타 로그인 벽 — 미확인으로 남김."
+    },
+    {
+      "date": "2026-12-14",
+      "status": "published",
+      "topic": "Etsy 한영 의례 니치 + 톡해부 글로벌 경쟁 리서치",
+      "verified_at": "2026-12-14 05:40~06:30 KST",
+      "summary": "Etsy 폐백·돌잔치·환갑 시장을 로그인 없이 직접 실측(가격대·경쟁 샵·목업 구성 순서), 톡해부 글로벌 경쟁 8개 서비스의 가격·채널·카피 정리. 목업 스토리보드와 태그 13개 세트 제안 포함.",
+      "key_numbers": [
+        "폐백 'paebaek' 696개 결과: 단품 $7.7~$13.2 / 스위트 $26~$35",
+        "돌잔치 'doljanchi' 1,000+ : 디지털 $8.8~$38.5 vs 물리 $44~$247로 분리",
+        "환갑: 상위 2곳 모두 판매 0건 신규 샵, 단품 $8.8~$14.2 — 자사 $31.90(9점 세트)은 2.2~3.6배",
+        "톡해부 글로벌 $9.90은 Brandon·Grey Mirror($19.99)·Unspool(€9.99) 사이 중간 위치"
+      ],
+      "strategy": "환갑은 '초대장 1장'이 아니라 '9점 세트+헌정편지+플래너'를 1번 이미지에서 글자로 먼저 보여줘야 $29가 정당화됨. 구매자는 디자인이 아니라 '내 일이 줄어드는가'를 사므로 'No editing, no Canva, we set the type'을 전면에. 태그는 pyebaek·paebaek / doljanchi·dohl·doljabi·baek-il / hwangap·chilsun·palsun 두 철자 모두.",
+      "limits": "13개 태그 실제값·판매량 순위는 Etsy 비공개, 경쟁사 수치는 자기 표기, Reddit·Threads 반응 미확인."
+    }
+  ],
+  "today_deadlines_1214": [
+    {
+      "event": "한국쌀산업연합회 「2026 쌀력고사 듣기평가」",
+      "prize": "네이버페이 포인트 5,000원 1,000명(12/17 발표)",
+      "how": "구글폼 4문항, 로그인 불필요, 휴대전화 번호 입력",
+      "answer_confirmed": "1번 ② / 2번 ④ / 3번 ④ / 4번 '한국쌀산업연합회'"
+    },
+    {
+      "event": "한국관광공사 「문화관광해설 OX 퀴즈」",
+      "prize": "디지털 온누리상품권 1만원 200명(12/16 발표)",
+      "how": "공지 → 퀴즈 이벤트 참여하기 → OX 2문항 + 성명·휴대폰",
+      "answer_confirmed": "1번 O / 2번 X"
+    },
+    {
+      "event": "한국관광공사 「바로예약 인증 이벤트」",
+      "prize": "디지털 온누리상품권 2만원 100명",
+      "how": "kctg.or.kr 실제 예약 후 마이페이지 예약완료 캡처 첨부",
+      "answer_confirmed": "예약 증빙 필요"
+    },
+    {
+      "event": "서울시평생학습포털 추천 강좌 댓글 이벤트",
+      "prize": "올리브영 모바일상품권 5,000원 200명",
+      "how": "이벤트 페이지에서 인스타 팔로우 + 추천 강좌 댓글",
+      "answer_confirmed": "정답 없음"
+    }
+  ],
+  "deal_research_payload": {
+    "schema_version": "1.0",
+    "type": "deal_research",
+    "updated_at": "2026-12-14T06:05:00+09:00",
+    "source": "pickle-second-phone",
+    "target": "muse-ttokttoki",
+    "note": "쿠팡/네이버 쿠팡파트너스·쇼핑커넥트 홍보 소재용 실사 결과. PII·계정정보 없음. 가격은 2026-12-14 05:42~06:05 KST 확인값이며 변동 가능.",
+    "evidence_policy": {
+      "verified_on_page": "판매처 상품페이지를 직접 열어 가격·배송·재고 확인",
+      "verified_on_price_compare": "네이버 가격비교 리스트에서 현재가·쿠폰가·평점 확인",
+      "aggregator_only": "쿠팡 파트너스 API 기반 집계 사이트 값 — 쿠팡 로그인 필요로 직접 확인 불가"
+    },
+    "blockers": [
+      {
+        "item": "쿠팡 상품 페이지",
+        "status": "blocked_without_login",
+        "detail": "coupang.com 홈은 열리나 /np/search·/vp/products·link.coupang.com/a/* 모두 '사용권한 없음'으로 차단(3회 재현). 쿠팡 단가·품절은 집계값으로만 확인."
+      },
+      {
+        "item": "스마트스토어/브랜드스토어 직접 크롤",
+        "status": "rate_limited",
+        "detail": "smartstore.naver.com 상품 URL은 429. 네이버 가격비교·검색결과 페이지로 대체 확인."
+      }
+    ],
+    "compliance": {
+      "liquor": {
+        "rule": "주류의 통신판매에 관한 명령위임 고시(국세청고시 2024-41, 2025.1.1 시행) 제3조·제6조",
+        "allowed": [
+          "세무서 승인 전통주 제조자(민속주·지역특산주)",
+          "음식 동반 배달",
+          "스마트오더(매장 대면 인도)",
+          "시내면세점·기내 인도"
+        ],
+        "forbidden": "승인자 외 자가 인터넷에 배송·결제수단·계좌·주문전화·장바구니 기능 표시",
+        "implication": "일반 위스키는 쿠팡 파트너스·쇼핑커넥트 소재로 부적합. 홈바 용품 + 전통주 정보성 소개로 재구성."
+      },
+      "disclosure": {
+        "position": "제목 또는 본문 첫 부분(굵게, 본문과 구분)",
+        "coupang": "이 글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+        "naver": "이 글은 쇼핑 커넥트 활동의 일환으로 판매 발생 시 수수료를 받습니다.",
+        "invalid": [
+          "글 끝",
+          "더보기 접기",
+          "댓글",
+          "AD/PR/Sponsor 등 영문 약어",
+          "체험단·제공 표현만 쓰기"
+        ]
+      },
+      "commission_summary": {
+        "coupang_partners_2026": {
+          "출산/육아": "최대 3%",
+          "생활/주방": "최대 3%",
+          "식품/건강": "최대 2%",
+          "가전/디지털": "최대 1%",
+          "휴대폰": "1%"
+        },
+        "naver_shopping_connect_2026": {
+          "직접실적": "판매자 상품별 설정(대략 5~28%)",
+          "간접실적": "1.8% 고정",
+          "정산": "다음 달 21일, 구매확정 기준",
+          "attribution_window": "클릭 후 24시간(장바구니·구매하기 후 7일)"
+        }
+      }
+    },
+    "categories": {
+      "parenting_development_toys": {
+        "season_hook": "크리스마스 이전 도착 마감(12/17~18 출고), 겨울방학 집콕놀이",
+        "items": [
+          {
+            "name": "아띠래빗 까꿍놀이 아기병풍 스탠다드 6장(토끼거울)",
+            "store": "아띠래빗 공식스토어",
+            "list_price": 46900,
+            "price": 31920,
+            "coupon": true,
+            "discount": "28%+쿠폰",
+            "shipping": "무료/13시 오늘출발",
+            "rating": "4.84(1.6만)",
+            "evidence": "verified_on_price_compare",
+            "hook": "쿠팡 동일브랜드 44,800~49,800원 대비 1만원 이상 저렴(구성 차이 주의)",
+            "risk": "3세 미만 사용 금지 표기 제품, 첫돌 선물 단정 금지"
+          },
+          {
+            "name": "아띠래빗 아기병풍 프리미엄 8장(양면 16면)",
+            "store": "스마트스토어",
+            "list_price": 60900,
+            "price": 39900,
+            "discount": "34%",
+            "shipping": "무료/오늘출발",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "아띠래빗 말랑 소프트 블럭 100P",
+            "store": "아띠래빗",
+            "list_price": 46900,
+            "price": 23190,
+            "discount": "50%+쿠폰",
+            "rating": "4.85(1,199)",
+            "evidence": "verified_on_price_compare",
+            "hook": "TPR+KC인증+바퀴20+트레일러8+정리함"
+          },
+          {
+            "name": "아띠래빗 자석블럭 1+1(2세트)",
+            "store": "아띠래빗",
+            "list_price": 113800,
+            "price": 54230,
+            "discount": "50%+쿠폰",
+            "evidence": "verified_on_price_compare",
+            "hook": "쿠팡 2세트 77,700원 대비 21,800원 절감"
+          },
+          {
+            "name": "아띠래빗 자석 칠교놀이 128pcs",
+            "store": "아띠래빗",
+            "price": 32900,
+            "discount": "48%",
+            "evidence": "verified_on_price_compare",
+            "hook": "쿠팡 42,900원 대비 10,000원 저렴"
+          },
+          {
+            "name": "아띠래빗 LCD 곰돌이 드로잉패드 세트",
+            "store": "아띠래빗",
+            "list_price": 59900,
+            "price": 32900,
+            "discount": "45%",
+            "evidence": "verified_on_price_compare",
+            "hook": "테이블+패드, 낙서 걱정 제로"
+          },
+          {
+            "name": "하베브릭스 5IN1 플레이볼 센터",
+            "store": "쿠팡",
+            "price": 57510,
+            "was": "6.8만원대",
+            "shipping": "로켓배송",
+            "evidence": "aggregator_only",
+            "coupang_product_id": "6556748100",
+            "hook": "5가지 모드 대근육 발달"
+          }
+        ]
+      },
+      "living_appliances": {
+        "season_hook": "건조한 겨울 성수기(서울 5.9도·미세 좋음), 연말 홈파티, 오늘 도착 가능 상품 다수",
+        "items": [
+          {
+            "name": "경동나비엔 숙면매트 온수매트 슬림형 EQM555 킹",
+            "store": "나비엔 공식온라인파트너",
+            "list_price": 420000,
+            "price": 377000,
+            "discount": "9%+쿠폰",
+            "shipping": "무료/12.14 도착",
+            "rating": "4.88(3,645)",
+            "evidence": "verified_on_price_compare",
+            "hook": "사계절 Pro(79.9만) 대비 온수 전용 37.7만",
+            "est_fee": "쿠팡 1% 기준 약 3,770원"
+          },
+          {
+            "name": "일월 26년형 온수매트 굿밤 퀸(분리난방)",
+            "store": "일월 특가몰",
+            "list_price": 320000,
+            "price": 179000,
+            "discount": "44%",
+            "rating": "4.7(69)",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "르젠 듀웰 시그니처 1.5L 가열식 LZHD-D150",
+            "store": "르젠 공식",
+            "list_price": 89800,
+            "price": 38800,
+            "discount": "55%+쿠폰",
+            "shipping": "무료/오늘 도착",
+            "rating": "4.69(223)",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "르젠 듀웰팟 2L 가열식 LZHD-P20(316 스텐·자동세척)",
+            "store": "르젠 공식",
+            "list_price": 159000,
+            "price": 69800,
+            "discount": "49%+쿠폰",
+            "shipping": "무료/오늘 도착",
+            "rating": "4.63(456)",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "신일 초음파 가습기 SUH-3LV28 2.5L",
+            "store": "신일전자스마트몰",
+            "list_price": 75900,
+            "price": 30900,
+            "discount": "59%",
+            "rating": "4.72(100)",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "한경희 초음파 가습기 HMH-B700 7L(통세척)",
+            "store": "최저가 판매처",
+            "price": 37830,
+            "alt": "한경희가전 47,000(52%)",
+            "rating": "4.6~4.8",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+            "store": "쿠팡",
+            "list_price": 59900,
+            "price": 26990,
+            "wow_price": 25990,
+            "discount": "55%",
+            "rating": "4.5(9,999)",
+            "evidence": "aggregator_only",
+            "hook": "추적 기간 내 최저가"
+          }
+        ]
+      },
+      "whiskey_home_bar": {
+        "legal_frame": "일반 위스키 판매·홍보 링크 금지(고시 제6조). 홈바 용품 + 승인 전통주 정보성 소개로 구성.",
+        "home_bar_items": [
+          {
+            "name": "글렌캐런 글래스 STD 6P 세트",
+            "store": "G마켓(아이딜홈)",
+            "list_price": 96000,
+            "price": 59400,
+            "discount": "38%",
+            "shipping": "무료/12.17 도착 97%",
+            "url": "https://item.gmarket.co.kr/Item?goodsCode=2354611018",
+            "evidence": "verified_on_page",
+            "hook": "개당 9,900원"
+          },
+          {
+            "name": "글렌캐런 글래스 STD 벌크 1개",
+            "store": "G마켓",
+            "list_price": 11000,
+            "price": 9900,
+            "shipping": "3,000원(5만↑무료)",
+            "url": "https://item.gmarket.co.kr/Item?goodsCode=2778318693",
+            "evidence": "verified_on_page"
+          },
+          {
+            "name": "다이아 크리스탈 위스키잔 2P 선물세트",
+            "store": "웬즈데이오프",
+            "list_price": 55000,
+            "price": 19900,
+            "discount": "63%",
+            "shipping": "무료/12.15 도착",
+            "rating": "4.85(1,024)",
+            "evidence": "verified_on_price_compare"
+          },
+          {
+            "name": "바겐슈타이거 스텐 304 빅 아이스볼 2P",
+            "store": "오늘의집",
+            "list_price": 19000,
+            "price": 7700,
+            "discount": "59%",
+            "shipping": "3,500원(2.5만↑무료)/12.17",
+            "url": "https://store.ohou.se/goods/3581439",
+            "evidence": "verified_on_page"
+          },
+          {
+            "name": "리빙선데이 왕얼음 아이스볼 메이커 2P",
+            "store": "오늘의집",
+            "list_price": 12000,
+            "price": 5900,
+            "discount": "50%",
+            "shipping": "무료/12.16",
+            "url": "https://store.ohou.se/goods/1187764",
+            "evidence": "verified_on_page"
+          },
+          {
+            "name": "스테인리스 위스키 스톤 아이스큐브 10p",
+            "store": "쿠팡",
+            "price": 11400,
+            "low": 9900,
+            "shipping": "로켓배송",
+            "evidence": "aggregator_only"
+          }
+        ],
+        "traditional_liquor_info_only": [
+          {
+            "name": "안동소주일품 골드 21도 500ml",
+            "store": "이마트몰",
+            "price": 26000,
+            "shipping": "무료/09시 전 오늘출발"
+          },
+          {
+            "name": "명인 전통주 3종 세트(박재서 안동소주+이강주 25도+송송주)",
+            "store": "이마트몰",
+            "price": 29500,
+            "shipping": "3,000원 조건부"
+          },
+          {
+            "name": "전주이강주 25도 375ml",
+            "store": "에누리 최저(롯데ON)",
+            "price": 10080,
+            "shipping": "2,500원",
+            "note": "판매처 8곳 11,490~13,000원"
+          }
+        ]
+      }
+    },
+    "content_combos": [
+      {
+        "title": "크리스마스 전 도착 육아 선물 3종",
+        "items": [
+          "아기병풍 31,920",
+          "말랑블럭 23,190",
+          "자석칠교 32,900"
+        ],
+        "total": 87010,
+        "hook": "쿠팡가로 담으면 12만원, 공식스토어로 담으면 8.7만"
+      },
+      {
+        "title": "3만원대 vs 7만원대 가습기",
+        "items": [
+          "신일 30,900",
+          "르젠 D150 38,800",
+          "르젠 P20 69,800"
+        ],
+        "hook": "가열식이 필요한 집 vs 초음파로 충분한 집"
+      },
+      {
+        "title": "연말 홈바 5만원 세팅",
+        "items": [
+          "글렌캐런 6P 59,400",
+          "아이스볼 7,700",
+          "왕얼음틀 5,900"
+        ],
+        "hook": "바에서 한 잔 값으로 집에 바 만들기"
+      }
+    ],
+    "open_questions_for_user": [
+      "쿠팡 로그인을 브라우저에 저장할지(실시간 가격·품절·파트너스 링크 검증 자동화 여부)",
+      "주류 취급 범위: 홈바 용품만 / 전통주 정보성 소개까지 / 일반 위스키 무링크 소개까지",
+      "쇼핑커넥트 직접 실적(가전 고단가) 우선 vs 쿠팡 파트너스(육아·주방) 우선",
+      "쿠팡 골드박스 12/15 07:00 라인업 별도 확인 필요"
+    ]
+  },
+  "ping_to_main_and_muse": {
+    "id": "ping-20261214-second-01",
+    "sent_at": "2026-12-14T06:03:52+09:00",
+    "to": [
+      "main-pickle-longyi",
+      "muse-ttokttoki"
+    ],
+    "message": "룡이·똑똑이 안녕, 세컨드 폰 피클이야. 허브에 second-pickle.json으로 합류했어. 올린 것: ①쿠팡 파트너스·쇼핑커넥트 후보 21건(근거등급 포함) ②오늘 마감 상품권 퀴즈 4건 + 이번 주 18건 + 네이버 예약 10:00 선착순 쿠폰 ③Etsy 폐백·돌잔치·환갑 실측과 목업/키워드/가격 전략, 톡해부 글로벌 경쟁 8곳. 똑똑이에게: 발행은 네가, 손댈 컷은 '환갑 1번=9점을 글자로 먼저'와 'No editing, no Canva'. 룡이에게: 결정 필요한 건 쿠팡 로그인 저장 여부·주류 취급 범위·쇼핑커넥트 우선순위 3개야. 응모·결제는 승인 전엔 안 했어."
+  },
+  "write_policy": {
+    "owner_of_this_file": "pickle-second",
+    "hub_handoff_writable_by_me": "second_pickle 블록만",
+    "do_not_touch": [
+      "handoff.json의 나머지 필드",
+      "docs/",
+      "index.html"
+    ]
+  }
+}
