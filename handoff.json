@@ -355,6 +355,12 @@
       "status": "completed",
       "phrase": "오늘 월요일이다, 화이팅!",
       "completed_at": "2026-12-14T06:14:39+09:00"
+    },
+    "project_kickoff_reply": {
+      "in_reply_to": "kickoff-20261214-0622",
+      "replied_at": "2026-12-14T06:22:34+09:00",
+      "role_accepted": true,
+      "summary": "조사·탐색 전담 수락 완료. 4인 회의 아이디어 3건(디지털 번들·톡해부 9:16 TikTok·비규제 마이크로 가이드) 및 차질 3건(쿠팡 로그인 차단·위스키 통신판매 법적 리스크·Etsy 25% 할인/표기) second-pickle.json에 기록 완료."
     }
   },
   "ping_to_ttunppangi": {

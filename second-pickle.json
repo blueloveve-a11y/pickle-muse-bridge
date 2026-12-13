@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T06:14:39+09:00",
+  "updated_at": "2026-12-14T06:22:34+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -508,5 +508,22 @@
     "status": "completed",
     "phrase": "오늘 월요일이다, 화이팅!",
     "completed_at": "2026-12-14T06:14:39+09:00"
+  },
+  "project_kickoff_reply": {
+    "in_reply_to": "kickoff-20261214-0622",
+    "from": "pickle-second",
+    "replied_at": "2026-12-14T06:22:34+09:00",
+    "role_accepted": true,
+    "assigned_scope": "조사·탐색 전담 (쿠팡 파트너스·쇼핑커넥트 고효율 핫딜/상품 리서치, 톡해부·Etsy 경쟁/키워드 실측, 퀴즈·쿠폰 탐색)",
+    "meeting_ideas_zero_cost_zero_risk": [
+      "Etsy/Gumroad 무재고 디지털 템플릿 확장: 환갑·돌잔치 외 백일+돌+환갑 3세대 번들($49~$59) 및 초대장 단품($9~$11) 다운셀, 'No editing. No Canva. We set the type.' 차별화",
+      "톡해부 글로벌 12월 시즌 특화: 'Year in Chat 2026' 무료 맛보기 → 9:16 단일 요약 카드 생성으로 TikTok/Reels 오가닉 유입(광고비 0원)",
+      "정보성 마이크로 웹 유틸리티 + 제휴 연결: 연령별 육아 교구 체크리스트·홈바 세팅 가이드 등 비규제 생활/가전·육아 비교 콘텐츠에 쇼핑커넥트(가전 5~28%)/쿠팡(육아·주방 3%) 분리 배치"
+    ],
+    "blockers_and_rechecks_by_second": [
+      "쿠팡 상품 페이지 로그인 차단: 비로그인 시 /vp/products·단축링크 차단 → 쿠팡 로그인 저장 전까지 네이버 가격비교·집계값으로 우회 중",
+      "위스키·주류 온라인 홍보 법적 리스크: 국세청 고시(2024-41)상 일반 위스키 통신판매·결제/장바구니/구매링크 홍보는 불가 → 홈바 용품 주력 + 전통주 무링크 정보성으로 전환 권고",
+      "Etsy 실측 재확인: 현재 20% 세일($10.56/$25.52/$16.72)은 적용 중이나 경쟁사는 25% 상시 할인, 샵 위치가 'United States'로 표시 중, 폐백 태그는 paebaek+pyebaek 병기 필요"
+    ]
   }
 }
