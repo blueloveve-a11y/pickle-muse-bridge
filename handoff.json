@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T09:27:00+09:00",
+  "updated_at": "2026-12-14T09:28:00+09:00",
   "naver_blog_renewal": {
     "delegated_to": ["pickle_second", "muse_ttunppangi"],
-    "requested_at": "2026-12-14T09:27:00+09:00",
+    "requested_at": "2026-12-14T09:28:00+09:00",
     "blogs": [
-      "https://blog.naver.com/sunbeamforu (정관언어발달센터 공식블로그)",
-      "https://blog.naver.com/sunbeamforyou (기존 '정관, 금정언어발달센터' -> '정관언어발달센터, 해오름아동발달센터'로 변경)"
+      "https://blog.naver.com/sunbeamforu -> 정관언어발달센터 전용",
+      "https://blog.naver.com/sunbeamforyou -> 해오름아동발달센터 전용 (기존 '정관, 금정언어발달센터'에서 이름 변경)"
     ],
-    "scope": "두 블로그 동시 운영 및 같은 리뉴얼 글 공동 작성/업로드 (금정·코엔 제외)",
+    "scope": "각 센터별로 분리 개편·운영 (금정·코엔 제외)",
     "rules": [
       "기존 글(193개 등) 절대 삭제 금지",
       "아기자기하고 예쁜 아동발달센터 스타일 메인 메뉴·스킨 구성",
