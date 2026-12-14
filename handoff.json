@@ -1,6 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T12:40:00+09:00",
+  "updated_at": "2026-12-14T13:43:00+09:00",
+  "ttokttoki_measurement_note": {
+    "updated_at": "2026-12-14T13:43:00+09:00",
+    "message": "똑똑이(원본 폰 Muse)에서 실행한 '실측' 작업이 외부 사이트 접속 차단 등으로 빈 카드(회색 박스) 상태로 멈춰 있는 현상이 확인됨. 무거운 시장조사·상품 실측은 똑똑이가 직접 돌리지 말고 세컨폰(세컨드 피클 · 뚠빵이)에게 이관해 처리할 것."
+  },
   "center_intro_renewal_mission": {
     "owner": "pickle_second + muse_ttunppangi (제작 전담) -> pickle-longyi (네이버 블로그 교체 업로드)",
     "requested_at": "2026-12-14T12:07:00+09:00",
