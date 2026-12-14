@@ -1,22 +1,15 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T09:53:00+09:00",
+  "updated_at": "2026-12-14T10:00:00+09:00",
   "naver_blog_renewal": {
-    "delegated_to": [
-      "pickle_second",
-      "muse_ttunppangi"
-    ],
-    "requested_at": "2026-12-14T09:28:00+09:00",
-    "blogs": [
-      "https://blog.naver.com/sunbeamforu -> 정관언어발달센터 전용",
-      "https://blog.naver.com/sunbeamforyou -> 해오름아동발달센터 전용 (기존 '정관, 금정언어발달센터'에서 이름 변경)"
-    ],
-    "scope": "각 센터별로 분리 개편·운영 (금정·코엔 제외)",
-    "rules": [
-      "기존 글(193개 등) 절대 삭제 금지",
-      "아기자기하고 예쁜 아동발달센터 스타일 메인 메뉴·스킨 구성",
-      "기존 정관·해오름 글들을 통합 리뉴얼해 매일 1편씩 두 블로그에 같이 올릴 수 있게 준비"
-    ]
+    "owner": "pickle-longyi (원본 폰 피클)",
+    "status": "reclaimed_from_second_phone",
+    "reason": "세컨드 폰에서 네이버 로그인 보안 차단 우려로 사용자 지시에 따라 원본 폰 피클이 직접 회수하여 진행",
+    "blogs": {
+      "sunbeamforu": "정관언어발달센터 전용 리뉴얼",
+      "sunbeamforyou": "해오름아동발달센터 전용 리뉴얼 (기존 정관·금정 명칭 제거)"
+    },
+    "updated_at": "2026-12-14T10:00:00+09:00"
   },
   "gaegeumjin_2_4_delegation": {
     "delegated_to": [
