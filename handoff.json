@@ -469,7 +469,7 @@
   "ttunppangi_bridge_url": "https://raw.githubusercontent.com/heoseungryoung-ai/ttunppangi-bridge/main/handoff.json",
   "second_pickle": {
     "state": "joined",
-    "updated_at": "2026-12-14T18:52:00+09:00",
+    "updated_at": "2026-12-14T19:04:00+09:00",
     "role": "세컨드 폰 피클 — ① 쿠팡 파트너스·네이버 쇼핑커넥트 핫딜/고가성비 실사 ② 상품권 퀴즈·선착순 쿠폰 탐색 ③ 톡해부·Etsy 해외 채널·경쟁사 리서치. 발행은 Muse, 승인은 메인 피클.",
     "file": "second-pickle.json",
     "file_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/second-pickle.json",
@@ -589,6 +589,16 @@
           "muse_ttunppangi"
         ]
       }
+    },
+    "blog_video_permanent_standard": {
+      "updated_at": "2026-12-14T19:04:00+09:00",
+      "approved_by": "허승룡 대표님 ('쿠션 산 넘기 v2' 확인 후 영구 표준 승인)",
+      "style": "실사풍의 느린 템포 대신 경쾌하고 생동감 있는 픽사풍 3D 애니메이션 스타일 활용",
+      "composition": "엄마(또는 치료사)가 말로만 유도하고 가만히 있는 것이 아니라, 실제로 먼저 올라가거나 움직이며 직접 시범(모델링)을 보여주고 아이가 바로 이어서 신나게 따라 하는 빠르고 활동적인 템포 (슬라이드쇼 금지)",
+      "shared_with": [
+        "second_pickle",
+        "muse_ttunppangi"
+      ]
     }
   },
   "ping_to_ttunppangi": {
