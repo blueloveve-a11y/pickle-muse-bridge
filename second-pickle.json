@@ -650,5 +650,30 @@
       "parking": "건물 내 주차장 이용 가능(관리인 주차 관리)"
     },
     "next": "해오름아동발달센터(sunbeamforyou) 원고 2편은 뚠빵이 담당 — 이 파일의 blog_content_ready에는 완료분만 기록"
+  },
+  "talkhaebu_promo_pack_20261214": {
+    "completed_at": "2026-12-14T11:03:00+09:00",
+    "images": [
+      "promo/talkhaebu/kr-groupchat-roast-card.png",
+      "promo/talkhaebu/kr-couple-some-card.png",
+      "promo/talkhaebu/global-year-in-chat-2026.png"
+    ],
+    "pack_doc": "promo/talkhaebu/talkhaebu_promo_pack_2026-12-14.md",
+    "contents": "스레드 5일치 세트, 숏폼 대본 3편(KR 2 + Global 1), X 초안 4종, Reddit 초안 2종 (무료 수치 0건·실명 비노출 준수)"
+  },
+  "etsy_promo_pack_20261214": {
+    "completed_at": "2026-12-14T10:52:00+09:00",
+    "images": [
+      "promo/etsy/pinterest-paebaek-infographic.png",
+      "promo/etsy/etsy-hwangap-thumb-v2.png",
+      "promo/etsy/etsy-3gen-bundle-mockup.png"
+    ],
+    "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md",
+    "pricing_note": "단품 3종 현재 세일가 합계 $52.80 -> 25% 세일 전환 시 3세대 번들 A안($49.50) / B안($58.50) + 감사장($9.00) 제안"
+  },
+  "jeonggwan_homepage_20261214": {
+    "completed_at": "2026-12-14T11:00:00+09:00",
+    "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
+    "status": "200_ok_verified_and_sent_to_main_pickle"
   }
 }
