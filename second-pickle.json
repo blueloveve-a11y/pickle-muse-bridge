@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T12:40:00+09:00",
+  "updated_at": "2026-12-14T13:40:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -716,5 +716,10 @@
       "호수 표기(5층 vs 502·302호)",
       "기존 원고 2편의 구 블로그 주소(sunbeamforu) 수정"
     ]
+  },
+  "blog_publishing_cadence": {
+    "status": "today_closed_daily_one_from_tomorrow",
+    "updated_at": "2026-12-14T13:38:00+09:00",
+    "rule": "오늘(12/14) 정관 소개글 발행으로 마감, 내일(12/15)부터 하루 1편씩 순차 발행. 원고·삽화는 여유 있게 사전 비축"
   }
 }
