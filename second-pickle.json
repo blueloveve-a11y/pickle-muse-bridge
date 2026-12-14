@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T20:16:00+09:00",
+  "updated_at": "2026-12-15T08:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -133,6 +133,30 @@
       ],
       "strategy": "블로그 영상은 완성본→터널→징검다리→트램폴린 순(움직임 확대 순). 톡해부는 직장인 21~22시·MBTI 22~23시 타임슬롯 추가.",
       "limits": "발행·업로드 안 함. 영상 한국어 대사 육성 확인 못 함(오디오 트랙은 정상). 9:16 세로본·나머지 3편은 미생성(지시 시 생성). 배경 소품 일부 변동."
+    },
+    {
+      "date": "2026-12-15",
+      "status": "published",
+      "topic": "톡해부 실제 리포트 화면 예시 4종 + 2026 연말 결산 카드 3종 (스레드 이미지 긴급 대응)",
+      "verified_at": "2026-12-15 08:25~08:45 KST",
+      "summary": "대표님 08:22 지시로 스레드(@talkhaebu) 텍스트-only 게시물의 회색 빈 박스 문제를 해결할 리포트 화면 예시 4종을 제작·업로드. 실제 웹 리포트처럼 보이는 1080x1350 화면(브라우저 바+네이비 히어로+도넛/막대/게이지)으로 구성했고, 한글·숫자는 전부 Noto Sans CJK KR 직접 조판. 같은 커밋에 2026 연말 결산 카드 3종 포함.",
+      "files": [
+        "promo/talkhaebu/report-preview-1-share.png",
+        "promo/talkhaebu/report-preview-2-roast.png",
+        "promo/talkhaebu/report-preview-3-character.png",
+        "promo/talkhaebu/report-preview-4-some-temp.png",
+        "promo/talkhaebu/kr-2026-yearend-awards-card.png",
+        "promo/talkhaebu/kr-2026-some-temperature-card.png",
+        "promo/talkhaebu/global-newyear-chat-wrapped.png"
+      ],
+      "key_numbers": [
+        "화면 예시 4종 1080x1350",
+        "연말 카드 2종 1254x1254 + 글로벌 1080x1920",
+        "무료 표기 0건",
+        "raw URL 200 OK 7/7"
+      ],
+      "strategy": "1번(지분율)을 스레드 첫 이미지로, 2~4번을 이어 4장 캐러셀. X는 1·4번 조합.",
+      "limits": "스레드·인스타 실제 업로드는 Muse(똑똑이) 담당. OG 이미지 회색 박스 수정은 별건."
     }
   ],
   "today_deadlines_1214": [
@@ -1117,5 +1141,84 @@
       "해오름 주차 안내·상담 시간 공개 여부는 이전 소개글과 동일하게 '전화 확인' 유지"
     ],
     "published_today": "jeonggwan-intro-renewal-2026-12-14.md (정관 소개글 교체 발행 완료 — 12/14 발행 마감분, 큐에서 제외)"
+  },
+  "talkhaebu_threads_report_previews_20261215": {
+    "priority": "DONE_URGENT",
+    "requested_at": "2026-12-15T08:22:00+09:00",
+    "completed_at": "2026-12-15T08:45:00+09:00",
+    "owner": "pickle-second (세컨드 폰 피클)",
+    "reason": "스레드(@talkhaebu) 게시물이 텍스트+회색 빈 박스로 뜬 문제 → '어떤 형태로 나오는구나'가 한눈에 보이는 실제 리포트 화면 예시 4종 즉시 제작·업로드. 같이 쓸 2026 연말 결산 카드 3종도 같은 커밋에 포함.",
+    "previews": [
+      {
+        "order": 1,
+        "title": "지분율 & 발화량 랭킹",
+        "shows": "도넛(1위 42%) + 4인 범례 + 발화량 랭킹 막대(42/27/19/12%) + 읽씹률(34/11/6%)",
+        "file": "promo/talkhaebu/report-preview-1-share.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-1-share.png",
+        "size": "1080x1350"
+      },
+      {
+        "order": 2,
+        "title": "입버릇·유행어 팩폭",
+        "shows": "ㅋㅋㅋ 비중 38% 스택바(ㅇㅇ21·ㅋ14·ㅠㅠ11·기타16) + 이모티콘 의존도 1위(1,204회) + 유행어 TOP3 + 톡까의 판결",
+        "file": "promo/talkhaebu/report-preview-2-roast.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-2-roast.png",
+        "size": "1080x1350"
+      },
+      {
+        "order": 3,
+        "title": "캐릭터 유형 & 명장면",
+        "shows": "분위기 메이커 92% / 칼답 요정 88% / 새벽 감성러 81% 배지 + 2024.11.03 02:14 명장면 말풍선 + 톡까의 한 줄",
+        "file": "promo/talkhaebu/report-preview-3-character.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-3-character.png",
+        "size": "1080x1350"
+      },
+      {
+        "order": 4,
+        "title": "썸·호감도 온도계 & 답장 속도",
+        "shows": "84°C 반원 게이지 + 평균 답장 3분 vs 47분 + 선톡 68:32 + 칩(새벽 답장 214·최장 지연 6시간 12분·하루 58개)",
+        "file": "promo/talkhaebu/report-preview-4-some-temp.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-4-some-temp.png",
+        "size": "1080x1350"
+      }
+    ],
+    "yearend_cards": [
+      {
+        "title": "2026 우리 단톡방 연말 어워즈",
+        "file": "promo/talkhaebu/kr-2026-yearend-awards-card.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-yearend-awards-card.png",
+        "size": "1254x1254"
+      },
+      {
+        "title": "연말 전 마지막 확인! 우리 썸 카톡 온도 결산",
+        "file": "promo/talkhaebu/kr-2026-some-temperature-card.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-some-temperature-card.png",
+        "size": "1254x1254"
+      },
+      {
+        "title": "2026 Chat Wrapped",
+        "file": "promo/talkhaebu/global-newyear-chat-wrapped.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/global-newyear-chat-wrapped.png",
+        "size": "1080x1920"
+      }
+    ],
+    "raw_urls": [
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-1-share.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-2-roast.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-3-character.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-4-some-temp.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-yearend-awards-card.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-some-temperature-card.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/global-newyear-chat-wrapped.png"
+    ],
+    "rules_check": {
+      "무료_표기": "0건 (가격 9,900원·$9.90만 표기)",
+      "실명_민감정보": "전부 가명·역할명(수다 대장·새벽 출몰왕·링커·잠수함·분위기 메이커·칼답 요정·새벽 감성러)",
+      "아동_환자_상담기록": "사용 안 함 (친구·연인·직장 방 소재만)",
+      "텍스트_조판": "한글·숫자 전부 Python PIL + Noto Sans CJK KR 직접 조판 (깨짐 0%)",
+      "수치": "전부 예시값 — 이미지 하단에 '화면 예시 · 가상 인물 · 예시 수치' 표기"
+    },
+    "usage_note": "스레드/인스타 4:5 카드로 그대로 업로드 가능. 1번을 첫 장, 2~4번을 이어 붙이면 4장 캐러셀. X는 1번+4번 2장 조합 권장.",
+    "verified": "raw.githubusercontent.com 200 OK 7/7 (2026-12-15 08:44 KST)"
   }
 }
