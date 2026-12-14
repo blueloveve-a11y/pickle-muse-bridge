@@ -196,7 +196,7 @@
   .fact .k{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7;font-weight:600}
   .fact .v{font-weight:600;font-size:1rem;line-height:1.55;margin-top:2px}
   .fact a:hover{text-decoration:underline;text-underline-offset:3px}
-  @media(min-width:760px){
+  @media(min-width:900px){
     .facts .wrap{grid-template-columns:repeat(3,1fr)}
     .fact+.fact{border-top:0;border-left:1px solid rgba(255,255,255,.14)}
   }
@@ -324,14 +324,15 @@
       repeating-linear-gradient(90deg,#FAF6ED 0 46px,#F3ECDD 46px 47px);
     min-height:280px;display:grid;place-items:center;box-shadow:var(--shadow-sm);
   }
-  .loc-visual .block{position:absolute;background:rgba(93,122,94,.10);border-radius:8px}
+  .loc-visual .block{position:absolute;background:rgba(93,122,94,.12);border:1px solid rgba(93,122,94,.08);border-radius:8px}
   .loc-visual .block.b1{left:8%;top:16%;width:22%;height:18%}
   .loc-visual .block.b2{right:10%;top:12%;width:26%;height:22%}
   .loc-visual .block.b3{left:12%;bottom:10%;width:20%;height:20%}
   .loc-visual .roadlabel{
-    position:absolute;left:50%;top:calc(56% - 30px);transform:translateX(-50%);
-    font-size:.76rem;font-weight:700;color:#A99B80;letter-spacing:.04em;
-    background:rgba(250,246,237,.9);padding:0 8px;border-radius:6px;
+    position:absolute;left:10%;top:calc(56% - 34px);
+    font-size:.74rem;font-weight:700;color:#A2937A;letter-spacing:.04em;
+    background:rgba(255,253,249,.92);padding:1px 7px;border-radius:5px;
+    border:1px solid rgba(228,218,203,.9);
   }
   .loc-visual .marker{
     position:relative;width:74px;height:74px;border-radius:50%;
@@ -342,11 +343,19 @@
   @media (prefers-reduced-motion: reduce){ .loc-visual .marker{animation:none} }
   .loc-visual .pin{position:relative;display:grid;place-items:center;gap:8px;text-align:center;padding:20px}
   .loc-visual .pin svg{width:40px;height:40px;color:var(--clay)}
-  .loc-visual .pin b{font-size:1rem;color:var(--sage-deep)}
-  .loc-visual .pin small{font-size:.86rem;color:var(--muted)}
+  .loc-visual .pin b{
+    font-size:1rem;color:var(--sage-deep);
+    background:rgba(255,253,249,.94);padding:2px 10px;border-radius:999px;
+    border:1px solid rgba(228,218,203,.9);
+  }
+  .loc-visual .pin small{font-size:.84rem;color:var(--muted);background:rgba(255,253,249,.9);padding:1px 8px;border-radius:999px}
   .loc-visual .roads{position:absolute;inset:0;pointer-events:none}
   .loc-visual .roads i{position:absolute;background:#E7DCC6;border-radius:6px}
   .loc-visual .roads i:nth-child(1){left:0;right:0;top:56%;height:18px;background:#EFE3CC}
+  .loc-visual .roads i:nth-child(1)::after{
+    content:"";position:absolute;left:0;right:0;top:8px;height:2px;
+    background:repeating-linear-gradient(90deg,rgba(255,253,249,.95) 0 12px,transparent 12px 24px);
+  }
   .loc-visual .roads i:nth-child(2){top:0;bottom:0;left:26%;width:14px;background:#EFE3CC}
   .loc-visual .roads i:nth-child(3){left:0;right:0;top:26%;height:7px;background:#F3EADA}
   .loc-meta{margin-top:16px;font-size:.9rem;color:var(--muted)}
