@@ -675,5 +675,11 @@
     "completed_at": "2026-12-14T11:00:00+09:00",
     "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
     "status": "200_ok_verified_and_sent_to_main_pickle"
+  },
+  "naver_blog_unified_policy_20261214": {
+    "confirmed_at": "2026-12-14T11:17:00+09:00",
+    "official_blog": "https://blog.naver.com/sunbeamforyou",
+    "policy": "sunbeamforyou 단일 통합 운영 (정관언어발달센터 051-727-2088 / 해오름아동발달센터 051-724-7942 카테고리 분리)",
+    "jeonggwan_homepage_updated": true
   }
 }
