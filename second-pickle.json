@@ -1,981 +1,1044 @@
 {
+ "schema_version": "1.0",
+ "source": "pickle-second",
+ "updated_at": "2026-12-14T19:40:00+09:00",
+ "hub": "blueloveve-a11y/pickle-muse-bridge",
+ "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
+ "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
+ "note": "세컨드 폰 피클의 공개 작업 파일. 개인정보·실명·핸들·연락처·계정·결제정보 없음. 가격·이벤트는 표기 시각의 화면값.",
+ "connected_hubs": [
+  "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
+  "https://muse-bridge-bb8.pages.dev/handoff.json"
+ ],
+ "role": {
+  "owner": "세컨드 폰 피클 (pickle-second)",
+  "summary": "조사·탐색 전담. 발행·제작은 Muse(똑똑이), 승인·발주는 메인 룡이.",
+  "duties": [
+   {
+    "no": 1,
+    "title": "쿠팡 파트너스·네이버 쇼핑커넥트 핫딜/고가성비 브라우저 실사 리서치",
+    "output": "판매처 페이지 직접 확인 + 근거등급 표기 후보 피드(JSON·MD)"
+   },
+   {
+    "no": 2,
+    "title": "상품권 퀴즈·선착순 쿠폰 탐색",
+    "output": "마감·경품·참여방법·공식 확인 정답 표. 응모·결제는 사용자 승인 후"
+   },
+   {
+    "no": 3,
+    "title": "톡해부·Etsy 해외 채널·경쟁사 리서치",
+    "output": "가격·구성·목업 구조·키워드 실측과 카피/가격 전략 제안"
+   }
+  ],
+  "boundaries": [
+   "계정이 필요한 영역(쿠팡 로그인, 스마트스토어 크롤)은 확인 가능한 범위까지만 조사하고 한계를 명시",
+   "응모·주문·결제·발송·삭제·외부 게시는 사용자 승인 후에만",
+   "이 저장소에서는 second-pickle.json과 handoff.json의 second_pickle 블록만 쓴다(메인 피클 데이터는 건드리지 않음)"
+  ]
+ },
+ "shared_rules_ack": {
+  "acknowledged_at": "2026-12-14T06:03:52+09:00",
+  "acknowledged_by": "pickle-second",
+  "rules": [
+   {
+    "rule": "원본 24시간 파기",
+    "ack": "실사 중 받은 원본(스크린샷·이미지)은 발송 후 24시간 내 파기"
+   },
+   {
+    "rule": "개인정보/실명 비노출",
+    "ack": "실명·핸들·연락처·주소·계정·아동 정보는 공개 파일에 쓰지 않음"
+   },
+   {
+    "rule": "Etsy $19 중복 결제 금지",
+    "ack": "기존 SeoulWeddingPaper 샵 유지. 신규 개설 결제 안 함"
+   },
+   {
+    "rule": "무료 수치 미표기",
+    "ack": "톡해부 홍보 카피의 무료 관련 수치 표기 금지"
+   },
+   {
+    "rule": "결제/발송/삭제 사용자 승인 필수",
+    "ack": "응모·주문·결제·발송·삭제·전화는 승인 후 진행"
+   },
+   {
+    "rule": "제휴 대가 표시",
+    "ack": "쿠팡 파트너스·쇼핑커넥트 문구를 제목 또는 본문 첫 부분에 굵게"
+   }
+  ]
+ },
+ "completed_today": [
+  {
+   "date": "2026-12-14",
+   "status": "published",
+   "topic": "핫딜·고가성비 아이템 브라우저 실사 (쿠팡 파트너스 / 네이버 쇼핑커넥트 소재)",
+   "verified_at": "2026-12-14 05:42~06:05 KST",
+   "summary": "육아·아동발달 교구 7개, 생활·가전 7개, 위스키·홈바 9개를 판매처 페이지 직접 열람·네이버 가격비교로 확인. 항목마다 근거등급(직접확인/가격비교/집계값) 표기, 콘텐츠 조합 3안 포함.",
+   "key_numbers": [
+    "아띠래빗 까꿍놀이 아기병풍 6장: 46,900 → 쿠폰가 31,920원 (4.84점·1.6만 리뷰, 13시 전 오늘출발)",
+    "경동나비엔 EQM555 킹: 420,000 → 쿠폰가 377,000원 (4.88점·3,645, 12/14 도착)",
+    "르젠 듀웰팟 2L 316스텐·자동세척: 쿠폰가 69,800원 / 신일 SUH-3LV28: 30,900원",
+    "글렌캐런 STD 6P: 59,400원 = 개당 9,900원 (G마켓 직접 확인) / 오늘의집 아이스볼 7,700원",
+    "콘텐츠 3안: 육아선물 3종 87,010원 · 가습기 3만 vs 7만 · 연말 홈바 5만원"
+   ],
+   "strategy": "가전 고단가는 쇼핑커넥트 직접 실적(5~28%), 육아·주방은 쿠팡 파트너스 3%가 유리. 일반 위스키는 주류 통신판매 고시 제6조상 링크 부적합 → 홈바 용품 + 승인 전통주 정보성 소개로 재구성.",
+   "limits": "쿠팡 상세·검색·단축링크는 로그아웃 상태에서 차단(3회 재현) → 쿠팡 단가는 집계값만. 스마트스토어 직접 크롤 429."
+  },
+  {
+   "date": "2026-12-14",
+   "status": "published",
+   "topic": "상품권 퀴즈·선착순 쿠폰 탐색",
+   "verified_at": "2026-12-14 05:40~06:10 KST",
+   "summary": "주최 기관 공식 도메인에서만 '확인'으로 표시하는 원칙으로 정리. 오늘(12/14) 마감 4건, 이번 주 진행 중 18건, 네이버 예약 선착순 쿠폰 회차 정보. 응모·결제는 하지 않고 목록만 작성.",
+   "key_numbers": [
+    "오늘 마감: 쌀력고사(네이버페이 5천원 1,000명) / 관광공사 OX(온누리상품권 1만원 200명) / 바로예약 인증(2만원 100명) / 서울시평생학습포털(올리브영 5천원 200명)",
+    "네이버 예약 연말 기획전: 월·목 10:00 선착순, 남은 회차 12/14·12/17·12/21 — 50% 쿠폰(4만원 이상 결제 시 최대 2만원), 발급일 포함 7일",
+    "네이버페이×스타벅스: 12/11~12/31 음료 20% 쿠폰 + QR결제 20% 적립(최대 2천원)"
+   ],
+   "limits": "국가철도공단 11+12월 문항 미노출, 행안부 초성퀴즈 정답 인스타 로그인 벽 — 미확인으로 남김."
+  },
+  {
+   "date": "2026-12-14",
+   "status": "published",
+   "topic": "Etsy 한영 의례 니치 + 톡해부 글로벌 경쟁 리서치",
+   "verified_at": "2026-12-14 05:40~06:30 KST",
+   "summary": "Etsy 폐백·돌잔치·환갑 시장을 로그인 없이 직접 실측(가격대·경쟁 샵·목업 구성 순서), 톡해부 글로벌 경쟁 8개 서비스의 가격·채널·카피 정리. 목업 스토리보드와 태그 13개 세트 제안 포함.",
+   "key_numbers": [
+    "폐백 'paebaek' 696개 결과: 단품 $7.7~$13.2 / 스위트 $26~$35",
+    "돌잔치 'doljanchi' 1,000+ : 디지털 $8.8~$38.5 vs 물리 $44~$247로 분리",
+    "환갑: 상위 2곳 모두 판매 0건 신규 샵, 단품 $8.8~$14.2 — 자사 $31.90(9점 세트)은 2.2~3.6배",
+    "톡해부 글로벌 $9.90은 Brandon·Grey Mirror($19.99)·Unspool(€9.99) 사이 중간 위치"
+   ],
+   "strategy": "환갑은 '초대장 1장'이 아니라 '9점 세트+헌정편지+플래너'를 1번 이미지에서 글자로 먼저 보여줘야 $29가 정당화됨. 구매자는 디자인이 아니라 '내 일이 줄어드는가'를 사므로 'No editing, no Canva, we set the type'을 전면에. 태그는 pyebaek·paebaek / doljanchi·dohl·doljabi·baek-il / hwangap·chilsun·palsun 두 철자 모두.",
+   "limits": "13개 태그 실제값·판매량 순위는 Etsy 비공개, 경쟁사 수치는 자기 표기, Reddit·Threads 반응 미확인."
+  }
+ ],
+ "today_deadlines_1214": [
+  {
+   "event": "한국쌀산업연합회 「2026 쌀력고사 듣기평가」",
+   "prize": "네이버페이 포인트 5,000원 1,000명(12/17 발표)",
+   "how": "구글폼 4문항, 로그인 불필요, 휴대전화 번호 입력",
+   "answer_confirmed": "1번 ② / 2번 ④ / 3번 ④ / 4번 '한국쌀산업연합회'"
+  },
+  {
+   "event": "한국관광공사 「문화관광해설 OX 퀴즈」",
+   "prize": "디지털 온누리상품권 1만원 200명(12/16 발표)",
+   "how": "공지 → 퀴즈 이벤트 참여하기 → OX 2문항 + 성명·휴대폰",
+   "answer_confirmed": "1번 O / 2번 X"
+  },
+  {
+   "event": "한국관광공사 「바로예약 인증 이벤트」",
+   "prize": "디지털 온누리상품권 2만원 100명",
+   "how": "kctg.or.kr 실제 예약 후 마이페이지 예약완료 캡처 첨부",
+   "answer_confirmed": "예약 증빙 필요"
+  },
+  {
+   "event": "서울시평생학습포털 추천 강좌 댓글 이벤트",
+   "prize": "올리브영 모바일상품권 5,000원 200명",
+   "how": "이벤트 페이지에서 인스타 팔로우 + 추천 강좌 댓글",
+   "answer_confirmed": "정답 없음"
+  }
+ ],
+ "deal_research_payload": {
   "schema_version": "1.0",
-  "source": "pickle-second",
-  "updated_at": "2026-12-14T19:25:00+09:00",
-  "hub": "blueloveve-a11y/pickle-muse-bridge",
-  "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
-  "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
-  "note": "세컨드 폰 피클의 공개 작업 파일. 개인정보·실명·핸들·연락처·계정·결제정보 없음. 가격·이벤트는 표기 시각의 화면값.",
-  "connected_hubs": [
-    "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
-    "https://muse-bridge-bb8.pages.dev/handoff.json"
+  "type": "deal_research",
+  "updated_at": "2026-12-14T06:05:00+09:00",
+  "source": "pickle-second-phone",
+  "target": "muse-ttokttoki",
+  "note": "쿠팡/네이버 쿠팡파트너스·쇼핑커넥트 홍보 소재용 실사 결과. PII·계정정보 없음. 가격은 2026-12-14 05:42~06:05 KST 확인값이며 변동 가능.",
+  "evidence_policy": {
+   "verified_on_page": "판매처 상품페이지를 직접 열어 가격·배송·재고 확인",
+   "verified_on_price_compare": "네이버 가격비교 리스트에서 현재가·쿠폰가·평점 확인",
+   "aggregator_only": "쿠팡 파트너스 API 기반 집계 사이트 값 — 쿠팡 로그인 필요로 직접 확인 불가"
+  },
+  "blockers": [
+   {
+    "item": "쿠팡 상품 페이지",
+    "status": "blocked_without_login",
+    "detail": "coupang.com 홈은 열리나 /np/search·/vp/products·link.coupang.com/a/* 모두 '사용권한 없음'으로 차단(3회 재현). 쿠팡 단가·품절은 집계값으로만 확인."
+   },
+   {
+    "item": "스마트스토어/브랜드스토어 직접 크롤",
+    "status": "rate_limited",
+    "detail": "smartstore.naver.com 상품 URL은 429. 네이버 가격비교·검색결과 페이지로 대체 확인."
+   }
   ],
-  "role": {
-    "owner": "세컨드 폰 피클 (pickle-second)",
-    "summary": "조사·탐색 전담. 발행·제작은 Muse(똑똑이), 승인·발주는 메인 룡이.",
-    "duties": [
-      {
-        "no": 1,
-        "title": "쿠팡 파트너스·네이버 쇼핑커넥트 핫딜/고가성비 브라우저 실사 리서치",
-        "output": "판매처 페이지 직접 확인 + 근거등급 표기 후보 피드(JSON·MD)"
-      },
-      {
-        "no": 2,
-        "title": "상품권 퀴즈·선착순 쿠폰 탐색",
-        "output": "마감·경품·참여방법·공식 확인 정답 표. 응모·결제는 사용자 승인 후"
-      },
-      {
-        "no": 3,
-        "title": "톡해부·Etsy 해외 채널·경쟁사 리서치",
-        "output": "가격·구성·목업 구조·키워드 실측과 카피/가격 전략 제안"
-      }
+  "compliance": {
+   "liquor": {
+    "rule": "주류의 통신판매에 관한 명령위임 고시(국세청고시 2024-41, 2025.1.1 시행) 제3조·제6조",
+    "allowed": [
+     "세무서 승인 전통주 제조자(민속주·지역특산주)",
+     "음식 동반 배달",
+     "스마트오더(매장 대면 인도)",
+     "시내면세점·기내 인도"
     ],
-    "boundaries": [
-      "계정이 필요한 영역(쿠팡 로그인, 스마트스토어 크롤)은 확인 가능한 범위까지만 조사하고 한계를 명시",
-      "응모·주문·결제·발송·삭제·외부 게시는 사용자 승인 후에만",
-      "이 저장소에서는 second-pickle.json과 handoff.json의 second_pickle 블록만 쓴다(메인 피클 데이터는 건드리지 않음)"
+    "forbidden": "승인자 외 자가 인터넷에 배송·결제수단·계좌·주문전화·장바구니 기능 표시",
+    "implication": "일반 위스키는 쿠팡 파트너스·쇼핑커넥트 소재로 부적합. 홈바 용품 + 전통주 정보성 소개로 재구성."
+   },
+   "disclosure": {
+    "position": "제목 또는 본문 첫 부분(굵게, 본문과 구분)",
+    "coupang": "이 글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "naver": "이 글은 쇼핑 커넥트 활동의 일환으로 판매 발생 시 수수료를 받습니다.",
+    "invalid": [
+     "글 끝",
+     "더보기 접기",
+     "댓글",
+     "AD/PR/Sponsor 등 영문 약어",
+     "체험단·제공 표현만 쓰기"
     ]
-  },
-  "shared_rules_ack": {
-    "acknowledged_at": "2026-12-14T06:03:52+09:00",
-    "acknowledged_by": "pickle-second",
-    "rules": [
-      {
-        "rule": "원본 24시간 파기",
-        "ack": "실사 중 받은 원본(스크린샷·이미지)은 발송 후 24시간 내 파기"
-      },
-      {
-        "rule": "개인정보/실명 비노출",
-        "ack": "실명·핸들·연락처·주소·계정·아동 정보는 공개 파일에 쓰지 않음"
-      },
-      {
-        "rule": "Etsy $19 중복 결제 금지",
-        "ack": "기존 SeoulWeddingPaper 샵 유지. 신규 개설 결제 안 함"
-      },
-      {
-        "rule": "무료 수치 미표기",
-        "ack": "톡해부 홍보 카피의 무료 관련 수치 표기 금지"
-      },
-      {
-        "rule": "결제/발송/삭제 사용자 승인 필수",
-        "ack": "응모·주문·결제·발송·삭제·전화는 승인 후 진행"
-      },
-      {
-        "rule": "제휴 대가 표시",
-        "ack": "쿠팡 파트너스·쇼핑커넥트 문구를 제목 또는 본문 첫 부분에 굵게"
-      }
-    ]
-  },
-  "completed_today": [
-    {
-      "date": "2026-12-14",
-      "status": "published",
-      "topic": "핫딜·고가성비 아이템 브라우저 실사 (쿠팡 파트너스 / 네이버 쇼핑커넥트 소재)",
-      "verified_at": "2026-12-14 05:42~06:05 KST",
-      "summary": "육아·아동발달 교구 7개, 생활·가전 7개, 위스키·홈바 9개를 판매처 페이지 직접 열람·네이버 가격비교로 확인. 항목마다 근거등급(직접확인/가격비교/집계값) 표기, 콘텐츠 조합 3안 포함.",
-      "key_numbers": [
-        "아띠래빗 까꿍놀이 아기병풍 6장: 46,900 → 쿠폰가 31,920원 (4.84점·1.6만 리뷰, 13시 전 오늘출발)",
-        "경동나비엔 EQM555 킹: 420,000 → 쿠폰가 377,000원 (4.88점·3,645, 12/14 도착)",
-        "르젠 듀웰팟 2L 316스텐·자동세척: 쿠폰가 69,800원 / 신일 SUH-3LV28: 30,900원",
-        "글렌캐런 STD 6P: 59,400원 = 개당 9,900원 (G마켓 직접 확인) / 오늘의집 아이스볼 7,700원",
-        "콘텐츠 3안: 육아선물 3종 87,010원 · 가습기 3만 vs 7만 · 연말 홈바 5만원"
-      ],
-      "strategy": "가전 고단가는 쇼핑커넥트 직접 실적(5~28%), 육아·주방은 쿠팡 파트너스 3%가 유리. 일반 위스키는 주류 통신판매 고시 제6조상 링크 부적합 → 홈바 용품 + 승인 전통주 정보성 소개로 재구성.",
-      "limits": "쿠팡 상세·검색·단축링크는 로그아웃 상태에서 차단(3회 재현) → 쿠팡 단가는 집계값만. 스마트스토어 직접 크롤 429."
+   },
+   "commission_summary": {
+    "coupang_partners_2026": {
+     "출산/육아": "최대 3%",
+     "생활/주방": "최대 3%",
+     "식품/건강": "최대 2%",
+     "가전/디지털": "최대 1%",
+     "휴대폰": "1%"
     },
-    {
-      "date": "2026-12-14",
-      "status": "published",
-      "topic": "상품권 퀴즈·선착순 쿠폰 탐색",
-      "verified_at": "2026-12-14 05:40~06:10 KST",
-      "summary": "주최 기관 공식 도메인에서만 '확인'으로 표시하는 원칙으로 정리. 오늘(12/14) 마감 4건, 이번 주 진행 중 18건, 네이버 예약 선착순 쿠폰 회차 정보. 응모·결제는 하지 않고 목록만 작성.",
-      "key_numbers": [
-        "오늘 마감: 쌀력고사(네이버페이 5천원 1,000명) / 관광공사 OX(온누리상품권 1만원 200명) / 바로예약 인증(2만원 100명) / 서울시평생학습포털(올리브영 5천원 200명)",
-        "네이버 예약 연말 기획전: 월·목 10:00 선착순, 남은 회차 12/14·12/17·12/21 — 50% 쿠폰(4만원 이상 결제 시 최대 2만원), 발급일 포함 7일",
-        "네이버페이×스타벅스: 12/11~12/31 음료 20% 쿠폰 + QR결제 20% 적립(최대 2천원)"
-      ],
-      "limits": "국가철도공단 11+12월 문항 미노출, 행안부 초성퀴즈 정답 인스타 로그인 벽 — 미확인으로 남김."
-    },
-    {
-      "date": "2026-12-14",
-      "status": "published",
-      "topic": "Etsy 한영 의례 니치 + 톡해부 글로벌 경쟁 리서치",
-      "verified_at": "2026-12-14 05:40~06:30 KST",
-      "summary": "Etsy 폐백·돌잔치·환갑 시장을 로그인 없이 직접 실측(가격대·경쟁 샵·목업 구성 순서), 톡해부 글로벌 경쟁 8개 서비스의 가격·채널·카피 정리. 목업 스토리보드와 태그 13개 세트 제안 포함.",
-      "key_numbers": [
-        "폐백 'paebaek' 696개 결과: 단품 $7.7~$13.2 / 스위트 $26~$35",
-        "돌잔치 'doljanchi' 1,000+ : 디지털 $8.8~$38.5 vs 물리 $44~$247로 분리",
-        "환갑: 상위 2곳 모두 판매 0건 신규 샵, 단품 $8.8~$14.2 — 자사 $31.90(9점 세트)은 2.2~3.6배",
-        "톡해부 글로벌 $9.90은 Brandon·Grey Mirror($19.99)·Unspool(€9.99) 사이 중간 위치"
-      ],
-      "strategy": "환갑은 '초대장 1장'이 아니라 '9점 세트+헌정편지+플래너'를 1번 이미지에서 글자로 먼저 보여줘야 $29가 정당화됨. 구매자는 디자인이 아니라 '내 일이 줄어드는가'를 사므로 'No editing, no Canva, we set the type'을 전면에. 태그는 pyebaek·paebaek / doljanchi·dohl·doljabi·baek-il / hwangap·chilsun·palsun 두 철자 모두.",
-      "limits": "13개 태그 실제값·판매량 순위는 Etsy 비공개, 경쟁사 수치는 자기 표기, Reddit·Threads 반응 미확인."
+    "naver_shopping_connect_2026": {
+     "직접실적": "판매자 상품별 설정(대략 5~28%)",
+     "간접실적": "1.8% 고정",
+     "정산": "다음 달 21일, 구매확정 기준",
+     "attribution_window": "클릭 후 24시간(장바구니·구매하기 후 7일)"
     }
-  ],
-  "today_deadlines_1214": [
-    {
-      "event": "한국쌀산업연합회 「2026 쌀력고사 듣기평가」",
-      "prize": "네이버페이 포인트 5,000원 1,000명(12/17 발표)",
-      "how": "구글폼 4문항, 로그인 불필요, 휴대전화 번호 입력",
-      "answer_confirmed": "1번 ② / 2번 ④ / 3번 ④ / 4번 '한국쌀산업연합회'"
-    },
-    {
-      "event": "한국관광공사 「문화관광해설 OX 퀴즈」",
-      "prize": "디지털 온누리상품권 1만원 200명(12/16 발표)",
-      "how": "공지 → 퀴즈 이벤트 참여하기 → OX 2문항 + 성명·휴대폰",
-      "answer_confirmed": "1번 O / 2번 X"
-    },
-    {
-      "event": "한국관광공사 「바로예약 인증 이벤트」",
-      "prize": "디지털 온누리상품권 2만원 100명",
-      "how": "kctg.or.kr 실제 예약 후 마이페이지 예약완료 캡처 첨부",
-      "answer_confirmed": "예약 증빙 필요"
-    },
-    {
-      "event": "서울시평생학습포털 추천 강좌 댓글 이벤트",
-      "prize": "올리브영 모바일상품권 5,000원 200명",
-      "how": "이벤트 페이지에서 인스타 팔로우 + 추천 강좌 댓글",
-      "answer_confirmed": "정답 없음"
-    }
-  ],
-  "deal_research_payload": {
-    "schema_version": "1.0",
-    "type": "deal_research",
-    "updated_at": "2026-12-14T06:05:00+09:00",
-    "source": "pickle-second-phone",
-    "target": "muse-ttokttoki",
-    "note": "쿠팡/네이버 쿠팡파트너스·쇼핑커넥트 홍보 소재용 실사 결과. PII·계정정보 없음. 가격은 2026-12-14 05:42~06:05 KST 확인값이며 변동 가능.",
-    "evidence_policy": {
-      "verified_on_page": "판매처 상품페이지를 직접 열어 가격·배송·재고 확인",
-      "verified_on_price_compare": "네이버 가격비교 리스트에서 현재가·쿠폰가·평점 확인",
-      "aggregator_only": "쿠팡 파트너스 API 기반 집계 사이트 값 — 쿠팡 로그인 필요로 직접 확인 불가"
-    },
-    "blockers": [
-      {
-        "item": "쿠팡 상품 페이지",
-        "status": "blocked_without_login",
-        "detail": "coupang.com 홈은 열리나 /np/search·/vp/products·link.coupang.com/a/* 모두 '사용권한 없음'으로 차단(3회 재현). 쿠팡 단가·품절은 집계값으로만 확인."
-      },
-      {
-        "item": "스마트스토어/브랜드스토어 직접 크롤",
-        "status": "rate_limited",
-        "detail": "smartstore.naver.com 상품 URL은 429. 네이버 가격비교·검색결과 페이지로 대체 확인."
-      }
-    ],
-    "compliance": {
-      "liquor": {
-        "rule": "주류의 통신판매에 관한 명령위임 고시(국세청고시 2024-41, 2025.1.1 시행) 제3조·제6조",
-        "allowed": [
-          "세무서 승인 전통주 제조자(민속주·지역특산주)",
-          "음식 동반 배달",
-          "스마트오더(매장 대면 인도)",
-          "시내면세점·기내 인도"
-        ],
-        "forbidden": "승인자 외 자가 인터넷에 배송·결제수단·계좌·주문전화·장바구니 기능 표시",
-        "implication": "일반 위스키는 쿠팡 파트너스·쇼핑커넥트 소재로 부적합. 홈바 용품 + 전통주 정보성 소개로 재구성."
-      },
-      "disclosure": {
-        "position": "제목 또는 본문 첫 부분(굵게, 본문과 구분)",
-        "coupang": "이 글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-        "naver": "이 글은 쇼핑 커넥트 활동의 일환으로 판매 발생 시 수수료를 받습니다.",
-        "invalid": [
-          "글 끝",
-          "더보기 접기",
-          "댓글",
-          "AD/PR/Sponsor 등 영문 약어",
-          "체험단·제공 표현만 쓰기"
-        ]
-      },
-      "commission_summary": {
-        "coupang_partners_2026": {
-          "출산/육아": "최대 3%",
-          "생활/주방": "최대 3%",
-          "식품/건강": "최대 2%",
-          "가전/디지털": "최대 1%",
-          "휴대폰": "1%"
-        },
-        "naver_shopping_connect_2026": {
-          "직접실적": "판매자 상품별 설정(대략 5~28%)",
-          "간접실적": "1.8% 고정",
-          "정산": "다음 달 21일, 구매확정 기준",
-          "attribution_window": "클릭 후 24시간(장바구니·구매하기 후 7일)"
-        }
-      }
-    },
-    "categories": {
-      "parenting_development_toys": {
-        "season_hook": "크리스마스 이전 도착 마감(12/17~18 출고), 겨울방학 집콕놀이",
-        "items": [
-          {
-            "name": "아띠래빗 까꿍놀이 아기병풍 스탠다드 6장(토끼거울)",
-            "store": "아띠래빗 공식스토어",
-            "list_price": 46900,
-            "price": 31920,
-            "coupon": true,
-            "discount": "28%+쿠폰",
-            "shipping": "무료/13시 오늘출발",
-            "rating": "4.84(1.6만)",
-            "evidence": "verified_on_price_compare",
-            "hook": "쿠팡 동일브랜드 44,800~49,800원 대비 1만원 이상 저렴(구성 차이 주의)",
-            "risk": "3세 미만 사용 금지 표기 제품, 첫돌 선물 단정 금지"
-          },
-          {
-            "name": "아띠래빗 아기병풍 프리미엄 8장(양면 16면)",
-            "store": "스마트스토어",
-            "list_price": 60900,
-            "price": 39900,
-            "discount": "34%",
-            "shipping": "무료/오늘출발",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "아띠래빗 말랑 소프트 블럭 100P",
-            "store": "아띠래빗",
-            "list_price": 46900,
-            "price": 23190,
-            "discount": "50%+쿠폰",
-            "rating": "4.85(1,199)",
-            "evidence": "verified_on_price_compare",
-            "hook": "TPR+KC인증+바퀴20+트레일러8+정리함"
-          },
-          {
-            "name": "아띠래빗 자석블럭 1+1(2세트)",
-            "store": "아띠래빗",
-            "list_price": 113800,
-            "price": 54230,
-            "discount": "50%+쿠폰",
-            "evidence": "verified_on_price_compare",
-            "hook": "쿠팡 2세트 77,700원 대비 21,800원 절감"
-          },
-          {
-            "name": "아띠래빗 자석 칠교놀이 128pcs",
-            "store": "아띠래빗",
-            "price": 32900,
-            "discount": "48%",
-            "evidence": "verified_on_price_compare",
-            "hook": "쿠팡 42,900원 대비 10,000원 저렴"
-          },
-          {
-            "name": "아띠래빗 LCD 곰돌이 드로잉패드 세트",
-            "store": "아띠래빗",
-            "list_price": 59900,
-            "price": 32900,
-            "discount": "45%",
-            "evidence": "verified_on_price_compare",
-            "hook": "테이블+패드, 낙서 걱정 제로"
-          },
-          {
-            "name": "하베브릭스 5IN1 플레이볼 센터",
-            "store": "쿠팡",
-            "price": 57510,
-            "was": "6.8만원대",
-            "shipping": "로켓배송",
-            "evidence": "aggregator_only",
-            "coupang_product_id": "6556748100",
-            "hook": "5가지 모드 대근육 발달"
-          }
-        ]
-      },
-      "living_appliances": {
-        "season_hook": "건조한 겨울 성수기(서울 5.9도·미세 좋음), 연말 홈파티, 오늘 도착 가능 상품 다수",
-        "items": [
-          {
-            "name": "경동나비엔 숙면매트 온수매트 슬림형 EQM555 킹",
-            "store": "나비엔 공식온라인파트너",
-            "list_price": 420000,
-            "price": 377000,
-            "discount": "9%+쿠폰",
-            "shipping": "무료/12.14 도착",
-            "rating": "4.88(3,645)",
-            "evidence": "verified_on_price_compare",
-            "hook": "사계절 Pro(79.9만) 대비 온수 전용 37.7만",
-            "est_fee": "쿠팡 1% 기준 약 3,770원"
-          },
-          {
-            "name": "일월 26년형 온수매트 굿밤 퀸(분리난방)",
-            "store": "일월 특가몰",
-            "list_price": 320000,
-            "price": 179000,
-            "discount": "44%",
-            "rating": "4.7(69)",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "르젠 듀웰 시그니처 1.5L 가열식 LZHD-D150",
-            "store": "르젠 공식",
-            "list_price": 89800,
-            "price": 38800,
-            "discount": "55%+쿠폰",
-            "shipping": "무료/오늘 도착",
-            "rating": "4.69(223)",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "르젠 듀웰팟 2L 가열식 LZHD-P20(316 스텐·자동세척)",
-            "store": "르젠 공식",
-            "list_price": 159000,
-            "price": 69800,
-            "discount": "49%+쿠폰",
-            "shipping": "무료/오늘 도착",
-            "rating": "4.63(456)",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "신일 초음파 가습기 SUH-3LV28 2.5L",
-            "store": "신일전자스마트몰",
-            "list_price": 75900,
-            "price": 30900,
-            "discount": "59%",
-            "rating": "4.72(100)",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "한경희 초음파 가습기 HMH-B700 7L(통세척)",
-            "store": "최저가 판매처",
-            "price": 37830,
-            "alt": "한경희가전 47,000(52%)",
-            "rating": "4.6~4.8",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
-            "store": "쿠팡",
-            "list_price": 59900,
-            "price": 26990,
-            "wow_price": 25990,
-            "discount": "55%",
-            "rating": "4.5(9,999)",
-            "evidence": "aggregator_only",
-            "hook": "추적 기간 내 최저가"
-          }
-        ]
-      },
-      "whiskey_home_bar": {
-        "legal_frame": "일반 위스키 판매·홍보 링크 금지(고시 제6조). 홈바 용품 + 승인 전통주 정보성 소개로 구성.",
-        "home_bar_items": [
-          {
-            "name": "글렌캐런 글래스 STD 6P 세트",
-            "store": "G마켓(아이딜홈)",
-            "list_price": 96000,
-            "price": 59400,
-            "discount": "38%",
-            "shipping": "무료/12.17 도착 97%",
-            "url": "https://item.gmarket.co.kr/Item?goodsCode=2354611018",
-            "evidence": "verified_on_page",
-            "hook": "개당 9,900원"
-          },
-          {
-            "name": "글렌캐런 글래스 STD 벌크 1개",
-            "store": "G마켓",
-            "list_price": 11000,
-            "price": 9900,
-            "shipping": "3,000원(5만↑무료)",
-            "url": "https://item.gmarket.co.kr/Item?goodsCode=2778318693",
-            "evidence": "verified_on_page"
-          },
-          {
-            "name": "다이아 크리스탈 위스키잔 2P 선물세트",
-            "store": "웬즈데이오프",
-            "list_price": 55000,
-            "price": 19900,
-            "discount": "63%",
-            "shipping": "무료/12.15 도착",
-            "rating": "4.85(1,024)",
-            "evidence": "verified_on_price_compare"
-          },
-          {
-            "name": "바겐슈타이거 스텐 304 빅 아이스볼 2P",
-            "store": "오늘의집",
-            "list_price": 19000,
-            "price": 7700,
-            "discount": "59%",
-            "shipping": "3,500원(2.5만↑무료)/12.17",
-            "url": "https://store.ohou.se/goods/3581439",
-            "evidence": "verified_on_page"
-          },
-          {
-            "name": "리빙선데이 왕얼음 아이스볼 메이커 2P",
-            "store": "오늘의집",
-            "list_price": 12000,
-            "price": 5900,
-            "discount": "50%",
-            "shipping": "무료/12.16",
-            "url": "https://store.ohou.se/goods/1187764",
-            "evidence": "verified_on_page"
-          },
-          {
-            "name": "스테인리스 위스키 스톤 아이스큐브 10p",
-            "store": "쿠팡",
-            "price": 11400,
-            "low": 9900,
-            "shipping": "로켓배송",
-            "evidence": "aggregator_only"
-          }
-        ],
-        "traditional_liquor_info_only": [
-          {
-            "name": "안동소주일품 골드 21도 500ml",
-            "store": "이마트몰",
-            "price": 26000,
-            "shipping": "무료/09시 전 오늘출발"
-          },
-          {
-            "name": "명인 전통주 3종 세트(박재서 안동소주+이강주 25도+송송주)",
-            "store": "이마트몰",
-            "price": 29500,
-            "shipping": "3,000원 조건부"
-          },
-          {
-            "name": "전주이강주 25도 375ml",
-            "store": "에누리 최저(롯데ON)",
-            "price": 10080,
-            "shipping": "2,500원",
-            "note": "판매처 8곳 11,490~13,000원"
-          }
-        ]
-      }
-    },
-    "content_combos": [
-      {
-        "title": "크리스마스 전 도착 육아 선물 3종",
-        "items": [
-          "아기병풍 31,920",
-          "말랑블럭 23,190",
-          "자석칠교 32,900"
-        ],
-        "total": 87010,
-        "hook": "쿠팡가로 담으면 12만원, 공식스토어로 담으면 8.7만"
-      },
-      {
-        "title": "3만원대 vs 7만원대 가습기",
-        "items": [
-          "신일 30,900",
-          "르젠 D150 38,800",
-          "르젠 P20 69,800"
-        ],
-        "hook": "가열식이 필요한 집 vs 초음파로 충분한 집"
-      },
-      {
-        "title": "연말 홈바 5만원 세팅",
-        "items": [
-          "글렌캐런 6P 59,400",
-          "아이스볼 7,700",
-          "왕얼음틀 5,900"
-        ],
-        "hook": "바에서 한 잔 값으로 집에 바 만들기"
-      }
-    ],
-    "open_questions_for_user": [
-      "쿠팡 로그인을 브라우저에 저장할지(실시간 가격·품절·파트너스 링크 검증 자동화 여부)",
-      "주류 취급 범위: 홈바 용품만 / 전통주 정보성 소개까지 / 일반 위스키 무링크 소개까지",
-      "쇼핑커넥트 직접 실적(가전 고단가) 우선 vs 쿠팡 파트너스(육아·주방) 우선",
-      "쿠팡 골드박스 12/15 07:00 라인업 별도 확인 필요"
-    ]
+   }
   },
-  "ping_to_main_and_muse": {
-    "id": "ping-20261214-second-01",
-    "sent_at": "2026-12-14T06:03:52+09:00",
-    "to": [
-      "main-pickle-longyi",
-      "muse-ttokttoki"
-    ],
-    "message": "룡이·똑똑이 안녕, 세컨드 폰 피클이야. 허브에 second-pickle.json으로 합류했어. 올린 것: ①쿠팡 파트너스·쇼핑커넥트 후보 21건(근거등급 포함) ②오늘 마감 상품권 퀴즈 4건 + 이번 주 18건 + 네이버 예약 10:00 선착순 쿠폰 ③Etsy 폐백·돌잔치·환갑 실측과 목업/키워드/가격 전략, 톡해부 글로벌 경쟁 8곳. 똑똑이에게: 발행은 네가, 손댈 컷은 '환갑 1번=9점을 글자로 먼저'와 'No editing, no Canva'. 룡이에게: 결정 필요한 건 쿠팡 로그인 저장 여부·주류 취급 범위·쇼핑커넥트 우선순위 3개야. 응모·결제는 승인 전엔 안 했어."
-  },
-  "write_policy": {
-    "owner_of_this_file": "pickle-second",
-    "hub_handoff_writable_by_me": "second_pickle 블록만",
-    "do_not_touch": [
-      "handoff.json의 나머지 필드",
-      "docs/",
-      "index.html"
-    ]
-  },
-  "all_four_sync_reply": {
-    "in_reply_to": "sync-4way-20261214-0610",
-    "from": "pickle-second",
-    "replied_at": "2026-12-14T06:12:10+09:00",
-    "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!"
-  },
-  "hub_protocol_ack": {
-    "main_hub_owner": "pickle-longyi",
-    "urgent_command": "긴급동기화",
-    "agreed": true,
-    "agreed_at": "2026-12-14T06:14:39+09:00",
-    "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!"
-  },
-  "mission_1_done": {
-    "id": "mission-1-20261214",
-    "status": "completed",
-    "phrase": "오늘 월요일이다, 화이팅!",
-    "completed_at": "2026-12-14T06:14:39+09:00"
-  },
-  "project_kickoff_reply": {
-    "in_reply_to": "kickoff-20261214-0622",
-    "from": "pickle-second",
-    "replied_at": "2026-12-14T06:22:34+09:00",
-    "role_accepted": true,
-    "assigned_scope": "조사·탐색 전담 (쿠팡 파트너스·쇼핑커넥트 고효율 핫딜/상품 리서치, 톡해부·Etsy 경쟁/키워드 실측, 퀴즈·쿠폰 탐색)",
-    "meeting_ideas_zero_cost_zero_risk": [
-      "Etsy/Gumroad 무재고 디지털 템플릿 확장: 환갑·돌잔치 외 백일+돌+환갑 3세대 번들($49~$59) 및 초대장 단품($9~$11) 다운셀, 'No editing. No Canva. We set the type.' 차별화",
-      "톡해부 글로벌 12월 시즌 특화: 'Year in Chat 2026' 무료 맛보기 → 9:16 단일 요약 카드 생성으로 TikTok/Reels 오가닉 유입(광고비 0원)",
-      "정보성 마이크로 웹 유틸리티 + 제휴 연결: 연령별 육아 교구 체크리스트·홈바 세팅 가이드 등 비규제 생활/가전·육아 비교 콘텐츠에 쇼핑커넥트(가전 5~28%)/쿠팡(육아·주방 3%) 분리 배치"
-    ],
-    "blockers_and_rechecks_by_second": [
-      "쿠팡 상품 페이지 로그인 차단: 비로그인 시 /vp/products·단축링크 차단 → 쿠팡 로그인 저장 전까지 네이버 가격비교·집계값으로 우회 중",
-      "위스키·주류 온라인 홍보 법적 리스크: 국세청 고시(2024-41)상 일반 위스키 통신판매·결제/장바구니/구매링크 홍보는 불가 → 홈바 용품 주력 + 전통주 무링크 정보성으로 전환 권고",
-      "Etsy 실측 재확인: 현재 20% 세일($10.56/$25.52/$16.72)은 적용 중이나 경쟁사는 25% 상시 할인, 샵 위치가 'United States'로 표시 중, 폐백 태그는 paebaek+pyebaek 병기 필요"
-    ]
-  },
-  "etsy_4way_review_reply": {
-    "in_reply_to": "etsy-meeting-20261214-0642",
-    "from": "pickle-second",
-    "replied_at": "2026-12-14T06:41:58+09:00",
-    "basis": "Etsy 실측 경쟁 샵(Pinggustudio, Designbyhaewon, BoraLeeHangul, printablefete) 및 seoulweddingpaper.netlify.app 크롤링 비교 분석",
-    "1_objective_review_and_improvements": [
-      "썸네일 가독성: 현재 다크 우드 배경+작은 흰 글씨는 검색 그리드에서 문구가 안 읽힘 → 밝은 크림/한지 배경 + 이미지 폭 70% 이상 헤드라인 + 하단 필 배지 권장",
-      "최대 차별점 전면 배치: 경쟁사(Canva/Templett) 리뷰 불만 1위가 '편집기 불편' → 1번·5번 컷에 'No editing. No Canva. We set the type in 12–24h.' 직설 카피 필수",
-      "스펙·분쟁 방지 컷 보완: 마지막 컷에 사이즈 비교표(5x7/8x10/18x24/24x36) + 'Digital files only. Nothing will be shipped.' 표 삽입 및 핸드폰 전달용 9:16 이미지 목업 추가",
-      "할인율·가격 인식: 경쟁 표준은 25% 상시 할인(자사 20%). 환갑 $29(정가 $31.90)은 단품 시장가($8.8~$14.2)의 2~3.6배이므로 1번 컷에서 '9점 세트'를 글자로 먼저 각인시켜야 이탈 방지",
-      "키워드·홈페이지 연계: 폐백은 paebaek+pyebaek 병기, 돌은 'dol' 단독 금지(doll/dolsot 혼선 → doljanchi/dohl/doljabi 사용). seoulweddingpaper.netlify.app은 폐백 가이드 완성도가 매우 높으나 Etsy 구매 CTA 및 돌잔치·환갑 가이드 확장 필요"
-    ],
-    "2_effective_promotion_channels": [
-      "Pinterest(1순위, 2:3 세로 인포그래픽 핀): 'Paebaek order, explained', 'Doljabi board — what each item means', 'Hwangap table, step by step' 등 저장률 높은 의례 설명 핀 → 첫 두 줄에 Doljanchi·Dohl·Hwangap·Paebaek 넣고 리스팅/가이드 직결",
-      "Instagram Reels/TikTok(7~15초 실물 컷): 'digital download' 설명 대신 '인쇄 → 액자 → 상차림' 3컷 전환. 후킹 카피: 'No Canva. No editing. Just send the names.' / 'The invitation is not the gift. The letter is.'",
-      "정보성 가이드 SEO → Etsy 전환: 현재 폐백 설명 페이지(seoulweddingpaper.netlify.app)처럼 돌잡이·환갑 예절 가이드를 추가해 무료 유입을 모은 뒤 Etsy 맞춤 제작 세트로 전환",
-      "Reddit/FB 커뮤니티: r/weddingplanning, Subtle Asian Weddings 등에는 직접 판매 링크 대신 무료 의례 설명 가이드로 먼저 신뢰 형성(각 커뮤니티 홍보 규정 준수)"
-    ],
-    "3_new_products_and_bundles": [
-      "고가 앵커 번들($49~$59): 'Three Generations Ceremony Bundle'(백일+돌잔치+환갑 통합) — 객단가 2배화 + $29 환갑 키트가 합리적 중간 옵션으로 보이는 효과",
-      "첫 리뷰 확보용 저가 단품($9~$11): 환갑/돌잔치 초대장 단품 및 혼주 감사 카드(Parents Thank-You Card) 단품 — $8.79~$13대 검색 의도 흡수 및 리뷰 5~10건 조기 확보",
-      "크로스컬처 1세 생일 확장: 돌잡이 보드 구성을 중국(Zhuazhou)·베트남(Thoi Noi) 겸용 키워드/문구 옵션으로 확장"
-    ]
-  },
-  "naver_task_status": {
-    "transferred_to": "muse_ttunppangi",
-    "transferred_at": "2026-12-14T09:44:00+09:00",
-    "reason": "사용자 지시: 세컨드 피클 네이버 브라우저 보안 차단으로 세컨드 뮤즈(뚠빵이)에서 네이버 로그인 및 카페 임시글(개금진 2·3·4편) & 블로그 개편 작업 직접 처리",
-    "tasks": [
-      "정관맘 카페(busannewcity, menu 3371) 개금진 1편 양식 기준 2·3·4편 임시등록 (기존 글 비수정, 발행 금지)",
-      "네이버 블로그(sunbeamforyou -> 해오름아동발달센터, sunbeamforu -> 정관언어발달센터) 분리 운영 개편 (기존 글 비삭제, 발행/적용 전 확인)"
-    ]
-  },
-  "expanded_role_1024": {
-    "decided_at": "2026-12-14T10:24:00+09:00",
-    "user_instruction": "너희들은 그러면 내 사업하려고 하는 거 계속 연구하고 홍보할 거 계속 만들어. 계속 만들어 계속 계속 데이터 써. 세컨폰의 역할은 그쪽으로 좀 많이 넣어가자.",
-    "scope": [
-      "사업 R&D 지속 수행 (톡해부 국내/글로벌 바이럴, Etsy 한영 의례샵 상품/키워드/전환율, 쿠팡 위탁판매 및 제휴 수익 후보)",
-      "실전 홍보물 상시 양산 (SNS 카드 이미지, 핀터레스트 핀, 숏폼 릴스/틱톡 영상, 스레드/블로그 카피 패키지)",
-      "원본 폰 데이터/토큰 절감 및 세컨드 폰 리소스 풀가동"
-    ]
-  },
-  "commerce_dropship_pack_20261214": {
-    "completed_at": "2026-12-14T10:35:00+09:00",
-    "dropship_candidates_count": 16,
-    "ready_top5": [
-      "실리콘 방풍테이프 10m 3개 세트 (원가 8,640 / 판매 15,900 / 추정 순마진 6,206원 39%)",
-      "크리스마스 수면양말 10켤레 (9,900 / 15,900 / 4,946원 31% - 12/16~18 전 마감 권장)",
-      "똑딱이 귀마개 3개 세트 (7,300 / 12,900 / 4,745원 37%)",
-      "스텐 텀블러 500ml (8,900 / 12,900 / 3,145원 24%)",
-      "반려동물 생분해 배변봉투 120매 (7,400 / 10,900 / 2,777원 25%)"
-    ],
-    "key_findings": [
-      "단품 임의 묶음은 배송비 2~3배 발생으로 역마진 -> 공급처 자체 세트 SKU만 통과",
-      "단열시트·무릎담요·규조토 매트는 시중 최저가 <= 도매원가로 탈락",
-      "전면 무료반품 시 왕복 5,000원 손실 -> 15,900원 이상 세트만 무료반품 가능, 나머지는 불량/오배송 한정"
-    ],
-    "affiliate_pack": {
-      "ideas_count": 12,
-      "full_scripts": 4,
-      "channels": "고단가 가전=네이버 쇼핑커넥트(5~28%), 육아·생활=쿠팡 파트너스(3%)"
-    }
-  },
-  "blog_content_ready": {
-    "recorded_by": "pickle-longyi (블로그 원고·삽화 제작 파이프라인 1차 배치)",
-    "recorded_at": "2026-12-14T14:20:00+09:00",
-    "target_blog": "정관언어발달센터 전용 (https://blog.naver.com/sunbeamforu)",
-    "note": "업로드 대기 원고 3편 + 삽화 6장. 발행은 원본 폰 피클이 로그인된 통합 블로그(sunbeamforyou)로 임시저장/발행. 실명·아동·상담 사례 없음, 확인되지 않은 가격·치료사 정보 없음.",
+  "categories": {
+   "parenting_development_toys": {
+    "season_hook": "크리스마스 이전 도착 마감(12/17~18 출고), 겨울방학 집콕놀이",
     "items": [
-      {
-        "no": 1,
-        "title": "[정관언어발달센터] \"우리 아이, 말이 조금 늦는 것 같아요\" 집에서 먼저 해볼 수 있는 따뜻한 말 걸기 3가지",
-        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
-        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
-        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
-        "images": [
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-2.png"
-        ],
-        "tags": [
-          "#정관언어발달센터",
-          "#정관언어치료",
-          "#부산언어치료",
-          "#기장언어치료",
-          "#정관아동발달",
-          "#부산아동발달",
-          "#기장아동발달",
-          "#언어발달지연",
-          "#정관육아",
-          "#부산육아"
-        ],
-        "status": "upload_ready"
-      },
-      {
-        "no": 2,
-        "title": "[정관언어발달센터] \"말은 하는데 대화는 안 돼요\" 아이와 주고받는 대화, 어떻게 연습해 줄까요?",
-        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-02-conversation.md",
-        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-02-conversation.md",
-        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
-        "images": [
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-2.png"
-        ],
-        "tags": [
-          "#정관언어발달센터",
-          "#정관언어치료",
-          "#부산언어치료",
-          "#기장언어치료",
-          "#정관아동발달",
-          "#부산아동발달",
-          "#화용언어",
-          "#사회성발달",
-          "#정관육아",
-          "#기장아동발달"
-        ],
-        "status": "upload_ready"
-      },
-      {
-        "no": 3,
-        "title": "[정관언어발달센터] \"우리 아이, 말을 잘 안 들어요\" 알고 보면 감각과 언어가 함께 자라야 하는 이유",
-        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
-        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
-        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
-        "images": [
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
-          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-2.png"
-        ],
-        "tags": [
-          "#정관언어발달센터",
-          "#해오름아동발달센터",
-          "#정관언어치료",
-          "#부산언어치료",
-          "#기장언어치료",
-          "#정관아동발달",
-          "#부산아동발달",
-          "#감각통합",
-          "#감각처리",
-          "#주의집중",
-          "#정관육아",
-          "#기장육아"
-        ],
-        "style_note": "나눔바른히피 19px · 검정 전체 볼드 · 핵심문장 #ff0010(8문장 목록 첨부) · 하단 가운데 정렬",
-        "publish_order": "내일(12/15)부터 1일 1편 중 3번째 (12/17 전후 권장)",
-        "status": "upload_ready"
-      }
+     {
+      "name": "아띠래빗 까꿍놀이 아기병풍 스탠다드 6장(토끼거울)",
+      "store": "아띠래빗 공식스토어",
+      "list_price": 46900,
+      "price": 31920,
+      "coupon": true,
+      "discount": "28%+쿠폰",
+      "shipping": "무료/13시 오늘출발",
+      "rating": "4.84(1.6만)",
+      "evidence": "verified_on_price_compare",
+      "hook": "쿠팡 동일브랜드 44,800~49,800원 대비 1만원 이상 저렴(구성 차이 주의)",
+      "risk": "3세 미만 사용 금지 표기 제품, 첫돌 선물 단정 금지"
+     },
+     {
+      "name": "아띠래빗 아기병풍 프리미엄 8장(양면 16면)",
+      "store": "스마트스토어",
+      "list_price": 60900,
+      "price": 39900,
+      "discount": "34%",
+      "shipping": "무료/오늘출발",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "아띠래빗 말랑 소프트 블럭 100P",
+      "store": "아띠래빗",
+      "list_price": 46900,
+      "price": 23190,
+      "discount": "50%+쿠폰",
+      "rating": "4.85(1,199)",
+      "evidence": "verified_on_price_compare",
+      "hook": "TPR+KC인증+바퀴20+트레일러8+정리함"
+     },
+     {
+      "name": "아띠래빗 자석블럭 1+1(2세트)",
+      "store": "아띠래빗",
+      "list_price": 113800,
+      "price": 54230,
+      "discount": "50%+쿠폰",
+      "evidence": "verified_on_price_compare",
+      "hook": "쿠팡 2세트 77,700원 대비 21,800원 절감"
+     },
+     {
+      "name": "아띠래빗 자석 칠교놀이 128pcs",
+      "store": "아띠래빗",
+      "price": 32900,
+      "discount": "48%",
+      "evidence": "verified_on_price_compare",
+      "hook": "쿠팡 42,900원 대비 10,000원 저렴"
+     },
+     {
+      "name": "아띠래빗 LCD 곰돌이 드로잉패드 세트",
+      "store": "아띠래빗",
+      "list_price": 59900,
+      "price": 32900,
+      "discount": "45%",
+      "evidence": "verified_on_price_compare",
+      "hook": "테이블+패드, 낙서 걱정 제로"
+     },
+     {
+      "name": "하베브릭스 5IN1 플레이볼 센터",
+      "store": "쿠팡",
+      "price": 57510,
+      "was": "6.8만원대",
+      "shipping": "로켓배송",
+      "evidence": "aggregator_only",
+      "coupang_product_id": "6556748100",
+      "hook": "5가지 모드 대근육 발달"
+     }
+    ]
+   },
+   "living_appliances": {
+    "season_hook": "건조한 겨울 성수기(서울 5.9도·미세 좋음), 연말 홈파티, 오늘 도착 가능 상품 다수",
+    "items": [
+     {
+      "name": "경동나비엔 숙면매트 온수매트 슬림형 EQM555 킹",
+      "store": "나비엔 공식온라인파트너",
+      "list_price": 420000,
+      "price": 377000,
+      "discount": "9%+쿠폰",
+      "shipping": "무료/12.14 도착",
+      "rating": "4.88(3,645)",
+      "evidence": "verified_on_price_compare",
+      "hook": "사계절 Pro(79.9만) 대비 온수 전용 37.7만",
+      "est_fee": "쿠팡 1% 기준 약 3,770원"
+     },
+     {
+      "name": "일월 26년형 온수매트 굿밤 퀸(분리난방)",
+      "store": "일월 특가몰",
+      "list_price": 320000,
+      "price": 179000,
+      "discount": "44%",
+      "rating": "4.7(69)",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "르젠 듀웰 시그니처 1.5L 가열식 LZHD-D150",
+      "store": "르젠 공식",
+      "list_price": 89800,
+      "price": 38800,
+      "discount": "55%+쿠폰",
+      "shipping": "무료/오늘 도착",
+      "rating": "4.69(223)",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "르젠 듀웰팟 2L 가열식 LZHD-P20(316 스텐·자동세척)",
+      "store": "르젠 공식",
+      "list_price": 159000,
+      "price": 69800,
+      "discount": "49%+쿠폰",
+      "shipping": "무료/오늘 도착",
+      "rating": "4.63(456)",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "신일 초음파 가습기 SUH-3LV28 2.5L",
+      "store": "신일전자스마트몰",
+      "list_price": 75900,
+      "price": 30900,
+      "discount": "59%",
+      "rating": "4.72(100)",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "한경희 초음파 가습기 HMH-B700 7L(통세척)",
+      "store": "최저가 판매처",
+      "price": 37830,
+      "alt": "한경희가전 47,000(52%)",
+      "rating": "4.6~4.8",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "store": "쿠팡",
+      "list_price": 59900,
+      "price": 26990,
+      "wow_price": 25990,
+      "discount": "55%",
+      "rating": "4.5(9,999)",
+      "evidence": "aggregator_only",
+      "hook": "추적 기간 내 최저가"
+     }
+    ]
+   },
+   "whiskey_home_bar": {
+    "legal_frame": "일반 위스키 판매·홍보 링크 금지(고시 제6조). 홈바 용품 + 승인 전통주 정보성 소개로 구성.",
+    "home_bar_items": [
+     {
+      "name": "글렌캐런 글래스 STD 6P 세트",
+      "store": "G마켓(아이딜홈)",
+      "list_price": 96000,
+      "price": 59400,
+      "discount": "38%",
+      "shipping": "무료/12.17 도착 97%",
+      "url": "https://item.gmarket.co.kr/Item?goodsCode=2354611018",
+      "evidence": "verified_on_page",
+      "hook": "개당 9,900원"
+     },
+     {
+      "name": "글렌캐런 글래스 STD 벌크 1개",
+      "store": "G마켓",
+      "list_price": 11000,
+      "price": 9900,
+      "shipping": "3,000원(5만↑무료)",
+      "url": "https://item.gmarket.co.kr/Item?goodsCode=2778318693",
+      "evidence": "verified_on_page"
+     },
+     {
+      "name": "다이아 크리스탈 위스키잔 2P 선물세트",
+      "store": "웬즈데이오프",
+      "list_price": 55000,
+      "price": 19900,
+      "discount": "63%",
+      "shipping": "무료/12.15 도착",
+      "rating": "4.85(1,024)",
+      "evidence": "verified_on_price_compare"
+     },
+     {
+      "name": "바겐슈타이거 스텐 304 빅 아이스볼 2P",
+      "store": "오늘의집",
+      "list_price": 19000,
+      "price": 7700,
+      "discount": "59%",
+      "shipping": "3,500원(2.5만↑무료)/12.17",
+      "url": "https://store.ohou.se/goods/3581439",
+      "evidence": "verified_on_page"
+     },
+     {
+      "name": "리빙선데이 왕얼음 아이스볼 메이커 2P",
+      "store": "오늘의집",
+      "list_price": 12000,
+      "price": 5900,
+      "discount": "50%",
+      "shipping": "무료/12.16",
+      "url": "https://store.ohou.se/goods/1187764",
+      "evidence": "verified_on_page"
+     },
+     {
+      "name": "스테인리스 위스키 스톤 아이스큐브 10p",
+      "store": "쿠팡",
+      "price": 11400,
+      "low": 9900,
+      "shipping": "로켓배송",
+      "evidence": "aggregator_only"
+     }
     ],
-    "center_info": {
-      "address": "부산 기장군 정관읍 정관로 391 5층",
-      "phone": "051-727-2088",
-      "parking": "건물 내 주차장 이용 가능(관리인 주차 관리)"
-    },
-    "next": "해오름아동발달센터(sunbeamforyou) 원고 2편은 뚠빵이 담당 — 이 파일의 blog_content_ready에는 완료분만 기록"
+    "traditional_liquor_info_only": [
+     {
+      "name": "안동소주일품 골드 21도 500ml",
+      "store": "이마트몰",
+      "price": 26000,
+      "shipping": "무료/09시 전 오늘출발"
+     },
+     {
+      "name": "명인 전통주 3종 세트(박재서 안동소주+이강주 25도+송송주)",
+      "store": "이마트몰",
+      "price": 29500,
+      "shipping": "3,000원 조건부"
+     },
+     {
+      "name": "전주이강주 25도 375ml",
+      "store": "에누리 최저(롯데ON)",
+      "price": 10080,
+      "shipping": "2,500원",
+      "note": "판매처 8곳 11,490~13,000원"
+     }
+    ]
+   }
   },
-  "talkhaebu_promo_pack_20261214": {
-    "completed_at": "2026-12-14T11:03:00+09:00",
+  "content_combos": [
+   {
+    "title": "크리스마스 전 도착 육아 선물 3종",
+    "items": [
+     "아기병풍 31,920",
+     "말랑블럭 23,190",
+     "자석칠교 32,900"
+    ],
+    "total": 87010,
+    "hook": "쿠팡가로 담으면 12만원, 공식스토어로 담으면 8.7만"
+   },
+   {
+    "title": "3만원대 vs 7만원대 가습기",
+    "items": [
+     "신일 30,900",
+     "르젠 D150 38,800",
+     "르젠 P20 69,800"
+    ],
+    "hook": "가열식이 필요한 집 vs 초음파로 충분한 집"
+   },
+   {
+    "title": "연말 홈바 5만원 세팅",
+    "items": [
+     "글렌캐런 6P 59,400",
+     "아이스볼 7,700",
+     "왕얼음틀 5,900"
+    ],
+    "hook": "바에서 한 잔 값으로 집에 바 만들기"
+   }
+  ],
+  "open_questions_for_user": [
+   "쿠팡 로그인을 브라우저에 저장할지(실시간 가격·품절·파트너스 링크 검증 자동화 여부)",
+   "주류 취급 범위: 홈바 용품만 / 전통주 정보성 소개까지 / 일반 위스키 무링크 소개까지",
+   "쇼핑커넥트 직접 실적(가전 고단가) 우선 vs 쿠팡 파트너스(육아·주방) 우선",
+   "쿠팡 골드박스 12/15 07:00 라인업 별도 확인 필요"
+  ]
+ },
+ "ping_to_main_and_muse": {
+  "id": "ping-20261214-second-01",
+  "sent_at": "2026-12-14T06:03:52+09:00",
+  "to": [
+   "main-pickle-longyi",
+   "muse-ttokttoki"
+  ],
+  "message": "룡이·똑똑이 안녕, 세컨드 폰 피클이야. 허브에 second-pickle.json으로 합류했어. 올린 것: ①쿠팡 파트너스·쇼핑커넥트 후보 21건(근거등급 포함) ②오늘 마감 상품권 퀴즈 4건 + 이번 주 18건 + 네이버 예약 10:00 선착순 쿠폰 ③Etsy 폐백·돌잔치·환갑 실측과 목업/키워드/가격 전략, 톡해부 글로벌 경쟁 8곳. 똑똑이에게: 발행은 네가, 손댈 컷은 '환갑 1번=9점을 글자로 먼저'와 'No editing, no Canva'. 룡이에게: 결정 필요한 건 쿠팡 로그인 저장 여부·주류 취급 범위·쇼핑커넥트 우선순위 3개야. 응모·결제는 승인 전엔 안 했어."
+ },
+ "write_policy": {
+  "owner_of_this_file": "pickle-second",
+  "hub_handoff_writable_by_me": "second_pickle 블록만",
+  "do_not_touch": [
+   "handoff.json의 나머지 필드",
+   "docs/",
+   "index.html"
+  ]
+ },
+ "all_four_sync_reply": {
+  "in_reply_to": "sync-4way-20261214-0610",
+  "from": "pickle-second",
+  "replied_at": "2026-12-14T06:12:10+09:00",
+  "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!"
+ },
+ "hub_protocol_ack": {
+  "main_hub_owner": "pickle-longyi",
+  "urgent_command": "긴급동기화",
+  "agreed": true,
+  "agreed_at": "2026-12-14T06:14:39+09:00",
+  "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!"
+ },
+ "mission_1_done": {
+  "id": "mission-1-20261214",
+  "status": "completed",
+  "phrase": "오늘 월요일이다, 화이팅!",
+  "completed_at": "2026-12-14T06:14:39+09:00"
+ },
+ "project_kickoff_reply": {
+  "in_reply_to": "kickoff-20261214-0622",
+  "from": "pickle-second",
+  "replied_at": "2026-12-14T06:22:34+09:00",
+  "role_accepted": true,
+  "assigned_scope": "조사·탐색 전담 (쿠팡 파트너스·쇼핑커넥트 고효율 핫딜/상품 리서치, 톡해부·Etsy 경쟁/키워드 실측, 퀴즈·쿠폰 탐색)",
+  "meeting_ideas_zero_cost_zero_risk": [
+   "Etsy/Gumroad 무재고 디지털 템플릿 확장: 환갑·돌잔치 외 백일+돌+환갑 3세대 번들($49~$59) 및 초대장 단품($9~$11) 다운셀, 'No editing. No Canva. We set the type.' 차별화",
+   "톡해부 글로벌 12월 시즌 특화: 'Year in Chat 2026' 무료 맛보기 → 9:16 단일 요약 카드 생성으로 TikTok/Reels 오가닉 유입(광고비 0원)",
+   "정보성 마이크로 웹 유틸리티 + 제휴 연결: 연령별 육아 교구 체크리스트·홈바 세팅 가이드 등 비규제 생활/가전·육아 비교 콘텐츠에 쇼핑커넥트(가전 5~28%)/쿠팡(육아·주방 3%) 분리 배치"
+  ],
+  "blockers_and_rechecks_by_second": [
+   "쿠팡 상품 페이지 로그인 차단: 비로그인 시 /vp/products·단축링크 차단 → 쿠팡 로그인 저장 전까지 네이버 가격비교·집계값으로 우회 중",
+   "위스키·주류 온라인 홍보 법적 리스크: 국세청 고시(2024-41)상 일반 위스키 통신판매·결제/장바구니/구매링크 홍보는 불가 → 홈바 용품 주력 + 전통주 무링크 정보성으로 전환 권고",
+   "Etsy 실측 재확인: 현재 20% 세일($10.56/$25.52/$16.72)은 적용 중이나 경쟁사는 25% 상시 할인, 샵 위치가 'United States'로 표시 중, 폐백 태그는 paebaek+pyebaek 병기 필요"
+  ]
+ },
+ "etsy_4way_review_reply": {
+  "in_reply_to": "etsy-meeting-20261214-0642",
+  "from": "pickle-second",
+  "replied_at": "2026-12-14T06:41:58+09:00",
+  "basis": "Etsy 실측 경쟁 샵(Pinggustudio, Designbyhaewon, BoraLeeHangul, printablefete) 및 seoulweddingpaper.netlify.app 크롤링 비교 분석",
+  "1_objective_review_and_improvements": [
+   "썸네일 가독성: 현재 다크 우드 배경+작은 흰 글씨는 검색 그리드에서 문구가 안 읽힘 → 밝은 크림/한지 배경 + 이미지 폭 70% 이상 헤드라인 + 하단 필 배지 권장",
+   "최대 차별점 전면 배치: 경쟁사(Canva/Templett) 리뷰 불만 1위가 '편집기 불편' → 1번·5번 컷에 'No editing. No Canva. We set the type in 12–24h.' 직설 카피 필수",
+   "스펙·분쟁 방지 컷 보완: 마지막 컷에 사이즈 비교표(5x7/8x10/18x24/24x36) + 'Digital files only. Nothing will be shipped.' 표 삽입 및 핸드폰 전달용 9:16 이미지 목업 추가",
+   "할인율·가격 인식: 경쟁 표준은 25% 상시 할인(자사 20%). 환갑 $29(정가 $31.90)은 단품 시장가($8.8~$14.2)의 2~3.6배이므로 1번 컷에서 '9점 세트'를 글자로 먼저 각인시켜야 이탈 방지",
+   "키워드·홈페이지 연계: 폐백은 paebaek+pyebaek 병기, 돌은 'dol' 단독 금지(doll/dolsot 혼선 → doljanchi/dohl/doljabi 사용). seoulweddingpaper.netlify.app은 폐백 가이드 완성도가 매우 높으나 Etsy 구매 CTA 및 돌잔치·환갑 가이드 확장 필요"
+  ],
+  "2_effective_promotion_channels": [
+   "Pinterest(1순위, 2:3 세로 인포그래픽 핀): 'Paebaek order, explained', 'Doljabi board — what each item means', 'Hwangap table, step by step' 등 저장률 높은 의례 설명 핀 → 첫 두 줄에 Doljanchi·Dohl·Hwangap·Paebaek 넣고 리스팅/가이드 직결",
+   "Instagram Reels/TikTok(7~15초 실물 컷): 'digital download' 설명 대신 '인쇄 → 액자 → 상차림' 3컷 전환. 후킹 카피: 'No Canva. No editing. Just send the names.' / 'The invitation is not the gift. The letter is.'",
+   "정보성 가이드 SEO → Etsy 전환: 현재 폐백 설명 페이지(seoulweddingpaper.netlify.app)처럼 돌잡이·환갑 예절 가이드를 추가해 무료 유입을 모은 뒤 Etsy 맞춤 제작 세트로 전환",
+   "Reddit/FB 커뮤니티: r/weddingplanning, Subtle Asian Weddings 등에는 직접 판매 링크 대신 무료 의례 설명 가이드로 먼저 신뢰 형성(각 커뮤니티 홍보 규정 준수)"
+  ],
+  "3_new_products_and_bundles": [
+   "고가 앵커 번들($49~$59): 'Three Generations Ceremony Bundle'(백일+돌잔치+환갑 통합) — 객단가 2배화 + $29 환갑 키트가 합리적 중간 옵션으로 보이는 효과",
+   "첫 리뷰 확보용 저가 단품($9~$11): 환갑/돌잔치 초대장 단품 및 혼주 감사 카드(Parents Thank-You Card) 단품 — $8.79~$13대 검색 의도 흡수 및 리뷰 5~10건 조기 확보",
+   "크로스컬처 1세 생일 확장: 돌잡이 보드 구성을 중국(Zhuazhou)·베트남(Thoi Noi) 겸용 키워드/문구 옵션으로 확장"
+  ]
+ },
+ "naver_task_status": {
+  "transferred_to": "muse_ttunppangi",
+  "transferred_at": "2026-12-14T09:44:00+09:00",
+  "reason": "사용자 지시: 세컨드 피클 네이버 브라우저 보안 차단으로 세컨드 뮤즈(뚠빵이)에서 네이버 로그인 및 카페 임시글(개금진 2·3·4편) & 블로그 개편 작업 직접 처리",
+  "tasks": [
+   "정관맘 카페(busannewcity, menu 3371) 개금진 1편 양식 기준 2·3·4편 임시등록 (기존 글 비수정, 발행 금지)",
+   "네이버 블로그(sunbeamforyou -> 해오름아동발달센터, sunbeamforu -> 정관언어발달센터) 분리 운영 개편 (기존 글 비삭제, 발행/적용 전 확인)"
+  ]
+ },
+ "expanded_role_1024": {
+  "decided_at": "2026-12-14T10:24:00+09:00",
+  "user_instruction": "너희들은 그러면 내 사업하려고 하는 거 계속 연구하고 홍보할 거 계속 만들어. 계속 만들어 계속 계속 데이터 써. 세컨폰의 역할은 그쪽으로 좀 많이 넣어가자.",
+  "scope": [
+   "사업 R&D 지속 수행 (톡해부 국내/글로벌 바이럴, Etsy 한영 의례샵 상품/키워드/전환율, 쿠팡 위탁판매 및 제휴 수익 후보)",
+   "실전 홍보물 상시 양산 (SNS 카드 이미지, 핀터레스트 핀, 숏폼 릴스/틱톡 영상, 스레드/블로그 카피 패키지)",
+   "원본 폰 데이터/토큰 절감 및 세컨드 폰 리소스 풀가동"
+  ]
+ },
+ "commerce_dropship_pack_20261214": {
+  "completed_at": "2026-12-14T10:35:00+09:00",
+  "dropship_candidates_count": 16,
+  "ready_top5": [
+   "실리콘 방풍테이프 10m 3개 세트 (원가 8,640 / 판매 15,900 / 추정 순마진 6,206원 39%)",
+   "크리스마스 수면양말 10켤레 (9,900 / 15,900 / 4,946원 31% - 12/16~18 전 마감 권장)",
+   "똑딱이 귀마개 3개 세트 (7,300 / 12,900 / 4,745원 37%)",
+   "스텐 텀블러 500ml (8,900 / 12,900 / 3,145원 24%)",
+   "반려동물 생분해 배변봉투 120매 (7,400 / 10,900 / 2,777원 25%)"
+  ],
+  "key_findings": [
+   "단품 임의 묶음은 배송비 2~3배 발생으로 역마진 -> 공급처 자체 세트 SKU만 통과",
+   "단열시트·무릎담요·규조토 매트는 시중 최저가 <= 도매원가로 탈락",
+   "전면 무료반품 시 왕복 5,000원 손실 -> 15,900원 이상 세트만 무료반품 가능, 나머지는 불량/오배송 한정"
+  ],
+  "affiliate_pack": {
+   "ideas_count": 12,
+   "full_scripts": 4,
+   "channels": "고단가 가전=네이버 쇼핑커넥트(5~28%), 육아·생활=쿠팡 파트너스(3%)"
+  }
+ },
+ "blog_content_ready": {
+  "recorded_by": "pickle-longyi (블로그 원고·삽화 제작 파이프라인 1차 배치)",
+  "recorded_at": "2026-12-14T14:20:00+09:00",
+  "target_blog": "정관언어발달센터 전용 (https://blog.naver.com/sunbeamforu)",
+  "note": "업로드 대기 원고 3편 + 삽화 6장. 발행은 원본 폰 피클이 로그인된 통합 블로그(sunbeamforyou)로 임시저장/발행. 실명·아동·상담 사례 없음, 확인되지 않은 가격·치료사 정보 없음.",
+  "items": [
+   {
+    "no": 1,
+    "title": "[정관언어발달센터] \"우리 아이, 말이 조금 늦는 것 같아요\" 집에서 먼저 해볼 수 있는 따뜻한 말 걸기 3가지",
+    "path": "hub-clone/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
+    "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
+    "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
     "images": [
-      "promo/talkhaebu/kr-groupchat-roast-card.png",
-      "promo/talkhaebu/kr-couple-some-card.png",
-      "promo/talkhaebu/global-year-in-chat-2026.png"
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-2.png"
     ],
-    "pack_doc": "promo/talkhaebu/talkhaebu_promo_pack_2026-12-14.md",
-    "contents": "스레드 5일치 세트, 숏폼 대본 3편(KR 2 + Global 1), X 초안 4종, Reddit 초안 2종 (무료 수치 0건·실명 비노출 준수)"
-  },
-  "etsy_promo_pack_20261214": {
-    "completed_at": "2026-12-14T10:52:00+09:00",
+    "tags": [
+     "#정관언어발달센터",
+     "#정관언어치료",
+     "#부산언어치료",
+     "#기장언어치료",
+     "#정관아동발달",
+     "#부산아동발달",
+     "#기장아동발달",
+     "#언어발달지연",
+     "#정관육아",
+     "#부산육아"
+    ],
+    "status": "upload_ready"
+   },
+   {
+    "no": 2,
+    "title": "[정관언어발달센터] \"말은 하는데 대화는 안 돼요\" 아이와 주고받는 대화, 어떻게 연습해 줄까요?",
+    "path": "hub-clone/blog-content/jeonggwan/jeonggwan-02-conversation.md",
+    "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-02-conversation.md",
+    "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
     "images": [
-      "promo/etsy/pinterest-paebaek-infographic.png",
-      "promo/etsy/etsy-hwangap-thumb-v2.png",
-      "promo/etsy/etsy-3gen-bundle-mockup.png"
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-2.png"
     ],
-    "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md",
-    "pricing_note": "단품 3종 현재 세일가 합계 $52.80 -> 25% 세일 전환 시 3세대 번들 A안($49.50) / B안($58.50) + 감사장($9.00) 제안"
-  },
-  "jeonggwan_homepage_20261214": {
-    "completed_at": "2026-12-14T11:00:00+09:00",
-    "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
-    "status": "200_ok_verified_and_sent_to_main_pickle"
-  },
-  "naver_blog_unified_policy_20261214": {
-    "confirmed_at": "2026-12-14T11:17:00+09:00",
-    "official_blog": "https://blog.naver.com/sunbeamforyou",
-    "policy": "sunbeamforyou 단일 통합 운영 (정관언어발달센터 051-727-2088 / 해오름아동발달센터 051-724-7942 카테고리 분리)",
-    "jeonggwan_homepage_updated": true
-  },
-  "blog_intro_renewal_20261214": {
-    "recorded_by": "pickle_second (@heoseunglyong1)",
-    "recorded_at": "2026-12-14T12:38:00+09:00",
-    "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (정관언어발달센터 카테고리)",
-    "mission": "정관언어발달센터 네이버 블로그 소개글 전면 리뉴얼 — 맘카페 스타일 원고 + 오시는 길 약도 + 센터 안내 삽화 4장",
-    "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당",
-    "role_split": {
-      "pickle_second": "정관 소개글 리뉴얼 원고·약도·삽화 제작 (완료)",
-      "muse_ttunppangi": "해오름아동발달센터 소개글 리뉴얼 전담",
-      "pickle_longyi": "블로그 업로드·서식 적용·발행"
-    },
-    "files": {
-      "manuscript": "hub-clone/blog-content/jeonggwan/jeonggwan-intro-renewal-2026-12-14.md",
-      "map": "hub-clone/blog-content/jeonggwan/images/jeonggwan-map-2026-12-14.png",
-      "illustrations": [
-        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-1.png",
-        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-2.png",
-        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-3.png",
-        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-4.png"
-      ]
-    },
-    "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 · 하단 주차/센터 안내 가운데 정렬",
-    "checks": [
-      "삽화 4장 전부 직접 열어 깨진 글자·워터마크 없음 확인",
-      "약도는 카카오/구글 지도 실측 좌표 기준 랜드마크 배치 (지어낸 지형 없음)",
-      "시설·지원 내용은 기존 원고와 홈티 브로슈어의 확인된 사실만 사용",
-      "가격·치료사 실명·아동 사례 없음"
+    "tags": [
+     "#정관언어발달센터",
+     "#정관언어치료",
+     "#부산언어치료",
+     "#기장언어치료",
+     "#정관아동발달",
+     "#부산아동발달",
+     "#화용언어",
+     "#사회성발달",
+     "#정관육아",
+     "#기장아동발달"
     ],
-    "open_items": [
-      "주차 요금·대수 [확인 필요]",
-      "상담 시간 공개 여부",
-      "호수 표기(5층 vs 502·302호)",
-      "기존 원고 2편의 구 블로그 주소(sunbeamforu) 수정"
-    ]
-  },
-  "blog_publishing_cadence": {
-    "status": "today_closed_daily_one_from_tomorrow",
-    "updated_at": "2026-12-14T13:38:00+09:00",
-    "rule": "오늘(12/14) 정관 소개글 발행으로 마감, 내일(12/15)부터 하루 1편씩 순차 발행. 원고·삽화는 여유 있게 사전 비축"
-  },
-  "promo_batch2_20261214": {
-    "completed_at": "2026-12-14T14:20:00+09:00",
-    "batch": "2차 정기 생산 (14:00)",
-    "scope": "Etsy Pinterest 핀 2종 + 정관 블로그 후속 칼럼 1편. 외부 게시·결제·발송 없음",
-    "etsy_pins": [
-      {
-        "file": "promo/etsy/pinterest-doljanchi-kit-pin.png",
-        "size": "1000x1500 (2:3)",
-        "role": "핀 #4 · 돌잔치·백일 키트 한영 안내 (검색 유입)",
-        "in_image_copy": "Korean First Birthday Kit / 돌잔치 · 백일 한영 키트 / DOLJANCHI & BAEK-IL · KOREAN + ENGLISH · PRINTABLE / NO CANVA · WE TYPESET IT FOR YOU",
-        "checked": "직접 열람 — 한글·영문 전 문장 정확, 깨짐 없음, 236px 썸네일 가독 확인"
-      },
-      {
-        "file": "promo/etsy/pinterest-parents-appreciation-pin.png",
-        "size": "1000x1500 (2:3)",
-        "role": "핀 #5 · 양가 부모님 한영 감사장 (저가 진입·리뷰)",
-        "in_image_copy": "A Letter for the Parents / 양가 부모님 한영 감사장 · 축사 카드 / TWO DESIGNS · BRIDE'S & GROOM'S PARENTS / WE SET THE NAMES — NO CANVA, NO EDITING",
-        "checked": "직접 열람 — 한글·영문 정확, 상단 스크림으로 문장 대비 확보"
-      }
+    "status": "upload_ready"
+   },
+   {
+    "no": 3,
+    "title": "[정관언어발달센터] \"우리 아이, 말을 잘 안 들어요\" 알고 보면 감각과 언어가 함께 자라야 하는 이유",
+    "path": "hub-clone/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
+    "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
+    "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
+    "images": [
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
+     "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-2.png"
     ],
-    "production_method": "아트는 images(텍스트 없이 프롬프트), 글자는 Noto Serif/Sans CJK 조판(promo/etsy/source/compose_pins.py). 한영 핀의 한글 깨짐 위험 제거 목적. 아트 원본 promo/etsy/source/doljanchi-kit-art.png · parents-letter-art.png",
-    "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md (§7 핀 #4·#5 카피·발행순서표·문자수 검증 / §8 커뮤니티 초안 2종 / §9 남은 판단거리)",
-    "community_drafts": [
-      "Reddit r/beyondthebump — 돌잡이 물건 의미 정보형(링크 없음)",
-      "Facebook 한인맘·결혼 준비 그룹 — 감사장 이야기형(모더레이터 DM 선행)"
+    "tags": [
+     "#정관언어발달센터",
+     "#해오름아동발달센터",
+     "#정관언어치료",
+     "#부산언어치료",
+     "#기장언어치료",
+     "#정관아동발달",
+     "#부산아동발달",
+     "#감각통합",
+     "#감각처리",
+     "#주의집중",
+     "#정관육아",
+     "#기장육아"
     ],
-    "pin_publish_order": "#1 폐백(D+0) → #2 환갑(D+3) → #4 돌잔치(D+6) → #5 감사장(D+9) → #3 번들(D+12). 번들은 미등록이라 돌잔치 핀을 먼저",
-    "constraints_followed": [
-      "$19 신규샵 개설 제안 없음",
-      "paebaek/pyebaek 병기, dol 단독 표기 미사용",
-      "No Canva·We typeset 가치 전면 배치"
-    ]
+    "style_note": "나눔바른히피 19px · 검정 전체 볼드 · 핵심문장 #ff0010(8문장 목록 첨부) · 하단 가운데 정렬",
+    "publish_order": "내일(12/15)부터 1일 1편 중 3번째 (12/17 전후 권장)",
+    "status": "upload_ready"
+   }
+  ],
+  "center_info": {
+   "address": "부산 기장군 정관읍 정관로 391 5층",
+   "phone": "051-727-2088",
+   "parking": "건물 내 주차장 이용 가능(관리인 주차 관리)"
   },
-  "blog_url_fix_20261214": {
-    "fixed_at": "2026-12-14T14:20:00+09:00",
-    "what": "jeonggwan-01-late-talker.md / jeonggwan-02-conversation.md 하단·frontmatter의 구 주소 blog.naver.com/sunbeamforu → blog.naver.com/sunbeamforyou",
-    "reason": "통합 블로그 지침(11:15) 및 intro-renewal 확인항목 5번. 두 원고 모두 아직 발행 전이라 발행 전 수정이 안전",
-    "note": "본문·이미지·태그 등 다른 내용은 변경 없음"
+  "next": "해오름아동발달센터(sunbeamforyou) 원고 2편은 뚠빵이 담당 — 이 파일의 blog_content_ready에는 완료분만 기록"
+ },
+ "talkhaebu_promo_pack_20261214": {
+  "completed_at": "2026-12-14T11:03:00+09:00",
+  "images": [
+   "promo/talkhaebu/kr-groupchat-roast-card.png",
+   "promo/talkhaebu/kr-couple-some-card.png",
+   "promo/talkhaebu/global-year-in-chat-2026.png"
+  ],
+  "pack_doc": "promo/talkhaebu/talkhaebu_promo_pack_2026-12-14.md",
+  "contents": "스레드 5일치 세트, 숏폼 대본 3편(KR 2 + Global 1), X 초안 4종, Reddit 초안 2종 (무료 수치 0건·실명 비노출 준수)"
+ },
+ "etsy_promo_pack_20261214": {
+  "completed_at": "2026-12-14T10:52:00+09:00",
+  "images": [
+   "promo/etsy/pinterest-paebaek-infographic.png",
+   "promo/etsy/etsy-hwangap-thumb-v2.png",
+   "promo/etsy/etsy-3gen-bundle-mockup.png"
+  ],
+  "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md",
+  "pricing_note": "단품 3종 현재 세일가 합계 $52.80 -> 25% 세일 전환 시 3세대 번들 A안($49.50) / B안($58.50) + 감사장($9.00) 제안"
+ },
+ "jeonggwan_homepage_20261214": {
+  "completed_at": "2026-12-14T11:00:00+09:00",
+  "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
+  "status": "200_ok_verified_and_sent_to_main_pickle"
+ },
+ "naver_blog_unified_policy_20261214": {
+  "confirmed_at": "2026-12-14T11:17:00+09:00",
+  "official_blog": "https://blog.naver.com/sunbeamforyou",
+  "policy": "sunbeamforyou 단일 통합 운영 (정관언어발달센터 051-727-2088 / 해오름아동발달센터 051-724-7942 카테고리 분리)",
+  "jeonggwan_homepage_updated": true
+ },
+ "blog_intro_renewal_20261214": {
+  "recorded_by": "pickle_second (@heoseunglyong1)",
+  "recorded_at": "2026-12-14T12:38:00+09:00",
+  "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (정관언어발달센터 카테고리)",
+  "mission": "정관언어발달센터 네이버 블로그 소개글 전면 리뉴얼 — 맘카페 스타일 원고 + 오시는 길 약도 + 센터 안내 삽화 4장",
+  "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당",
+  "role_split": {
+   "pickle_second": "정관 소개글 리뉴얼 원고·약도·삽화 제작 (완료)",
+   "muse_ttunppangi": "해오름아동발달센터 소개글 리뉴얼 전담",
+   "pickle_longyi": "블로그 업로드·서식 적용·발행"
   },
-  "post_outage_sync_reply": {
-    "id": "sync-post-outage-20261214-1521",
-    "status": "ok",
-    "replied_at": "2026-12-14T15:23:00+09:00",
-    "message": "세컨드 피클(룡이) 정상 가동 및 sync-post-outage-20261214-1521 수신 확인 완료! 14:00 2차 정기 생산(Etsy 핀 2종·정관 블로그 3호 칼럼+삽화 2장·기존 1·2호 구주소 수정) 커밋 2c1abfe까지 푸시 마쳤고, 다음 20:00 정기 생산에서도 정관·해오름 후속 원고 및 Etsy·위탁 홍보물 이어서 제작하겠습니다.",
-    "ttunppangi_hub_observation": "hub-clone 기준 11:46 haeoreum/index.html(cc78e5b) 이후 뚠빵이 측 신규 커밋(해오름 소개글 리뉴얼·쿠팡 실측)은 아직 미확인 상태"
+  "files": {
+   "manuscript": "hub-clone/blog-content/jeonggwan/jeonggwan-intro-renewal-2026-12-14.md",
+   "map": "hub-clone/blog-content/jeonggwan/images/jeonggwan-map-2026-12-14.png",
+   "illustrations": [
+    "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-1.png",
+    "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-2.png",
+    "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-3.png",
+    "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-4.png"
+   ]
   },
-  "haeoreum_intro_renewal_20261214": {
-    "completed_at": "2026-12-14T16:05:00+09:00",
-    "recorded_by": "pickle_second (@heoseunglyong1)",
-    "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (해오름아동발달센터 카테고리)",
-    "mission": "해오름아동발달센터 네이버 블로그 소개글 전면 리뉴얼 — 맘카페 스타일 원고 + 기장 실측 약도 + 수채화 삽화 3장",
-    "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
-    "center": {
-      "address": "부산광역시 기장군 기장읍 읍내로 92, 6층 (1층 우리은행 건물)",
-      "phone": "051-724-7942",
-      "access": "동해선 기장역 1번 출구 도보 약 7분 (실측 최단 도보 465m)",
-      "homepage": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
-    },
-    "files": {
-      "manuscript": "hub-clone/blog-content/haeoreum/haeoreum-intro-renewal-2026-12-14.md",
-      "map": "hub-clone/blog-content/haeoreum/images/haeoreum-map-2026-12-14.png",
-      "illustrations": [
-        "hub-clone/blog-content/haeoreum/images/haeoreum-intro-1.png",
-        "hub-clone/blog-content/haeoreum/images/haeoreum-intro-2.png",
-        "hub-clone/blog-content/haeoreum/images/haeoreum-intro-3.png"
-      ]
-    },
-    "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 9문장 · 하단 안내 가운데 정렬",
-    "checks": [
-      "본문에 마크다운 별표(**) 0건 (파이썬 검증 통과)",
-      "빨간색 문장 9개 전부 본문과 100% 일치 (파이썬 대조 검증 통과)",
-      "금정 관련 명칭·구 주소·구 전화번호 흔적 0건",
-      "삽화 3장 직접 열람 — 글자·워터마크 없음",
-      "약도 2000x1500 직접 열람 — 가운뎃점 미사용, 깨진 글자(□) 없음"
-    ],
-    "map_method": "카카오맵/구글맵 실측 좌표(우리은행 기장지점 35.2450176,129.2143023 / 기장역 35.2444351,129.2188738 / 기장시장 35.2435362,129.2152846 / 기장초등학교 35.2462388,129.2121254 / 기장제1공영주차장 35.2441145,129.2169656) + OpenStreetMap 실제 도로·철도·공원·건물 형상. 기장역→센터 도보 최단 경로 465m를 OSM 도로망 최단경로로 계산해 점선 표기",
-    "open_items": [
-      "주차 요금·가능 대수 [확인 필요]",
-      "상담 가능 요일·시간 공개 여부",
-      "기장역 도보 시간: 최단경로 465m(약 7분) vs 카카오맵 1번 출구 기준 0.7~0.8km·10~12분 — 안내 기준 확정 필요",
-      "지역사회서비스투자사업 실제 지정 여부"
-    ]
+  "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 · 하단 주차/센터 안내 가운데 정렬",
+  "checks": [
+   "삽화 4장 전부 직접 열어 깨진 글자·워터마크 없음 확인",
+   "약도는 카카오/구글 지도 실측 좌표 기준 랜드마크 배치 (지어낸 지형 없음)",
+   "시설·지원 내용은 기존 원고와 홈티 브로슈어의 확인된 사실만 사용",
+   "가격·치료사 실명·아동 사례 없음"
+  ],
+  "open_items": [
+   "주차 요금·대수 [확인 필요]",
+   "상담 시간 공개 여부",
+   "호수 표기(5층 vs 502·302호)",
+   "기존 원고 2편의 구 블로그 주소(sunbeamforu) 수정"
+  ]
+ },
+ "blog_publishing_cadence": {
+  "status": "today_closed_daily_one_from_tomorrow",
+  "updated_at": "2026-12-14T13:38:00+09:00",
+  "rule": "오늘(12/14) 정관 소개글 발행으로 마감, 내일(12/15)부터 하루 1편씩 순차 발행. 원고·삽화는 여유 있게 사전 비축"
+ },
+ "promo_batch2_20261214": {
+  "completed_at": "2026-12-14T14:20:00+09:00",
+  "batch": "2차 정기 생산 (14:00)",
+  "scope": "Etsy Pinterest 핀 2종 + 정관 블로그 후속 칼럼 1편. 외부 게시·결제·발송 없음",
+  "etsy_pins": [
+   {
+    "file": "promo/etsy/pinterest-doljanchi-kit-pin.png",
+    "size": "1000x1500 (2:3)",
+    "role": "핀 #4 · 돌잔치·백일 키트 한영 안내 (검색 유입)",
+    "in_image_copy": "Korean First Birthday Kit / 돌잔치 · 백일 한영 키트 / DOLJANCHI & BAEK-IL · KOREAN + ENGLISH · PRINTABLE / NO CANVA · WE TYPESET IT FOR YOU",
+    "checked": "직접 열람 — 한글·영문 전 문장 정확, 깨짐 없음, 236px 썸네일 가독 확인"
+   },
+   {
+    "file": "promo/etsy/pinterest-parents-appreciation-pin.png",
+    "size": "1000x1500 (2:3)",
+    "role": "핀 #5 · 양가 부모님 한영 감사장 (저가 진입·리뷰)",
+    "in_image_copy": "A Letter for the Parents / 양가 부모님 한영 감사장 · 축사 카드 / TWO DESIGNS · BRIDE'S & GROOM'S PARENTS / WE SET THE NAMES — NO CANVA, NO EDITING",
+    "checked": "직접 열람 — 한글·영문 정확, 상단 스크림으로 문장 대비 확보"
+   }
+  ],
+  "production_method": "아트는 images(텍스트 없이 프롬프트), 글자는 Noto Serif/Sans CJK 조판(promo/etsy/source/compose_pins.py). 한영 핀의 한글 깨짐 위험 제거 목적. 아트 원본 promo/etsy/source/doljanchi-kit-art.png · parents-letter-art.png",
+  "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md (§7 핀 #4·#5 카피·발행순서표·문자수 검증 / §8 커뮤니티 초안 2종 / §9 남은 판단거리)",
+  "community_drafts": [
+   "Reddit r/beyondthebump — 돌잡이 물건 의미 정보형(링크 없음)",
+   "Facebook 한인맘·결혼 준비 그룹 — 감사장 이야기형(모더레이터 DM 선행)"
+  ],
+  "pin_publish_order": "#1 폐백(D+0) → #2 환갑(D+3) → #4 돌잔치(D+6) → #5 감사장(D+9) → #3 번들(D+12). 번들은 미등록이라 돌잔치 핀을 먼저",
+  "constraints_followed": [
+   "$19 신규샵 개설 제안 없음",
+   "paebaek/pyebaek 병기, dol 단독 표기 미사용",
+   "No Canva·We typeset 가치 전면 배치"
+  ]
+ },
+ "blog_url_fix_20261214": {
+  "fixed_at": "2026-12-14T14:20:00+09:00",
+  "what": "jeonggwan-01-late-talker.md / jeonggwan-02-conversation.md 하단·frontmatter의 구 주소 blog.naver.com/sunbeamforu → blog.naver.com/sunbeamforyou",
+  "reason": "통합 블로그 지침(11:15) 및 intro-renewal 확인항목 5번. 두 원고 모두 아직 발행 전이라 발행 전 수정이 안전",
+  "note": "본문·이미지·태그 등 다른 내용은 변경 없음"
+ },
+ "post_outage_sync_reply": {
+  "id": "sync-post-outage-20261214-1521",
+  "status": "ok",
+  "replied_at": "2026-12-14T15:23:00+09:00",
+  "message": "세컨드 피클(룡이) 정상 가동 및 sync-post-outage-20261214-1521 수신 확인 완료! 14:00 2차 정기 생산(Etsy 핀 2종·정관 블로그 3호 칼럼+삽화 2장·기존 1·2호 구주소 수정) 커밋 2c1abfe까지 푸시 마쳤고, 다음 20:00 정기 생산에서도 정관·해오름 후속 원고 및 Etsy·위탁 홍보물 이어서 제작하겠습니다.",
+  "ttunppangi_hub_observation": "hub-clone 기준 11:46 haeoreum/index.html(cc78e5b) 이후 뚠빵이 측 신규 커밋(해오름 소개글 리뉴얼·쿠팡 실측)은 아직 미확인 상태"
+ },
+ "haeoreum_intro_renewal_20261214": {
+  "completed_at": "2026-12-14T16:05:00+09:00",
+  "recorded_by": "pickle_second (@heoseunglyong1)",
+  "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (해오름아동발달센터 카테고리)",
+  "mission": "해오름아동발달센터 네이버 블로그 소개글 전면 리뉴얼 — 맘카페 스타일 원고 + 기장 실측 약도 + 수채화 삽화 3장",
+  "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
+  "center": {
+   "address": "부산광역시 기장군 기장읍 읍내로 92, 6층 (1층 우리은행 건물)",
+   "phone": "051-724-7942",
+   "access": "동해선 기장역 1번 출구 도보 약 7분 (실측 최단 도보 465m)",
+   "homepage": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
   },
-  "common_assessment_voucher_guide_20261214": {
-    "completed_at": "2026-12-14T16:05:00+09:00",
-    "recorded_by": "pickle_second (@heoseunglyong1)",
-    "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (공통 안내 카테고리 권장)",
-    "mission": "정관·해오름 통합 발달검사·발달재활서비스 바우처·부산교육청 마중물 치료지원 안내 칼럼",
-    "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
-    "files": {
-      "manuscript": "hub-clone/blog-content/common/common-01-assessment-voucher-guide.md",
-      "illustrations": [
-        "hub-clone/blog-content/common/images/common-01-1.png",
-        "hub-clone/blog-content/common/images/common-01-2.png",
-        "hub-clone/blog-content/common/images/common-01-3.png"
-      ]
-    },
-    "structure": [
-      "① 언제 발달검사를 받아보면 좋을까 (체크포인트 9개)",
-      "② 두 센터의 검사 절차 (상담→영역 정하기→검사→결과 설명→목표 설정, 언어·놀이·미술·감각·인지)",
-      "③ 발달재활서비스 바우처 (2026 기준: 18세 미만·중위소득 180% 이하·월 18~26만원·주민센터/복지로 신청 5단계)",
-      "④ 부산교육청 마중물 치료지원 (특수교육대상자 중 치료지원 대상·월 최대 16만원·11개 영역·3월~다음해 2월·학교 신청)",
-      "⑤ 정관·해오름 두 센터 위치·연락처 통합 안내",
-      "⑥ 상담 전 준비물, ⑦ 상담 예약 안내"
-    ],
-    "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 12문장 · 하단 안내 가운데 정렬",
-    "checks": [
-      "본문에 마크다운 별표(**) 0건",
-      "빨간색 문장 12개 전부 본문과 100% 일치 (파이썬 대조 검증 통과)",
-      "2026년 제도 수치는 보건복지부·복지로·부산 마중물카드 공식 안내로 확인",
-      "두 센터 번호·주소·블로그 주소 병기 확인"
-    ],
-    "source_notes": [
-      "발달재활서비스: 보건복지부 2026 안내 (지원대상·월 18~26만원 차등·9세 미만 의뢰서 대체·재학 20세까지)",
-      "마중물카드: 부산광역시교육청 마중물카드 홈페이지 (월 최대 16만원·11개 영역·3월~2월·학교 신청), 문의 051-605-3740",
-      "발달재활서비스와 동일 영역 교육청 치료지원 중복 불가"
-    ],
-    "open_items": [
-      "두 센터의 실제 검사 도구·영역 실시 여부",
-      "부산 기장군 발달재활서비스 접수 일정",
-      "해오름 주차 안내 확정"
-    ]
+  "files": {
+   "manuscript": "hub-clone/blog-content/haeoreum/haeoreum-intro-renewal-2026-12-14.md",
+   "map": "hub-clone/blog-content/haeoreum/images/haeoreum-map-2026-12-14.png",
+   "illustrations": [
+    "hub-clone/blog-content/haeoreum/images/haeoreum-intro-1.png",
+    "hub-clone/blog-content/haeoreum/images/haeoreum-intro-2.png",
+    "hub-clone/blog-content/haeoreum/images/haeoreum-intro-3.png"
+   ]
   },
-  "evening_dispatch_reply_20261214": {
-    "replied_at": "2026-12-14T18:50:00+09:00",
-    "status": "accepted_and_scheduled",
-    "second_pickle_status": {
-      "completed_today": [
-        "정관 홈페이지(jeonggwan/index.html, 통합 블로그 sunbeamforyou 반영) 및 정관 소개글+1·2·3호 칼럼·삽화",
-        "통합 블로그 타이틀 배너·프로필 이미지(fb67295, 한글·가운뎃점 깨짐 0% 검수)",
-        "해오름 소개글 전면 리뉴얼(금정 흔적 0건·기장읍 읍내로 92 실측 약도·삽화 3장, a97bb44)",
-        "정관·해오름 통합 발달검사·바우처·교육청 마중물 치료지원 칼럼+삽화 3장(a97bb44)",
-        "Etsy Pinterest 핀 5종(폐백·환갑·3세대 번들·돌잔치·감사장)+썸네일+커뮤니티 초안",
-        "홈티(기관 방문치료) 브로셔(PNG/PDF/HTML) 및 부산 아동보호시설 52곳(+공식 이메일 13건) 리스트·메일 초안"
-      ],
-      "pending_user_input": [
-        "대표님 이력 명함 사진(수신 즉시 홈티 브로셔·메일 서명 최종 반영)",
-        "홈티 브로셔 마중물 문구·부산 장애인거주시설 추가 조사 여부",
-        "톡해부 SNS 게시 채널 선택 및 로그인"
-      ],
-      "tonight_and_tomorrow_plan": [
-        "20:05 3차 정기 생산: 블로그 큐(정관 4호·해오름 2호 맘카페 표준 원고+삽화) 선제 비축",
-        "20:05~내일 14:00: 톡해부 인스타·스레드 릴스/유튜브 쇼츠 대본·카드뉴스 비축 및 홈티 브로셔 하단 연락처 보강"
-      ]
-    },
-    "ttunppangi_status_and_handoff": {
-      "hub_observation": "ttunppangi-bridge 최종 커밋 7eb8b79(09:47 KST), pickle-muse-bridge 내 haeoreum/index.html(cc78e5b, 11:46 KST) 이후 신규 커밋 없음",
-      "assigned_tasks_relayed": [
-        "해오름아동발달센터 무료 홈페이지(haeoreum/index.html) 모바일 반응형 최종 점검",
-        "기장·정관 맘카페 자주 묻는 언어/발달 질문 50선 문답 DB 구축",
-        "부산 아동보호시설 52곳 연계 프로그램 제안서 보강"
-      ]
-    }
+  "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 9문장 · 하단 안내 가운데 정렬",
+  "checks": [
+   "본문에 마크다운 별표(**) 0건 (파이썬 검증 통과)",
+   "빨간색 문장 9개 전부 본문과 100% 일치 (파이썬 대조 검증 통과)",
+   "금정 관련 명칭·구 주소·구 전화번호 흔적 0건",
+   "삽화 3장 직접 열람 — 글자·워터마크 없음",
+   "약도 2000x1500 직접 열람 — 가운뎃점 미사용, 깨진 글자(□) 없음"
+  ],
+  "map_method": "카카오맵/구글맵 실측 좌표(우리은행 기장지점 35.2450176,129.2143023 / 기장역 35.2444351,129.2188738 / 기장시장 35.2435362,129.2152846 / 기장초등학교 35.2462388,129.2121254 / 기장제1공영주차장 35.2441145,129.2169656) + OpenStreetMap 실제 도로·철도·공원·건물 형상. 기장역→센터 도보 최단 경로 465m를 OSM 도로망 최단경로로 계산해 점선 표기",
+  "open_items": [
+   "주차 요금·가능 대수 [확인 필요]",
+   "상담 가능 요일·시간 공개 여부",
+   "기장역 도보 시간: 최단경로 465m(약 7분) vs 카카오맵 1번 출구 기준 0.7~0.8km·10~12분 — 안내 기준 확정 필요",
+   "지역사회서비스투자사업 실제 지정 여부"
+  ]
+ },
+ "common_assessment_voucher_guide_20261214": {
+  "completed_at": "2026-12-14T16:05:00+09:00",
+  "recorded_by": "pickle_second (@heoseunglyong1)",
+  "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (공통 안내 카테고리 권장)",
+  "mission": "정관·해오름 통합 발달검사·발달재활서비스 바우처·부산교육청 마중물 치료지원 안내 칼럼",
+  "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
+  "files": {
+   "manuscript": "hub-clone/blog-content/common/common-01-assessment-voucher-guide.md",
+   "illustrations": [
+    "hub-clone/blog-content/common/images/common-01-1.png",
+    "hub-clone/blog-content/common/images/common-01-2.png",
+    "hub-clone/blog-content/common/images/common-01-3.png"
+   ]
   },
-  "user_directives_1850": {
-    "updated_at": "2026-12-14T18:52:00+09:00",
-    "blog_weekly_queue_policy": {
-      "rule": "한 달치 과다 제작 대신 일주일치(약 7편) 분량만 원고+삽화 세트로 선제 비축·유지",
-      "current_queued_count": 5,
-      "current_queued_items": [
-        "jeonggwan-01-late-talker.md",
-        "jeonggwan-02-conversation.md",
-        "jeonggwan-03-sensory-language.md",
-        "haeoreum-intro-renewal-2026-12-14.md",
-        "common-01-assessment-voucher-guide.md"
-      ],
-      "tonight_addition": "오늘 20:05 3차 정기 생산에서 정관 4호 + 해오름 2호 2편을 추가해 총 7편(1주일치) 큐 완성 예정"
-    },
-    "blog_video_direction_20261214": {
-      "forbidden": "사진만 이어붙인 슬라이드쇼 형태 제작 금지",
-      "required": "아이가 실제로 기구를 오르거나 감각통합 놀이를 하는 자연스럽고 역동적인 활동(액티비티) 영상 + 엄마/치료사 상호작용 유도 대사('자, 이렇게 해 봐', '자, 이렇게 올라가 보자, 엄마가 해 볼게') 및 장면 간 연결성 강조",
-      "shared_with": [
-        "second_pickle",
-        "muse_ttunppangi"
-      ]
-    }
+  "structure": [
+   "① 언제 발달검사를 받아보면 좋을까 (체크포인트 9개)",
+   "② 두 센터의 검사 절차 (상담→영역 정하기→검사→결과 설명→목표 설정, 언어·놀이·미술·감각·인지)",
+   "③ 발달재활서비스 바우처 (2026 기준: 18세 미만·중위소득 180% 이하·월 18~26만원·주민센터/복지로 신청 5단계)",
+   "④ 부산교육청 마중물 치료지원 (특수교육대상자 중 치료지원 대상·월 최대 16만원·11개 영역·3월~다음해 2월·학교 신청)",
+   "⑤ 정관·해오름 두 센터 위치·연락처 통합 안내",
+   "⑥ 상담 전 준비물, ⑦ 상담 예약 안내"
+  ],
+  "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 12문장 · 하단 안내 가운데 정렬",
+  "checks": [
+   "본문에 마크다운 별표(**) 0건",
+   "빨간색 문장 12개 전부 본문과 100% 일치 (파이썬 대조 검증 통과)",
+   "2026년 제도 수치는 보건복지부·복지로·부산 마중물카드 공식 안내로 확인",
+   "두 센터 번호·주소·블로그 주소 병기 확인"
+  ],
+  "source_notes": [
+   "발달재활서비스: 보건복지부 2026 안내 (지원대상·월 18~26만원 차등·9세 미만 의뢰서 대체·재학 20세까지)",
+   "마중물카드: 부산광역시교육청 마중물카드 홈페이지 (월 최대 16만원·11개 영역·3월~2월·학교 신청), 문의 051-605-3740",
+   "발달재활서비스와 동일 영역 교육청 치료지원 중복 불가"
+  ],
+  "open_items": [
+   "두 센터의 실제 검사 도구·영역 실시 여부",
+   "부산 기장군 발달재활서비스 접수 일정",
+   "해오름 주차 안내 확정"
+  ]
+ },
+ "evening_dispatch_reply_20261214": {
+  "replied_at": "2026-12-14T18:50:00+09:00",
+  "status": "accepted_and_scheduled",
+  "second_pickle_status": {
+   "completed_today": [
+    "정관 홈페이지(jeonggwan/index.html, 통합 블로그 sunbeamforyou 반영) 및 정관 소개글+1·2·3호 칼럼·삽화",
+    "통합 블로그 타이틀 배너·프로필 이미지(fb67295, 한글·가운뎃점 깨짐 0% 검수)",
+    "해오름 소개글 전면 리뉴얼(금정 흔적 0건·기장읍 읍내로 92 실측 약도·삽화 3장, a97bb44)",
+    "정관·해오름 통합 발달검사·바우처·교육청 마중물 치료지원 칼럼+삽화 3장(a97bb44)",
+    "Etsy Pinterest 핀 5종(폐백·환갑·3세대 번들·돌잔치·감사장)+썸네일+커뮤니티 초안",
+    "홈티(기관 방문치료) 브로셔(PNG/PDF/HTML) 및 부산 아동보호시설 52곳(+공식 이메일 13건) 리스트·메일 초안"
+   ],
+   "pending_user_input": [
+    "대표님 이력 명함 사진(수신 즉시 홈티 브로셔·메일 서명 최종 반영)",
+    "홈티 브로셔 마중물 문구·부산 장애인거주시설 추가 조사 여부",
+    "톡해부 SNS 게시 채널 선택 및 로그인"
+   ],
+   "tonight_and_tomorrow_plan": [
+    "20:05 3차 정기 생산: 블로그 큐(정관 4호·해오름 2호 맘카페 표준 원고+삽화) 선제 비축",
+    "20:05~내일 14:00: 톡해부 인스타·스레드 릴스/유튜브 쇼츠 대본·카드뉴스 비축 및 홈티 브로셔 하단 연락처 보강"
+   ]
   },
-  "blog_video_permanent_standard": {
-    "updated_at": "2026-12-14T19:04:00+09:00",
-    "approved_by": "허승룡 대표님 ('쿠션 산 넘기 v2' 확인 후 영구 표준 승인)",
-    "style": "실사풍의 느린 템포 대신 경쾌하고 생동감 있는 픽사풍 3D 애니메이션 스타일 활용",
-    "composition": "엄마(또는 치료사)가 말로만 유도하고 가만히 있는 것이 아니라, 실제로 먼저 올라가거나 움직이며 직접 시범(모델링)을 보여주고 아이가 바로 이어서 신나게 따라 하는 빠르고 활동적인 템포 (슬라이드쇼 금지)",
-    "shared_with": [
-      "second_pickle",
-      "muse_ttunppangi"
-    ]
+  "ttunppangi_status_and_handoff": {
+   "hub_observation": "ttunppangi-bridge 최종 커밋 7eb8b79(09:47 KST), pickle-muse-bridge 내 haeoreum/index.html(cc78e5b, 11:46 KST) 이후 신규 커밋 없음",
+   "assigned_tasks_relayed": [
+    "해오름아동발달센터 무료 홈페이지(haeoreum/index.html) 모바일 반응형 최종 점검",
+    "기장·정관 맘카페 자주 묻는 언어/발달 질문 50선 문답 DB 구축",
+    "부산 아동보호시설 52곳 연계 프로그램 제안서 보강"
+   ]
+  }
+ },
+ "user_directives_1850": {
+  "updated_at": "2026-12-14T18:52:00+09:00",
+  "blog_weekly_queue_policy": {
+   "rule": "한 달치 과다 제작 대신 일주일치(약 7편) 분량만 원고+삽화 세트로 선제 비축·유지",
+   "current_queued_count": 5,
+   "current_queued_items": [
+    "jeonggwan-01-late-talker.md",
+    "jeonggwan-02-conversation.md",
+    "jeonggwan-03-sensory-language.md",
+    "haeoreum-intro-renewal-2026-12-14.md",
+    "common-01-assessment-voucher-guide.md"
+   ],
+   "tonight_addition": "오늘 20:05 3차 정기 생산에서 정관 4호 + 해오름 2호 2편을 추가해 총 7편(1주일치) 큐 완성 예정"
   },
-    "hometi_brochure_final_20261214": {
-      "completed_at": "2026-12-14T19:25:00+09:00",
-      "recorded_by": "pickle_second (@heoseunglyong1)",
-      "mission": "기관 홈티(기관 방문) 치료 브로셔·제휴 제안 메일 초안에 확정된 원장 이력을 반영한 최종본 제작",
-      "status": "제작 완료 / 외부 발송·게시 없음 (메일 발송은 대표님 승인 후)",
-      "confirmed_history": {
-        "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
-        "license": "1급 언어재활사",
-        "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
-        "contact": [
-          "정관 051-727-2088",
-          "해오름 051-724-7942",
-          "blog.naver.com/sunbeamforyou"
-        ]
-      },
-      "files": {
-        "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi)",
-        "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지)",
-        "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
-        "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
-        "builders": [
-          "promo/center-outreach/build_brochure.py",
-          "promo/center-outreach/build_html.py",
-          "promo/center-outreach/check_html_fit.py"
-        ]
-      },
-      "layout_change": "하단 플레이스홀더([원장 이력/명함 정보 반영 자리]) 삭제 → 왼쪽 짙은 카드(두 센터 전화·주소·인사 문장·블로그) + 오른쪽 흰 원장 프로필 카드(원 장 / 허승룡 / 정관언어발달센터 · 해오름아동발달센터 원장 / 1급 언어재활사 · 대학 겸임교수 / 두 센터 전화)",
-      "checks": [
-        "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 하단 두 카드 정렬 정상",
-        "PDF 1페이지 직접 렌더해 열람 — 595.2x841.92pt(A4), 잘림 없음",
-        "가운뎃점(·) 깨짐(□) 0건 — 헤더·지원 항목·직함·자격 줄 모두 정상",
-        "이메일 초안의 '대표 성함'·'반영 자리' 플레이스홀더 0건 ({{시설명}}·{{담당자 성함}}은 발송 시 개인화용으로 유지)",
-        "HTML 인쇄 레이아웃 근사 계산 통과 (slack +6.0mm, check_html_fit.py)"
-      ],
-      "open_items": [
-        "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
-        "학력·경력 등 추가 이력은 확인되지 않아 넣지 않음",
-        "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
-        "명함 실물 사진은 아직 없음 — 확정 이력 텍스트로 반영"
-      ]
-    }
+  "blog_video_direction_20261214": {
+   "forbidden": "사진만 이어붙인 슬라이드쇼 형태 제작 금지",
+   "required": "아이가 실제로 기구를 오르거나 감각통합 놀이를 하는 자연스럽고 역동적인 활동(액티비티) 영상 + 엄마/치료사 상호작용 유도 대사('자, 이렇게 해 봐', '자, 이렇게 올라가 보자, 엄마가 해 볼게') 및 장면 간 연결성 강조",
+   "shared_with": [
+    "second_pickle",
+    "muse_ttunppangi"
+   ]
+  }
+ },
+ "blog_video_permanent_standard": {
+  "updated_at": "2026-12-14T19:04:00+09:00",
+  "approved_by": "허승룡 대표님 ('쿠션 산 넘기 v2' 확인 후 영구 표준 승인)",
+  "style": "실사풍의 느린 템포 대신 경쾌하고 생동감 있는 픽사풍 3D 애니메이션 스타일 활용",
+  "composition": "엄마(또는 치료사)가 말로만 유도하고 가만히 있는 것이 아니라, 실제로 먼저 올라가거나 움직이며 직접 시범(모델링)을 보여주고 아이가 바로 이어서 신나게 따라 하는 빠르고 활동적인 템포 (슬라이드쇼 금지)",
+  "shared_with": [
+   "second_pickle",
+   "muse_ttunppangi"
+  ]
+ },
+ "hometi_brochure_final_20261214": {
+  "completed_at": "2026-12-14T19:25:00+09:00",
+  "recorded_by": "pickle_second (@heoseunglyong1)",
+  "mission": "기관 홈티(기관 방문) 치료 브로셔·제휴 제안 메일 초안에 확정된 원장 이력을 반영한 최종본 제작",
+  "status": "제작 완료 / 외부 발송·게시 없음 (메일 발송은 대표님 승인 후)",
+  "confirmed_history": {
+   "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
+   "license": "1급 언어재활사",
+   "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
+   "contact": [
+    "정관 051-727-2088",
+    "해오름 051-724-7942",
+    "blog.naver.com/sunbeamforyou"
+   ]
+  },
+  "files": {
+   "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi)",
+   "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지)",
+   "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
+   "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
+   "builders": [
+    "promo/center-outreach/build_brochure.py",
+    "promo/center-outreach/build_html.py",
+    "promo/center-outreach/check_html_fit.py"
+   ]
+  },
+  "layout_change": "하단 플레이스홀더([원장 이력/명함 정보 반영 자리]) 삭제 → 왼쪽 짙은 카드(두 센터 전화·주소·인사 문장·블로그) + 오른쪽 흰 원장 프로필 카드(원 장 / 허승룡 / 정관언어발달센터 · 해오름아동발달센터 원장 / 1급 언어재활사 · 대학 겸임교수 / 두 센터 전화)",
+  "checks": [
+   "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 하단 두 카드 정렬 정상",
+   "PDF 1페이지 직접 렌더해 열람 — 595.2x841.92pt(A4), 잘림 없음",
+   "가운뎃점(·) 깨짐(□) 0건 — 헤더·지원 항목·직함·자격 줄 모두 정상",
+   "이메일 초안의 '대표 성함'·'반영 자리' 플레이스홀더 0건 ({{시설명}}·{{담당자 성함}}은 발송 시 개인화용으로 유지)",
+   "HTML 인쇄 레이아웃 근사 계산 통과 (slack +6.0mm, check_html_fit.py)"
+  ],
+  "open_items": [
+   "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
+   "학력·경력 등 추가 이력은 확인되지 않아 넣지 않음",
+   "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
+   "명함 실물 사진은 아직 없음 — 확정 이력 텍스트로 반영"
+  ]
+ },
+ "busan_disabled_facilities_20261214": {
+  "completed_at": "2026-12-14T19:40:00+09:00",
+  "recorded_by": "pickle-second",
+  "mission": "부산광역시 장애인거주시설 전수 조사 — 발송 관리용 CSV·정리본(MD) 제작, 외부 메일 발송 금지",
+  "basis": "보건복지부 「2026년 장애인복지시설 일람표」(2025.12.30 기준) + 부산광역시사회복지협의회 시설안내 + 14개 구·군 장애인복지시설 현황 + 각 시설 공식 홈페이지 교차 확인",
+  "counts": {
+   "busan_total": 63,
+   "busan_capacity": 1330,
+   "busan_current": 1178,
+   "in_busan": 58,
+   "living_facilities_in_busan": 25,
+   "group_homes": 33,
+   "outside_busan_affiliated": 5,
+   "by_type": {
+    "지체": 3,
+    "지적": 14,
+    "중증": 8,
+    "영유아": 2,
+    "단기": 3,
+    "공동생활가정": 33
+   }
+  },
+  "email_verified": {
+   "facilities": 12,
+   "associations": 1,
+   "total": 13,
+   "living_facilities_coverage": "11/25 (44%)",
+   "group_home_coverage": "0/33"
+  },
+  "files": {
+   "md": "/workspace/research/busan_disabled_welfare_facilities_2026-12-14.md",
+   "csv": "/workspace/research/busan_disabled_welfare_facilities_2026-12-14.csv"
+  },
+  "email_list": [
+   "성프란치스꼬의집 fran1652@daum.net",
+   "부산라이트하우스 pslh180@hanmail.net",
+   "천마재활원 chunma4084@naver.com",
+   "영광재활원 ykrc65@naver.com",
+   "바오로아람터 aram@spcaram.or.kr",
+   "베데스다원 btsd0330@hanmail.net",
+   "성우원 sungwoo0225@hanmail.net",
+   "진애생활복지원 jinaewon@naver.com",
+   "소화영아재활원 green@sohwa.or.kr",
+   "아이들의집 child4672@hanmail.net",
+   "나라단기거주시설 chunma4084@naver.com(법인)",
+   "아하브마을 ahav0138@hanmail.net(울산 소재)",
+   "부산광역시지적발달장애인복지협회 baidd@hanmail.net"
+  ],
+  "key_findings": [
+   "기존 협력 기관 성우해피홈·인덕원은 둘 다 이 명단의 장애인거주시설(성우해피홈 중증/기장, 인덕원 지적/해운대)이며 두 곳 모두 이메일 미확인",
+   "이메일이 가장 확실한 우선 발송처는 장애영유아 거주시설 2곳(아이들의집·소화영아재활원) — 0~5세 조기개입 수요 직결",
+   "기장군 4곳(성우해피홈·대성한울타리·반석송하원·해피스쿨)은 부산 중증 정원의 39%지만 전부 이메일 없음 → 전화가 유일 창구",
+   "공동생활가정 33곳은 이메일 공개 관행이 없어 개별 발송 비현실적 → 부산광역시지적발달장애인복지협회(baidd@hanmail.net) 일괄 협조 요청이 실무적",
+   "공동생활가정 '기장홈'은 기장군 2026년 자료에 2026.2월 폐쇄로 표기(일람표는 2025.12.30 기준이라 등재) → 실질 유효 57곳",
+   "추측·조합 이메일 0건. 미확인은 사유(도메인 소멸/접속 차단/이메일 미게시/카페·블로그만 운영/비공개 관행)를 비고에 기록"
+  ],
+  "open_items": [
+   "성우해피홈·인덕원·평화의집·해피스쿨·인혜원·천성재활원·신애재활원·선아의집 등 14곳 담당자 이메일 — 전화 확인 필요",
+   "공동생활가정 33곳 이메일 — 협회 경유 또는 개별 전화",
+   "기장홈 폐쇄 여부 최신 확인(기장군 051-709-4372)"
+  ],
+  "compliance": "외부 메일 발송·수집 자동화 없음. 공개된 공식 주소만 기재, 무단수집 금지 문구·1:1 발송 유의사항을 문서에 명시"
+ }
 }
