@@ -159,6 +159,10 @@
   }
   .hero .sub{margin-top:12px;color:var(--ink-2);font-size:1rem;max-width:34em}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  @media(max-width:520px){
+    .cta-row{display:grid;grid-template-columns:1fr;gap:10px}
+    .cta-row .btn{width:100%;padding:16px 20px}
+  }
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:9px;
     font-weight:700;font-size:1rem;padding:15px 24px;border-radius:999px;
