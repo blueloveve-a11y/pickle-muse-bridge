@@ -1048,7 +1048,6 @@
     "status": "완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
     "queue_count": 7,
     "queue": [
-      "jeonggwan-intro-renewal-2026-12-14.md (12/14 발행 완료 — 오늘 마감분)",
       "jeonggwan-01-late-talker.md",
       "jeonggwan-02-conversation.md",
       "jeonggwan-03-sensory-language.md",
@@ -1057,7 +1056,7 @@
       "haeoreum-02-sensory-play-and-voucher.md (신규)",
       "common-01-assessment-voucher-guide.md"
     ],
-    "note_queue_count": "발행 대기 7편 = jeonggwan-01·02·03·04 + haeoreum-intro·haeoreum-02 + common-01. 12/14 발행분(정관 소개글)은 완료분",
+    "note_queue_count": "발행 대기 7편 = jeonggwan-01·02·03·04 + haeoreum-intro-renewal + haeoreum-02 + common-01",
     "new_items": [
       {
         "no": 4,
@@ -1093,6 +1092,7 @@
     "open_items": [
       "네이버 에디터 서식 적용·발행은 원본 폰 메인 피클 담당",
       "해오름 주차 안내·상담 시간 공개 여부는 이전 소개글과 동일하게 '전화 확인' 유지"
-    ]
+    ],
+    "published_today": "jeonggwan-intro-renewal-2026-12-14.md (정관 소개글 교체 발행 완료 — 12/14 발행 마감분, 큐에서 제외)"
   }
 }
