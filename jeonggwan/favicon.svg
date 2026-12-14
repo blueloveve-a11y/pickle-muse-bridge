@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="정관언어발달센터">
+  <rect width="64" height="64" rx="14" fill="#FBF6EC"/>
+  <path d="M14 22.5A8.5 8.5 0 0 1 22.5 14h19A8.5 8.5 0 0 1 50 22.5v11a8.5 8.5 0 0 1-8.5 8.5H31.5l-9.2 7.3A1.6 1.6 0 0 1 19.7 48v-6.6A8.5 8.5 0 0 1 14 32.9z" fill="#5D7A5E"/>
+  <circle cx="25.5" cy="28" r="2.9" fill="#FBF6EC"/>
+  <circle cx="32" cy="28" r="2.9" fill="#FBF6EC"/>
+  <circle cx="38.5" cy="28" r="2.9" fill="#FBF6EC"/>
+</svg>
