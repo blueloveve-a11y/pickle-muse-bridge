@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T13:40:00+09:00",
+  "updated_at": "2026-12-14T14:20:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -591,9 +591,9 @@
   },
   "blog_content_ready": {
     "recorded_by": "pickle-longyi (블로그 원고·삽화 제작 파이프라인 1차 배치)",
-    "recorded_at": "2026-12-14T10:55:00+09:00",
+    "recorded_at": "2026-12-14T14:20:00+09:00",
     "target_blog": "정관언어발달센터 전용 (https://blog.naver.com/sunbeamforu)",
-    "note": "업로드 대기 원고 2편 + 삽화 4장. 발행은 원본 폰 피클이 로그인된 계정으로 임시저장/발행. 실명·아동·상담 사례 없음, 확인되지 않은 가격·치료사 정보 없음.",
+    "note": "업로드 대기 원고 3편 + 삽화 6장. 발행은 원본 폰 피클이 로그인된 통합 블로그(sunbeamforyou)로 임시저장/발행. 실명·아동·상담 사례 없음, 확인되지 않은 가격·치료사 정보 없음.",
     "items": [
       {
         "no": 1,
@@ -641,6 +641,34 @@
           "#정관육아",
           "#기장아동발달"
         ],
+        "status": "upload_ready"
+      },
+      {
+        "no": 3,
+        "title": "[정관언어발달센터] \"우리 아이, 말을 잘 안 들어요\" 알고 보면 감각과 언어가 함께 자라야 하는 이유",
+        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
+        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-03-sensory-language.md",
+        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
+        "images": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-03-2.png"
+        ],
+        "tags": [
+          "#정관언어발달센터",
+          "#해오름아동발달센터",
+          "#정관언어치료",
+          "#부산언어치료",
+          "#기장언어치료",
+          "#정관아동발달",
+          "#부산아동발달",
+          "#감각통합",
+          "#감각처리",
+          "#주의집중",
+          "#정관육아",
+          "#기장육아"
+        ],
+        "style_note": "나눔바른히피 19px · 검정 전체 볼드 · 핵심문장 #ff0010(8문장 목록 첨부) · 하단 가운데 정렬",
+        "publish_order": "내일(12/15)부터 1일 1편 중 3번째 (12/17 전후 권장)",
         "status": "upload_ready"
       }
     ],
@@ -721,5 +749,44 @@
     "status": "today_closed_daily_one_from_tomorrow",
     "updated_at": "2026-12-14T13:38:00+09:00",
     "rule": "오늘(12/14) 정관 소개글 발행으로 마감, 내일(12/15)부터 하루 1편씩 순차 발행. 원고·삽화는 여유 있게 사전 비축"
+  },
+  "promo_batch2_20261214": {
+    "completed_at": "2026-12-14T14:20:00+09:00",
+    "batch": "2차 정기 생산 (14:00)",
+    "scope": "Etsy Pinterest 핀 2종 + 정관 블로그 후속 칼럼 1편. 외부 게시·결제·발송 없음",
+    "etsy_pins": [
+      {
+        "file": "promo/etsy/pinterest-doljanchi-kit-pin.png",
+        "size": "1000x1500 (2:3)",
+        "role": "핀 #4 · 돌잔치·백일 키트 한영 안내 (검색 유입)",
+        "in_image_copy": "Korean First Birthday Kit / 돌잔치 · 백일 한영 키트 / DOLJANCHI & BAEK-IL · KOREAN + ENGLISH · PRINTABLE / NO CANVA · WE TYPESET IT FOR YOU",
+        "checked": "직접 열람 — 한글·영문 전 문장 정확, 깨짐 없음, 236px 썸네일 가독 확인"
+      },
+      {
+        "file": "promo/etsy/pinterest-parents-appreciation-pin.png",
+        "size": "1000x1500 (2:3)",
+        "role": "핀 #5 · 양가 부모님 한영 감사장 (저가 진입·리뷰)",
+        "in_image_copy": "A Letter for the Parents / 양가 부모님 한영 감사장 · 축사 카드 / TWO DESIGNS · BRIDE'S & GROOM'S PARENTS / WE SET THE NAMES — NO CANVA, NO EDITING",
+        "checked": "직접 열람 — 한글·영문 정확, 상단 스크림으로 문장 대비 확보"
+      }
+    ],
+    "production_method": "아트는 images(텍스트 없이 프롬프트), 글자는 Noto Serif/Sans CJK 조판(promo/etsy/source/compose_pins.py). 한영 핀의 한글 깨짐 위험 제거 목적. 아트 원본 promo/etsy/source/doljanchi-kit-art.png · parents-letter-art.png",
+    "pack_doc": "promo/etsy/etsy_promo_and_bundles_2026-12-14.md (§7 핀 #4·#5 카피·발행순서표·문자수 검증 / §8 커뮤니티 초안 2종 / §9 남은 판단거리)",
+    "community_drafts": [
+      "Reddit r/beyondthebump — 돌잡이 물건 의미 정보형(링크 없음)",
+      "Facebook 한인맘·결혼 준비 그룹 — 감사장 이야기형(모더레이터 DM 선행)"
+    ],
+    "pin_publish_order": "#1 폐백(D+0) → #2 환갑(D+3) → #4 돌잔치(D+6) → #5 감사장(D+9) → #3 번들(D+12). 번들은 미등록이라 돌잔치 핀을 먼저",
+    "constraints_followed": [
+      "$19 신규샵 개설 제안 없음",
+      "paebaek/pyebaek 병기, dol 단독 표기 미사용",
+      "No Canva·We typeset 가치 전면 배치"
+    ]
+  },
+  "blog_url_fix_20261214": {
+    "fixed_at": "2026-12-14T14:20:00+09:00",
+    "what": "jeonggwan-01-late-talker.md / jeonggwan-02-conversation.md 하단·frontmatter의 구 주소 blog.naver.com/sunbeamforu → blog.naver.com/sunbeamforyou",
+    "reason": "통합 블로그 지침(11:15) 및 intro-renewal 확인항목 5번. 두 원고 모두 아직 발행 전이라 발행 전 수정이 안전",
+    "note": "본문·이미지·태그 등 다른 내용은 변경 없음"
   }
 }

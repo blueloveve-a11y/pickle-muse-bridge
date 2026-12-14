@@ -1,7 +1,7 @@
 ---
 title: "[정관언어발달센터] \"말은 하는데 대화는 안 돼요\" 아이와 주고받는 대화, 어떻게 연습해 줄까요?"
 center: "정관언어발달센터"
-blog: "https://blog.naver.com/sunbeamforu"
+blog: "https://blog.naver.com/sunbeamforyou"
 address: "부산 기장군 정관읍 정관로 391 5층"
 phone: "051-727-2088"
 thumbnail: "images/jeonggwan-02-1.png"
@@ -170,6 +170,6 @@ status: "upload_ready"
 정관언어발달센터
 부산 기장군 정관읍 정관로 391 5층
 대표전화 051-727-2088
-공식 블로그 https://blog.naver.com/sunbeamforu
+공식 블로그 https://blog.naver.com/sunbeamforyou
 
 태그 : #정관언어발달센터 #정관언어치료 #부산언어치료 #기장언어치료 #정관아동발달 #부산아동발달 #화용언어 #사회성발달 #정관육아 #기장아동발달

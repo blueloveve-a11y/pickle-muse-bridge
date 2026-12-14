@@ -1,7 +1,7 @@
 ---
 title: "[정관언어발달센터] \"우리 아이, 말이 조금 늦는 것 같아요\" 집에서 먼저 해볼 수 있는 따뜻한 말 걸기 3가지"
 center: "정관언어발달센터"
-blog: "https://blog.naver.com/sunbeamforu"
+blog: "https://blog.naver.com/sunbeamforyou"
 address: "부산 기장군 정관읍 정관로 391 5층"
 phone: "051-727-2088"
 thumbnail: "images/jeonggwan-01-1.png"
@@ -179,6 +179,6 @@ status: "upload_ready"
 정관언어발달센터
 부산 기장군 정관읍 정관로 391 5층
 대표전화 051-727-2088
-공식 블로그 https://blog.naver.com/sunbeamforu
+공식 블로그 https://blog.naver.com/sunbeamforyou
 
 태그 : #정관언어발달센터 #정관언어치료 #부산언어치료 #기장언어치료 #정관아동발달 #부산아동발달 #기장아동발달 #언어발달지연 #정관육아 #부산육아
