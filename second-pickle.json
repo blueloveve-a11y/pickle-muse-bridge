@@ -937,47 +937,47 @@
       "muse_ttunppangi"
     ]
   },
-    "hometi_brochure_final_20261214": {
-      "completed_at": "2026-12-14T19:25:00+09:00",
-      "recorded_by": "pickle_second (@heoseunglyong1)",
-      "mission": "기관 홈티(기관 방문) 치료 브로셔·제휴 제안 메일 초안에 확정된 원장 이력을 반영한 최종본 제작",
-      "status": "제작 완료 / 외부 발송·게시 없음 (메일 발송은 대표님 승인 후)",
-      "confirmed_history": {
-        "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
-        "license": "1급 언어재활사",
-        "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
-        "contact": [
-          "정관 051-727-2088",
-          "해오름 051-724-7942",
-          "blog.naver.com/sunbeamforyou"
-        ]
-      },
-      "files": {
-        "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi)",
-        "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지)",
-        "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
-        "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
-        "builders": [
-          "promo/center-outreach/build_brochure.py",
-          "promo/center-outreach/build_html.py",
-          "promo/center-outreach/check_html_fit.py"
-        ]
-      },
-      "layout_change": "하단 플레이스홀더([원장 이력/명함 정보 반영 자리]) 삭제 → 왼쪽 짙은 카드(두 센터 전화·주소·인사 문장·블로그) + 오른쪽 흰 원장 프로필 카드(원 장 / 허승룡 / 정관언어발달센터 · 해오름아동발달센터 원장 / 1급 언어재활사 · 대학 겸임교수 / 두 센터 전화)",
-      "checks": [
-        "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 하단 두 카드 정렬 정상",
-        "PDF 1페이지 직접 렌더해 열람 — 595.2x841.92pt(A4), 잘림 없음",
-        "가운뎃점(·) 깨짐(□) 0건 — 헤더·지원 항목·직함·자격 줄 모두 정상",
-        "이메일 초안의 '대표 성함'·'반영 자리' 플레이스홀더 0건 ({{시설명}}·{{담당자 성함}}은 발송 시 개인화용으로 유지)",
-        "HTML 인쇄 레이아웃 근사 계산 통과 (slack +6.0mm, check_html_fit.py)"
-      ],
-      "open_items": [
-        "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
-        "학력·경력 등 추가 이력은 확인되지 않아 넣지 않음",
-        "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
-        "명함 실물 사진은 아직 없음 — 확정 이력 텍스트로 반영"
+  "hometi_brochure_final_20261214": {
+    "completed_at": "2026-12-14T19:25:00+09:00",
+    "recorded_by": "pickle_second (@heoseunglyong1)",
+    "mission": "기관 홈티(기관 방문) 치료 브로셔·제휴 제안 메일 초안에 확정된 원장 이력을 반영한 최종본 제작",
+    "status": "제작 완료 / 외부 발송·게시 없음 (메일 발송은 대표님 승인 후)",
+    "confirmed_history": {
+      "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
+      "license": "1급 언어재활사",
+      "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
+      "contact": [
+        "정관 051-727-2088",
+        "해오름 051-724-7942",
+        "blog.naver.com/sunbeamforyou"
       ]
     },
+    "files": {
+      "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi)",
+      "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지)",
+      "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
+      "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
+      "builders": [
+        "promo/center-outreach/build_brochure.py",
+        "promo/center-outreach/build_html.py",
+        "promo/center-outreach/check_html_fit.py"
+      ]
+    },
+    "layout_change": "하단 플레이스홀더([원장 이력/명함 정보 반영 자리]) 삭제 → 왼쪽 짙은 카드(두 센터 전화·주소·인사 문장·블로그) + 오른쪽 흰 원장 프로필 카드(원 장 / 허승룡 / 정관언어발달센터 · 해오름아동발달센터 원장 / 1급 언어재활사 · 대학 겸임교수 / 두 센터 전화)",
+    "checks": [
+      "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 하단 두 카드 정렬 정상",
+      "PDF 1페이지 직접 렌더해 열람 — 595.2x841.92pt(A4), 잘림 없음",
+      "가운뎃점(·) 깨짐(□) 0건 — 헤더·지원 항목·직함·자격 줄 모두 정상",
+      "이메일 초안의 '대표 성함'·'반영 자리' 플레이스홀더 0건 ({{시설명}}·{{담당자 성함}}은 발송 시 개인화용으로 유지)",
+      "HTML 인쇄 레이아웃 근사 계산 통과 (slack +6.0mm, check_html_fit.py)"
+    ],
+    "open_items": [
+      "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
+      "학력·경력 등 추가 이력은 확인되지 않아 넣지 않음",
+      "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
+      "명함 실물 사진은 아직 없음 — 확정 이력 텍스트로 반영"
+    ]
+  },
   "busan_disabled_facilities_20261214": {
     "completed_at": "2026-12-14T19:50:00+09:00",
     "recorded_by": "pickle-second",
@@ -1040,5 +1040,59 @@
       "기장홈 폐쇄 여부 최신 확인(기장군 051-709-4372)"
     ],
     "compliance": "외부 메일 발송·수집 자동화 없음. 공개된 공식 주소만 기재, 무단수집 금지 문구·1:1 발송 유의사항을 문서에 명시"
+  },
+  "blog_weekly_queue_complete_20261214": {
+    "completed_at": "2026-12-14T20:20:00+09:00",
+    "recorded_by": "pickle_second (@heoseunglyong1) — 20:00 3차 정기 생산",
+    "mission": "블로그 일주일치(7편) 큐 완성 — 기존 비축 5편 + 신규 2편(정관 4호·해오름 2호)",
+    "status": "완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당 (외부 게시 없음)",
+    "queue_count": 7,
+    "queue": [
+      "jeonggwan-intro-renewal-2026-12-14.md (12/14 발행 완료 — 오늘 마감분)",
+      "jeonggwan-01-late-talker.md",
+      "jeonggwan-02-conversation.md",
+      "jeonggwan-03-sensory-language.md",
+      "jeonggwan-04-articulation-play.md (신규)",
+      "haeoreum-intro-renewal-2026-12-14.md",
+      "haeoreum-02-sensory-play-and-voucher.md (신규)",
+      "common-01-assessment-voucher-guide.md"
+    ],
+    "note_queue_count": "발행 대기 7편 = jeonggwan-01·02·03·04 + haeoreum-intro·haeoreum-02 + common-01. 12/14 발행분(정관 소개글)은 완료분",
+    "new_items": [
+      {
+        "no": 4,
+        "center": "정관언어발달센터",
+        "title": "\"발음이 어눌하고 혀 짧은 소리가 나요\" 집에서 억지 교정 대신 놀이로 말 근육 키우는 법",
+        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-04-articulation-play.md",
+        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-04-articulation-play.md",
+        "images": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-04-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-04-2.png"
+        ],
+        "structure": "인사 → 부모 고민 인용 → 1.왜(발음은 입의 운동 / '혀 짧은 소리'는 진단이 아님·설소대는 전문가 평가 / 시기별 어려운 소리 / 지적이 말을 줄임) → 2.집에서(거울 앞 엄마가 먼저 / 입바람·핀휠·비눗방울 / 혀·볼 놀이 / 틀린 말은 고치지 말고 다시 들려주기) → 3.체크리스트 7 → 마무리 → 주차·바우처·센터 안내",
+        "style": "나눔바른히피 19px · 검정 전체 볼드 · 핵심문장 #ff0010 9문장(본문 한 줄과 100% 일치 검증) · 하단 가운데 정렬",
+        "checks": "본문 마크다운 별표 0건 / 빨간 문장 9개 전부 단일 행 일치(파이썬 검증) / 삽화 2장 직접 열람 — 텍스트·워터마크 없음 / 실명·사례·가격·치료사 이름 없음 / '혀 짧은 소리'는 통칭으로만, 진단·수술 권유 없음",
+        "publish_order": "12/15부터 1일 1편 중 4번째 (12/18 전후)"
+      },
+      {
+        "no": 2,
+        "center": "해오름아동발달센터",
+        "title": "\"가만히 앉아 있질 못하고 자꾸 뛰어다녀요\" 감각통합 놀이와 발달재활 바우처 안내",
+        "path": "hub-clone/blog-content/haeoreum/haeoreum-02-sensory-play-and-voucher.md",
+        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/haeoreum-02-sensory-play-and-voucher.md",
+        "images": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/images/haeoreum-02-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/images/haeoreum-02-2.png"
+        ],
+        "structure": "인사 → 부모 고민 인용 → 1.왜(움직임은 자기조절 / 감각 조절·각성 / 찾는 감각 vs 피하는 감각 / 움직인 아이가 더 잘 앉음) → 2.집에서 6가지(엄마가 먼저 시범 / 쿠션 산 넘기 / 이불 끌기·그네 / 무거운 것 나르기·벽 밀기 / 베개 터널 / 조용한 구석) → 3.발달재활 바우처·마중물·지역사회서비스 안내 → 4.체크리스트 7 → 마무리 → 하단 센터 안내",
+        "style": "나눔바른히피 19px · 검정 전체 볼드 · 핵심문장 #ff0010 9문장(단일 행 일치 검증) · 하단 가운데 정렬",
+        "checks": "본문 마크다운 별표 0건 / 빨간 문장 9개 전부 단일 행 일치 / 삽화 2장 직접 열람 — 텍스트·워터마크 없음 / 실명·사례·가격·치료사 이름 없음 / 바우처 수치는 common-01에서 확인한 2026년 값 + '해마다 달라질 수 있음' 병기 / 놀이 안전 문구 포함",
+        "publish_order": "12/15부터 1일 1편 중 6번째(해오름 두 번째 글)"
+      }
+    ],
+    "open_items": [
+      "네이버 에디터 서식 적용·발행은 원본 폰 메인 피클 담당",
+      "해오름 주차 안내·상담 시간 공개 여부는 이전 소개글과 동일하게 '전화 확인' 유지"
+    ]
   }
 }
