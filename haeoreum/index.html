@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>해오름아동발달센터 | 부산 기장 아동발달·언어발달 상담</title>
+<meta name="description" content="부산 기장군 기장읍 해오름아동발달센터. 아이의 언어·인지·정서·사회성 발달을 살피고 가정까지 이어지는 맞춤 상담을 안내합니다. 상담 051-724-7942">
+<style>
+:root{
+  --orange:#f59e5b; --orange-soft:#fdeeda; --sky:#7ec3e8; --sky-soft:#e8f4fc;
+  --cream:#fffaf3; --ink:#3d3630; --muted:#7a6f66; --card:#ffffff; --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Apple SD Gothic Neo","Malgun Gothic",-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,250,243,.92);backdrop-filter:blur(6px);border-bottom:1px solid #f3e4d3;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:880px;margin:0 auto}
+.logo{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.logo span{color:var(--orange)}
+.call-btn{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:999px;font-size:.92rem}
+.hero{background:linear-gradient(160deg,var(--sky-soft) 0%,var(--orange-soft) 100%);padding:56px 0 48px;text-align:center;border-radius:0 0 36px 36px}
+.hero .badge{display:inline-block;background:#fff;color:var(--orange);font-weight:700;font-size:.82rem;padding:5px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.7rem,5.4vw,2.5rem);line-height:1.35;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{max-width:600px;margin:18px auto 0;color:var(--muted)}
+.hero .cta{margin-top:26px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #f0ddc8}
+.info-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:-26px auto 0;position:relative}
+.info-bar .cell{background:var(--card);border-radius:var(--radius);padding:16px;text-align:center;box-shadow:0 6px 20px rgba(180,130,80,.10)}
+.info-bar .label{font-size:.78rem;color:var(--sky);font-weight:800;letter-spacing:.06em}
+.info-bar .value{font-weight:700;margin-top:4px;font-size:.95rem}
+.info-bar a{color:var(--ink);text-decoration:none}
+section{padding:52px 0 8px}
+.kicker{color:var(--orange);font-weight:800;font-size:.85rem;letter-spacing:.08em}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.4;margin:8px 0 14px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:680px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:24px}
+.card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 4px 16px rgba(180,130,80,.08)}
+.card .icon{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:12px}
+.icon-o{background:var(--orange-soft)} .icon-s{background:var(--sky-soft)}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.94rem}
+.card .tags{margin-top:12px;font-size:.8rem;color:var(--orange);font-weight:700}
+.checks{list-style:none;margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.checks li{background:#fff;border-radius:14px;padding:14px 16px 14px 42px;position:relative;font-size:.96rem;box-shadow:0 3px 12px rgba(180,130,80,.07)}
+.checks li::before{content:"✓";position:absolute;left:14px;top:13px;width:20px;height:20px;border-radius:50%;background:var(--sky-soft);color:#3d8bc2;font-size:.75rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.note{margin-top:16px;color:var(--muted);font-size:.94rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:24px}
+.step{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 4px 16px rgba(180,130,80,.08)}
+.step .num{width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.step h3{margin-bottom:8px;font-size:1.02rem}
+.step p{color:var(--muted);font-size:.94rem}
+.faq{margin-top:20px;display:grid;gap:10px}
+.faq details{background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 3px 12px rgba(180,130,80,.07)}
+.faq summary{font-weight:700;cursor:pointer;list-style:none}
+.faq summary::before{content:"Q ";color:var(--orange);font-weight:800}
+.faq p{color:var(--muted);margin-top:10px;font-size:.95rem}
+.blog-box{background:linear-gradient(150deg,var(--orange-soft),var(--sky-soft));border-radius:28px;padding:34px 28px;margin-top:24px;text-align:center}
+.blog-box h3{font-size:1.2rem;margin-bottom:10px}
+.blog-box p{color:var(--muted);max-width:560px;margin:0 auto}
+.blog-box .hash{margin-top:14px;color:#3d8bc2;font-weight:700;font-size:.88rem}
+.final{background:var(--ink);color:#fff;border-radius:28px;padding:40px 28px;text-align:center;margin:52px 0 20px}
+.final h2{color:#fff}
+.final p{color:#d8cfc6}
+.final .phone{display:inline-block;margin-top:20px;background:var(--orange);color:#fff;font-size:1.25rem;font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px}
+.final .sub{margin-top:14px;font-size:.88rem;color:#b8aa9d}
+footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:.88rem}
+.mobile-call{position:fixed;left:16px;right:16px;bottom:16px;background:var(--orange);color:#fff;text-align:center;font-weight:800;text-decoration:none;padding:16px;border-radius:999px;box-shadow:0 10px 24px rgba(245,158,91,.45);display:none}
+@media(max-width:640px){
+  .info-bar{grid-template-columns:1fr}
+  .mobile-call{display:block}
+  .hero{padding:44px 0 56px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#">해오름<span>아동발달센터</span></a>
+    <a class="call-btn" href="tel:0517247942">전화 상담</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">부산 기장 · 기장읍</span>
+    <h1>아이의 내일이 밝아지는 곳,<br><em>해오름</em>에서 함께 자랍니다.</h1>
+    <p>말이 조금 느리게 느껴질 때, 또래와 어울리는 게 어려워 보일 때, 감정 표현이 서툴 때. 아이의 지금을 먼저 살피고, 아이에게 맞는 방법을 함께 찾습니다.</p>
+    <p>상담 가능한 시간과 비용은 전화로 안내드립니다. 편하게 연락 주세요.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="tel:0517247942">051-724-7942 전화하기</a>
+      <a class="btn btn-ghost" href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그 보기</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="info-bar">
+    <div class="cell"><div class="label">주소</div><div class="value">부산 기장군 기장읍 읍내로 92, 6층</div></div>
+    <div class="cell"><div class="label">전화</div><div class="value"><a href="tel:0517247942">051-724-7942</a></div></div>
+    <div class="cell"><div class="label">블로그</div><div class="value"><a href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">sunbeamforyou</a></div></div>
+  </div>
+
+  <section>
+    <div class="kicker">센터 소개</div>
+    <h2>아이의 속도에 맞춰,<br>생활 속에서 자라도록</h2>
+    <p class="lead">해오름아동발달센터는 부산 기장군 기장읍에서 아이들의 언어·인지·정서·사회성 발달을 돕는 센터입니다. 또래보다 말이 늦는 것 같아 마음이 쓰일 때, 친구와 어울리는 모습이 걱정될 때, 감정을 말로 표현하기 어려워할 때가 있습니다. 그럴 때 필요한 건 먼저 아이의 이야기를 듣는 일이라고 생각합니다. <strong>지금 아이가 어디에 있는지</strong> 살피고, 아이에게 맞는 목표와 방법을 함께 정합니다.</p>
+    <p class="lead" style="margin-top:12px">치료실에서만 끝나는 것이 아니라 집과 어린이집, 유치원에서도 이어질 수 있도록 보호자와 자주 이야기합니다. 아이가 좋아하는 놀이와 그림책 속에서 목표에 자연스럽게 다가갑니다.</p>
+    <div class="cards">
+      <div class="card"><div class="icon icon-o">🌱</div><h3>아이마다 다른 속도</h3><p>같은 나이라도 발달의 속도는 다릅니다. 비교보다 지금의 아이를 먼저 봅니다.</p></div>
+      <div class="card"><div class="icon icon-s">🤲</div><h3>보호자와 함께</h3><p>집에서 어떻게 말을 걸고 도와줄 수 있는지, 구체적인 방법을 함께 연습합니다.</p></div>
+      <div class="card"><div class="icon icon-o">🏠</div><h3>생활에서 이어지도록</h3><p>치료실 밖 일상에서 실제로 쓰이는 말과 행동을 목표로 삼습니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">이런 때</div>
+    <h2>이런 점이 궁금하시면<br>전화로 물어보세요</h2>
+    <p class="lead">하나만 해당되어도 괜찮습니다. "이 정도면 상담을 받아야 하나" 싶은 마음이 드실 때가 시작하기 좋은 때입니다.</p>
+    <ul class="checks">
+      <li>또래보다 말이 늦는 것 같아요</li>
+      <li>발음이 부정확해 알아듣기 어려워요</li>
+      <li>낱말은 있는데 문장으로 이어지지 않아요</li>
+      <li>감정을 말로 표현하지 못해 답답해 해요</li>
+      <li>친구와 어울리거나 차례를 지키기 어려워해요</li>
+      <li>어린이집·유치원에서 적응이 어렵다는 이야기를 들었어요</li>
+    </ul>
+    <p class="note">여기에 없는 고민도 괜찮습니다. 지금 상황을 말씀해 주시면 필요한 도움을 함께 찾아보겠습니다.</p>
+  </section>
+
+  <section>
+    <div class="kicker">프로그램</div>
+    <h2>아이에게 필요한 것을<br>함께 찾아갑니다</h2>
+    <p class="lead">상담에서 시작해 아이의 상태에 맞는 목표를 세우고, 보호자와 함께 방향을 확인하며 진행합니다.</p>
+    <div class="cards">
+      <div class="card"><div class="icon icon-s">💬</div><h3>발달 상담</h3><p>지금 발달 수준이 어느 정도인지, 어디가 걸리는지 함께 확인하는 것에서 시작합니다. 보호자가 궁금한 점을 편하게 이야기하는 자리입니다.</p><div class="tags">첫 상담 · 보호자 상담</div></div>
+      <div class="card"><div class="icon icon-o">🗣️</div><h3>언어치료</h3><p>발음(조음), 어휘와 문장 늘리기, 대화 주고받기 등 아이에게 필요한 목표를 세워 진행합니다. 놀이와 그림책을 활동 속에 자연스럽게 담습니다.</p><div class="tags">아동 · 놀이 · 그림책</div></div>
+      <div class="card"><div class="icon icon-s">🧩</div><h3>발달·심리 지원</h3><p>인지, 정서, 사회성 등 아이의 전반적인 발달을 살피고, 생활 속에서 이어질 수 있는 방법을 함께 찾습니다. 세부 프로그램은 상담 시 안내드립니다.</p><div class="tags">인지 · 정서 · 사회성</div></div>
+      <div class="card"><div class="icon icon-o">👨‍👩‍👧</div><h3>부모 상담·부모교육</h3><p>아이에게 말을 거는 방법, 책을 읽어주는 방법처럼 가정에서 바로 해볼 수 있는 것을 함께 연습합니다. 아이의 변화를 보호자와 나눕니다.</p><div class="tags">가정 연계 · 부모교육</div></div>
+      <div class="card"><div class="icon icon-s">🎫</div><h3>공적 지원 안내</h3><p>발달재활서비스, 지역사회서비스투자사업, 교육청 치료지원 등 이용할 수 있는 지원을 안내드립니다. 대상과 지원 여부는 해마다 달라질 수 있습니다.</p><div class="tags">바우처 · 치료지원</div></div>
+    </div>
+    <p class="note">프로그램의 세부 내용과 이용 가능한 지원은 아이의 상태와 시기에 따라 달라질 수 있습니다. 정확한 안내는 전화 상담에서 확인해 주세요.</p>
+  </section>
+
+  <section>
+    <div class="kicker">이용 안내</div>
+    <h2>처음이라도 어렵지 않게</h2>
+    <p class="lead">상담부터 시작까지 세 단계입니다. 궁금한 점은 전화로 먼저 물어보셔도 됩니다.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>전화로 상담 문의</h3><p>아이의 나이와 지금 궁금한 점을 편하게 말씀해 주세요. 상담 가능한 시간과 준비할 것을 안내드립니다.<br><strong>051-724-7942</strong></p></div>
+      <div class="step"><div class="num">2</div><h3>상담·일정 조율</h3><p>아이에게 맞는 상담 방식과 일정을 함께 정합니다. 어린이집·유치원 등원 시간과 겹치지 않게 조율합니다.</p></div>
+      <div class="step"><div class="num">3</div><h3>안내받고 시작</h3><p>이용할 수 있는 지원과 비용, 진행 방식을 안내드린 뒤 시작합니다. 진행 중에도 보호자와 계속 이야기합니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">오시는 길</div>
+    <h2>읍내로 92, 6층</h2>
+    <p class="lead">부산광역시 기장군 기장읍 읍내로 92, 6층 해오름아동발달센터</p>
+    <p class="note">방문 전에 전화로 건물 출입과 주차 안내를 확인하시면 편합니다.</p>
+    <div class="cta" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="https://map.naver.com/p/search/%ED%95%B4%EC%98%A4%EB%A6%84%EC%95%84%EB%8F%99%EB%B0%9C%EB%8B%AC%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">네이버 지도에서 길찾기</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">자주 묻는 질문</div>
+    <h2>전화 전에 많이 물으시는 것들</h2>
+    <div class="faq">
+      <details><summary>상담은 어떻게 시작하나요?</summary><p>전화(051-724-7942)로 연락 주시면 됩니다. 아이의 나이와 지금 궁금한 점을 말씀해 주시면 상담 일정과 준비할 것을 안내드립니다.</p></details>
+      <details><summary>아이가 낯을 가리는데 괜찮을까요?</summary><p>첫 방문은 보호자와 함께 이야기 나누는 자리로 시작합니다. 아이가 공간과 사람에 익숙해지는 시간을 먼저 두고, 그 다음에 아이에게 맞는 방법을 찾아갑니다.</p></details>
+      <details><summary>비용과 상담 가능한 시간은 어떻게 되나요?</summary><p>비용과 시간은 이용하시는 서비스 종류와 아이의 상태에 따라 달라서, 홈페이지에 정해 두지 않았습니다. 전화로 문의해 주시면 자세히 안내드립니다(상담 시 안내).</p></details>
+      <details><summary>어린이집이나 유치원에 다니면서도 다닐 수 있나요?</summary><p>네, 등원·하원 시간을 고려해 일정을 조율합니다. 가능한 시간대는 전화로 확인해 주세요.</p></details>
+      <details><summary>발달재활서비스나 바우처도 이용할 수 있나요?</summary><p>발달재활서비스, 지역사회서비스투자사업, 교육청 치료지원 등 공적 지원 서비스를 안내하고 있습니다. 대상자 선정과 지원 가능 여부는 해마다 기준이 달라지므로, 전화로 확인해 주시면 지금 상황에 맞게 안내드립니다.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">공식 블로그</div>
+    <div class="blog-box">
+      <h3>아이의 말과 마음에 대한 이야기</h3>
+      <p>센터 소식과 부모님께 도움이 되는 글을 블로그에 꾸준히 올리고 있습니다. 아이에게 말을 거는 방법, 발달에 대해 궁금한 점, 센터에서 있었던 일들을 정리해 두었습니다.</p>
+      <div class="hash">#아동발달 #언어발달 #부모와아이대화 #센터소식</div>
+      <div style="margin-top:18px"><a class="btn btn-primary" href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그에서 글 보기</a></div>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>궁금한 점, 전화로 편하게 물어보세요</h2>
+    <p>아이의 이야기를 먼저 듣는 것에서 시작합니다.<br>통화 한 번으로 많은 것이 정리될 수 있습니다.</p>
+    <a class="phone" href="tel:0517247942">051-724-7942</a>
+    <div class="sub">상담 시간은 전화로 확인해 주세요</div>
+  </div>
+
+  <footer>
+    <strong>해오름아동발달센터</strong> · 부산 기장군 기장읍 읍내로 92, 6층 · 051-724-7942
+  </footer>
+</div>
+
+<a class="mobile-call" href="tel:0517247942">전화하기 · 051-724-7942</a>
+
+</body>
+</html>
