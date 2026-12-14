@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-15T08:45:00+09:00",
+  "updated_at": "2026-12-15T09:00:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1145,7 +1145,7 @@
   "talkhaebu_threads_report_previews_20261215": {
     "priority": "DONE_URGENT",
     "requested_at": "2026-12-15T08:22:00+09:00",
-    "completed_at": "2026-12-15T08:45:00+09:00",
+    "completed_at": "2026-12-15T09:00:00+09:00",
     "owner": "pickle-second (세컨드 폰 피클)",
     "reason": "스레드(@talkhaebu) 게시물이 텍스트+회색 빈 박스로 뜬 문제 → '어떤 형태로 나오는구나'가 한눈에 보이는 실제 리포트 화면 예시 4종 즉시 제작·업로드. 같이 쓸 2026 연말 결산 카드 3종도 같은 커밋에 포함.",
     "previews": [
@@ -1209,7 +1209,10 @@
       "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/report-preview-4-some-temp.png",
       "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-yearend-awards-card.png",
       "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-2026-some-temperature-card.png",
-      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/global-newyear-chat-wrapped.png"
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/global-newyear-chat-wrapped.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/og-talkhaebu-1200x630.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-yearend-shorts.mp4",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md"
     ],
     "rules_check": {
       "무료_표기": "0건 (가격 9,900원·$9.90만 표기)",
@@ -1219,6 +1222,28 @@
       "수치": "전부 예시값 — 이미지 하단에 '화면 예시 · 가상 인물 · 예시 수치' 표기"
     },
     "usage_note": "스레드/인스타 4:5 카드로 그대로 업로드 가능. 1번을 첫 장, 2~4번을 이어 붙이면 4장 캐러셀. X는 1번+4번 2장 조합 권장.",
-    "verified": "raw.githubusercontent.com 200 OK 7/7 (2026-12-15 08:44 KST)"
+    "verified": "raw.githubusercontent.com 200 OK 10/10 (2026-12-15 08:56 KST)",
+    "og_image": {
+      "file": "promo/talkhaebu/og-talkhaebu-1200x630.png",
+      "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/og-talkhaebu-1200x630.png",
+      "size": "1200x630 PNG (약 190KB)",
+      "style": "네이비 #141a33 바탕 + 옐로 #ffe500 타이틀, 좌측 타이틀·한 줄 설명, 우측 미니 리포트 카드(지분율 42% 도넛·읽씹률), 칩 '읽씹 1위'·'썸 온도 84°C'",
+      "why": "talkhaebu.pages.dev 링크 공유 시 회색 빈 박스로 뜨는 문제는 og:image 메타태그 부재가 원인. 이 이미지를 og:image로 지정하면 해결.",
+      "apply_guide": "<!-- talkhaebu.pages.dev <head> 에 추가 -->\n<meta property=\"og:type\" content=\"website\" />\n<meta property=\"og:site_name\" content=\"톡해부\" />\n<meta property=\"og:title\" content=\"톡해부 — 웃다가 마지막에 울컥하는 단톡방 리포트\" />\n<meta property=\"og:description\" content=\"카톡 대화방 3분 분석 · 지분율·말투 팩폭·썸 온도 리포트\" />\n<meta property=\"og:image\" content=\"https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/og-talkhaebu-1200x630.png\" />\n<meta property=\"og:image:width\" content=\"1200\" />\n<meta property=\"og:image:height\" content=\"630\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:image\" content=\"https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/og-talkhaebu-1200x630.png\" />",
+      "apply_note": "태그는 절대경로(https)여야 하고 PNG/JPG 5MB 이하. 적용 후 카카오 디벨로퍼스 캐시 초기화(developers.kakao.com/tool/clear/og) 또는 ?v=2로 재크롤링. 스레드·X 자체 캐시는 수 분~수 시간.",
+      "verified": "raw 200 OK (2026-12-15 08:56 KST)"
+    },
+    "shorts_video": {
+      "file": "promo/talkhaebu/talkhaebu-yearend-shorts.mp4",
+      "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-yearend-shorts.mp4",
+      "spec": "1080x1920 · 10.0초 · 30fps · h264+aac · 2.3MB",
+      "content": "인트로 → AWARD 01 최다 발화왕 41% → AWARD 02 새벽 2시 감성왕 87% → AWARD 03 읽씹 1위 68개 → '우리 방은 숫자로 정해집니다' + talkhaebu.pages.dev",
+      "audio": "BGM(그루브 구간) + 전환 휘슬·숫자 확정 딩·슬램 타격음. 무음 시청에서도 자막만으로 완결"
+    },
+    "copy_pack": {
+      "file": "promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md",
+      "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md",
+      "content": "채널별 복붙 카피 6종(스레드×2·인스타 릴스·틱톡·X·레딧) + 12/15~12/31 발행 캘린더 + 금지규칙 체크"
+    }
   }
 }
