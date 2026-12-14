@@ -588,5 +588,67 @@
       "full_scripts": 4,
       "channels": "고단가 가전=네이버 쇼핑커넥트(5~28%), 육아·생활=쿠팡 파트너스(3%)"
     }
+  },
+  "blog_content_ready": {
+    "recorded_by": "pickle-longyi (블로그 원고·삽화 제작 파이프라인 1차 배치)",
+    "recorded_at": "2026-12-14T10:55:00+09:00",
+    "target_blog": "정관언어발달센터 전용 (https://blog.naver.com/sunbeamforu)",
+    "note": "업로드 대기 원고 2편 + 삽화 4장. 발행은 원본 폰 피클이 로그인된 계정으로 임시저장/발행. 실명·아동·상담 사례 없음, 확인되지 않은 가격·치료사 정보 없음.",
+    "items": [
+      {
+        "no": 1,
+        "title": "[정관언어발달센터] \"우리 아이, 말이 조금 늦는 것 같아요\" 집에서 먼저 해볼 수 있는 따뜻한 말 걸기 3가지",
+        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
+        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-01-late-talker.md",
+        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
+        "images": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-01-2.png"
+        ],
+        "tags": [
+          "#정관언어발달센터",
+          "#정관언어치료",
+          "#부산언어치료",
+          "#기장언어치료",
+          "#정관아동발달",
+          "#부산아동발달",
+          "#기장아동발달",
+          "#언어발달지연",
+          "#정관육아",
+          "#부산육아"
+        ],
+        "status": "upload_ready"
+      },
+      {
+        "no": 2,
+        "title": "[정관언어발달센터] \"말은 하는데 대화는 안 돼요\" 아이와 주고받는 대화, 어떻게 연습해 줄까요?",
+        "path": "hub-clone/blog-content/jeonggwan/jeonggwan-02-conversation.md",
+        "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/jeonggwan-02-conversation.md",
+        "thumbnail": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
+        "images": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-02-2.png"
+        ],
+        "tags": [
+          "#정관언어발달센터",
+          "#정관언어치료",
+          "#부산언어치료",
+          "#기장언어치료",
+          "#정관아동발달",
+          "#부산아동발달",
+          "#화용언어",
+          "#사회성발달",
+          "#정관육아",
+          "#기장아동발달"
+        ],
+        "status": "upload_ready"
+      }
+    ],
+    "center_info": {
+      "address": "부산 기장군 정관읍 정관로 391 5층",
+      "phone": "051-727-2088",
+      "parking": "건물 내 주차장 이용 가능(관리인 주차 관리)"
+    },
+    "next": "해오름아동발달센터(sunbeamforyou) 원고 2편은 뚠빵이 담당 — 이 파일의 blog_content_ready에는 완료분만 기록"
   }
 }
