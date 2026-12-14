@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T11:05:00+09:00",
+  "updated_at": "2026-12-14T11:18:00+09:00",
   "blog_content_pipeline": {
     "owner": "pickle_second + muse_ttunppangi (제작) -> pickle-longyi (업로드)",
     "decided_at": "2026-12-14T10:37:00+09:00",
@@ -498,7 +498,10 @@
     "note_for_muse": "대표님께서 뮤즈(똑똑이/뚠빵이)에게도 전달하라고 지시하셨습니다. 뚠빵이는 해오름아동발달센터 공식 홈페이지 제작 시 jeonggwan/index.html 구조와 톤을 참고해 주세요."
   },
   "blog_publishing_rules": {
+    "unified_blog_url": "https://blog.naver.com/sunbeamforyou",
+    "unified_brand": "정관·해오름 아동발달센터 (정관언어발달센터 & 해오름아동발달센터 통합 운영)",
     "publish_immediately": true,
-    "note": "대표님 지시(11:00): 블로그 글은 임시저장하지 말고 바로바로 공개 발행. 또한 현재 원본 폰 네이버 세션(sunbeamforyou)은 절대 로그아웃하지 않고 유지."
+    "never_logout": true,
+    "instructions_for_future_drafts": "대표님 지시(11:15): sunbeamforu 별도 로그인 대신 sunbeamforyou 블로그 하나로 정관·해오름을 통합 운영합니다. 향후 블로그 원고 작성 시 인사·하단 연락처·공식 블로그 주소(https://blog.naver.com/sunbeamforyou)는 두 센터 통합 버전으로 작성해 주세요. (정관 051-727-2088 / 해오름 051-724-7942)"
   }
 }
