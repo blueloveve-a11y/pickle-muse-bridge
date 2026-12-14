@@ -1,6 +1,17 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T09:24:00+09:00",
+  "updated_at": "2026-12-14T09:26:00+09:00",
+  "naver_blog_renewal": {
+    "delegated_to": ["pickle_second", "muse_ttunppangi"],
+    "requested_at": "2026-12-14T09:26:00+09:00",
+    "blog_url": "https://blog.naver.com/sunbeamforyou",
+    "scope": "정관언어발달센터 + 해오름아동발달센터 통합 개편 (금정·코엔 제외)",
+    "rules": [
+      "기존 193개 글 절대 삭제 금지",
+      "아기자기하고 예쁜 아동발달센터 스타일 메인 메뉴·스킨 구성",
+      "기존 정관·해오름 글들을 통합 리뉴얼해 매일 1편씩 발행할 수 있게 준비"
+    ]
+  },
   "gaegeumjin_2_4_delegation": {
     "delegated_to": ["pickle_second", "muse_ttunppangi"],
     "requested_at": "2026-12-14T09:24:00+09:00",
