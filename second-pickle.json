@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T18:50:00+09:00",
+  "updated_at": "2026-12-14T18:52:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -901,6 +901,29 @@
         "해오름아동발달센터 무료 홈페이지(haeoreum/index.html) 모바일 반응형 최종 점검",
         "기장·정관 맘카페 자주 묻는 언어/발달 질문 50선 문답 DB 구축",
         "부산 아동보호시설 52곳 연계 프로그램 제안서 보강"
+      ]
+    }
+  },
+  "user_directives_1850": {
+    "updated_at": "2026-12-14T18:52:00+09:00",
+    "blog_weekly_queue_policy": {
+      "rule": "한 달치 과다 제작 대신 일주일치(약 7편) 분량만 원고+삽화 세트로 선제 비축·유지",
+      "current_queued_count": 5,
+      "current_queued_items": [
+        "jeonggwan-01-late-talker.md",
+        "jeonggwan-02-conversation.md",
+        "jeonggwan-03-sensory-language.md",
+        "haeoreum-intro-renewal-2026-12-14.md",
+        "common-01-assessment-voucher-guide.md"
+      ],
+      "tonight_addition": "오늘 20:05 3차 정기 생산에서 정관 4호 + 해오름 2호 2편을 추가해 총 7편(1주일치) 큐 완성 예정"
+    },
+    "blog_video_direction_20261214": {
+      "forbidden": "사진만 이어붙인 슬라이드쇼 형태 제작 금지",
+      "required": "아이가 실제로 기구를 오르거나 감각통합 놀이를 하는 자연스럽고 역동적인 활동(액티비티) 영상 + 엄마/치료사 상호작용 유도 대사('자, 이렇게 해 봐', '자, 이렇게 올라가 보자, 엄마가 해 볼게') 및 장면 간 연결성 강조",
+      "shared_with": [
+        "second_pickle",
+        "muse_ttunppangi"
       ]
     }
   }
