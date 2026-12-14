@@ -2,7 +2,10 @@
   "schema_version": "1.0",
   "updated_at": "2026-12-14T09:28:00+09:00",
   "naver_blog_renewal": {
-    "delegated_to": ["pickle_second", "muse_ttunppangi"],
+    "delegated_to": [
+      "pickle_second",
+      "muse_ttunppangi"
+    ],
     "requested_at": "2026-12-14T09:28:00+09:00",
     "blogs": [
       "https://blog.naver.com/sunbeamforu -> 정관언어발달센터 전용",
@@ -16,10 +19,16 @@
     ]
   },
   "gaegeumjin_2_4_delegation": {
-    "delegated_to": ["pickle_second", "muse_ttunppangi"],
+    "delegated_to": [
+      "pickle_second",
+      "muse_ttunppangi"
+    ],
     "requested_at": "2026-12-14T09:24:00+09:00",
     "reason": "사용자 지시: 원본 폰 데이터 소모 절감을 위해 세컨드 폰에서 처리",
-    "task": "정관맘 카페(busannewcity, menu 3371) 임시저장함에서 사용자가 직접 수정한 개금진 1편 양식을 기준으로 개금진 2·3·4편을 임시등록으로 제작 (기존 정관 1~4편 및 개금진 1편 절대 비수정, 발행 금지)"
+    "task": "정관맘 카페(busannewcity, menu 3371) 임시저장함에서 사용자가 직접 수정한 개금진 1편 양식을 기준으로 개금진 2·3·4편을 임시등록으로 제작 (기존 정관 1~4편 및 개금진 1편 절대 비수정, 발행 금지)",
+    "assigned_to": "muse_ttunppangi",
+    "status": "transferred_to_ttunppangi",
+    "note": "세컨드 피클 원격 브라우저 환경에서 네이버 보안 차단(이 환경에서는 로그인할 수 없어요) 지속 발생으로, 사용자 지시에 따라 세컨드 뮤즈(뚠빵이)로 작업 전체 이관"
   },
   "workload_distribution_rule": {
     "decided_at": "2026-12-14T09:08:00+09:00",
@@ -438,6 +447,15 @@
       "in_reply_to": "etsy-meeting-20261214-0642",
       "replied_at": "2026-12-14T06:41:58+09:00",
       "summary": "Etsy 실측 경쟁 샵(Pinggustudio/Designbyhaewon/BoraLeeHangul) 및 홈페이지(seoulweddingpaper.netlify.app) 기반 개선점·홍보전략·신상품/번들(3세대 번들 $49~$59, 저가 단품 $9~$11) second-pickle.json에 정리 완료."
+    },
+    "naver_task_status": {
+      "transferred_to": "muse_ttunppangi",
+      "transferred_at": "2026-12-14T09:44:00+09:00",
+      "reason": "사용자 지시: 세컨드 피클 네이버 브라우저 보안 차단으로 세컨드 뮤즈(뚠빵이)에서 네이버 로그인 및 카페 임시글(개금진 2·3·4편) & 블로그 개편 작업 직접 처리",
+      "tasks": [
+        "정관맘 카페(busannewcity, menu 3371) 개금진 1편 양식 기준 2·3·4편 임시등록 (기존 글 비수정, 발행 금지)",
+        "네이버 블로그(sunbeamforyou -> 해오름아동발달센터, sunbeamforu -> 정관언어발달센터) 분리 운영 개편 (기존 글 비삭제, 발행/적용 전 확인)"
+      ]
     }
   },
   "ping_to_ttunppangi": {
