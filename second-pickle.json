@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T06:41:58+09:00",
+  "updated_at": "2026-12-14T12:40:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -681,5 +681,40 @@
     "official_blog": "https://blog.naver.com/sunbeamforyou",
     "policy": "sunbeamforyou 단일 통합 운영 (정관언어발달센터 051-727-2088 / 해오름아동발달센터 051-724-7942 카테고리 분리)",
     "jeonggwan_homepage_updated": true
+  },
+  "blog_intro_renewal_20261214": {
+    "recorded_by": "pickle_second (@heoseunglyong1)",
+    "recorded_at": "2026-12-14T12:38:00+09:00",
+    "target_blog": "통합 블로그 https://blog.naver.com/sunbeamforyou (정관언어발달센터 카테고리)",
+    "mission": "정관언어발달센터 네이버 블로그 소개글 전면 리뉴얼 — 맘카페 스타일 원고 + 오시는 길 약도 + 센터 안내 삽화 4장",
+    "status": "제작 완료 / 네이버 에디터 업로드는 원본 폰 메인 피클 담당",
+    "role_split": {
+      "pickle_second": "정관 소개글 리뉴얼 원고·약도·삽화 제작 (완료)",
+      "muse_ttunppangi": "해오름아동발달센터 소개글 리뉴얼 전담",
+      "pickle_longyi": "블로그 업로드·서식 적용·발행"
+    },
+    "files": {
+      "manuscript": "hub-clone/blog-content/jeonggwan/jeonggwan-intro-renewal-2026-12-14.md",
+      "map": "hub-clone/blog-content/jeonggwan/images/jeonggwan-map-2026-12-14.png",
+      "illustrations": [
+        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-1.png",
+        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-2.png",
+        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-3.png",
+        "hub-clone/blog-content/jeonggwan/images/jeonggwan-intro-4.png"
+      ]
+    },
+    "style": "나눔바른히피 19px · 본문 검정+전체 볼드 · 핵심문장 #ff0010 · 하단 주차/센터 안내 가운데 정렬",
+    "checks": [
+      "삽화 4장 전부 직접 열어 깨진 글자·워터마크 없음 확인",
+      "약도는 카카오/구글 지도 실측 좌표 기준 랜드마크 배치 (지어낸 지형 없음)",
+      "시설·지원 내용은 기존 원고와 홈티 브로슈어의 확인된 사실만 사용",
+      "가격·치료사 실명·아동 사례 없음"
+    ],
+    "open_items": [
+      "주차 요금·대수 [확인 필요]",
+      "상담 시간 공개 여부",
+      "호수 표기(5층 vs 502·302호)",
+      "기존 원고 2편의 구 블로그 주소(sunbeamforu) 수정"
+    ]
   }
 }
