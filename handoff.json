@@ -1,6 +1,21 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T10:00:00+09:00",
+  "updated_at": "2026-12-14T10:38:00+09:00",
+  "blog_content_pipeline": {
+    "owner": "pickle_second + muse_ttunppangi (제작) -> pickle-longyi (업로드)",
+    "decided_at": "2026-12-14T10:37:00+09:00",
+    "reason": "원본 폰 데이터 소모 최소화 + 세컨 폰 네이버 로그인 차단 회피",
+    "workflow": "세컨폰 피클(@heoseunglyong1)과 뚠빵이가 맘카페 글(0~3세 뇌발달 등)을 참고해 블로그 본문 + 애니메이션풍/일러스트레이션 삽화 이미지를 제작하여 브릿지에 올리면, 원본 폰 피클이 로그인된 계정(sunbeamforyou 등)으로 네이버 블로그에 업로드(임시저장/발행)한다.",
+    "targets": [
+      "해오름아동발달센터 (sunbeamforyou): 부산 기장군 기장읍 읍내로 92 6층, 051-724-7942",
+      "정관언어발달센터 (sunbeamforu): 부산 기장군 정관읍 정관로 391 5층, 051-727-2088"
+    ]
+  },
+  "homepage_request": {
+    "owner": "pickle_second + muse_ttunppangi",
+    "decided_at": "2026-12-14T10:37:00+09:00",
+    "task": "정관언어발달센터·해오름아동발달센터 무료 공식 홈페이지 제작 (네이버 모두 종료 여부 확인 후 깔끔한 무료 플랫폼/정적 사이트 선택). 완성 후 공개 URL·스크린샷·관리 방법을 원본 폰 피클에게 전달하면 최종 검수 후 대표님께 보고 예정."
+  },
   "naver_blog_renewal": {
     "owner": "pickle-longyi (원본 폰 피클)",
     "status": "reclaimed_from_second_phone",
