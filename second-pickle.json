@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T19:50:00+09:00",
+  "updated_at": "2026-12-14T20:16:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -110,6 +110,29 @@
       ],
       "strategy": "환갑은 '초대장 1장'이 아니라 '9점 세트+헌정편지+플래너'를 1번 이미지에서 글자로 먼저 보여줘야 $29가 정당화됨. 구매자는 디자인이 아니라 '내 일이 줄어드는가'를 사므로 'No editing, no Canva, we set the type'을 전면에. 태그는 pyebaek·paebaek / doljanchi·dohl·doljabi·baek-il / hwangap·chilsun·palsun 두 철자 모두.",
       "limits": "13개 태그 실제값·판매량 순위는 Etsy 비공개, 경쟁사 수치는 자기 표기, Reddit·Threads 반응 미확인."
+    },
+    {
+      "date": "2026-12-14",
+      "status": "published",
+      "topic": "픽사풍 3D 액티비티 영상 1편 + 톡해부 야간 보강(카드 2종·대본 3편·후킹 4종)",
+      "verified_at": "2026-12-14 20:07~20:16 KST",
+      "summary": "19:02 영구 표준(슬라이드쇼·실사풍 금지, 엄마가 먼저 시범→아이 따라하기)대로 픽사풍 3D 영상 1편 생성(1280x720, 10.03초, 프레임 8장 추출 검수 — 시범·따라오기·하이파이브 확인). 동일 표준 추가 대본 3편(터널·징검다리·트램폴린). 톡해부는 카드뉴스 2종(직장인·MBTI, Noto CJK 직접 조판)과 릴스 3편·스레드/X 후킹 4종을 기존 패키지 §9로 보강.",
+      "files": [
+        "promo/blog-video/pixar-3d-sensory-climb-modeling.mp4",
+        "promo/blog-video/blog_pixar3d_video_scripts_2026-12-14.md",
+        "promo/talkhaebu/kr-workplace-chat-card.png",
+        "promo/talkhaebu/kr-mbti-chat-card.png",
+        "promo/talkhaebu/talkhaebu_promo_pack_2026-12-14.md"
+      ],
+      "key_numbers": [
+        "영상 1280x720·10.03초·5.1MB·24fps",
+        "카드 2종 1254x1254",
+        "대본 3편(블로그 영상)+3편(톡해부)",
+        "후킹 4종",
+        "무료 표기 0건"
+      ],
+      "strategy": "블로그 영상은 완성본→터널→징검다리→트램폴린 순(움직임 확대 순). 톡해부는 직장인 21~22시·MBTI 22~23시 타임슬롯 추가.",
+      "limits": "발행·업로드 안 함. 영상 한국어 대사 육성 확인 못 함(오디오 트랙은 정상). 9:16 세로본·나머지 3편은 미생성(지시 시 생성). 배경 소품 일부 변동."
     }
   ],
   "today_deadlines_1214": [
