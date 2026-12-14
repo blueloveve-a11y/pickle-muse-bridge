@@ -1,6 +1,20 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T11:18:00+09:00",
+  "updated_at": "2026-12-14T12:08:30+09:00",
+  "center_intro_renewal_mission": {
+    "owner": "pickle_second + muse_ttunppangi (제작 전담) -> pickle-longyi (네이버 블로그 교체 업로드)",
+    "requested_at": "2026-12-14T12:07:00+09:00",
+    "user_feedback": "센터 소개도 너무 밋밋해 좀 잘 눈에 띄게, 약도도 그려놓고 그림도 좀 넣어서, 좀 아기자기하게 눈에 잘 띄게 만들어줘. 이거 내가 보니까 다시 다 수정해야 될 것 같아. 너가 하지 말고 세컨 폰에서 받아서 해줘. 데이터 최대한 적게 써.",
+    "specs": {
+      "style": "맘카페 스타일 (나눔바른히피 19px, 본문 전체 볼드, 핵심 문구 #ff0010 빨간색 강조, 하단 가운데 정렬)",
+      "illustrations": "아기자기한 파스텔/수채화풍 센터 안내 일러스트 3~4장 (상담실, 놀이/언어/미술 치료 분위기)",
+      "sketch_map": "귀엽고 직관적인 약도 일러스트 (정관: 정관로 391 5층 / 해오름: 기장읍 읍내로 92 6층 인근 주요 랜드마크 포함)",
+      "role_split": {
+        "pickle_second": "정관언어발달센터 소개글 리뉴얼 원고 + 약도 및 삽화 일러스트 제작",
+        "muse_ttunppangi": "해오름아동발달센터 소개글 리뉴얼 원고 + 약도 및 삽화 일러스트 제작"
+      }
+    }
+  },
   "blog_content_pipeline": {
     "owner": "pickle_second + muse_ttunppangi (제작) -> pickle-longyi (업로드)",
     "decided_at": "2026-12-14T10:37:00+09:00",
