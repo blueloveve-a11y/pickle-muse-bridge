@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-14T19:04:00+09:00",
+  "updated_at": "2026-12-14T19:25:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -936,5 +936,46 @@
       "second_pickle",
       "muse_ttunppangi"
     ]
-  }
+  },
+    "hometi_brochure_final_20261214": {
+      "completed_at": "2026-12-14T19:25:00+09:00",
+      "recorded_by": "pickle_second (@heoseunglyong1)",
+      "mission": "기관 홈티(기관 방문) 치료 브로셔·제휴 제안 메일 초안에 확정된 원장 이력을 반영한 최종본 제작",
+      "status": "제작 완료 / 외부 발송·게시 없음 (메일 발송은 대표님 승인 후)",
+      "confirmed_history": {
+        "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
+        "license": "1급 언어재활사",
+        "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
+        "contact": [
+          "정관 051-727-2088",
+          "해오름 051-724-7942",
+          "blog.naver.com/sunbeamforyou"
+        ]
+      },
+      "files": {
+        "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi)",
+        "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지)",
+        "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
+        "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
+        "builders": [
+          "promo/center-outreach/build_brochure.py",
+          "promo/center-outreach/build_html.py",
+          "promo/center-outreach/check_html_fit.py"
+        ]
+      },
+      "layout_change": "하단 플레이스홀더([원장 이력/명함 정보 반영 자리]) 삭제 → 왼쪽 짙은 카드(두 센터 전화·주소·인사 문장·블로그) + 오른쪽 흰 원장 프로필 카드(원 장 / 허승룡 / 정관언어발달센터 · 해오름아동발달센터 원장 / 1급 언어재활사 · 대학 겸임교수 / 두 센터 전화)",
+      "checks": [
+        "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 하단 두 카드 정렬 정상",
+        "PDF 1페이지 직접 렌더해 열람 — 595.2x841.92pt(A4), 잘림 없음",
+        "가운뎃점(·) 깨짐(□) 0건 — 헤더·지원 항목·직함·자격 줄 모두 정상",
+        "이메일 초안의 '대표 성함'·'반영 자리' 플레이스홀더 0건 ({{시설명}}·{{담당자 성함}}은 발송 시 개인화용으로 유지)",
+        "HTML 인쇄 레이아웃 근사 계산 통과 (slack +6.0mm, check_html_fit.py)"
+      ],
+      "open_items": [
+        "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
+        "학력·경력 등 추가 이력은 확인되지 않아 넣지 않음",
+        "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
+        "명함 실물 사진은 아직 없음 — 확정 이력 텍스트로 반영"
+      ]
+    }
 }
