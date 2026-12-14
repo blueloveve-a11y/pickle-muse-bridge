@@ -1,6 +1,10 @@
 {
   "schema_version": "1.0",
   "updated_at": "2026-12-14T15:36:00+09:00",
+  "blog_homepage_ownership": {
+    "updated_at": "2026-12-14T15:37:00+09:00",
+    "rule": "블로그(sunbeamforyou)·홈페이지(jeonggwan, haeoreum) 관련 기획·제작·개선·관리는 전부 세컨드 폰(세컨드 피클 + 뚠빵이)이 주도적으로 알아서 전담한다. 메인 폰(룡이)은 바우처리 자동화에 집중하며, 네이버 계정 로그인이 필요한 최종 업로드만 수행한다."
+  },
   "blog_redesign_and_3posts_mission": {
     "owner": "pickle_second + muse_ttunppangi (제작 전담) -> pickle_longyi (sunbeamforyou 적용·발행만 담당)",
     "requested_at": "2026-12-14T15:35:00+09:00",
