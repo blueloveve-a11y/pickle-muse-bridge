@@ -1,0 +1,279 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v3-crush",
+ "tempo": 1.3043,
+ "gap": 0.055,
+ "duration": 29.705,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.5164,
+   "cap": [
+    "{썸}타는 애들",
+    "답장 온도차"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.5714,
+   "dur": 1.7721,
+   "cap": [
+    "{AI}가 다 까발려버림ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 3.3985,
+   "dur": 1.2856,
+   "cap": [
+    "장문 [세 줄] 보냈더니"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 4.7391,
+   "dur": 1.793,
+   "cap": [
+    "세 시간 뒤 도착한 답장",
+    "{‘ㅋㅋㅋ’} 세 글자"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 6.5872,
+   "dur": 2.1319,
+   "cap": [
+    "이건 대화가 아니라",
+    "[자동응답기]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 8.774,
+   "dur": 1.7225,
+   "cap": [
+    "지가 궁금할 땐",
+    "{바로 답장} 옴"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 10.5516,
+   "dur": 0.5721,
+   "cap": [
+    "ㅋㅋㅋ 자판기형"
+   ],
+   "stamp": "ㅋㅋㅋ\n자판기형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 11.1787,
+   "dur": 1.5623,
+   "cap": [
+    "낮에는 {읽씹}"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 12.796,
+   "dur": 1.2559,
+   "cap": [
+    "새벽 {2:00}에만",
+    "{‘자니?’}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 14.1069,
+   "dur": 2.1042,
+   "cap": [
+    "오전엔 [유령]",
+    "새벽엔 [고객센터]"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 16.2661,
+   "dur": 0.6465,
+   "cap": [
+    "새벽 급발진형"
+   ],
+   "stamp": "새벽\n급발진형",
+   "line": 10
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 16.9676,
+   "dur": 1.1327,
+   "cap": [
+    "약속은 [안 잡고]"
+   ],
+   "stamp": null,
+   "line": 11
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 18.1553,
+   "dur": 1.9846,
+   "cap": [
+    "{‘나중에 봐~’}",
+    "{‘아마도?’} 만 반복"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 20.1949,
+   "dur": 1.1794,
+   "cap": [
+    "약속 없이",
+    "[희망고문만 적립]"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 21.4293,
+   "dur": 1.4197,
+   "cap": [
+    "본인은 {썸}이라고 확신"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 22.904,
+   "dur": 1.0257,
+   "cap": [
+    "희망고문 적립형"
+   ],
+   "stamp": "희망고문\n적립형",
+   "line": 15
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 23.9847,
+   "dur": 1.5529,
+   "cap": [
+    "우리 썸은 {셋 다} 겪음ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 16
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 25.5926,
+   "dur": 1.4744,
+   "cap": [
+    "니 썸 상대도 {한 명}쯤 있지"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 27.122,
+   "dur": 1.0731,
+   "cap": [
+    "지금 니 카톡방도",
+    "{한번 까봐}"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 28.2501,
+   "dur": 0.4053,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.5714,
+  "a1": 3.3985,
+  "a2": 4.7391,
+  "a3": 6.5872,
+  "a4": 8.774,
+  "a5": 10.5516,
+  "b1": 11.1787,
+  "b2": 12.796,
+  "b3": 14.1069,
+  "b4": 16.2661,
+  "c1": 16.9676,
+  "c2": 18.1553,
+  "c3": 20.1949,
+  "c4": 21.4293,
+  "c5": 22.904,
+  "d1": 23.9847,
+  "d2": 25.5926,
+  "d3": 27.122,
+  "d4": 28.2501
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v3-crush",
+    "concept": "썸·연애 카톡 답장 온도차 빌런 3종 — AI가 다 까발려 버림 (B급 도파민·팩폭 30초 쇼츠)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·아동/환자/상담 사례 금지 (가상 인물 유형만)"
+    ],
+    "tempo": 1.30,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {"id": "hook1", "sec": "hook", "voice": "main", "spoken": "썸타는 애들 답장 온도차", "cap": ["{썸}타는 애들", "답장 온도차"]},
+    {"id": "hook2", "sec": "hook", "voice": "main", "spoken": "AI가 다 까발려 버림, 크크", "cap": ["{AI}가 다 까발려버림ㅋㅋ"]},
+
+    {"id": "a1", "sec": "type1", "voice": "main", "spoken": "첫째, 장문 세 줄 보냈더니", "cap": ["장문 [세 줄] 보냈더니"]},
+    {"id": "a2", "sec": "type1", "voice": "main", "spoken": "세 시간 뒤에, 크크크 세 글자", "cap": ["세 시간 뒤 도착한 답장", "{‘ㅋㅋㅋ’} 세 글자"]},
+    {"id": "a3", "sec": "type1", "voice": "main", "spoken": "이건 대화가 아니라 자동응답기", "cap": ["이건 대화가 아니라", "[자동응답기]"]},
+    {"id": "a4", "sec": "type1", "voice": "main", "spoken": "지가 궁금할 땐 바로 답장 옴", "cap": ["지가 궁금할 땐", "{바로 답장} 옴"]},
+    {"id": "a5", "sec": "type1", "voice": "judge", "spoken": "자판기형", "cap": ["ㅋㅋㅋ 자판기형"], "stamp": "ㅋㅋㅋ\n자판기형"},
+
+    {"id": "b1", "sec": "type2", "voice": "main", "spoken": "둘째, 낮에는 읽씹하고", "cap": ["낮에는 {읽씹}"]},
+    {"id": "b2", "sec": "type2", "voice": "main", "spoken": "새벽 두 시에만, 자니?", "cap": ["새벽 {2:00}에만", "{‘자니?’}"]},
+    {"id": "b3", "sec": "type2", "voice": "main", "spoken": "오전엔 유령, 새벽엔 고객센터", "cap": ["오전엔 [유령]", "새벽엔 [고객센터]"]},
+    {"id": "b4", "sec": "type2", "voice": "judge", "spoken": "새벽 급발진형", "cap": ["새벽 급발진형"], "stamp": "새벽\n급발진형"},
+
+    {"id": "c1", "sec": "type3", "voice": "main", "spoken": "셋째, 약속은 안 잡고", "cap": ["약속은 [안 잡고]"]},
+    {"id": "c2", "sec": "type3", "voice": "main", "spoken": "나중에 봐, 아마도, 이것만 반복", "cap": ["{‘나중에 봐~’}", "{‘아마도?’} 만 반복"]},
+    {"id": "c3", "sec": "type3", "voice": "main", "spoken": "희망고문만 적립 중", "cap": ["약속 없이", "[희망고문만 적립]"]},
+    {"id": "c4", "sec": "type3", "voice": "main", "spoken": "본인은 썸이라고 확신함", "cap": ["본인은 {썸}이라고 확신"]},
+    {"id": "c5", "sec": "type3", "voice": "judge", "spoken": "희망고문 적립형", "cap": ["희망고문 적립형"], "stamp": "희망고문\n적립형"},
+
+    {"id": "d1", "sec": "outro", "voice": "main", "spoken": "우리 썸은 셋 다 겪음, 크크", "cap": ["우리 썸은 {셋 다} 겪음ㅋㅋ"]},
+    {"id": "d2", "sec": "outro", "voice": "main", "spoken": "니 썸 상대도 한 명쯤 있지", "cap": ["니 썸 상대도 {한 명}쯤 있지"]},
+    {"id": "d3", "sec": "outro", "voice": "main", "spoken": "지금 니 카톡방도 한번 까봐", "cap": ["지금 니 카톡방도", "{한번 까봐}"]},
+    {"id": "d4", "sec": "outro", "voice": "main", "spoken": "톡해부", "cap": ["{톡해부}"]}
+  ]
+}
