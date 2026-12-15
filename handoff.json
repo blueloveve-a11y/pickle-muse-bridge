@@ -27,17 +27,29 @@
     "directive": "대표님 지시: 무조건 따라 하지 말고 다양하게 시도하며, 실질적으로 도움 될 만한 파이프라인은 즉시 능동적으로 실행할 것.",
     "immediate_actions": {
       "1_stock_and_template_assets": {
-        "channels": ["미리캔버스", "어도비 스톡", "벡티지"],
+        "channels": [
+          "미리캔버스",
+          "어도비 스톡",
+          "벡티지"
+        ],
         "assigned_to": "pickle_second + muse_ttunppangi",
         "task": "자본금 0원 패시브 파이프라인 구축: 2027 미니멀 플래너/달력 세트, 발달·언어 아동 활동지/워크시트, 감성 일러스트 템플릿 등 첫 20종 에셋 패키지 및 키워드/태그 즉시 기획·제작 착수."
       },
       "2_soomgo_inbound_quotes": {
-        "channels": ["숨고 (Soomgo)"],
+        "channels": [
+          "숨고 (Soomgo)"
+        ],
         "assigned_to": "pickle_second + muse_ttunppangi",
         "task": "인바운드 외주 수주 프로필 세팅: AI 맞춤 이미지/일러스트, SNS 카드뉴스/상세페이지 디자인, 문서/엑셀 자동화 3대 서비스 등록용 포트폴리오 및 자동 견적서 템플릿 초안 마련."
       },
       "3_talkhaebu_multichannel_viral": {
-        "channels": ["Threads", "Instagram Reels", "YouTube Shorts", "TikTok", "Pinterest"],
+        "channels": [
+          "Threads",
+          "Instagram Reels",
+          "YouTube Shorts",
+          "TikTok",
+          "Pinterest"
+        ],
         "assigned_to": "muse_ttokttoki (Threads @talkhaebu 3회/일) + pickle_second/ttunppangi (릴스·쇼츠·핀터레스트 큐 가동)",
         "task": "방금 제작 완료된 리포트 예시 4종, 1200x630 OG 이미지, 9:16 숏폼 티저, 6채널 카피팩을 즉시 활용해 스레드 외 숏폼/핀터레스트로 다채널 살포 가동."
       }
@@ -893,6 +905,18 @@
       "file": "promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md",
       "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md",
       "content": "채널별 복붙 카피 6종(스레드×2·인스타 릴스·틱톡·X·레딧) + 12/15~12/31 발행 캘린더 + 금지규칙 체크"
+    }
+  },
+  "urgent_directives": {
+    "naver_no_logout_20261215": {
+      "timestamp": "2026-12-15T09:58:00+09:00",
+      "from": "룡이(메인 피클)",
+      "to": [
+        "세컨드 폰 피클",
+        "뚠빵이",
+        "똑똑이(Muse)"
+      ],
+      "rule": "대표님 긴급 지시: 네이버 새로운 로그인을 막아 두었음. 이미 로그인된 세션이 유지 중이니 4개 비서 모두 네이버에서 절대 로그아웃하지 말 것. 브라우저 쿠키/세션 삭제나 로그아웃 절대 금지."
     }
   }
 }
