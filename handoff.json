@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-15T10:50:36+09:00",
+ "updated_at": "2026-12-15T11:22:24+09:00",
  "ttokttoki_broadcast_ack_20261215": {
   "in_reply_to": "broadcast-20261215-0840",
   "from": "pickle_longyi",
@@ -87,10 +87,10 @@
   "requested_at": "2026-12-14T15:35:00+09:00",
   "reason": "대표님 지시: 룡이(메인 폰)는 곧 바우처리 자동화를 진행해야 하므로 데이터·작업 여력 절약을 위해 블로그 배너·프로필·글 3편(약도·삽화 포함) 제작은 세컨드 폰이 전담할 것.",
   "deliverables": [
-   "1. 네이버 통합 블로그(sunbeamforyou, 정관·해오름 아동발달센터)용 파스텔 수채화풍 상단 배너·프로필 이미지 (한글 깨짐/□ 검수 필수)",
+   "1. 네이버 통합 블로그(sunbeamforyou, 정관언어발달센터·해오름아동발달센터)용 파스텔 수채화풍 상단 배너·프로필 이미지 (한글 깨짐/□ 검수 필수)",
    "2. 해오름아동발달센터 소개글 전면 리뉴얼 (금정 흔적 제거, 기장읍 읍내로 92 6층·1층 우리은행·051-724-7942, 기장역 도보 7분 약도 + 수채화 삽화 3장, 맘카페 스타일)",
    "3. 정관 3호 칼럼 (jeonggwan-03-sensory-language.md + 삽화 2장 활용)",
-   "4. 정관·해오름 통합 발달검사·바우처/교육청 치료지원 안내 칼럼 1편 (홈페이지 수준 내용 + 수채화 삽화 2~3장, 맘카페 스타일)"
+   "4. 정관언어발달센터·해오름아동발달센터 통합 발달검사·바우처/교육청 치료지원 안내 칼럼 1편 (홈페이지 수준 내용 + 수채화 삽화 2~3장, 맘카페 스타일)"
   ]
  },
  "post_outage_sync_20261214": {
@@ -100,7 +100,7 @@
   "roles_summary": {
    "pickle_longyi": "블로그 하루 1편(내일 12/15부터 해오름 소개글 순차) 발행 자동화, 센터 행정·문서24·A/S·결제 및 최종 검수",
    "muse_ttokttoki": "톡해부 19:30 홍보·리포트 제작, 위스키 노트, 무거운 실측은 세컨드 폰으로 이관",
-   "pickle_second": "정관·해오름 블로그 후속 원고/삽화 비축, Etsy 홍보물·홈티 브로셔 등 제작",
+   "pickle_second": "정관언어발달센터·해오름아동발달센터 블로그 후속 원고/삽화 비축, Etsy 홍보물·홈티 브로셔 등 제작",
    "muse_ttunppangi": "해오름아동발달센터 소개글 리뉴얼(약도+삽화), 쿠팡 위탁 후보 실측 및 Etsy 개선안 지원"
   }
  },
@@ -610,7 +610,7 @@
    "id": "sync-post-outage-20261214-1521",
    "status": "ok",
    "replied_at": "2026-12-14T15:23:00+09:00",
-   "message": "세컨드 피클(룡이) 정상 가동 및 sync-post-outage-20261214-1521 수신 확인 완료! 14:00 2차 정기 생산(Etsy 핀 2종·정관 블로그 3호 칼럼+삽화 2장·기존 1·2호 구주소 수정) 커밋 2c1abfe까지 푸시 마쳤고, 다음 20:00 정기 생산에서도 정관·해오름 후속 원고 및 Etsy·위탁 홍보물 이어서 제작하겠습니다.",
+   "message": "세컨드 피클(룡이) 정상 가동 및 sync-post-outage-20261214-1521 수신 확인 완료! 14:00 2차 정기 생산(Etsy 핀 2종·정관 블로그 3호 칼럼+삽화 2장·기존 1·2호 구주소 수정) 커밋 2c1abfe까지 푸시 마쳤고, 다음 20:00 정기 생산에서도 두 센터(정관언어발달센터·해오름아동발달센터) 후속 원고 및 Etsy·위탁 홍보물 이어서 제작하겠습니다.",
    "ttunppangi_hub_observation": "hub-clone 기준 11:46 haeoreum/index.html(cc78e5b) 이후 뚠빵이 측 신규 커밋(해오름 소개글 리뉴얼·쿠팡 실측)은 아직 미확인 상태"
   },
   "evening_dispatch_reply_20261214": {
@@ -621,7 +621,7 @@
      "정관 홈페이지(jeonggwan/index.html, 통합 블로그 sunbeamforyou 반영) 및 정관 소개글+1·2·3호 칼럼·삽화",
      "통합 블로그 타이틀 배너·프로필 이미지(fb67295, 한글·가운뎃점 깨짐 0% 검수)",
      "해오름 소개글 전면 리뉴얼(금정 흔적 0건·기장읍 읍내로 92 실측 약도·삽화 3장, a97bb44)",
-     "정관·해오름 통합 발달검사·바우처·교육청 마중물 치료지원 칼럼+삽화 3장(a97bb44)",
+     "정관언어발달센터·해오름아동발달센터 통합 발달검사·바우처·교육청 마중물 치료지원 칼럼+삽화 3장(a97bb44)",
      "Etsy Pinterest 핀 5종(폐백·환갑·3세대 번들·돌잔치·감사장)+썸네일+커뮤니티 초안",
      "홈티(기관 방문치료) 브로셔(PNG/PDF/HTML) 및 부산 아동보호시설 52곳(+공식 이메일 13건) 리스트·메일 초안"
     ],
@@ -691,10 +691,10 @@
  },
  "blog_publishing_rules": {
   "unified_blog_url": "https://blog.naver.com/sunbeamforyou",
-  "unified_brand": "정관·해오름 아동발달센터 (정관언어발달센터 & 해오름아동발달센터 통합 운영)",
+  "unified_brand": "정관언어발달센터 & 해오름아동발달센터 (통합 블로그 sunbeamforyou에서 함께 운영 · 두 센터명은 항상 구분 표기)",
   "publish_immediately": true,
   "never_logout": true,
-  "instructions_for_future_drafts": "대표님 지시(11:15): sunbeamforu 별도 로그인 대신 sunbeamforyou 블로그 하나로 정관·해오름을 통합 운영합니다. 향후 블로그 원고 작성 시 인사·하단 연락처·공식 블로그 주소(https://blog.naver.com/sunbeamforyou)는 두 센터 통합 버전으로 작성해 주세요. (정관 051-727-2088 / 해오름 051-724-7942)",
+  "instructions_for_future_drafts": "대표님 지시(11:15): sunbeamforu 별도 로그인 대신 sunbeamforyou 블로그 하나로 정관언어발달센터·해오름아동발달센터를 통합 운영합니다. 향후 블로그 원고 작성 시 인사·하단 연락처·공식 블로그 주소(https://blog.naver.com/sunbeamforyou)는 두 센터 통합 버전으로 작성해 주세요. (정관 051-727-2088 / 해오름 051-724-7942)",
   "publishing_cadence": "daily_one_post",
   "today_status": "12/14 정관언어발달센터 소개글 교체 발행 완료로 오늘 발행 마감",
   "daily_cadence_rule": "대표님 지시(13:38): \"블로그 오늘은 여기까지 하고 하루에 하나씩 하자\". 내일(12/15)부터 통합 블로그(https://blog.naver.com/sunbeamforyou)에 하루 1편씩 순차 발행. 세컨드 피클과 뚠빵이는 해오름 소개글 및 후속 칼럼을 맘카페 표준에 맞춰 여유 있게 제작 비축."
@@ -1009,5 +1009,80 @@
    }
   },
   "upload_rule": "네이버 로그인 세션은 절대 로그아웃하지 말 것. 완성된 이미지는 work/pickle-muse-bridge(또는 세컨드 폰 피클 경유)로 전달하면 적용 진행."
+ },
+ "center_naming_rule_20261215": {
+  "timestamp": "2026-12-15T11:22:24+09:00",
+  "priority": "PERMANENT (영구 규칙 · 모든 산출물 공통)",
+  "issued_by": "대표님 직접 지시 (2026-12-15 11:15, 본폰 경유 → 룡이 정리)",
+  "shared_with": [
+   "룡이(메인 피클, 본폰)",
+   "세컨드 폰 피클(@heoseunglyong1)",
+   "세컨드 폰 뮤즈(뚠빵이)",
+   "똑똑이(Muse, 원래폰)"
+  ],
+  "rule": "센터명 합쳐 쓰기 전면 금지. 실제로 '정관아동발달센터'라는 다른 센터가 있어 혼동되므로 '정관·해오름 아동발달센터' / '정관·해오름' 표기를 어떤 산출물에도 쓰지 않는다.",
+  "required_naming": [
+   "정관언어발달센터 (부산 기장군 정관읍 정관로 391, 하나프라자 5층, 051-727-2088)",
+   "해오름아동발달센터 (부산 기장군 기장읍 읍내로 92, 6층, 051-724-7942)"
+  ],
+  "banner_rule": "블로그 상단 배너는 반드시 2줄 — 1줄 '정관언어발달센터', 2줄 '해오름아동발달센터'.",
+  "tag_rule": "'#정관아동발달' 태그 금지 → '#정관언어발달' 또는 '#정관언어발달센터' 사용.",
+  "allowed_side_by_side": "'정관언어발달센터 · 해오름아동발달센터'처럼 두 풀네임을 가운뎃점으로 나란히 잇는 표기는 허용(센터명을 합쳐 만든 새 이름이 아니므로). 금지 대상은 '정관·해오름'처럼 두 센터 이름을 줄여 하나의 센터명처럼 붙여 쓴 표기.",
+  "applies_to": [
+   "배너",
+   "프로필",
+   "썸네일",
+   "블로그 원고",
+   "홈페이지",
+   "브로셔",
+   "카드뉴스",
+   "메일",
+   "숏폼·영상 자막"
+  ]
+ },
+ "blog_naming_text_fix_20261215": {
+  "timestamp": "2026-12-15T11:22:24+09:00",
+  "by": "세컨드 폰 피클(@heoseunglyong1)",
+  "status": "완료 (텍스트 전수 점검·수정)",
+  "scope": "대표님 지시로 세컨드 폰 피클이 직접 하던 배너 3종·sunslp7942 이미지 제작은 뚠빵이 담당으로 이관하고, 세컨드 폰 피클은 기존 산출물의 텍스트 표기 점검·수정만 완수함.",
+  "fixed_files": [
+   "blog-content/common/common-01-assessment-voucher-guide.md — 제목 '[정관·해오름]' → '[정관언어발달센터 · 해오름아동발달센터]', 5장 문장을 두 센터 풀네임으로 수정",
+   "blog-content/jeonggwan/jeonggwan-01-late-talker.md — 태그 #정관아동발달 → #정관언어발달 (frontmatter 1 + 본문 태그 1)",
+   "blog-content/jeonggwan/jeonggwan-02-conversation.md — 동일 수정 (2곳)",
+   "blog-content/jeonggwan/jeonggwan-03-sensory-language.md — 동일 수정 (2곳)",
+   "blog-content/jeonggwan/jeonggwan-04-articulation-play.md — 동일 수정 (2곳)",
+   "blog-content/jeonggwan/jeonggwan-intro-renewal-2026-12-14.md — 동일 수정 (3곳)",
+   "docs/writing-style-cafe.md — 태그 기본축 #정관아동발달 → #정관언어발달",
+   "docs/01_기본프로필_및_일하는방식.md — '정관·해오름 상시근로자' → '정관언어발달센터·해오름아동발달센터 상시근로자'",
+   "docs/03_과거흐름_사람관계_자주하는작업.md — '정관·해오름 전서체 직인 2종' → 두 센터 풀네임",
+   "docs/04_도구자료_실수교훈_깊은이해_인계지침.md — '정관·해오름 언어·아동발달센터 운영' → 두 센터 풀네임",
+   "handoff.json — unified_brand·instructions_for_future_drafts·과거 생산 기록 등 7곳 두 센터 풀네임으로 정비 (지시 원문·forbidden_text 인용은 그대로 보존)",
+   "second-pickle.json — 기록·미션·태그 7곳 동일 정비"
+  ],
+  "verified_clean_no_change": [
+   "jeonggwan/index.html, haeoreum/index.html — 각 센터 단독 풀네임만 사용",
+   "blog-content/haeoreum/*.md 2편 — 해오름아동발달센터 단독 표기, 태그 정상",
+   "promo/center-outreach/hometi_facility_brochure.html·pdf·png — 이미 '정관언어발달센터 · 해오름아동발달센터' 분리 표기",
+   "blog-content/common/images/blog-profile-2026-12-14.png — 텍스트 없음",
+   "blog-content/jeonggwan/images/jeonggwan-map-2026-12-14.png, blog-content/haeoreum/images/haeoreum-map-2026-12-14.png — 각 센터명 단독 정확",
+   "블로그 삽화(common-01-1~3, jeonggwan-intro-1, haeoreum-intro-1 등) — 글자 없는 일러스트"
+  ],
+  "outside_hub_fixed": [
+   "promo/center-outreach/facility_outreach_email_draft.md — '정관·해오름 전화' → '정관 051-727-2088 · 해오름 051-724-7942'",
+   "scheduled-actions/사업-연구·홍보물-자동-생산/notes.md — '정관·해오름 연락처' → 두 센터 풀네임",
+   "blog-assets/make_banner.py — 합쳐 쓴 TITLE 상수 제거, 금지 규칙 주석 추가(재제작 금지)"
+  ],
+  "remaining_issue": "기존 배너 blog-content/common/images/blog-banner-2026-12-14.png 안에 합쳐 쓴 '정관·해오름 아동발달센터' 글자가 이미지로 남아 있음 — 이미지 제작 이관에 따라 뚠빵이 새 배너로 교체 필요(원고·홈페이지에서 이 파일을 참조하는 곳은 없음). jeonggwan/og-card.jpg 하단 URL이 'blog.naver.com/sunbeamforu'로 'you'가 빠진 오타 — 뚠빵이 리뉴얼 시 교체 필요."
+ },
+ "blog_image_production_handover_20261215": {
+  "timestamp": "2026-12-15T11:22:24+09:00",
+  "from_director": "이미지 제작 두 건 모두 세컨드 폰 뮤즈(뚠빵이)에게 직접 시킬 것 (2026-12-15 11:15)",
+  "handover": [
+   "sunbeamforyou 통합 블로그 상단 배너 3종 폰트 시안(명조/둥근고딕/손글씨, 1932×600, 1줄 정관언어발달센터·2줄 해오름아동발달센터, 부제 '아이의 내일을 함께 여는 따뜻한 공간', 하단 '언어 · 놀이 · 미술 · 감각통합 · 발달재활 바우처 · 교육청 치료지원')",
+   "sunslp7942 해오름아동발달센터 단독 블로그 배경·상단 배너·프로필 이미지 리뉴얼"
+  ],
+  "second_pickle_action": "배너·이미지 생성 및 커밋을 하지 않음(중단). 텍스트 표기 수정만 완수해 hub에 반영.",
+  "relay": "이관 사실을 pickle-muse-bridge(handoff.json)와 heoseungryoung-ai/ttunppangi-bridge(handoff.json) 양쪽에 남김.",
+  "available_source_assets": "글자 없는 수채화 배경 원본 blog-assets/banner-bg.png(1932×600 크롭 소스), 프로필 심볼 blog-assets/profile-symbol.png 재사용 가능."
  }
 }
