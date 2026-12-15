@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T20:19:00+09:00",
+  "updated_at": "2026-12-15T20:40:00+09:00",
   "ttokttoki_broadcast_ack_20261215": {
     "in_reply_to": "broadcast-20261215-0840",
     "from": "pickle_longyi",
@@ -1141,5 +1141,33 @@
         "기존 테스트 충돌 방지를 위해 저장소 코드를 직접 수정하기 전에 브릿지로 디자인 시안이나 PR/패치 형태로 먼저 맞출 것."
       ]
     }
+  },
+  "talkhaebu_shorts_v3_upload_approved_20261215": {
+    "approved_at": "2026-12-15T20:38:00+09:00",
+    "approved_by": "허승룡 대표님 (본폰 비서 전달)",
+    "status": "approved_for_upload",
+    "target_channels": [
+      "스레드",
+      "인스타그램 릴스",
+      "유튜브 쇼츠"
+    ],
+    "assigned_to": [
+      "룡이(본폰 메인 피클)",
+      "똑똑이(본폰 뮤즈)"
+    ],
+    "assets": {
+      "commit": "4b92e43",
+      "video_high": "promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush.mp4",
+      "video_mobile": "promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush-mobile.mp4",
+      "meta": "promo/talkhaebu/talkhaebu_dopamine_v3_meta.md",
+      "raw_video_high": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush.mp4",
+      "raw_video_mobile": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush-mobile.mp4",
+      "raw_meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v3_meta.md"
+    },
+    "upload_rules": [
+      "실제 카톡방 결과 및 실명 사용 금지 (영상 속 '도현'은 가상 인물)",
+      "'무료 맛보기 먼저' 원칙 유지 및 본문·해시태그·캡션 내 '무료' 수치 미표기",
+      "랜딩 링크는 https://talkhaebu.pages.dev 연결 준수"
+    ]
   }
 }
