@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-15T14:48:00+09:00",
+  "updated_at": "2026-12-15T20:32:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1677,6 +1677,29 @@
         "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/jeonggwan/images/jeonggwan-05-2.png"
       ],
       "compliance": "맘카페 4대 표준, 합친 센터명 0건, 구 주소 sunbeamforu 0건, 7편 큐 복구"
+    }
+  },
+  "scheduled_batch_20261215_2000": {
+    "completed_at": "2026-12-15T20:32:00+09:00",
+    "blog_haeoreum_03_and_og_fix": {
+      "commit": "bd95e5d",
+      "title": "젓가락질, 가위질, 단추 잠그기가 유독 서툴러요 — 집에서 손끝 힘과 양손 협응 키우는 일상 놀이",
+      "markdown": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/haeoreum-03-fine-motor-play.md",
+      "images": [
+        "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/images/haeoreum-03-1.png",
+        "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/haeoreum/images/haeoreum-03-2.png"
+      ],
+      "og_card_fixed": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/jeonggwan/og-card.jpg",
+      "compliance": "맘카페 4대 표준, 합친 센터명 0건, sunbeamforu 오타 0건"
+    },
+    "talkhaebu_dopamine_v3_crush": {
+      "commit": "4b92e43",
+      "video": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush.mp4",
+      "mobile_video": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v3-crush-mobile.mp4",
+      "meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v3_meta.md",
+      "duration": "29.70s",
+      "lufs": -14.28,
+      "compliance": "통계/퍼센트 나열 0건, 설명식 소개 0건, 무료 표기 0건, 1.304x TTS + 36컷 초고속 전환"
     }
   }
 }
