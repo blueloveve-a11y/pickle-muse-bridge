@@ -1,0 +1,275 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v2",
+ "tempo": 1.32,
+ "gap": 0.055,
+ "duration": 30.964,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.4478,
+   "cap": [
+    "단톡방에 꼭 있는",
+    "{인간 유형}"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.5028,
+   "dur": 1.5521,
+   "cap": [
+    "{AI}가 다 까발려버림ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 3.1099,
+   "dur": 1.678,
+   "cap": [
+    "남 얘기엔 {‘ㅋㅋ’} 한 글자"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 4.8429,
+   "dur": 1.5057,
+   "cap": [
+    "지 얘기엔 [장문 폭격]"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 6.4036,
+   "dur": 1.8342,
+   "cap": [
+    "읽고도 씹고",
+    "지 할 말은 [세 줄]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 8.2928,
+   "dur": 1.3337,
+   "cap": [
+    "본인은 {배려}한다고 믿음"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 9.6816,
+   "dur": 0.5328,
+   "cap": [
+    "이기주의형"
+   ],
+   "stamp": "이기주의형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 10.2693,
+   "dur": 2.0895,
+   "cap": [
+    "새벽 {2:11}에 읽어놓고"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 12.4138,
+   "dur": 1.8841,
+   "cap": [
+    "사흘 뒤에",
+    "{‘아 잠깐만 지금 봄ㅋㅋ’}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 14.3529,
+   "dur": 1.969,
+   "cap": [
+    "답장 하나에 [사흘]"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 16.377,
+   "dur": 0.7807,
+   "cap": [
+    "시간차 빌런"
+   ],
+   "stamp": "시간차 빌런",
+   "line": 10
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 17.2127,
+   "dur": 1.4072,
+   "cap": [
+    "아무 말도 [안 했는데]"
+   ],
+   "stamp": null,
+   "line": 11
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 18.675,
+   "dur": 1.6533,
+   "cap": [
+    "혼자 [서열 꼴찌] 판정"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 20.3833,
+   "dur": 1.5938,
+   "cap": [
+    "억울하다고 {폭풍 글쓰기}"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 22.0321,
+   "dur": 1.8556,
+   "cap": [
+    "그리고 오늘도",
+    "조용히 {읽기만} 함"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 23.9427,
+   "dur": 0.61,
+   "cap": [
+    "투명인간형"
+   ],
+   "stamp": "투명인간형",
+   "line": 15
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 24.6077,
+   "dur": 1.4144,
+   "cap": [
+    "우리 방엔 {셋 다} 있음ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 16
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 26.0771,
+   "dur": 1.4365,
+   "cap": [
+    "니네 방에도 {한 명}쯤 있지"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 27.5686,
+   "dur": 1.8231,
+   "cap": [
+    "지금 니네 단톡방도",
+    "{한번 까봐}"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 29.4467,
+   "dur": 0.4672,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.5028,
+  "a1": 3.1099,
+  "a2": 4.8429,
+  "a3": 6.4036,
+  "a4": 8.2928,
+  "a5": 9.6816,
+  "b1": 10.2693,
+  "b2": 12.4138,
+  "b3": 14.3529,
+  "b4": 16.377,
+  "c1": 17.2127,
+  "c2": 18.675,
+  "c3": 20.3833,
+  "c4": 22.0321,
+  "c5": 23.9427,
+  "d1": 24.6077,
+  "d2": 26.0771,
+  "d3": 27.5686,
+  "d4": 29.4467
+ }
+}

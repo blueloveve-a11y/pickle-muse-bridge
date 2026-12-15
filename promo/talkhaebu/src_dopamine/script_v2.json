@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v2",
+    "concept": "단톡방 꼭 있는 인간 유형 3종 — AI가 다 까발려 버림 (B급 도파민·팩폭 30초 쇼츠)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·아동/환자/상담 사례 금지 (가상 인물 유형만)"
+    ],
+    "tempo": 1.30,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {"id": "hook1", "sec": "hook", "voice": "main", "spoken": "단톡방에 꼭 있는 인간", "cap": ["단톡방에 꼭 있는", "{인간 유형}"]},
+    {"id": "hook2", "sec": "hook", "voice": "main", "spoken": "AI가 다 까발려 버림, 크크", "cap": ["{AI}가 다 까발려버림ㅋㅋ"]},
+
+    {"id": "a1", "sec": "type1", "voice": "main", "spoken": "첫째, 남 얘기엔 크크 한 글자", "cap": ["남 얘기엔 {‘ㅋㅋ’} 한 글자"]},
+    {"id": "a2", "sec": "type1", "voice": "main", "spoken": "지 얘기 나오면 장문 폭격", "cap": ["지 얘기엔 [장문 폭격]"]},
+    {"id": "a3", "sec": "type1", "voice": "main", "spoken": "읽고도 씹고, 지 할 말은 세 줄", "cap": ["읽고도 씹고", "지 할 말은 [세 줄]"]},
+    {"id": "a4", "sec": "type1", "voice": "main", "spoken": "본인은 배려한다고 믿음", "cap": ["본인은 {배려}한다고 믿음"]},
+    {"id": "a5", "sec": "type1", "voice": "judge", "spoken": "이기주의형", "cap": ["이기주의형"], "stamp": "이기주의형"},
+
+    {"id": "b1", "sec": "type2", "voice": "main", "spoken": "둘째, 새벽 두 시 십일 분에 읽어놓고", "cap": ["새벽 {2:11}에 읽어놓고"]},
+    {"id": "b2", "sec": "type2", "voice": "main", "spoken": "사흘 뒤에야, 아 잠깐만 지금 봄, 크크", "cap": ["사흘 뒤에", "{‘아 잠깐만 지금 봄ㅋㅋ’}"]},
+    {"id": "b3", "sec": "type2", "voice": "main", "spoken": "답장 하나에 사흘 걸리는 인간", "cap": ["답장 하나에 [사흘]"]},
+    {"id": "b4", "sec": "type2", "voice": "judge", "spoken": "시간차 빌런", "cap": ["시간차 빌런"], "stamp": "시간차 빌런"},
+
+    {"id": "c1", "sec": "type3", "voice": "main", "spoken": "셋째, 아무 말도 안 했는데", "cap": ["아무 말도 [안 했는데]"]},
+    {"id": "c2", "sec": "type3", "voice": "main", "spoken": "혼자 서열 꼴찌로 판정받고", "cap": ["혼자 [서열 꼴찌] 판정"]},
+    {"id": "c3", "sec": "type3", "voice": "main", "spoken": "억울하다고 카톡방에 글 씀", "cap": ["억울하다고 {폭풍 글쓰기}"]},
+    {"id": "c4", "sec": "type3", "voice": "main", "spoken": "그리고 오늘도 조용히 읽기만 함", "cap": ["그리고 오늘도", "조용히 {읽기만} 함"]},
+    {"id": "c5", "sec": "type3", "voice": "judge", "spoken": "투명인간형", "cap": ["투명인간형"], "stamp": "투명인간형"},
+
+    {"id": "d1", "sec": "outro", "voice": "main", "spoken": "우리 방엔 셋 다 있음, 크크", "cap": ["우리 방엔 {셋 다} 있음ㅋㅋ"]},
+    {"id": "d2", "sec": "outro", "voice": "main", "spoken": "니네 방에도 한 명쯤 있지", "cap": ["니네 방에도 {한 명}쯤 있지"]},
+    {"id": "d3", "sec": "outro", "voice": "main", "spoken": "지금 니네 단톡방도 한번 까봐", "cap": ["지금 니네 단톡방도", "{한번 까봐}"]},
+    {"id": "d4", "sec": "outro", "voice": "main", "spoken": "톡해부", "cap": ["{톡해부}"]}
+  ]
+}
