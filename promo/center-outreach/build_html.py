@@ -194,7 +194,7 @@ h2.sec{font-family:"NCSerifK","Noto Serif KR","Noto Serif CJK KR",serif;font-wei
         </div>
       </div>
       <div class="hcard">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="16.4" cy="9.8" r="1.5" fill="currentColor" stroke="none"/><path d="M4.6 17 9.4 11.4l3.4 3.9 1.8-1.9L19.4 17" fill="currentColor" stroke="none"/></svg></div>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="16.4" cy="9.8" r="1.5" fill="currentColor" stroke="none"/><path d="M4.6 17 L9.4 11.4 L12.8 15.3 L14.6 13.4 L19.4 17 Z" fill="currentColor" stroke="none"/></svg></div>
         <div>
           <h3>미술심리치료</h3>
           <p>그림·만들기로 마음 표현, 정서 안정</p>
