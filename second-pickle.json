@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-15T10:05:00+09:00",
+  "updated_at": "2026-12-15T11:05:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1364,7 +1364,8 @@
   "talkhaebu_global_started_20261215": {
     "timestamp": "2026-12-15T10:06:00+09:00",
     "task": "handoffs/🌍-톡해부-글로벌-틱톡-해외홍보-제작",
-    "scope": "talkhaebu-global.pages.dev 지원 형식 확인 + 글로벌 디렉토리/Reddit 카피팩 + 영문 틱톡 9:16 숏폼 2편"
+    "scope": "talkhaebu-global.pages.dev 지원 형식 확인 + 글로벌 디렉토리/Reddit 카피팩 + 영문 틱톡 9:16 숏폼 2편",
+    "status": "completed"
   },
   "cafe_chapter1_video_update_20261215": {
     "timestamp": "2026-12-15T10:08:00+09:00",
@@ -1376,5 +1377,103 @@
       "promo/blog-video/pixar-3d-04-trampoline-jump-20s.mp4"
     ],
     "delegated_to": "룡이(본폰 메인 피클, 네이버 로그인 보유)"
+  },
+  "talkhaebu_global_pack_20261215": {
+    "priority": "DONE",
+    "completed_at": "2026-12-15T11:05:00+09:00",
+    "owner": "pickle_second (세컨드 폰 피클)",
+    "task": "handoffs/🌍-톡해부-글로벌-틱톡-해외홍보-제작",
+    "summary": "글로벌 사이트 실사 + 무료 디렉토리/레딧/틱톡 홍보 패키지 작성 + 영문 틱톡 9:16 숏폼 2편 제작·검수 완료. 외부 등록·로그인·결제·업로드는 하지 않음.",
+    "site_check": {
+      "url": "https://talkhaebu-global.pages.dev",
+      "checked_at": "2026-12-15T10:07:00+09:00",
+      "formats": {
+        "WhatsApp": ".txt / .zip (iPhone: Export Chat > Without Media / Android: More > Export chat > Without media)",
+        "LINE": ".txt (chat > Settings > Export chat history)",
+        "iMessage": ".txt (Mac + imessage-exporter, no built-in export)"
+      },
+      "flow": "내보낸 txt를 blueloveve@gmail.com 으로 메일 → 24시간 내 미리보기 → 만족 시 결제 → 24시간 내(보통 6~12시간) 전체 리포트",
+      "price_display": "$9.90 once per report, 구독 없음. 'Free preview first. $9.90 only if it makes you laugh.'",
+      "privacy_copy": "원본 24시간 내 영구 삭제 / 연락처·주소·아동 이름 마스킹 / 아동·환자·상담기록·괴롭힘·법적증거 목적 접수 거부",
+      "chapters": [
+        "The cast",
+        "The numbers",
+        "The laws of your chat",
+        "Awards night",
+        "Old receipts",
+        "The ending"
+      ]
+    },
+    "videos": [
+      {
+        "file": "promo/talkhaebu/tiktok-global-groupchat-roast-15s.mp4",
+        "duration": 14.8,
+        "spec": "1080x1920 · 30fps · H.264 High · AAC 48kHz stereo · 1.44MB",
+        "audio": "-14.5 LUFS integrated, peak -2.9 dBFS, 무음 구간 0",
+        "beats": [
+          "0.0 hook: We put our 3-YEAR GROUP CHAT into this AI → AND IT ROASTED EVERYONE",
+          "2.7 THE NUMBERS 94,218 messages + WhatsApp/LINE/iMessage .txt",
+          "6.6 THE CAST: Chris 41% MAIN CHARACTER + 'he only talks about food??'",
+          "10.3 CTA: Spotify Wrapped, but for your group chat + talkhaebu-global.pages.dev + $9.90 · LINK IN BIO"
+        ],
+        "audio_sources": "VO speech(Puck, atempo 1.08) · BGM music(synth pop) · SFX numpy 합성"
+      },
+      {
+        "file": "promo/talkhaebu/tiktok-global-crush-temp-15s.mp4",
+        "duration": 14.9,
+        "spec": "1080x1920 · 30fps · H.264 High · AAC 48kHz stereo · 1.28MB",
+        "audio": "-14.4 LUFS integrated, peak -0.8 dBFS, 무음 구간 0",
+        "beats": [
+          "0.0 hook: Finding out who SECRETLY LIKES WHO from chat speed & 2 a.m. texts",
+          "3.2 REPLY SPEED: YOU 3 min vs THEM 47 min, 선톡 68%",
+          "7.0 CHEMISTRY 84°C 게이지 + DANGEROUSLY WARM + SEEN 1:47 A.M. / LEFT ON READ 6h 12m",
+          "11.9 CTA: Stop guessing. Read the data. + URL + $9.90 · LINK IN BIO"
+        ],
+        "audio_sources": "VO speech(Sulafat, atempo 1.08) · BGM music(playful synth-pop) · SFX numpy 합성"
+      }
+    ],
+    "pack_doc": "promo/talkhaebu/global_expansion_pack_2026-12-15.md",
+    "builders": [
+      "promo/talkhaebu/source/global_short_common.py",
+      "promo/talkhaebu/source/make_global_shorts_20261215.py"
+    ],
+    "directories_verified": {
+      "product_hunt": "무료. 개인 계정+이메일 인증 필수, 브랜드/법인 계정 제출 불가. help.producthunt.com Launch Guide 2026-11-02",
+      "indie_hackers": "무료. /products/new, 계정 필요, 사이트 링크 nofollow",
+      "betalist": "유료(초안 확인 후 결제). 무료 서브도메인 URL 거절 → pages.dev 제출 불가, 커스텀 도메인 필요",
+      "taaft": "$49 기본(영구) / $437 최대노출. 무료는 매월 X 스레드 추첨 1개",
+      "toolify": "$99 1회(D+48h 등록, dofollow 6)",
+      "futurepedia": "제출 창구 없음 — /submit-tool 등 404 (2026-12-15 직접 확인)",
+      "futuretools": "무료 수동 검수",
+      "twelve_tools": "무료 $0 (사이트에 twelve.tools 백링크 필수, 72h, dofollow 1)",
+      "uneed": "무료 가능, 계정 필요"
+    },
+    "reddit_verdicts": {
+      "r/InternetIsBeautiful": "게시 불가 — 규칙5(유료 서비스), 규칙6(이메일 요구), 규칙10(AI 산출물), 규칙11(90/10) 동시 저촉. 원문 확인 2026-12-15",
+      "r/texts": "게시 불가 — 규칙1(모바일 대화 스크린샷만), 규칙2(이미지 직접 링크만), 규칙3(스팸)",
+      "r/SideProject": "게시 가능 — 공개 규칙 목록 없음(직접 확인). 제목 형식 [이름] - 설명, 스토리+피드백 요청형. 초안 A·B 작성",
+      "r/alphaandbetausers": "초안 C 작성했으나 규칙 목록 비공개 — 게시 직전 재확인 필요"
+    },
+    "rules_check": {
+      "무료_표기": "0건 (전 카피 'free' 미사용, $9.90만 표기)",
+      "실명_민감정보": "가상 이름 Chris·Emma·Dan·Jess, 화면에 'Sample report · names and numbers are examples'",
+      "아동_환자_상담": "사용 안 함",
+      "외부_등록_결제_업로드": "전부 미실시"
+    },
+    "needs_user": [
+      "틱톡 계정 로그인 또는 대표님 직접 업로드 (바이오 클릭 링크는 팔로워 1,000명 이상 또는 비즈니스 인증 필요)",
+      "커스텀 도메인 구매 여부 (BetaList 제출 전제, 결제 발생)",
+      "유료 디렉토리 예산 (TAAFT $49 / Toolify $99 / 0원 무료 6곳만)",
+      "Product Hunt 런칭일과 개인 계정 준비",
+      "레딧 계정 (r/SideProject 게시용, 1~2주 숙성 권장)"
+    ],
+    "limits": [
+      "BetaList 결제 금액 미확인(claim 단계에서만 표시)",
+      "TAAFT 무료 추첨 일정·당첨 가능성 미확인",
+      "Uneed/FutureTools/Twelve Tools 승인률·소요일 미확인",
+      "Indie Hackers 등록 폼 세부 필드 미확인(로그인 뒤)",
+      "영상 TTS 발음은 청취 검증 불가 — 대본/자막 텍스트 일치만 확인",
+      "계정 상태(팔로워·계정 나이) 미확인으로 게시 가능성 미확인"
+    ]
   }
 }
