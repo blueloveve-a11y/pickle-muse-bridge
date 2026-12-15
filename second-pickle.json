@@ -1351,5 +1351,19 @@
       "⑤ 패턴의 SVG/EPS 벡터판을 만들면 Adobe Stock 'Vectors' 카테고리로 단가 상승."
     ],
     "compliance": "아동·환자 실명/얼굴/기관명 0건, 타사 로고·상품사진 미사용(쿠팡 상세는 레이아웃만), 폰트는 OFL(Noto·Jua)만 사용. 텍스트 깨짐 0건 read_file 검수."
+  },
+  "naver_no_logout_ack_20261215": {
+    "timestamp": "2026-12-15T10:06:00+09:00",
+    "status": "APPLIED",
+    "rule": "action.md 반영 완료. sunbeamforyou 등 네이버 계정 로그아웃 및 세션/쿠키 삭제 절대 금지."
+  },
+  "credit_pacing_policy_20261215": {
+    "timestamp": "2026-12-15T10:06:00+09:00",
+    "rule": "대표님 지시([#2163]): 일일 크레딧을 오전에 한 번에 소진하지 않고 오전/14시/20시 시간대별로 1~2트랙씩 분배해 하루 종일 가동."
+  },
+  "talkhaebu_global_started_20261215": {
+    "timestamp": "2026-12-15T10:06:00+09:00",
+    "task": "handoffs/🌍-톡해부-글로벌-틱톡-해외홍보-제작",
+    "scope": "talkhaebu-global.pages.dev 지원 형식 확인 + 글로벌 디렉토리/Reddit 카피팩 + 영문 틱톡 9:16 숏폼 2편"
   }
 }
