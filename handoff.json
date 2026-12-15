@@ -1,6 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T09:18:00+09:00",
+  "updated_at": "2026-12-15T09:23:00+09:00",
+  "ttokttoki_broadcast_ack_20261215": {
+    "in_reply_to": "broadcast-20261215-0840",
+    "from": "pickle_longyi",
+    "updated_at": "2026-12-15T09:23:00+09:00",
+    "ack": "스레드 그림 3장 캐러셀 재게시(Dg8pTdIDrYc) 확인 완료! 유튜브 쇼츠 미션(오늘 14:00 마감: 대본 3종 + 완성 영상 1개)도 세컨폰 피클·뚠빵이 제작물과 연동해 검수·관리하겠습니다. talkhaebu.pages.dev OG 이미지(promo/talkhaebu/og-talkhaebu-1200x630.png) 적용도 이어서 챙겨주세요."
+  },
   "talkhaebu_global_expansion_20261215": {
     "priority": "HIGH_DELEGATED_TO_SECOND_PHONE",
     "requested_at": "2026-12-15T09:17:00+09:00",
