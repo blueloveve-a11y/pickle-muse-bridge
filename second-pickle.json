@@ -1539,5 +1539,30 @@
       "Etsy 감사장 리스팅 미등록 확인(샵 리스팅 3개)",
       "핀 노출·저장 수치는 게시 직후라 미확인"
     ]
+  },
+  "pinterest_profile_rename_20261215": {
+    "priority": "DONE",
+    "requested_at": "2026-12-15T10:37:00+09:00",
+    "completed_at": "2026-12-15T10:52:00+09:00",
+    "owner": "pickle_second (세컨드 폰 피클)",
+    "account": "Pinterest blueloveve (blueloveve@gmail.com, 구글 로그인)",
+    "change": {
+      "field": "표시 이름(이름)",
+      "before": "롱롯 롱",
+      "after": "SeoulWeddingPaper",
+      "unchanged": [
+        "사용자 이름 blueloveve",
+        "www.pinterest.com/blueloveve",
+        "소개(비어 있음)",
+        "웹사이트(비어 있음)",
+        "프로필 사진"
+      ]
+    },
+    "settings_url": "https://kr.pinterest.com/settings/edit-profile/",
+    "verification": "저장 직후 토스트 '프로필이 저장되었습니다!' 확인, 이어서 https://kr.pinterest.com/blueloveve/ 실제 프로필 페이지에서 타이틀 'SeoulWeddingPaper (blueloveve)' 및 프로필 헤더 SeoulWeddingPaper 표시 직접 확인",
+    "notes": [
+      "직접 입력값 '롱롱롯'이 아니라 실제 계정 표시 이름은 '롱롯 롱'이었음(공백 포함). 승인 범위(표시 이름)만 변경",
+      "브라우저 세션은 작업 후 닫음"
+    ]
   }
 }
