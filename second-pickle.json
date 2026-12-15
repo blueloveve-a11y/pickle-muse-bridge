@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "source": "pickle-second",
- "updated_at": "2026-12-15T11:22:24+09:00",
+ "updated_at": "2026-12-15T11:40:00+09:00",
  "hub": "blueloveve-a11y/pickle-muse-bridge",
  "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
  "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -992,7 +992,8 @@
   "confirmed_history": {
    "title_line": "정관언어발달센터 · 해오름아동발달센터 원장 허승룡",
    "license": "1급 언어재활사",
-   "academic": "대학 겸임교수 (대학명 미확인 — 대학명은 표기하지 않음)",
+   "academic": "부산가톨릭대학교 언어청각치료학과 겸임교수 (2026-12-15 확정)",
+   "academic_before_20261215": "대학 겸임교수",
    "contact": [
     "정관 051-727-2088",
     "해오름 051-724-7942",
@@ -1602,5 +1603,44 @@
   "my_action": "기존 산출물 텍스트 전수 점검·수정 완료(원고 7편·docs·홍보 메일·자동생산 노트). 배너 3종·sunslp7942 이미지 제작은 세컨드 폰 뮤즈(뚠빵이) 담당으로 이관되어 세컨드 폰 피클은 이미지를 만들지 않음.",
   "fixed_files_summary": "blog-content(common-01 제목·5장, jeonggwan 원고 4편+intro 태그), docs 3편+writing-style-cafe, handoff.json 7곳, second-pickle.json 7곳, promo/center-outreach 메일 초안 1곳 — 자세한 목록은 hub handoff.json의 blog_naming_text_fix_20261215",
   "remaining_issue": "기존 배너 blog-banner-2026-12-14.png에 합쳐 쓴 글자가 이미지로 남음(뚠빵이 교체 대상), jeonggwan/og-card.jpg의 'blog.naver.com/sunbeamforu' URL 오타."
+ },
+ "hometi_brochure_revision_20261215": {
+  "completed_at": "2026-12-15T11:40:00+09:00",
+  "recorded_by": "pickle_second (@heoseunglyong1)",
+  "mission": "기관 홈티(방문) 치료 브로셔·제휴 메일의 수정본 제작 (본폰 비서 전달 3건 반영)",
+  "status": "제작 완료 / 외부 발송 없음 (메일 발송은 대표님 승인 후)",
+  "supersedes": "hometi_brochure_final_20261214",
+  "changes": [
+   "원장 이력 명칭 확정: '1급 언어재활사 · 대학 겸임교수' → '1급 언어재활사 · 부산가톨릭대학교 언어청각치료학과 겸임교수' (브로셔 원장 카드·메일 서명·본문 안내문 모두)",
+   "브로셔에 '홈티치료 영역' 섹션 신설 — 언어치료 · 미술심리치료 두 영역을 카드로 명확히 표기 (연한 초록 판, '센터에서 진행하는 치료' 바로 아래)",
+   "제휴 대상 문구: '기장·반송 지역 아동보호시설과 함께…' → '부산 기장·반송 지역 장애인거주시설 · 아동보호시설과 함께 방문 치료를 진행하고 있습니다.'",
+   "메일 본문·짧은 버전·서명에 홈티치료 영역(언어치료 · 미술심리치료)과 확정 이력 반영",
+   "센터명은 '정관언어발달센터' / '해오름아동발달센터'로 구분 표기 유지 (합쳐 쓴 표현 0건)"
+  ],
+  "files": {
+   "brochure_png": "promo/center-outreach/hometi_facility_brochure.png (2480x3508, 300dpi, A4 1장)",
+   "brochure_pdf": "promo/center-outreach/hometi_facility_brochure.pdf (A4 1페이지, 595.2x841.92pt)",
+   "brochure_html": "promo/center-outreach/hometi_facility_brochure.html (폰트·이미지 내장 인쇄용)",
+   "email_final": "promo/center-outreach/facility_outreach_email_draft.md",
+   "builders": [
+    "promo/center-outreach/build_brochure.py",
+    "promo/center-outreach/build_html.py",
+    "promo/center-outreach/check_html_fit.py",
+    "promo/center-outreach/hometi-cover-illus.png (표지 일러스트 원본)"
+   ]
+  },
+  "checks": [
+   "PNG 직접 열람 — A4 1장, 넘침·잘림 없음, 새 섹션과 하단 원장 카드 정렬 정상",
+   "PDF 1페이지 렌더 후 직접 열람 — A4 규격·1페이지, PNG와 동일, 잘림 없음",
+   "가운뎃점(·) 깨짐(□) 0건 — 헤더·홈티치료 영역·자격 줄·주소 줄 모두 정상",
+   "본문에 '부산가톨릭대학교 언어청각치료학과 겸임교수', '홈티치료 영역', '미술심리치료', '장애인거주시설' 모두 표기 확인",
+   "HTML 인쇄 레이아웃 근사 계산 통과 (slack +4.3mm, check_html_fit.py)"
+  ],
+  "open_items": [
+   "실제 메일 발송 — 대표님 승인 후 (현재 최종본·발송 금지 상태)",
+   "메일 '회신처'의 회신 메일 주소 자리({{...}} 아님, 빈 자리)는 아직 확정되지 않음",
+   "HTML 인쇄본은 헤드리스 브라우저가 없어 화면 렌더 확인 불가 — 높이 계산 검사로만 검증",
+   "미술심리치료 담당 치료사 배치·자격 표기는 확인되지 않아 넣지 않음"
+  ]
  }
 }
