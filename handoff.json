@@ -1,6 +1,20 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T09:12:00+09:00",
+  "updated_at": "2026-12-15T09:18:00+09:00",
+  "talkhaebu_global_expansion_20261215": {
+    "priority": "HIGH_DELEGATED_TO_SECOND_PHONE",
+    "requested_at": "2026-12-15T09:17:00+09:00",
+    "target_site": "https://talkhaebu-global.pages.dev",
+    "assigned_to": "pickle_second + muse_ttunppangi",
+    "user_directive": "대표님 지시: 톡해부가 정말 잘 만들어졌으니 미국을 포함한 해외·글로벌 홍보 라인을 더 다양하게 찾아서 세컨폰이 주도적으로 실행·뚫어볼 것.",
+    "suggested_channels_to_explore_and_launch": [
+      "Product Hunt / BetaList / Show HN (Indie Hackers) 런칭 및 제출 준비",
+      "해외 AI 툴 디렉토리 무료 등록 (There's An AI For That, Futurepedia, Toolify 등)",
+      "글로벌 틱톡·인스타 릴스·유튜브 쇼츠 ('Spotify Wrapped for your chats / texting red flags / who texts first' 후킹)",
+      "Reddit 커뮤니티 (r/InternetIsBeautiful, r/SideProject, r/texts 등 규정 준수 바이럴)",
+      "해외 커뮤니티/이민자·한인·유학생 및 WhatsApp/KakaoTalk 유저층 타깃팅"
+    ]
+  },
   "proactive_growth_pipeline_20261215": {
     "priority": "HIGH_PROACTIVE",
     "requested_at": "2026-12-15T09:10:00+09:00",
