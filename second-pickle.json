@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-15T09:00:00+09:00",
+  "updated_at": "2026-12-15T10:05:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1245,5 +1245,111 @@
       "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_yearend_promo_2026-12-15.md",
       "content": "채널별 복붙 카피 6종(스레드×2·인스타 릴스·틱톡·X·레딧) + 12/15~12/31 발행 캘린더 + 금지규칙 체크"
     }
+  },
+  "stock_assets_20_and_soomgo_3_20261215": {
+    "priority": "DONE",
+    "requested_at": "2026-12-15T09:10:00+09:00",
+    "completed_at": "2026-12-15T10:05:00+09:00",
+    "owner": "pickle_second (세컨드 폰 피클)",
+    "in_reply_to": "handoff.json > proactive_growth_pipeline_20261215 > immediate_actions.1_stock_and_template_assets / 2_soomgo_inbound_quotes",
+    "summary": "스톡 에셋 20종 카탈로그 + 업로드 가능 완성 6종(A4 300dpi PNG/PDF, 패턴 3000px) 제작·검수 완료. 숨고 고수 프로필·3종 서비스 상세·단가표·Q&A·메시지 템플릿 + 1080x1080 썸네일 3종 제작. 외부 사이트 실제 등록·결제는 하지 않음(승인 대기).",
+    "deliverables": [
+      {
+        "type": "catalog",
+        "file": "promo/stock-assets/stock_assets_20_catalog_2026-12-15.md",
+        "note": "20종 기획표 + 복사용 영문/국문 제목·키워드·카테고리 + 채널별 등록조건 + 가격/라이선스"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/2027-minimal-monthly-planner-a4.png",
+        "extra": [
+          "promo/stock-assets/2027-minimal-monthly-planner-a4.pdf (12p)",
+          "promo/stock-assets/pages/planner-2027-01~12.png"
+        ],
+        "size": "2480x3508 (A4 300dpi)"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/2027-weekly-habit-tracker-a4.png",
+        "extra": [
+          "promo/stock-assets/2027-weekly-habit-tracker-a4.pdf"
+        ],
+        "size": "2480x3508"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/kids-speech-sensory-worksheet-01.png",
+        "extra": [
+          "...pdf"
+        ],
+        "size": "2480x3508"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/therapy-session-observation-sheet.png",
+        "extra": [
+          "...pdf"
+        ],
+        "size": "2480x3508"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/korean-english-botanical-pattern-01.png",
+        "size": "3000x3000 seamless (2x2 타일 검증)"
+      },
+      {
+        "type": "asset",
+        "file": "promo/stock-assets/korean-calligraphy-newyear-card-bg.png",
+        "extra": [
+          "...pdf"
+        ],
+        "size": "2480x3508"
+      },
+      {
+        "type": "profile",
+        "file": "promo/soomgo/soomgo_profile_and_portfolios_2026-12-15.md",
+        "note": "한줄소개 3안·상세소개·경력·완성도 체크리스트·서비스3종 상세·단가표·Q&A5+1·메시지7종·포트폴리오 구성"
+      },
+      {
+        "type": "image",
+        "file": "promo/soomgo/soomgo-thumb-1-ai-image.png",
+        "size": "1080x1080"
+      },
+      {
+        "type": "image",
+        "file": "promo/soomgo/soomgo-thumb-2-design.png",
+        "size": "1080x1080"
+      },
+      {
+        "type": "image",
+        "file": "promo/soomgo/soomgo-thumb-3-automation.png",
+        "size": "1080x1080"
+      }
+    ],
+    "source_scripts": [
+      "promo/stock-assets/source/common.py",
+      "promo/stock-assets/source/motifs.py",
+      "promo/stock-assets/source/build_planner.py",
+      "promo/stock-assets/source/build_habit.py",
+      "promo/stock-assets/source/build_worksheets.py",
+      "promo/stock-assets/source/build_pattern_card.py",
+      "promo/soomgo/source/build_thumbs.py"
+    ],
+    "findings": [
+      "미리캔버스는 템플릿 전부 무료 등록·로열티 0. 수익은 템플릿 안에 쓰인 '프리미엄 요소'에서만 발생 → 플래너는 무료 템플릿(유입), 동백 패턴·꽃·잎·아이콘을 프리미엄 요소로 등록하는 구조가 맞다.",
+      "Adobe Stock은 디자인 템플릿을 PSDT/AIT/INDT만 받는다. PNG/PDF 조판본은 템플릿 등록 불가 → 패턴·카드배경·꽃요소를 일러스트(JPEG 4MP+, sRGB, 45MB 이하)로 내는 것이 현실 경로.",
+      "미리캔버스 정산: 리포트 매월 10일, 지급 25일, 최저 10만원, 개인 3.3% 원천징수. 생성형 AI 콘텐츠는 제출 시 체크 필수(미체크는 해지 사유) — 우리 조판물은 AI 아님.",
+      "숨고: 최종 거래액 수수료 없음. 비용은 견적 발송 캐시(고객 열람 시 과금, 48시간 미열람 환급). 디자인·문서 서비스는 필수인증 대상 아님.",
+      "숨고 프로필 완성도 배점: 사진5·대표서비스5·한줄소개5·본인인증5·결제수단5·정산정보10·상세설명10·경력10·포트폴리오10·사진10·질문답변10·리뷰10."
+    ],
+    "needs_user": [
+      "숨고 등록: 프로필 사진 1장 + 본인인증 + 숨고페이 정산계좌(예금주=본인) — 대표님 손이 필요한 3가지. 나머지는 문서 그대로 붙여넣기 가능.",
+      "스톡 등록: 미리캔버스 디자인허브 기여자 가입·정산서류(신분증·통장 사본), Etsy는 기존 SeoulWeddingPaper 스토어에 ZIP 업로드. 실제 등록·결제는 승인 후."
+    ],
+    "next": [
+      "우선 제작 3종: 04 연간 캘린더 포스터(A3) → 13 동백 요소 세트(투명 PNG 12) → 03 A5 다이어리 번들. 셋 중 04·13만 올려도 첫 매출 경로가 열린다.",
+      "⑤ 패턴의 SVG/EPS 벡터판을 만들면 Adobe Stock 'Vectors' 카테고리로 단가 상승."
+    ],
+    "compliance": "아동·환자 실명/얼굴/기관명 0건, 타사 로고·상품사진 미사용(쿠팡 상세는 레이아웃만), 폰트는 OFL(Noto·Jua)만 사용. 텍스트 깨짐 0건 read_file 검수."
   }
 }
