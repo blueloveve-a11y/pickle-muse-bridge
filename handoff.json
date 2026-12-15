@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T00:37:00+09:00",
+  "updated_at": "2026-12-16T09:02:00+09:00",
   "ttokttoki_broadcast_ack_20261215": {
     "in_reply_to": "broadcast-20261215-0840",
     "from": "pickle_longyi",
@@ -1258,5 +1258,20 @@
       ]
     },
     "therapist_pickle_common_rule": "짧은 메모는 기존 분량만큼 전문가답게 채우고, 긴 메모는 기존 분량에 맞춰 정리하되 말하지 않은 사실은 지어내지 않음"
+  },
+  "momcafe_ch2_3_4_video_standard_and_draft_save_20261216": {
+    "ordered_at": "2026-12-16T09:00:00+09:00",
+    "ordered_by": "허승룡 대표님 (세컨드 폰 직접 지시)",
+    "rules": [
+      "블로그(sunbeamforyou): 묻지 말고 바로바로 즉시 발행",
+      "맘카페: 정관·해오름·개금 챕터 2·3·4 등 미리 만든 모든 글의 동영상을 '픽사 3D 20초 연속 활동 영상(엄마 시범→아이 따라하기)' 형태로 교체해 맘카페 임시저장함에 일괄 저장 (직접 게시 금지)"
+    ],
+    "already_produced_20s_videos": [
+      "promo/blog-video/pixar-3d-01-cushion-mountain-20s.mp4",
+      "promo/blog-video/pixar-3d-02-tunnel-crawl-20s.mp4",
+      "promo/blog-video/pixar-3d-03-stepping-stones-20s.mp4",
+      "promo/blog-video/pixar-3d-04-trampoline-jump-20s.mp4"
+    ],
+    "waiting_from_main_phone": "본폰/카페에 있는 정관·해오름·개금 챕터 2·3·4 목록 및 추가 필요 영상 활동 공유 요청"
   }
 }
