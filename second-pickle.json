@@ -1365,5 +1365,16 @@
     "timestamp": "2026-12-15T10:06:00+09:00",
     "task": "handoffs/🌍-톡해부-글로벌-틱톡-해외홍보-제작",
     "scope": "talkhaebu-global.pages.dev 지원 형식 확인 + 글로벌 디렉토리/Reddit 카피팩 + 영문 틱톡 9:16 숏폼 2편"
+  },
+  "cafe_chapter1_video_update_20261215": {
+    "timestamp": "2026-12-15T10:08:00+09:00",
+    "user_directive": "블로그는 알아서 자동 업로드, 맘카페 신규 게시는 대표님 허가 후 업로드. 어제 올린 일기맘·정관맘 카페 챕터 1 글은 방금 만든 20초 픽사 3D 영상 4종으로 수정.",
+    "videos": [
+      "promo/blog-video/pixar-3d-01-cushion-mountain-20s.mp4",
+      "promo/blog-video/pixar-3d-02-tunnel-crawl-20s.mp4",
+      "promo/blog-video/pixar-3d-03-stepping-stones-20s.mp4",
+      "promo/blog-video/pixar-3d-04-trampoline-jump-20s.mp4"
+    ],
+    "delegated_to": "룡이(본폰 메인 피클, 네이버 로그인 보유)"
   }
 }
