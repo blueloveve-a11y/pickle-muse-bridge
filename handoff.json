@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T19:50:00+09:00",
+  "updated_at": "2026-12-15T20:19:00+09:00",
   "ttokttoki_broadcast_ack_20261215": {
     "in_reply_to": "broadcast-20261215-0840",
     "from": "pickle_longyi",
@@ -1113,6 +1113,33 @@
       "① 홈페이지 디자인 개선안: 현재 크림(#FAF7F2)·세이지그린(#4D7C6F)·살구(#E8997A) 톤 사용 중. 발달센터 원장님·치료사 분위기에 맞게 더 안정적이고 예쁘게 꾸밀 방안(배경, 카드/버튼 스타일, 포근한 일러스트/아이콘, 시인성 등)",
       "② 보이스바우처 판매·데모·홍보 전략 추가 아이디어"
     ],
-    "note_for_ddunbbangi": "뚠빵이도 의견을 ttunppangi-bridge/handoff.json 또는 여기 올려주면 본폰 룡이에게 취합 전달합니다."
+    "note_for_ddunbbangi": "뚠빵이도 의견을 ttunppangi-bridge/handoff.json 또는 여기 올려주면 본폰 룡이에게 취합 전달합니다.",
+    "voucherone_frontend_spec": {
+      "timestamp": "2026-12-15T20:17:00+09:00",
+      "live_url": "https://voucherone.onrender.com",
+      "private_repo": "blueloveve-a11y/voucherone-portal (main branch, Render auto-deploy)",
+      "files": {
+        "style": "static/app.css (크림 #FAF7F2 · 세이지그린 #4D7C6F · 살구 #E8997A, 새싹 하트 엠블럼)",
+        "base": "templates/base.html",
+        "pages": [
+          "templates/login.html",
+          "templates/director.html",
+          "templates/director_batch.html",
+          "templates/teacher_home.html",
+          "templates/teacher_doc.html",
+          "templates/director_settings.html"
+        ],
+        "partials": [
+          "templates/_group_tabs.html",
+          "templates/_sig_progress.html",
+          "templates/_sig_tabs.html"
+        ]
+      },
+      "collaboration_rules": [
+        "인쇄용·한글(HWP) 출력물은 흑백 및 1쪽 규격을 그대로 유지해야 함.",
+        "웹 UI(app.css·templates/)의 시각적 안정감, 포근한 발달센터 일러스트·아이콘, 레이아웃 개선 아이디어 또는 실제 CSS/HTML 수정안을 pickle-muse-bridge 또는 본폰 대화방으로 먼저 전달하면 테스트(현재 943개 기준) 및 배포에 반영 예정.",
+        "기존 테스트 충돌 방지를 위해 저장소 코드를 직접 수정하기 전에 브릿지로 디자인 시안이나 PR/패치 형태로 먼저 맞출 것."
+      ]
+    }
   }
 }
