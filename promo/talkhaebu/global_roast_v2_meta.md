@@ -9,10 +9,10 @@
 
 | 구분 | 파일 | 길이 | 용량 | 해상도/프레임 | 오디오 |
 |---|---|---|---|---|---|
-| ① 3 villains | `promo/talkhaebu/tiktok-global-roast-v2-villains.mp4` | 23.09초 | 7.4MB | 1080×1920 / 30fps / H.264 High | AAC 192k, **-14.8 LUFS**, TP -1.0dB |
-| ① 경량 | `promo/talkhaebu/tiktok-global-roast-v2-villains-mobile.mp4` | 23.09초 | 2.4MB | 동일 | AAC 128k |
-| ② crush texts | `promo/talkhaebu/tiktok-global-roast-v2-crush.mp4` | 18.77초 | 5.9MB | 1080×1920 / 30fps / H.264 High | AAC 192k, **-14.6 LUFS**, TP -0.5dB |
-| ② 경량 | `promo/talkhaebu/tiktok-global-roast-v2-crush-mobile.mp4` | 18.77초 | 2.0MB | 동일 | AAC 128k |
+| ① 3 villains | `promo/talkhaebu/tiktok-global-roast-v2-villains.mp4` | 23.09초 | 7.9MB | 1080×1920 / 30fps / H.264 High | AAC 192k, **-14.8 LUFS**, TP -1.0dB |
+| ① 경량 | `promo/talkhaebu/tiktok-global-roast-v2-villains-mobile.mp4` | 23.09초 | 2.5MB | 동일 | AAC 128k |
+| ② crush texts | `promo/talkhaebu/tiktok-global-roast-v2-crush.mp4` | 18.77초 | 6.2MB | 1080×1920 / 30fps / H.264 High | AAC 192k, **-14.6 LUFS**, TP -0.5dB |
+| ② 경량 | `promo/talkhaebu/tiktok-global-roast-v2-crush-mobile.mp4` | 18.77초 | 2.1MB | 동일 | AAC 128k |
 
 - 편집: 컷 평균 0.8~1.0초(0.3~2.0초), 영문 TTS **1.25배속**(Puck 내레이션 / Charon AI 판정), 150BPM synth BGM + 효과음, 무음 0.55초 이상 구간 없음.
 - 구성: iMessage 스타일 채팅 합성 + `AI VERDICT` 카드 + `THE CAST` 리포트 페이지 + 스탬프.
