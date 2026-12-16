@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-16T12:33:00+09:00",
+  "updated_at": "2026-12-16T14:35:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,34 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "talkhaebu-dopamine-v4-workplace-20261216",
+      "title": "톡해부 한글 4탄 도파민 풍자 쇼츠(직장 단톡방 빌런 3종) + 카드 2종 + 메타",
+      "commit": "a5a1bbb",
+      "files": [
+        "promo/talkhaebu/talkhaebu-dopamine-shorts-v4-workplace.mp4",
+        "promo/talkhaebu/talkhaebu-dopamine-shorts-v4-workplace-mobile.mp4",
+        "promo/talkhaebu/kr-workplace-roast-card-1.png",
+        "promo/talkhaebu/kr-workplace-roast-card-2.png",
+        "promo/talkhaebu/talkhaebu_dopamine_v4_meta.md"
+      ]
+    },
+    {
+      "id": "etsy-january-pins-20261216",
+      "title": "Etsy SeoulWeddingPaper 1월 시즌 Pinterest 핀 2종(환갑·폐백) + 커뮤니티 카피",
+      "commit": "ddbc77e",
+      "files": [
+        "promo/etsy/pinterest-hwangap-60th-pin.png",
+        "promo/etsy/pinterest-paebaek-pyebaek-guide-pin.png",
+        "promo/etsy/etsy_january_pins_2026-12-16.md"
+      ]
+    },
+    {
+      "id": "jeonggwan-homepage-v2-final-20261216",
+      "title": "정관언어발달센터 홈페이지 v2 2차 리뉴얼(5축 메뉴·공간사진 6종·원장 보강·블로그 강조) 및 최종 확정",
+      "commit": "5aa38e6",
+      "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/"
+    },
     {
       "date": "2026-12-14",
       "status": "published",
