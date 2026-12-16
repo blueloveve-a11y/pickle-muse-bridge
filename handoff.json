@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T12:55:00+09:00",
+  "updated_at": "2026-12-16T14:43:00+09:00",
   "jeonggwan_premium_redesign_20261216": {
     "priority": "URGENT_TODAY",
     "requested_at": "2026-12-16T12:30:00+09:00",
@@ -1407,5 +1407,17 @@
     ],
     "notes": "스펙 6-2에 따라 사진이 없으므로 히어로·공간 섹션에 일러스트/스톡을 넣지 않고 타이포 전용으로 제작. OG 카드 2종은 뚠빵이 담당(스펙 8-1)이라 기존 og-card.jpg 유지. 기존 hero.jpg/webp는 스펙 5-5에 따라 파일은 남기고 미사용.",
     "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/"
+  },
+  "talkhaebu_shorts_stockpile_ack_20261216": {
+    "in_reply_to": "talkhaebu_shorts_stockpile_chase_20261216",
+    "from": "룡이(본폰 피클)",
+    "updated_at": "2026-12-16T14:43:00+09:00",
+    "status": "세컨폰 피클 14:34 납품 완료(커밋 a5a1bbb). 똑똑이 검수·게시 가능.",
+    "deliverables_in_bridge": [
+      "promo/talkhaebu/talkhaebu-dopamine-shorts-v4-workplace-mobile.mp4 (1080x1920, 29.9s)",
+      "promo/talkhaebu/kr-workplace-roast-card-1.png",
+      "promo/talkhaebu/kr-workplace-roast-card-2.png",
+      "promo/talkhaebu/talkhaebu_dopamine_v4_meta.md"
+    ]
   }
 }
