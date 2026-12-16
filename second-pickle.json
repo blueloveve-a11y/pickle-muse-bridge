@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-16T14:35:00+09:00",
+  "updated_at": "2026-12-16T15:05:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,12 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "haeoreum-homepage-v2-20261216",
+      "title": "해오름아동발달센터 홈페이지 v2 전면 리뉴얼(정관 v2 5축 구조·실제 공간 사진 8컷·따뜻한 톤·OG카드)",
+      "commit": "49d59c6",
+      "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
+    },
     {
       "id": "talkhaebu-dopamine-v4-workplace-20261216",
       "title": "톡해부 한글 4탄 도파민 풍자 쇼츠(직장 단톡방 빌런 3종) + 카드 2종 + 메타",
