@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-16T09:24:00+09:00",
+  "updated_at": "2026-12-16T12:33:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1755,5 +1755,22 @@
       "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/blog-video/pixar-3d-ch4-two-word-expansion-20s.mp4"
     ],
     "notes": "19.90초, 엄마 시범->아이 따라하기 연속성, 한국어 TTS+배경음 분리 믹싱, 21프레임 검수 완료"
+  },
+  "jeonggwan_homepage_v2_20261216": {
+    "completed_at": "2026-12-16T12:32:00+09:00",
+    "commit": "ed73424",
+    "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
+    "spec_followed": "specs/jeonggwan-premium-redesign-2026-12-16.md",
+    "verified_viewports": [
+      "1440x900",
+      "390x844"
+    ],
+    "pending_confirmations": [
+      "회기 구성(40+10분/주1~2회) 및 평가 소요시간·6개월 재평가 주기",
+      "정관 감각통합치료 단독 운영 여부",
+      "무료 주차·운영시간·원장 경력 연수/타 기관 공개 여부",
+      "카카오톡 채널 URL 및 실사 사진 6컷(현재 원칙 밴드로 대체)",
+      "OG 카드(og-card.jpg) v2 문구 교체(뚠빵이 담당)"
+    ]
   }
 }
