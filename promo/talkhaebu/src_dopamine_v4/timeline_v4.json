@@ -1,0 +1,310 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v4-workplace",
+ "tempo": 1.32,
+ "gap": 0.05,
+ "duration": 29.899,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.2393,
+   "cap": [
+    "회사 단톡방",
+    "[빌런]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.2893,
+   "dur": 1.2304,
+   "cap": [
+    "이 셋이면",
+    "팀 회식이 {사라짐}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.5697,
+   "dur": 1.4412,
+   "cap": [
+    "답장 속도는",
+    "[초음속]인데"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 4.0609,
+   "dur": 1.2552,
+   "cap": [
+    "내용은 언제나",
+    "{‘네~’} 한 글자"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 5.3661,
+   "dur": 0.9761,
+   "cap": [
+    "시키는 건 [다 받아놓고]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 6.3922,
+   "dur": 0.7569,
+   "cap": [
+    "그 일은, [안 함]"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 7.1991,
+   "dur": 0.9384,
+   "cap": [
+    "영혼 가출형"
+   ],
+   "stamp": "영혼\n가출형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 8.1876,
+   "dur": 2.0467,
+   "cap": [
+    "금요일 [17:58]"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 10.2843,
+   "dur": 1.7038,
+   "cap": [
+    "퇴근 {2분} 전에",
+    "장문이 [날아옴]"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 12.0381,
+   "dur": 1.5703,
+   "cap": [
+    "{‘월요일 아침까지",
+    "부탁드립니다^^’}"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 13.6585,
+   "dur": 1.2166,
+   "cap": [
+    "주말은 지가",
+    "[대신 씀?]"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 14.925,
+   "dur": 0.8498,
+   "cap": [
+    "금요 폭탄형"
+   ],
+   "stamp": "금요\n폭탄형",
+   "line": 11
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 15.8248,
+   "dur": 1.4486,
+   "cap": [
+    "수요일 낮에",
+    "물어본 거"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 17.3234,
+   "dur": 1.2409,
+   "cap": [
+    "금요일 밤에",
+    "{답장이 옴}"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 18.6143,
+   "dur": 1.911,
+   "cap": [
+    "{‘아 이거 지금 봤네요^^’}"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 20.5753,
+   "dur": 1.2332,
+   "cap": [
+    "읽음 표시는",
+    "[수요일에] 찍혀 있었음"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 21.8584,
+   "dur": 0.6273,
+   "cap": [
+    "타임머신형"
+   ],
+   "stamp": "사흘 뒤\n타임머신",
+   "line": 16
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 22.5357,
+   "dur": 1.491,
+   "cap": [
+    "우리 팀은 {셋 다} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 24.0767,
+   "dur": 1.5616,
+   "cap": [
+    "진짜 빌런이",
+    "누군지 궁금하면"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 25.6883,
+   "dur": 1.1353,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번만 해봐"
+   ],
+   "stamp": null,
+   "line": 19
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 26.8736,
+   "dur": 1.6433,
+   "cap": [
+    "누가 제일 많이",
+    "{읽씹}했는지 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 28.5669,
+   "dur": 0.3818,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 21
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.2893,
+  "a1": 2.5697,
+  "a2": 4.0609,
+  "a3": 5.3661,
+  "a4": 6.3922,
+  "a5": 7.1991,
+  "b1": 8.1876,
+  "b2": 10.2843,
+  "b3": 12.0381,
+  "b4": 13.6585,
+  "b5": 14.925,
+  "c1": 15.8248,
+  "c2": 17.3234,
+  "c3": 18.6143,
+  "c4": 20.5753,
+  "c5": 21.8584,
+  "d1": 22.5357,
+  "d2": 24.0767,
+  "d3": 25.6883,
+  "d4": 26.8736,
+  "d5": 28.5669
+ }
+}

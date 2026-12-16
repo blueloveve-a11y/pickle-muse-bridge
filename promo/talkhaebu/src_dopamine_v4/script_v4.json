@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v4-workplace",
+    "concept": "회사·팀 단톡방 빌런 3종 — 영혼 가출형 · 금요 폭탄형 · 사흘 뒤 타임머신형 (B급 도파민·팩폭 30초 쇼츠)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·실제 단톡방·아동/환자/상담 사례 금지 (가상 인물·가상 방만)"
+    ],
+    "tempo": 1.3,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "회사 단톡방 빌런",
+      "cap": [
+        "회사 단톡방",
+        "[빌런]"
+      ]
+    },
+    {
+      "id": "hook2",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "팀 회식이 사라진다니까",
+      "cap": [
+        "이 셋이면",
+        "팀 회식이 {사라짐}ㅋㅋ"
+      ]
+    },
+    {
+      "id": "a1",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "첫째, 답장 속도는 초음속",
+      "cap": [
+        "답장 속도는",
+        "[초음속]인데"
+      ]
+    },
+    {
+      "id": "a2",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "내용은 네 한 글자",
+      "cap": [
+        "내용은 언제나",
+        "{‘네~’} 한 글자"
+      ]
+    },
+    {
+      "id": "a3",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "시키는 건 다 받아놓고",
+      "cap": [
+        "시키는 건 [다 받아놓고]"
+      ]
+    },
+    {
+      "id": "a4",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "그 일은 안 함",
+      "cap": [
+        "그 일은, [안 함]"
+      ]
+    },
+    {
+      "id": "a5",
+      "sec": "type1",
+      "voice": "judge",
+      "spoken": "영혼 가출형",
+      "cap": [
+        "영혼 가출형"
+      ],
+      "stamp": "영혼\n가출형"
+    },
+    {
+      "id": "b1",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "둘째, 금요일 다섯 시 오십팔 분",
+      "cap": [
+        "금요일 [17:58]"
+      ]
+    },
+    {
+      "id": "b2",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "퇴근 두 분 전 장문이 날아옴",
+      "cap": [
+        "퇴근 {2분} 전에",
+        "장문이 [날아옴]"
+      ]
+    },
+    {
+      "id": "b3",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "월요일 아침까지 부탁드립니다",
+      "cap": [
+        "{‘월요일 아침까지",
+        "부탁드립니다^^’}"
+      ]
+    },
+    {
+      "id": "b4",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "주말은 지가 대신 씀?",
+      "cap": [
+        "주말은 지가",
+        "[대신 씀?]"
+      ]
+    },
+    {
+      "id": "b5",
+      "sec": "type2",
+      "voice": "judge",
+      "spoken": "금요 폭탄형",
+      "cap": [
+        "금요 폭탄형"
+      ],
+      "stamp": "금요\n폭탄형"
+    },
+    {
+      "id": "c1",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "셋째, 수요일 낮에 물어본 거",
+      "cap": [
+        "수요일 낮에",
+        "물어본 거"
+      ]
+    },
+    {
+      "id": "c2",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "금요일 밤에 답장 옴",
+      "cap": [
+        "금요일 밤에",
+        "{답장이 옴}"
+      ]
+    },
+    {
+      "id": "c3",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "아 이거 지금 봤네요",
+      "cap": [
+        "{‘아 이거 지금 봤네요^^’}"
+      ]
+    },
+    {
+      "id": "c4",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "읽음은 수요일이었음",
+      "cap": [
+        "읽음 표시는",
+        "[수요일에] 찍혀 있었음"
+      ]
+    },
+    {
+      "id": "c5",
+      "sec": "type3",
+      "voice": "judge",
+      "spoken": "타임머신형",
+      "cap": [
+        "타임머신형"
+      ],
+      "stamp": "사흘 뒤\n타임머신"
+    },
+    {
+      "id": "d1",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "우리 팀도 셋 다 있음, 니네도",
+      "cap": [
+        "우리 팀은 {셋 다} 있음",
+        "아마 니네도"
+      ]
+    },
+    {
+      "id": "d2",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "진짜 빌런 궁금하면",
+      "cap": [
+        "진짜 빌런이",
+        "누군지 궁금하면"
+      ]
+    },
+    {
+      "id": "d3",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "카톡 내보내기 한 번만 해봐",
+      "cap": [
+        "카톡 [내보내기]",
+        "한 번만 해봐"
+      ]
+    },
+    {
+      "id": "d4",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "누가 제일 읽씹했는지 다 나옴",
+      "cap": [
+        "누가 제일 많이",
+        "{읽씹}했는지 다 나옴ㅋㅋ"
+      ]
+    },
+    {
+      "id": "d5",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "톡해부",
+      "cap": [
+        "{톡해부}"
+      ]
+    }
+  ]
+}
