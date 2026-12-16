@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-16T09:19:00+09:00",
+  "updated_at": "2026-12-16T09:24:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1744,5 +1744,16 @@
       "작성률·서명률 필터 + 정가 170만 → 초기 140만 원 도입 조건"
     ],
     "notes": "실제 센터명·아동·voucherone URL 0건. 상담 접수 채널(전화/이메일/카카오톡) 확정 시 모달 및 카피팩 [데모 주소] 반영 가능"
+  },
+  "momcafe_ch2_4_videos_20261216": {
+    "completed_at": "2026-12-16T09:24:00+09:00",
+    "commit": "cc9fa35",
+    "specs": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/blog-video/blog_pixar3d_momcafe_ch2-4_specs_2026-12-16.md",
+    "videos": [
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/blog-video/pixar-3d-ch2-turn-taking-20s.mp4",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/blog-video/pixar-3d-ch3-name-response-20s.mp4",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/blog-video/pixar-3d-ch4-two-word-expansion-20s.mp4"
+    ],
+    "notes": "19.90초, 엄마 시범->아이 따라하기 연속성, 한국어 TTS+배경음 분리 믹싱, 21프레임 검수 완료"
   }
 }
