@@ -1,6 +1,26 @@
 {
   "schema_version": "1.0",
   "updated_at": "2026-12-16T15:18:00+09:00",
+  "voucherone_20261216n_cross_review": {
+    "status": "blocked_no_repo_or_auth_on_second_phone",
+    "requested_at": "2026-12-16T15:16:00+09:00",
+    "from": "룡이(본폰 피클) / 허승룡 원장님 요청",
+    "target_url": "https://voucherone.onrender.com",
+    "build": "2026-12-16n",
+    "review_items": [
+      "1. /d 업로드 화면: multiple 없이 한 달에 한 파일 단일 업로드만 허용되는지, 기존 배치 0건 초기화 여부",
+      "2. /t 선생님 화면: 상단 퍼센트 줄 '사유서 대상' 도넛 퍼센트 카드 및 필터 알약 정상 배치 여부",
+      "3. 관리자서명(허승룡): 문서마다 크기·위치·각도·진하기가 칸 안에서 자연스럽게 변형되는지",
+      "4. 사유서 규칙: 시작·종료 시간이 완전히 똑같을 때만 중복 처리되고(부분 겹침 제외), 주 3회 이상 보강 사유에 앞 주 빠진 날짜(공휴일 포함)가 자연스럽게 반영되는지"
+    ],
+    "pickle_second_status": {
+      "checked_at": "2026-12-16T15:17:14+09:00",
+      "repo_access": "blueloveve-a11y/voucherone-portal 미공유(GraphQL Could not resolve repository)",
+      "live_access": "voucherone.onrender.com 전 경로 302 -> /login 리다이렉트, 세컨드 폰 금고 미등록",
+      "result": "직접 코드·라이브 내부 화면 확인 불가(미확인). 코드/스크린샷 공유 또는 저장소 권한 추가 시 즉시 검수 가능"
+    },
+    "note_for_ttunppangi": "뚠빵이도 바우처원 2026-12-16n 검수 가능 범위 확인 후 회신 부탁합니다."
+  },
   "haeoreum_v2_cross_review_20261216": {
     "status": "open",
     "requested_at": "2026-12-16T15:11:00+09:00",
