@@ -162,6 +162,7 @@ s{color:var(--muted)}
 /* ============ 카드 / 패널 ============ */
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-sm)}
 .demo-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:22px;align-items:start}
+.stack{display:grid;gap:14px;align-content:start;min-width:0}
 .panel{padding:18px}
 .panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px;flex-wrap:wrap}
@@ -197,7 +198,7 @@ table.xl .c{text-align:center}
   font-family:var(--sans);color:#111;box-shadow:0 20px 40px -28px rgba(0,0,0,.5);
   display:flex;flex-direction:column}
 .a4-mark{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;overflow:hidden}
-.a4-mark span{font-size:64px;font-weight:800;color:rgba(0,0,0,.055);letter-spacing:.14em;
+.a4-mark span{font-size:54px;font-weight:800;color:rgba(0,0,0,.05);letter-spacing:.14em;
   transform:rotate(-26deg);white-space:nowrap}
 .doc-top{border-bottom:2px solid #1c1c1c;padding-bottom:14px}
 .doc-meta{font-size:9.5px;color:#666;letter-spacing:.02em;text-align:right}
@@ -210,9 +211,9 @@ table.doc-info td{border:1px solid #333;padding:5px 8px;color:#111}
 table.doc-table{width:100%;border-collapse:collapse;font-size:10.5px;table-layout:fixed}
 table.doc-table th{border:1px solid #333;background:#EFEFEF;padding:6px 5px;font-weight:650;
   text-align:center;color:#111;letter-spacing:.01em}
-table.doc-table td{border:1px solid #333;padding:5px 6px;vertical-align:middle;color:#111;
+table.doc-table td{border:1px solid #333;padding:8px 6px;vertical-align:middle;color:#111;
   word-break:keep-all;overflow-wrap:anywhere;line-height:1.5}
-table.doc-table .c-no{width:32px;text-align:center}
+table.doc-table .c-no{width:40px;text-align:center}
 table.doc-table .c-name{width:56px;text-align:center;font-weight:600}
 table.doc-table .c-prog{width:96px;font-size:9.5px;color:#333}
 table.doc-table .c-when{width:118px;font-size:9.5px}
@@ -220,6 +221,9 @@ table.doc-table .c-reason{width:74px;text-align:center;font-weight:650}
 table.doc-table .c-detail{font-size:9.5px;color:#2a2a2a}
 table.doc-table td.c-no,table.doc-table td.c-name,table.doc-table td.c-reason{text-align:center}
 .doc-note{font-size:9px;color:#555;margin-top:9px;line-height:1.6}
+.doc-extra{margin-top:16px;border:1px solid #333;min-height:150px;display:flex;flex-direction:column}
+.doc-extra-h{font-size:10px;font-weight:650;background:#EFEFEF;border-bottom:1px solid #333;padding:4px 8px;color:#111}
+.doc-extra-b{flex:1;padding:8px 9px;font-size:10px;color:#333;line-height:1.9}
 .doc-close{font-size:10.5px;color:#111;margin-top:16px;text-align:center;line-height:1.7}
 .doc-sign{display:flex;justify-content:center;gap:44px;margin-top:22px;font-size:10.5px;color:#111}
 .doc-sign .sig{display:flex;align-items:flex-end;gap:6px}
@@ -276,6 +280,21 @@ table.doc-table td.c-no,table.doc-table td.c-name,table.doc-table td.c-reason{te
 .rules li::before{content:"";position:absolute;left:0;top:8px;width:3px;height:3px;border-radius:50%;
   background:var(--sage)}
 .rules .foot{font-size:11.5px;color:var(--muted);margin-top:9px;padding-left:10px}
+
+/* 판별 요약 카드 */
+.sum-card{margin-top:14px}
+.sum-list{display:grid;gap:7px}
+.sum-list li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;
+  padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:var(--cream)}
+.sum-list .sl{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:650;color:var(--char)}
+.sum-list .sl i{width:7px;height:7px;border-radius:50%;background:var(--sage);display:block}
+.sum-list li.apri .sl i{background:var(--apri)}
+.sum-list li.dim{background:#fff;border-style:dashed}
+.sum-list li.dim .sl i{background:var(--line2)}
+.sum-list .sc{font-size:13px;font-weight:700;color:var(--sage-d);justify-self:end}
+.sum-list li.apri .sc{color:var(--apri-d)}
+.sum-list li.dim .sc{color:var(--muted);font-weight:600}
+.sum-list .sd{grid-column:1 / -1;font-size:11.5px;color:var(--muted);line-height:1.55}
 
 /* ============ 일지 체험 ============ */
 .preset-row{display:grid;gap:7px;margin-bottom:14px}
@@ -582,6 +601,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
 
       <div class="demo-grid">
         <!-- 엑셀 -->
+        <div class="stack">
         <div class="card panel reveal">
           <div class="panel-head">
             <div class="file">
@@ -604,6 +624,20 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             </table>
           </div>
           <p class="hint">실제 센터에서는 이 자리에 원장님이 쓰시는 월말 출결 엑셀이 들어갑니다. 표의 회기는 모두 가상입니다.</p>
+        </div>
+
+        <div class="card panel sum-card" id="sumCard" hidden>
+          <div class="panel-head">
+            <div class="file">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>자동 판별 요약</span>
+              <i>결과</i>
+            </div>
+            <span class="row-count">방금 계산</span>
+          </div>
+          <ul class="sum-list" id="sumList"></ul>
+          <p class="hint">사유서 한 장에 들어갈 항목만 남기고, 연속 수업은 뺐습니다.</p>
+        </div>
         </div>
 
         <!-- 사유서 -->
@@ -641,6 +675,10 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
                     <tbody id="docRows"><tr><td colspan="6" style="text-align:center;padding:22px 0;color:#666">샘플 엑셀을 불러오면 이 자리에 사유 회기가 채워집니다.</td></tr></tbody>
                   </table>
                   <p class="doc-note" id="docNote">※ 연속 수업(같은 아동·같은 날짜의 연속 회기)은 사유 대상에서 제외하였습니다.</p>
+                  <div class="doc-extra">
+                    <p class="doc-extra-h">특이사항</p>
+                    <div class="doc-extra-b" id="docExtra">해당 없음.</div>
+                  </div>
                   <p class="doc-close">위와 같이 2026년 12월 회기 중 사유가 발생한 회기를 기재합니다.</p>
                   <div class="doc-sign">
                     <div class="sig"><span>작성자</span><span class="line"></span><span class="cap">(인)</span></div>
@@ -1379,6 +1417,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         return;
       }
       renderDoc(res);
+      renderSummary(res);
       a4Wrap.setAttribute('data-state', 'ready');
       state.ready = true;
       fitA4(a4Outer);
@@ -1392,8 +1431,23 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     setTimeout(tick, 220);
   }
 
+  function renderSummary(res){
+    var s = res.stats;
+    var items = [
+      { cls:'dim',  label:'연속 수업',   count:s.excluded + '건 제외', desc:'같은 아동·같은 날 연속 회기 → 사유 없음' },
+      { cls:'apri', label:'시간 겹침',   count:s.overlap + '건',       desc:'중복 입력된 회기 → 사유 기재' },
+      { cls:'apri', label:'주 3회 초과', count:s.over + '건',          desc:'한 주 4회 이상 → 4회차부터 기재' },
+      { cls:'',     label:'일괄결제',    count:s.bulkSessions + '회 → ' + s.bulkGroups + '건', desc:'아동별 한 줄로 모아 기재' }
+    ];
+    $('#sumList').innerHTML = items.map(function(it){
+      return '<li class="' + it.cls + '"><span class="sl"><i></i>' + it.label + '</span>' +
+             '<span class="sc">' + it.count + '</span>' +
+             '<span class="sd">' + it.desc + '</span></li>';
+    }).join('');
+    $('#sumCard').hidden = false;
+  }
+
   function markTable(res){
-    /* 사유 대상 회기를 표에서도 표시 */
     var overlapKeys = {};
     res.rows.forEach(function(r){
       if (r.key === 'overlap') overlapKeys[r.child + '|' + r.when] = 1;
