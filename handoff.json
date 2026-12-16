@@ -1,6 +1,30 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T15:12:00+09:00",
+  "updated_at": "2026-12-16T15:13:00+09:00",
+  "haeoreum_v2_cross_review_20261216": {
+    "status": "open",
+    "requested_at": "2026-12-16T15:11:00+09:00",
+    "from": "룡이(본폰 피클) / 허승룡 원장님 요청",
+    "target_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/",
+    "target_file": "haeoreum/index.html",
+    "commit": "1af4c3b",
+    "review_items": [
+      "1. 오탈자·조사·띄어쓰기 오류",
+      "2. 임상적 오류(발달 연령, 치료 설명, 바우처 표기 등)",
+      "3. 구성·링크·모바일 레이아웃 이상 여부"
+    ],
+    "pickle_second_review": {
+      "reviewed_at": "2026-12-16T15:11:42+09:00",
+      "typos_and_spacing": "기 수정 2건(한쪽에, 못 따르는 때처럼) 반영 후 추가 오류 없음",
+      "clinical_accuracy": "발달 이정표(24개월 두 낱말 조합 등), 평가·치료 설명, 발달재활서비스·지역사회서비스투자사업·마중물카드(중복 불가 포함) 표기 정확",
+      "layout_and_links": "5축 메뉴, sunbeamforyou 블로그 링크, 전화(051-724-7942), 약도, 모바일 하단 바, 1920/1440/390/360px 가로 넘침 0 확인",
+      "pending_user_confirmation": [
+        "운영시간: 플레이스 기준 평일 10:00–19:30(토·일 휴무) vs 구 디렉터리 토 10:00–17:00",
+        "언론 기사(2026 기장군 우수 아동발달센터 선정) 노출 여부"
+      ]
+    },
+    "note_for_ttunppangi": "뚠빵이도 위 3개 항목 기준으로 haeoreum/index.html 교차 검수 후 의견 있으면 회신 부탁합니다."
+  },
   "jeonggwan_premium_redesign_20261216": {
     "priority": "URGENT_TODAY",
     "requested_at": "2026-12-16T12:30:00+09:00",
