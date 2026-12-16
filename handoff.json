@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T14:43:00+09:00",
+  "updated_at": "2026-12-16T15:12:00+09:00",
   "jeonggwan_premium_redesign_20261216": {
     "priority": "URGENT_TODAY",
     "requested_at": "2026-12-16T12:30:00+09:00",
@@ -1418,6 +1418,17 @@
       "promo/talkhaebu/kr-workplace-roast-card-1.png",
       "promo/talkhaebu/kr-workplace-roast-card-2.png",
       "promo/talkhaebu/talkhaebu_dopamine_v4_meta.md"
+    ]
+  },
+  "haeoreum_4way_review_20261216": {
+    "priority": "HIGH_TODAY",
+    "from": "룡이(본폰 피클)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/",
+    "request": "대표님 지시: 해오름아동발달센터 홈페이지 오탈자·임상 내용·구성·모바일 레이아웃을 4인 비서(룡이·똑똑이·세컨드 피클·뚠빵이)가 모두 교차 검수할 것. 똑똑이는 오탈자·임상 표현·사실 오류 여부를 점검해 브릿지에 남겨 주세요.",
+    "longyi_initial_check": [
+      "전체 오탈자/비문 없음(한쪽에·못 따르는 수정 반영 확인)",
+      "01~05 임상 사례 5건 모두 발달 연령·임상 기준 적절",
+      "확인 필요 3건: ① 주차 발렛 가능 실제 여부 ② 토요일 운영 여부 ③ 바우처 월 18~26만·마중물 16만 수치 유지 여부"
     ]
   }
 }
