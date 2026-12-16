@@ -412,7 +412,7 @@ textarea#memo:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px r
 @media(max-width:820px){.price{grid-template-columns:1fr;padding:22px}}
 
 /* ============ 특징 ============ */
-.features{padding:0 0 76px}
+.features{padding:34px 0 76px}
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
 .feat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
 .feat:hover{transform:translateY(-2px);box-shadow:var(--sh-sm);border-color:var(--sage-t2)}
@@ -496,15 +496,16 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
 }
 
 /* ============ 인쇄 ============ */
+#printRoot{display:none}
 @media print{
-  @page{size:A4;margin:0}
-  html,body{background:#fff}
-  body *{visibility:hidden}
-  #docSheet,#docSheet *{visibility:visible}
-  .a4-outer,.a4-scale{transform:none !important;height:auto !important;overflow:visible !important}
-  #docSheet{position:absolute;left:0;top:0;width:210mm;min-height:297mm;height:auto;
-    box-shadow:none;padding:16mm 15mm 12mm;margin:0}
-  .a4-wrap{background:#fff;padding:0;border:0}
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff;margin:0;padding:0}
+  body > *{display:none !important}
+  #printRoot{display:block !important}
+  #printRoot .a4{width:auto;height:auto;min-height:0;padding:0;margin:0;position:static;
+    box-shadow:none;border:0;font-size:11px}
+  #printRoot .a4 .doc-foot{margin-top:24px}
+  #printRoot .a4-mark{position:absolute;inset:0}
 }
 </style>
 </head>
@@ -715,6 +716,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             <span class="chip dim">총 48회기</span>
             <span class="chip dim">불러오기 전</span>
           </div>
+          <p class="hint" style="margin-top:8px">A4 1쪽 그대로입니다. 글자가 작게 보이면 <b>‘크게 보기’</b>로 확인하세요.</p>
 
           <details class="rules">
             <summary>판별 규칙 보기</summary>
@@ -1018,6 +1020,8 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     <div class="doc-modal-frame" id="docModalFrame"></div>
   </div>
 </div>
+
+<div id="printRoot" aria-hidden="true"></div>
 
 <script>
 /* =====================================================================
@@ -1506,7 +1510,20 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
   $('#btnCsv').addEventListener('click', downloadCsv);
 
   /* ---------- 인쇄 / 확대 ---------- */
-  function printDoc(){ window.print(); }
+  var printRoot = document.getElementById('printRoot');
+  function stripIds(el){
+    el.removeAttribute('id');
+    Array.prototype.forEach.call(el.querySelectorAll('[id]'), function(x){ x.removeAttribute('id'); });
+  }
+  function preparePrint(){
+    printRoot.innerHTML = '';
+    if (!state.ready) return;
+    var clone = document.getElementById('docSheet').cloneNode(true);
+    stripIds(clone);
+    printRoot.appendChild(clone);
+  }
+  window.addEventListener('beforeprint', preparePrint);
+  function printDoc(){ preparePrint(); window.print(); }
   btnPrint.addEventListener('click', printDoc);
   $('#btnPrint2').addEventListener('click', printDoc);
 
@@ -1516,6 +1533,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     modalFrame.innerHTML = '<div class="a4-scale"></div>';
     var clone = $('#docSheet').cloneNode(true);
     clone.style.boxShadow = 'none';
+    stripIds(clone);
     modalFrame.querySelector('.a4-scale').appendChild(clone);
     docModal.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -1543,9 +1561,9 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         '<div class="kid-main"><b>' + p.name + '</b><span>' + p.prog + '</span></div>' +
         '<div class="kid-bars">' +
           '<div class="bar"><span class="bar-l">일지 ' + p.logs + '/' + total + '</span>' +
-            '<i><em class="' + (lp < 100 ? 'low' : '') + '" style="width:' + lp + '%"></em></i></div>' +
+            '<i><em class="' + (lp < 60 ? 'low' : '') + '" style="width:' + lp + '%"></em></i></div>' +
           '<div class="bar"><span class="bar-l">서명 ' + p.signs + '/' + total + '</span>' +
-            '<i><em class="' + (sp < 100 ? 'low' : '') + '" style="width:' + sp + '%"></em></i></div>' +
+            '<i><em class="' + (sp < 60 ? 'low' : '') + '" style="width:' + sp + '%"></em></i></div>' +
         '</div>' +
         '<div class="kid-badges">' +
           (missLog ? '<span class="badge apri">미작성 ' + missLog + '</span>' : '<span class="badge ok">일지 완료</span>') +
