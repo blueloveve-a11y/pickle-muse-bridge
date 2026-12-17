@@ -1,0 +1,430 @@
+{
+  "shop": "SeoulWeddingPaper",
+  "shop_url": "https://seoulweddingpaper.etsy.com",
+  "site": "https://seoulweddingpaper.netlify.app",
+  "repo": "blueloveve-a11y/pickle-muse-bridge",
+  "raw_base": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack",
+  "promise": "No editing. No Canva. We set the type in 12–24h",
+  "sale": "25% shop-wide sale; sale price shown is the price at 25% off",
+  "products": [
+    {
+      "slug": "doljabi-prediction-game",
+      "name": "Doljabi Prediction Game",
+      "name_kr": "돌잡이 예측 게임 카드 세트",
+      "price": 9.9,
+      "sale_price": 7.43,
+      "title": "Doljabi Prediction Game Printable, Korean First Birthday Guessing Cards, Bilingual Korean English, 5x7 8x10 11x14 PDF",
+      "title_len": 117,
+      "tags": [
+        "doljabi game",
+        "doljanchi printable",
+        "korean 1st birthday",
+        "doljabi prediction",
+        "baby 1st birthday",
+        "korean baby party",
+        "bilingual printable",
+        "korean english",
+        "doljanchi game",
+        "1st birthday game",
+        "printable party game",
+        "korean tradition",
+        "baby shower game"
+      ],
+      "tag_lens": [
+        12,
+        19,
+        19,
+        18,
+        17,
+        17,
+        19,
+        14,
+        14,
+        17,
+        20,
+        16,
+        16
+      ],
+      "images": [
+        {
+          "order": 1,
+          "file": "etsy-ready-pack/doljabi-prediction-game/01-main.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/01-main.jpg",
+          "alt": "Main thumbnail — doljabi table, prediction card, promise band"
+        },
+        {
+          "order": 2,
+          "file": "etsy-ready-pack/doljabi-prediction-game/02-whats-included.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/02-whats-included.jpg",
+          "alt": "What's included and the four trust badges"
+        },
+        {
+          "order": 3,
+          "file": "etsy-ready-pack/doljabi-prediction-game/03-board.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/03-board.jpg",
+          "alt": "The 11x14 doljabi board with six symbols"
+        },
+        {
+          "order": 4,
+          "file": "etsy-ready-pack/doljabi-prediction-game/04-guest-cards.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/04-guest-cards.jpg",
+          "alt": "Two 5x7 prediction cards, one marked"
+        },
+        {
+          "order": 5,
+          "file": "etsy-ready-pack/doljabi-prediction-game/05-bilingual-closeup.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/05-bilingual-closeup.jpg",
+          "alt": "Korean and English in the same row"
+        },
+        {
+          "order": 6,
+          "file": "etsy-ready-pack/doljabi-prediction-game/06-how-to-order.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/06-how-to-order.jpg",
+          "alt": "Order, send, receive in 12-24h"
+        },
+        {
+          "order": 7,
+          "file": "etsy-ready-pack/doljabi-prediction-game/07-sizes-faq.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljabi-prediction-game/07-sizes-faq.jpg",
+          "alt": "Print sizes and three FAQs"
+        }
+      ]
+    },
+    {
+      "slug": "parents-appreciation-card",
+      "name": "Bilingual Parents Appreciation Card",
+      "name_kr": "양가 부모님 한영 감사장",
+      "price": 12.0,
+      "sale_price": 9.0,
+      "title": "Bilingual Parents Thank You Card, Korean English Letter for Bride and Groom Parents, 2 Designs, 5x7 and A4 Printable PDF",
+      "title_len": 120,
+      "tags": [
+        "parents thank you",
+        "korean thank you",
+        "bilingual card",
+        "appreciation card",
+        "wedding parents gift",
+        "korean english card",
+        "printable card",
+        "mother of bride",
+        "groom parents",
+        "korean wedding",
+        "5x7 card",
+        "digital download",
+        "thank you letter"
+      ],
+      "tag_lens": [
+        17,
+        16,
+        14,
+        17,
+        20,
+        19,
+        14,
+        15,
+        13,
+        14,
+        8,
+        16,
+        16
+      ],
+      "images": [
+        {
+          "order": 1,
+          "file": "etsy-ready-pack/parents-appreciation-card/01-main.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/01-main.jpg",
+          "alt": "Main thumbnail — letter card on hanji with envelope and wax seal"
+        },
+        {
+          "order": 2,
+          "file": "etsy-ready-pack/parents-appreciation-card/02-whats-included.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/02-whats-included.jpg",
+          "alt": "What's included and the four trust badges"
+        },
+        {
+          "order": 3,
+          "file": "etsy-ready-pack/parents-appreciation-card/03-two-designs.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/03-two-designs.jpg",
+          "alt": "Design 01 bride's parents, Design 02 groom's parents"
+        },
+        {
+          "order": 4,
+          "file": "etsy-ready-pack/parents-appreciation-card/04-both-languages.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/04-both-languages.jpg",
+          "alt": "One card, Korean and English, with three notes"
+        },
+        {
+          "order": 5,
+          "file": "etsy-ready-pack/parents-appreciation-card/05-what-it-says.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/05-what-it-says.jpg",
+          "alt": "The Korean and English wording, line by line"
+        },
+        {
+          "order": 6,
+          "file": "etsy-ready-pack/parents-appreciation-card/06-how-to-order.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/06-how-to-order.jpg",
+          "alt": "Order, send, receive in 12-24h"
+        },
+        {
+          "order": 7,
+          "file": "etsy-ready-pack/parents-appreciation-card/07-sizes-faq.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/parents-appreciation-card/07-sizes-faq.jpg",
+          "alt": "Print sizes and three FAQs"
+        }
+      ]
+    },
+    {
+      "slug": "3gen-bundle",
+      "name": "3-Generation Ceremony Bundle",
+      "name_kr": "3세대 한영 의례 번들",
+      "price": 66.0,
+      "sale_price": 49.5,
+      "title": "3-Generation Korean Ceremony Bundle, Paebaek Pyebaek Guide, Doljanchi Set, Hwangap 60th Birthday Kit, Bilingual Printable PDF",
+      "title_len": 125,
+      "tags": [
+        "korean ceremony",
+        "3 generation bundle",
+        "paebaek pyebaek",
+        "doljanchi set",
+        "hwangap invitation",
+        "korean 60th birthday",
+        "bilingual printable",
+        "korean wedding",
+        "korean family",
+        "doljabi board",
+        "printable bundle",
+        "korean tradition",
+        "ceremony printable"
+      ],
+      "tag_lens": [
+        15,
+        19,
+        15,
+        13,
+        18,
+        20,
+        19,
+        14,
+        13,
+        13,
+        16,
+        16,
+        18
+      ],
+      "images": [
+        {
+          "order": 1,
+          "file": "etsy-ready-pack/3gen-bundle/01-main.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/01-main.jpg",
+          "alt": "Main thumbnail — the whole set on a table"
+        },
+        {
+          "order": 2,
+          "file": "etsy-ready-pack/3gen-bundle/02-whats-included.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/02-whats-included.jpg",
+          "alt": "Seven file groups and the four trust badges"
+        },
+        {
+          "order": 3,
+          "file": "etsy-ready-pack/3gen-bundle/03-three-ceremonies.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/03-three-ceremonies.jpg",
+          "alt": "Six pieces from the three ceremonies"
+        },
+        {
+          "order": 4,
+          "file": "etsy-ready-pack/3gen-bundle/04-paebaek-pyebaek.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/04-paebaek-pyebaek.jpg",
+          "alt": "The paebaek / pyebaek guide card"
+        },
+        {
+          "order": 5,
+          "file": "etsy-ready-pack/3gen-bundle/05-bilingual.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/05-bilingual.jpg",
+          "alt": "Korean and English on invitation, letter and sign"
+        },
+        {
+          "order": 6,
+          "file": "etsy-ready-pack/3gen-bundle/06-how-to-order.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/06-how-to-order.jpg",
+          "alt": "Order, send, receive in 12-24h"
+        },
+        {
+          "order": 7,
+          "file": "etsy-ready-pack/3gen-bundle/07-bundle-price.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/3gen-bundle/07-bundle-price.jpg",
+          "alt": "Bought separately $66.00 — bundle $49.50"
+        }
+      ],
+      "option_b": {
+        "price": 78.0,
+        "sale_price": 58.5
+      }
+    },
+    {
+      "slug": "hwangap-70th-80th",
+      "name": "Hwangap · Chilsun · Palsun Set",
+      "name_kr": "환갑·칠순·팔순 한영 의례 세트",
+      "price": 31.9,
+      "sale_price": 23.93,
+      "title": "Hwangap Chilsun Palsun Invitation Set, Korean 60th 70th 80th Birthday Kit, Bilingual Korean English, Banner Sign Letter",
+      "title_len": 119,
+      "tags": [
+        "hwangap invitation",
+        "korean 60th birthday",
+        "chilsun palsun",
+        "korean 70th birthday",
+        "korean 80th birthday",
+        "bilingual invitation",
+        "korean birthday",
+        "welcome sign",
+        "party banner",
+        "korean english",
+        "printable set",
+        "favor tags",
+        "order of ceremony"
+      ],
+      "tag_lens": [
+        18,
+        20,
+        14,
+        20,
+        20,
+        20,
+        15,
+        12,
+        12,
+        14,
+        13,
+        10,
+        17
+      ],
+      "images": [
+        {
+          "order": 1,
+          "file": "etsy-ready-pack/hwangap-70th-80th/01-main.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/01-main.jpg",
+          "alt": "Main thumbnail — the eight-piece set laid out"
+        },
+        {
+          "order": 2,
+          "file": "etsy-ready-pack/hwangap-70th-80th/02-whats-included.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/02-whats-included.jpg",
+          "alt": "Eight pieces and the four trust badges"
+        },
+        {
+          "order": 3,
+          "file": "etsy-ready-pack/hwangap-70th-80th/03-invitation.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/03-invitation.jpg",
+          "alt": "The invitation, and 60th / 70th / 80th"
+        },
+        {
+          "order": 4,
+          "file": "etsy-ready-pack/hwangap-70th-80th/04-what-else.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/04-what-else.jpg",
+          "alt": "Banner, welcome sign, letter, order card, planner"
+        },
+        {
+          "order": 5,
+          "file": "etsy-ready-pack/hwangap-70th-80th/05-bilingual.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/05-bilingual.jpg",
+          "alt": "The card's Korean and English lines"
+        },
+        {
+          "order": 6,
+          "file": "etsy-ready-pack/hwangap-70th-80th/06-how-to-order.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/06-how-to-order.jpg",
+          "alt": "Order, send, receive in 12-24h"
+        },
+        {
+          "order": 7,
+          "file": "etsy-ready-pack/hwangap-70th-80th/07-sizes-faq.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/hwangap-70th-80th/07-sizes-faq.jpg",
+          "alt": "Print sizes and three FAQs"
+        }
+      ]
+    },
+    {
+      "slug": "doljanchi-set",
+      "name": "Doljanchi · Baek-il Ceremony Set",
+      "name_kr": "돌잔치·백일 한영 의례 세트",
+      "price": 20.9,
+      "sale_price": 15.68,
+      "title": "Korean Doljanchi Baek-il Kit, First Birthday Invitation and Doljabi Board, Welcome Sign, Bilingual Korean English Printable",
+      "title_len": 123,
+      "tags": [
+        "doljanchi invitation",
+        "baek il invitation",
+        "korean 1st birthday",
+        "doljabi board",
+        "korean baby party",
+        "bilingual printable",
+        "welcome sign",
+        "first birthday",
+        "korean english",
+        "favor tags",
+        "printable set",
+        "baby 100 days",
+        "korean tradition"
+      ],
+      "tag_lens": [
+        20,
+        18,
+        19,
+        13,
+        17,
+        19,
+        12,
+        14,
+        14,
+        10,
+        13,
+        13,
+        16
+      ],
+      "images": [
+        {
+          "order": 1,
+          "file": "etsy-ready-pack/doljanchi-set/01-main.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/01-main.jpg",
+          "alt": "Main thumbnail — doljabi table and the invitation"
+        },
+        {
+          "order": 2,
+          "file": "etsy-ready-pack/doljanchi-set/02-whats-included.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/02-whats-included.jpg",
+          "alt": "Eight pieces and the four trust badges"
+        },
+        {
+          "order": 3,
+          "file": "etsy-ready-pack/doljanchi-set/03-doljabi-board.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/03-doljabi-board.jpg",
+          "alt": "The 11x14 doljabi board"
+        },
+        {
+          "order": 4,
+          "file": "etsy-ready-pack/doljanchi-set/04-invitation-sign.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/04-invitation-sign.jpg",
+          "alt": "Invitation and welcome sign"
+        },
+        {
+          "order": 5,
+          "file": "etsy-ready-pack/doljanchi-set/05-doljanchi-baekil.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/05-doljanchi-baekil.jpg",
+          "alt": "Doljanchi and baek-il invitations side by side"
+        },
+        {
+          "order": 6,
+          "file": "etsy-ready-pack/doljanchi-set/06-how-to-order.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/06-how-to-order.jpg",
+          "alt": "Order, send, receive in 12-24h"
+        },
+        {
+          "order": 7,
+          "file": "etsy-ready-pack/doljanchi-set/07-sizes-faq.jpg",
+          "url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/doljanchi-set/07-sizes-faq.jpg",
+          "alt": "Print sizes and three FAQs"
+        }
+      ]
+    }
+  ]
+}
