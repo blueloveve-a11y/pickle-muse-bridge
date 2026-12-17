@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-17T20:23:00+09:00",
+  "updated_at": "2026-12-18T08:42:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-gaegeum-blog-03-20261218",
+      "title": "코엔·개금진 블로그 3호 원고(그림 전환 신호·고유수용감각 몸놀이) + 수채화 삽화 4장 (GEO·맘카페 4대 표준)",
+      "commit": "0a1fd74",
+      "files": [
+        "blog-content/koen/koen-03-visual-schedule-transition.md",
+        "blog-content/koen/images/koen-03-1.png",
+        "blog-content/koen/images/koen-03-2.png",
+        "blog-content/gaegeum/gaegeum-03-body-awareness-play.md",
+        "blog-content/gaegeum/images/gaegeum-03-1.png",
+        "blog-content/gaegeum/images/gaegeum-03-2.png"
+      ]
+    },
+    {
+      "id": "voicevoucher-b2b-outreach-20261218",
+      "title": "보이스바우처 B2B 원장님 직통 영업 카드뉴스 2종 + 카톡·문자·이메일·60초 상담 스크립트 팩",
+      "commit": "da25a88",
+      "files": [
+        "promo/voicevoucher/vv-sales-card-1-painpoint.png",
+        "promo/voicevoucher/vv-sales-card-2-no-sub.png",
+        "promo/voicevoucher/voicevoucher_b2b_outreach_scripts_2026-12-18.md"
+      ]
+    },
     {
       "id": "jeonggwan-haeoreum-readability-redesign-20261217",
       "title": "정관·해오름 가독성·이미지 리디자인 (정관 기존 6장 삭제 및 확정 2컷 반영, 본문 17px·행간 1.85)",
