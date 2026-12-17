@@ -531,7 +531,7 @@ def sc_friday(cap=None, cy=790, cap_size=88, clock="5:58", tag="FRIDAY"):
 
     def f(fr, lt, dur):
         pulse = 1.0 + 0.012 * math.sin(lt * 9)
-        lay = Image.new("RGBA", (W, 520), (0, 0, 0, 0))
+        lay = Image.new("RGBA", (W, 600), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
         d.text((W / 2, 74), tag, font=FI(56, 700), fill=(140, 152, 190), anchor="mm")
         d.text((W / 2, 296), clock, font=F(int(300 * pulse)), fill=WHITE, anchor="mm",
