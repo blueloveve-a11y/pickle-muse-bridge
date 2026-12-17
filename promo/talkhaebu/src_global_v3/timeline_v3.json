@@ -1,0 +1,272 @@
+{
+ "name": "tiktok-global-roast-v3-work",
+ "tempo": 1.25,
+ "gap": 0.05,
+ "duration": 24.634,
+ "segments": [
+  {
+   "id": "h1",
+   "sec": "hook",
+   "audio": "tts/h1.wav",
+   "start": 0.0,
+   "dur": 1.8175,
+   "cap": [
+    "YOUR WORK CHAT",
+    "has [3 TYPES]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "h2",
+   "sec": "hook",
+   "audio": "tts/h2.wav",
+   "start": 1.8675,
+   "dur": 1.5022,
+   "cap": [
+    "you already",
+    "[know who]"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 3.4197,
+   "dur": 1.31,
+   "cap": [
+    "TYPE 1",
+    "THE SOUNDS GOOD",
+    "GHOST"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 4.7797,
+   "dur": 1.5488,
+   "cap": [
+    "REPLIES IN",
+    "{0.4 SECONDS}"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 6.3785,
+   "dur": 1.1554,
+   "cap": [
+    "DELIVERS IN",
+    "[NEVER]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 7.5839,
+   "dur": 1.0174,
+   "cap": [
+    "TYPE 1 · CONFIRMED"
+   ],
+   "stamp": "THE “SOUNDS GOOD”\nGHOST",
+   "line": 5
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 8.6513,
+   "dur": 1.5948,
+   "cap": [
+    "TYPE 2",
+    "THE 5:58 PM",
+    "FRIDAY NOVELIST"
+   ],
+   "stamp": null,
+   "line": 6
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 10.296,
+   "dur": 0.9998,
+   "cap": [
+    "SILENT",
+    "[ALL WEEK]"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 11.3458,
+   "dur": 1.8601,
+   "cap": [
+    "A NOVEL AT",
+    "{5:58 PM}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 13.2558,
+   "dur": 1.518,
+   "cap": [
+    "TYPE 2 · CONFIRMED"
+   ],
+   "stamp": "THE 5:58 PM\nFRIDAY NOVELIST",
+   "line": 9
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 14.8238,
+   "dur": 1.0717,
+   "cap": [
+    "TYPE 3",
+    "THE “JUST SAW",
+    "THIS!” TRAVELER"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 15.9455,
+   "dur": 0.7499,
+   "cap": [
+    "SEEN",
+    "{TUESDAY}"
+   ],
+   "stamp": null,
+   "line": 11
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 16.7454,
+   "dur": 0.9987,
+   "cap": [
+    "REPLIED",
+    "[THURSDAY]"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 17.794,
+   "dur": 0.8436,
+   "cap": [
+    "{“JUST SAW THIS!!”}"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 18.6876,
+   "dur": 1.2579,
+   "cap": [
+    "TYPE 3 · CONFIRMED"
+   ],
+   "stamp": "THE 3-DAYS-LATER\nTIME TRAVELER",
+   "line": 14
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 19.9955,
+   "dur": 1.203,
+   "cap": [
+    "your chat has",
+    "{ALL THREE}"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 21.2486,
+   "dur": 0.7818,
+   "cap": [
+    "FIND OUT",
+    "[WHO'S WHO]"
+   ],
+   "stamp": null,
+   "line": 16
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 22.0804,
+   "dur": 1.0778,
+   "cap": [
+    "GROUP CHAT",
+    "[ROAST REPORT]"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 23.2082,
+   "dur": 0.4755,
+   "cap": [],
+   "stamp": null,
+   "line": 18
+  }
+ ],
+ "marks": {
+  "h1": 0.0,
+  "h2": 1.8675,
+  "a1": 3.4197,
+  "a2": 4.7797,
+  "a3": 6.3785,
+  "a4": 7.5839,
+  "b1": 8.6513,
+  "b2": 10.296,
+  "b3": 11.3458,
+  "b4": 13.2558,
+  "c1": 14.8238,
+  "c2": 15.9455,
+  "c3": 16.7454,
+  "c4": 17.794,
+  "c5": 18.6876,
+  "d1": 19.9955,
+  "d2": 21.2486,
+  "d3": 22.0804,
+  "d4": 23.2082
+ }
+}

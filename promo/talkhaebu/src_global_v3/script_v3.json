@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v3-work",
+    "concept": "Work / team group chat has 3 types — The \"Sounds Good\" Ghost · The 5:58 PM Friday Novelist · The 3-Days-Later \"Just Saw This!\" Time Traveler (English B-grade dopamine roast short, 20-25s, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics",
+      "no explanatory service introduction",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only)"
+    ],
+    "tempo": 1.25,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "h1",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "Your work chat has three types.",
+      "cap": ["YOUR", "WORK CHAT", "{3 TYPES}"]
+    },
+    {
+      "id": "h2",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "You already know who.",
+      "cap": ["you already", "[know who]"]
+    },
+    {
+      "id": "a1",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "Type one. The Sounds Good Ghost.",
+      "cap": ["TYPE 1", "THE SOUNDS GOOD", "GHOST"]
+    },
+    {
+      "id": "a2",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "Replies in point four seconds.",
+      "cap": ["REPLIES IN", "{0.4 SECONDS}"]
+    },
+    {
+      "id": "a3",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "Delivers in never.",
+      "cap": ["DELIVERS IN", "[NEVER]"]
+    },
+    {
+      "id": "a4",
+      "sec": "type1",
+      "voice": "judge",
+      "spoken": "Sounds Good Ghost. Confirmed.",
+      "cap": ["TYPE 1 · CONFIRMED"],
+      "stamp": "THE “SOUNDS GOOD”\nGHOST"
+    },
+    {
+      "id": "b1",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "Type two. The Friday novelist.",
+      "cap": ["TYPE 2", "THE 5:58 PM", "FRIDAY NOVELIST"]
+    },
+    {
+      "id": "b2",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "Silent all week.",
+      "cap": ["SILENT", "[ALL WEEK]"]
+    },
+    {
+      "id": "b3",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "Then a novel at five fifty eight.",
+      "cap": ["A NOVEL AT", "{5:58 PM}"]
+    },
+    {
+      "id": "b4",
+      "sec": "type2",
+      "voice": "judge",
+      "spoken": "Friday novelist. Confirmed.",
+      "cap": ["TYPE 2 · CONFIRMED"],
+      "stamp": "THE 5:58 PM\nFRIDAY NOVELIST"
+    },
+    {
+      "id": "c1",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "Type three. The time traveler.",
+      "cap": ["TYPE 3", "THE “JUST SAW", "THIS!” TRAVELER"]
+    },
+    {
+      "id": "c2",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "Seen on Tuesday.",
+      "cap": ["SEEN", "{TUESDAY}"]
+    },
+    {
+      "id": "c3",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "Replied on Thursday.",
+      "cap": ["REPLIED", "[THURSDAY]"]
+    },
+    {
+      "id": "c4",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "Just saw this.",
+      "cap": ["{“JUST SAW THIS!!”}"]
+    },
+    {
+      "id": "c5",
+      "sec": "type3",
+      "voice": "judge",
+      "spoken": "Time traveler. Confirmed.",
+      "cap": ["TYPE 3 · CONFIRMED"],
+      "stamp": "THE 3-DAYS-LATER\nTIME TRAVELER"
+    },
+    {
+      "id": "d1",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "Your chat has all three.",
+      "cap": ["your chat has", "{ALL THREE}"]
+    },
+    {
+      "id": "d2",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "Find out who's who.",
+      "cap": ["FIND OUT", "[WHO'S WHO]"]
+    },
+    {
+      "id": "d3",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "Group chat roast report.",
+      "cap": ["GROUP CHAT", "[ROAST REPORT]"]
+    },
+    {
+      "id": "d4",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "Talkhaebu.",
+      "cap": []
+    }
+  ]
+}
