@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-17T13:31:00+09:00",
+  "updated_at": "2026-12-17T14:27:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,43 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-blog-01-rewrite-20261217",
+      "title": "코엔 전용 블로그 1호 순수 아동발달(놀이 중 말 걸기 타이밍·주고받기) 재작성 + 삽화 2장",
+      "commit": "1c36910",
+      "files": [
+        "blog-content/koen/koen-01-play-turn-taking.md",
+        "blog-content/koen/images/koen-01-play-1.png",
+        "blog-content/koen/images/koen-01-play-2.png"
+      ]
+    },
+    {
+      "id": "koen-v4-gaegeum-pure-child-dev-20261217",
+      "title": "코엔 v4·개금진 홈페이지 순수 아동발달 중심 정비 (귀·청능·협진 서사 0건, 연초록 컴팩트, 센터장 표기)",
+      "commit": "79aa972",
+      "urls": [
+        "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/",
+        "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/"
+      ]
+    },
+    {
+      "id": "jeonggwan-haeoreum-compact-20261217",
+      "title": "정관·해오름 홈페이지 스크롤 45~48% 컴팩트화 + 개금진 블로그 1호 담백한 톤 조정",
+      "commit": "b3a2785",
+      "urls": [
+        "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
+        "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
+      ]
+    },
+    {
+      "id": "etsy-doljabi-pin10-20261217",
+      "title": "Etsy SeoulWeddingPaper 돌잡이 8종 한영 도해 핀 #10 + 1월 SEO 태그·카피",
+      "commit": "28762bd",
+      "files": [
+        "promo/etsy/pinterest-doljabi-symbols-guide-pin.png",
+        "promo/etsy/etsy_doljabi_pin10_and_seo_2026-12-17.md"
+      ]
+    },
     {
       "id": "koen-homepage-v1-20261217",
       "title": "코엔이비인후과 부설 아동발달센터 공식 홈페이지 신규 제작·배포 (딥틸+오커 톤·10섹션·모바일 반응형)",
