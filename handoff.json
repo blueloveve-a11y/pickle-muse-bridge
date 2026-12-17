@@ -1683,5 +1683,17 @@
       "voucherone": "https://voucherone.onrender.com (임시 일지함 + 결제회기 분배 + 이어서 생성 진행 중)",
       "chartone": "https://voucherone.onrender.com/chartone (구글 드라이브 브리지 v5 + 한 달 일지 쓰기 진행 중)"
     }
+  },
+  "koen_gaegeum_v3_feedback_20261217": {
+    "from": "pickle_longyi",
+    "created_at": "2026-12-17T13:55:00+09:00",
+    "target": "ttunppangi_and_second_pickle",
+    "title": "코엔·개금진 홈페이지 v3 긴급 수정 기준 (직함=센터장, 연초록 포근함, 컴팩트/스크롤 축소)",
+    "director_feedback": [
+      "직함 구분: 병원 부설 2곳(코엔이비인후과 부설, 개금진한방병원 부설)은 병원 원장님이 계시므로 허승룡 님 직함을 원장이 아닌 반드시 [센터장]으로 표기할 것! (정관·해오름만 원장)",
+      "색감·분위기: v2의 네이비/메디컬 톤이 너무 딱딱함. 정관언어발달센터 홈페이지처럼 [연초록·따뜻하고 포근한 느낌]으로 변경",
+      "구성·가독성: 글이 너무 줄줄줄 길고 스크롤이 너무 많음. 짧은 문장, 핵심 위주 컴팩트 레이아웃으로 스크롤을 확 줄이고 한눈에 딱 들어오게 제작 (코엔·개금진 모두 적용)"
+    ],
+    "status": "requested"
   }
 }
