@@ -1,0 +1,323 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v8-travel",
+ "tempo": 1.28,
+ "gap": 0.05,
+ "duration": 29.345,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.2994,
+   "cap": [
+    "여행 계획 짜다가",
+    "[단톡방 빌런]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.3494,
+   "dur": 1.5553,
+   "cap": [
+    "이 셋만 없으면",
+    "{예약 성공}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.9546,
+   "dur": 0.9402,
+   "cap": [
+    "첫째,",
+    "{검색 1도 안 함}"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 3.9448,
+   "dur": 0.7113,
+   "cap": [
+    "{‘나는 다 좋아ㅎㅎ’}"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 4.7061,
+   "dur": 1.1479,
+   "cap": [
+    "숙소 [정해지니까]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 5.904,
+   "dur": 1.7162,
+   "cap": [
+    "{‘어 나 그 숙소",
+    "별로던데ㅋㅋ’}"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a6",
+   "sec": "type1",
+   "audio": "tts/a6.wav",
+   "start": 7.6702,
+   "dur": 1.7422,
+   "cap": [
+    "그때는 왜",
+    "[다 좋다고] 했냐고"
+   ],
+   "stamp": null,
+   "line": 6
+  },
+  {
+   "id": "a7",
+   "sec": "type1",
+   "audio": "tts/a7.wav",
+   "start": 9.4624,
+   "dur": 1.2278,
+   "cap": [
+    "검색 한 번도 안 하는 다 좋아형"
+   ],
+   "stamp": "검색 1도 안 하는\n다 좋아형",
+   "line": 7
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 10.7402,
+   "dur": 0.9137,
+   "cap": [
+    "둘째,",
+    "{전날 밤 일정 변경형}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 11.7039,
+   "dur": 1.4455,
+   "cap": [
+    "{‘나 내일 못 갈 수도…’}"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 13.1995,
+   "dur": 1.2535,
+   "cap": [
+    "숙소도 렌터카도",
+    "[결제 끝]"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 14.503,
+   "dur": 1.2724,
+   "cap": [
+    "전날 밤 일정 변경형"
+   ],
+   "stamp": "전날 밤\n일정 변경형",
+   "line": 11
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 15.8254,
+   "dur": 1.2062,
+   "cap": [
+    "셋째,",
+    "{정산 회피형}"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 17.0815,
+   "dur": 1.2084,
+   "cap": [
+    "여행은 [신나게 놀고]"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 18.3399,
+   "dur": 1.0172,
+   "cap": [
+    "영수증·계좌 [올리면]"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 19.4071,
+   "dur": 1.2605,
+   "cap": [
+    "읽고 사흘째",
+    "[잠수]"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 20.7176,
+   "dur": 1.0319,
+   "cap": [
+    "여행은 같이 가고",
+    "돈은 [혼자 낸 셈]"
+   ],
+   "stamp": null,
+   "line": 16
+  },
+  {
+   "id": "c6",
+   "sec": "type3",
+   "audio": "tts/c6.wav",
+   "start": 21.7995,
+   "dur": 1.1862,
+   "cap": [
+    "여행 정산 잠수형"
+   ],
+   "stamp": "여행 정산\n잠수형",
+   "line": 17
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 23.0357,
+   "dur": 0.8927,
+   "cap": [
+    "우리 방에도 {한 명} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 23.9784,
+   "dur": 1.4131,
+   "cap": [
+    "누가 여행 제일 많이",
+    "[빼먹었는지]"
+   ],
+   "stamp": null,
+   "line": 19
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 25.4415,
+   "dur": 0.9792,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번 해봐"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 26.4708,
+   "dur": 1.4698,
+   "cap": [
+    "{여행 빼먹기}",
+    "1등 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 21
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 27.9905,
+   "dur": 0.4049,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 22
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.3494,
+  "a1": 2.9546,
+  "a2": 3.9448,
+  "a4": 4.7061,
+  "a5": 5.904,
+  "a6": 7.6702,
+  "a7": 9.4624,
+  "b1": 10.7402,
+  "b3": 11.7039,
+  "b4": 13.1995,
+  "b5": 14.503,
+  "c1": 15.8254,
+  "c2": 17.0815,
+  "c3": 18.3399,
+  "c4": 19.4071,
+  "c5": 20.7176,
+  "c6": 21.7995,
+  "d1": 23.0357,
+  "d2": 23.9784,
+  "d3": 25.4415,
+  "d4": 26.4708,
+  "d5": 27.9905
+ }
+}

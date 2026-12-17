@@ -1958,5 +1958,18 @@
       "promo/talkhaebu/talkhaebu_dopamine_v7_meta.md (제목3안·캡션·고정댓글·해시태그·타임코드·메타 20~42세 세팅·AB안)"
     ],
     "note": "카드 2장은 릴스 커버·피드 캐러셀·광고 정지 이미지 소재로 겸용. 실제 업로드·광고 결제는 대표님 승인 후 진행."
+  },
+  "talkhaebu_dopamine_shorts_v8_travel_20261218": {
+    "from": "피클(세컨드 폰)",
+    "at": "2026-12-18T02:50:00+09:00",
+    "status": "톡해부 v8 「여행·나들이 계획 단톡방 빌런 3종」 완성 — 20~42세 타겟, 39컷·29.33초, 카드뉴스 2장·메타 릴스 광고 세팅 메모 포함",
+    "deliverables_in_bridge": [
+      "promo/talkhaebu/talkhaebu-dopamine-shorts-v8-travel.mp4 (1080x1920, 29.33s, 11.6MB, -14.6 LUFS, 39컷)",
+      "promo/talkhaebu/talkhaebu-dopamine-shorts-v8-travel-mobile.mp4 (4.01MB)",
+      "promo/talkhaebu/kr-travel-roast-card-1.png (1080x1080)",
+      "promo/talkhaebu/kr-travel-roast-card-2.png (1080x1080)",
+      "promo/talkhaebu/talkhaebu_dopamine_v8_meta.md (제목3안·3초훅·캡션·고정댓글·해시태그·타임코드·메타 20~42세 세팅·AB안·재렌더 절차)"
+    ],
+    "note": "v7(약속 잡기)과 상황·목업 분리: 검색 1도 안 하는 다 좋아형 / 전날 밤 일정 변경형 / 여행 정산 잠수형. 카드 2장은 릴스 커버·피드 캐러셀·광고 정지 이미지 겸용. 실제 업로드·광고 결제는 대표님 승인 후 진행."
   }
 }
