@@ -170,6 +170,9 @@
   .hero-card dd:last-child{margin-bottom:0}
   .hero-card .phone{font-family:var(--serif);font-size:20px;color:var(--leaf-deep)}
   .hero-card .phone a{border-bottom:1px solid var(--line-2);padding-bottom:1px}
+  .hero-card--media{padding:0;overflow:hidden;box-shadow:0 12px 30px rgba(39,73,58,.10)}
+  .hero-card--media .hero-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 46%}
+  .hero-card--media dl{padding:16px 20px 18px}
   @media(min-width:900px){
     .hero-in{grid-template-columns:minmax(0,1.5fr) minmax(270px,.7fr);gap:clamp(30px,4vw,60px)}
   }
@@ -272,6 +275,25 @@
   .head-body p{font-size:14.8px;line-height:1.78}
   @media(min-width:860px){.head-grid{grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,3.4vw,44px)}}
 
+  /* tour gallery */
+  .gal{display:grid;gap:12px;margin-top:22px}
+  .shot{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .shot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--mint-2);transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+  .shot:hover img{transform:scale(1.03)}
+  .shot figcaption{padding:12px 15px 14px;display:grid;gap:3px}
+  .shot b{font-family:var(--serif);font-size:14.5px;font-weight:700;color:var(--leaf-deep);letter-spacing:-.02em;line-height:1.4}
+  .shot span{font-size:12.3px;color:var(--muted);line-height:1.62}
+  .shot--wide{grid-column:1/-1}
+  .shot--wide img{aspect-ratio:16/10;object-position:50% 58%}
+  @media(min-width:700px){
+    .gal{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+    .shot--wide img{aspect-ratio:16/9}
+    .shot--tall img{aspect-ratio:4/5}
+    .shot b{font-size:15px}
+  }
+  .gal-note{margin-top:14px;font-size:12.5px;line-height:1.7;color:var(--muted)}
+  .gal-note a{color:var(--leaf);border-bottom:1px solid var(--line-2);padding-bottom:1px}
+
   /* visit */
   .visit{display:grid;gap:22px;margin-top:20px}
   .info{list-style:none;margin:0;padding:0;display:grid;gap:0}
@@ -364,6 +386,7 @@
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#center">센터 소개</a>
+      <a href="#tour">센터 둘러보기</a>
       <a href="#care">상담·치료</a>
       <a href="#head">센터장</a>
       <a href="#visit">오시는 길</a>
@@ -377,6 +400,7 @@
   <div class="mnav" id="mnav">
     <div class="mnav-in">
       <a href="#center">센터 소개</a>
+      <a href="#tour">센터 둘러보기</a>
       <a href="#care">상담·치료</a>
       <a href="#first">첫 방문</a>
       <a href="#head">센터장</a>
@@ -402,7 +426,8 @@
           <a class="btn btn-ghost" href="#visit">오시는 길</a>
         </div>
       </div>
-      <div class="hero-card">
+      <div class="hero-card hero-card--media">
+        <img class="hero-photo" src="img/entrance-hero.webp" width="1200" height="800" alt="개금진한방병원 3층 아동발달 부설센터 입구, '아동발달 부설센터' 사인과 1번 치료실 문" fetchpriority="high" decoding="async" />
         <dl>
           <dt>위치</dt>
           <dd>가야대로 451, 개금메디칼빌딩 3층</dd>
@@ -449,10 +474,42 @@
     </div>
   </section>
 
-  <!-- 02 상담·치료 -->
+  <!-- 02 센터 둘러보기 -->
+  <section class="sec" id="tour" aria-labelledby="tour-title">
+    <div class="wrap row">
+      <div class="idx"><span class="num">02</span><span class="lbl">센터 둘러보기</span></div>
+      <div class="rv">
+        <h2 id="tour-title">아이가 머무는 공간입니다</h2>
+        <p class="lede">상담과 치료가 이루어지는 실제 센터 모습입니다. 처음 오시는 길에 공간을 미리 살펴보세요.</p>
+
+        <div class="gal">
+          <figure class="shot shot--wide">
+            <img src="img/sensory-room.webp" width="1100" height="855" alt="감각통합실 — 그네, 트램폴린, 클라이밍 사다리와 매트가 놓인 넓은 치료 공간" loading="lazy" decoding="async" />
+            <figcaption><b>감각통합실</b><span>그네·트램폴린·클라이밍과 매트로 몸의 균형과 협응을 다룹니다.</span></figcaption>
+          </figure>
+          <figure class="shot shot--tall">
+            <img src="img/entrance-desk.webp" width="900" height="1350" alt="센터 입구 안내데스크와 '아동발달 부설센터' 사인" loading="lazy" decoding="async" />
+            <figcaption><b>센터 입구</b><span>3층 안내데스크 옆, 아동발달 부설센터 사인.</span></figcaption>
+          </figure>
+          <figure class="shot shot--tall">
+            <img src="img/lobby.webp" width="900" height="1350" alt="보호자와 아이가 앉아 기다리는 대기 라운지 소파와 책장" loading="lazy" decoding="async" />
+            <figcaption><b>보호자 대기 라운지</b><span>상담을 기다리는 동안 앉아 쉬는 자리입니다.</span></figcaption>
+          </figure>
+          <figure class="shot shot--tall">
+            <img src="img/therapy-room.webp" width="900" height="1350" alt="언어·인지 치료실의 교구와 그림책이 정리된 수납장과 책상" loading="lazy" decoding="async" />
+            <figcaption><b>언어·인지 치료실</b><span>회기마다 꺼내 쓰는 교구와 그림책이 정리되어 있습니다.</span></figcaption>
+          </figure>
+        </div>
+
+        <p class="gal-note">사진은 센터 공식 사진이며, 네이버 플레이스에서 더 볼 수 있습니다. — <a href="https://map.naver.com/p/entry/place/2045732257" target="_blank" rel="noopener">개금진한방병원 부설 아동발달센터 사진 보기</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 상담·치료 -->
   <section class="sec sec--mint" id="care" aria-labelledby="care-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">02</span><span class="lbl">상담 · 치료</span></div>
+      <div class="idx"><span class="num">03</span><span class="lbl">상담 · 치료</span></div>
       <div class="rv">
         <h2 id="care-title">지금 필요한 것부터 정합니다</h2>
         <p class="lede">영역을 눌러 내용을 확인하실 수 있습니다. 프로그램과 횟수는 상담과 검사 결과를 보고 정합니다.</p>
@@ -486,10 +543,10 @@
     </div>
   </section>
 
-  <!-- 03 첫 방문 -->
+  <!-- 04 첫 방문 -->
   <section class="sec" id="first" aria-labelledby="first-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">03</span><span class="lbl">첫 방문</span></div>
+      <div class="idx"><span class="num">04</span><span class="lbl">첫 방문</span></div>
       <div class="rv">
         <h2 id="first-title">상담부터 치료까지 네 단계</h2>
         <ol class="steps">
@@ -502,10 +559,10 @@
     </div>
   </section>
 
-  <!-- 04 센터장 -->
+  <!-- 05 센터장 -->
   <section class="sec sec--mint" id="head" aria-labelledby="head-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">04</span><span class="lbl">센터장</span></div>
+      <div class="idx"><span class="num">05</span><span class="lbl">센터장</span></div>
       <div class="rv">
         <h2 id="head-title">확인한 다음에 목표를 정합니다</h2>
         <div class="head-grid">
@@ -526,10 +583,10 @@
     </div>
   </section>
 
-  <!-- 05 오시는 길 -->
+  <!-- 06 오시는 길 -->
   <section class="sec" id="visit" aria-labelledby="visit-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">05</span><span class="lbl">오시는 길</span></div>
+      <div class="idx"><span class="num">06</span><span class="lbl">오시는 길</span></div>
       <div class="rv">
         <h2 id="visit-title">개금역 2번 출구에서 53미터</h2>
         <div class="visit">
