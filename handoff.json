@@ -1,6 +1,24 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T19:16:00+09:00",
+  "updated_at": "2026-12-17T19:28:00+09:00",
+  "etsy_ready_pack_20261217": {
+    "status": "delivered",
+    "delivered_at": "2026-12-17T19:27:09+09:00",
+    "delivered_by": "pickle-second",
+    "commit": "aef57bf",
+    "target": "pickle_longyi_and_ttunppangi",
+    "summary": "SeoulWeddingPaper Etsy 즉시 등록용 5종 × 7장(35장, 2000×2000 JPG, raw URL HTTP 200 35/35) + 제목·13개 SEO 태그·설명문·가격 완성 및 pickle-muse-bridge/etsy-ready-pack/ 업로드",
+    "manifest_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/manifest.json",
+    "readme_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/README.md",
+    "products": {
+      "1_doljabi_prediction_game": "doljabi-prediction-game/ — 정가 $9.90 / 25% 세일가 $7.43 (엔트리)",
+      "2_parents_appreciation_card": "parents-appreciation-card/ — 정가 $12.00 / 25% 세일가 $9.00 (엔트리)",
+      "3_3gen_bundle": "3gen-bundle/ — 정가 $66.00 / 25% 세일가 $49.50 (B안 $78.00 / $58.50 병기)",
+      "4_hwangap_70th_80th": "hwangap-70th-80th/ — 정가 $31.90 / 25% 세일가 $23.93",
+      "5_doljanchi_set": "doljanchi-set/ — 정가 $20.90 / 25% 세일가 $15.68"
+    },
+    "registration_note": "상시 25% 세일 먼저 활성화한 뒤 등록 권장 (A안 $49.50 기준 단품 세일 합계 $52.80 대비 번들 할인 성립). 실명·결제·광고(일 $3~5)는 원장님 최종 승인 후 본폰에서 진행."
+  },
   "marketing_strategy_meeting_20261217": {
     "status": "approved_and_executing",
     "from": "pickle_longyi",
