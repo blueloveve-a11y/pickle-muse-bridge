@@ -135,7 +135,7 @@
   .brand-txt{min-width:0}
   .brand-txt b{display:block;font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--green-deep);line-height:1.25;white-space:nowrap;letter-spacing:-.01em}
   .brand-txt span{display:block;font-size:9.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;line-height:1.3}
-  .nav{display:none;margin-left:auto;gap:20px;font-size:14px;font-weight:500;color:var(--ink-2)}
+  .nav{display:none;margin-left:auto;gap:16px;font-size:13.5px;font-weight:500;color:var(--ink-2)}
   .nav a:hover{color:var(--green)}
   .head-tel{display:inline-flex;align-items:center;gap:6px;margin-left:auto;background:var(--green);color:#fff;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:600;white-space:nowrap}
   .head-tel svg{width:13px;height:13px}
@@ -171,6 +171,10 @@
 
   /* board */
   .board{background:linear-gradient(165deg,#FFFFFF 0%,#F0F7F1 100%);border:1px solid var(--line-2);border-radius:20px;padding:14px;box-shadow:0 26px 44px -32px rgba(33,76,56,.38)}
+  .board.has-photo{padding:0;overflow:hidden}
+  .board-photo{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 58%}
+  .board-in{padding:12px 14px 14px}
+  @media(min-width:900px){.board-photo{aspect-ratio:3/2}}
   .board-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:1px 4px 9px;border-bottom:1px solid var(--line)}
   .board-top b{font-size:11px;letter-spacing:.16em;color:var(--green);text-transform:uppercase}
   .live{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 9px;white-space:nowrap}
@@ -224,11 +228,11 @@
   @media(min-width:900px){.vpanel{padding:20px 22px}}
   .vhead h3{font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.45}
   .vhead p{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.55}
-  .vnote{margin-top:10px;font-size:11.5px;line-height:1.6;color:var(--muted)}
+  .vnote{margin-top:12px;font-size:12px;line-height:1.72;color:var(--muted)}
 
   .ptable{width:100%;border-collapse:collapse;margin-top:11px;font-size:13.5px}
   .ptable th{text-align:left;font-size:11px;letter-spacing:.05em;color:var(--green);background:var(--sage);padding:7px 9px;font-weight:700;border-bottom:1px solid var(--line-2)}
-  .ptable td{padding:9px 9px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;color:var(--ink-2)}
+  .ptable td{padding:10px 9px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.68;color:var(--ink-2)}
   .ptable tr:last-child td{border-bottom:0}
   .ptable .sx{font-weight:600;color:var(--ink);width:25%}
   .st{display:inline-block;font-size:10px;font-weight:700;border-radius:999px;padding:2px 6px;margin-right:4px;background:var(--sage);color:var(--green);white-space:nowrap}
@@ -252,7 +256,8 @@
   .pf{display:inline-block;font-size:10px;font-weight:700;border-radius:999px;padding:2px 7px;background:var(--sage);color:var(--green);letter-spacing:.02em}
   .pf.c{background:var(--apricot-soft);color:#9A5B33}
   .pstep h4{margin-top:5px;font-size:13px;font-weight:700;color:var(--ink);line-height:1.4}
-  .pstep p{margin-top:2px;font-size:11.5px;line-height:1.55;color:var(--muted)}
+  .pstep p{margin-top:3px;font-size:12px;line-height:1.7;color:var(--muted)}
+  .pstep .pm{margin-top:6px;font-size:10.5px;font-weight:600;color:var(--green);letter-spacing:.01em}
 
   .disc{display:grid;gap:8px;margin-top:11px}
   @media(min-width:860px){.disc{grid-template-columns:repeat(3,1fr);gap:10px}}
@@ -261,13 +266,38 @@
   .disc h4{margin-top:2px;font-family:var(--serif);font-size:16px;font-weight:600;line-height:1.4}
   .disc .def{margin-top:1px;font-size:12px;color:var(--muted);line-height:1.5}
   .disc dl{margin-top:7px;display:grid;gap:3px}
-  .disc dl div{display:grid;grid-template-columns:36px 1fr;gap:6px;font-size:12px;line-height:1.5}
+  .disc .body{margin-top:7px;font-size:12.5px;line-height:1.78;color:var(--ink-2)}
+  .disc dl div{display:grid;grid-template-columns:36px 1fr;gap:6px;font-size:12px;line-height:1.6}
   .disc dt{color:var(--green);font-weight:700;font-size:11px;padding-top:1px}
   .disc dd{margin:0;color:var(--ink-2)}
   .chips{display:grid;gap:6px;margin-top:10px}
   @media(min-width:860px){.chips{grid-template-columns:repeat(3,1fr)}}
   .chip{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap;background:var(--sage);border-radius:10px;padding:7px 10px;font-size:11.5px;line-height:1.5;color:var(--ink-2)}
   .chip b{color:var(--green-deep);font-weight:700;white-space:nowrap}
+
+  /* ---------- tour gallery ---------- */
+  .gal{display:grid;gap:10px;margin-top:18px}
+  @media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}}
+  .shot{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 30px -28px rgba(33,76,56,.34)}
+  .shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--sage);transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+  .shot:hover img{transform:scale(1.03)}
+  .shot figcaption{padding:12px 14px 15px;display:grid;gap:4px}
+  .shot b{font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--green-deep);line-height:1.42}
+  .shot span{font-size:12.3px;color:var(--muted);line-height:1.66}
+  .gal-note{margin-top:12px;font-size:12px;line-height:1.72;color:var(--muted)}
+  .gal-note a{color:var(--green);font-weight:600;border-bottom:1px solid var(--line-2);padding-bottom:1px}
+  .tour-cta{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+
+  /* ---------- visit guide ---------- */
+  .guide{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+  .guide-h{font-family:var(--serif);font-size:16.5px;font-weight:600;color:var(--green-deep);line-height:1.45}
+  .guide-sub{margin-top:3px;font-size:12.5px;line-height:1.68;color:var(--muted)}
+  .guide-grid{display:grid;gap:9px;margin-top:13px}
+  @media(min-width:760px){.guide-grid{grid-template-columns:repeat(3,1fr);gap:11px}}
+  .guide-grid article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .gk{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--green);background:var(--sage);border-radius:999px;padding:2px 8px}
+  .guide-grid h4{margin-top:6px;font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.45}
+  .guide-grid p{margin-top:4px;font-size:12.5px;line-height:1.78;color:var(--ink-2)}
 
   /* ---------- director ---------- */
   .dir-grid{display:grid;gap:12px;margin-top:16px}
@@ -337,7 +367,7 @@
   .plus::before{left:0;top:6px;width:14px;height:2px}
   .plus::after{left:6px;top:0;width:2px;height:14px}
   details[open] .plus::after{transform:scaleY(0)}
-  details .a{padding:0 12px 11px;font-size:12px;line-height:1.65;color:var(--ink-2)}
+  details .a{padding:0 12px 12px;font-size:12.5px;line-height:1.78;color:var(--ink-2)}
   .blog-band{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--sage);border:1px solid var(--line-2);border-radius:16px;padding:14px 16px}
   .blog-band .k{font-size:10px;letter-spacing:.12em;font-weight:700;color:var(--green);text-transform:uppercase}
   .blog-band h3{margin-top:2px;font-family:var(--serif);font-size:15px;font-weight:600;line-height:1.45}
@@ -398,8 +428,9 @@
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#clinic">클리닉 안내</a>
+      <a href="#tour">센터 둘러보기</a>
       <a href="#director">센터장</a>
-      <a href="#hours">상담 안내·오시는 길</a>
+      <a href="#hours">상담·오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
     <a class="head-tel" href="tel:051-728-1028" aria-label="전화 상담 051-728-1028">
@@ -432,42 +463,38 @@
         </p>
       </div>
 
-      <div class="board" aria-label="센터 안내">
-        <div class="board-top">
-          <b>센터 안내</b>
-          <span class="live"><span class="d" aria-hidden="true"></span>예약제 운영</span>
+      <div class="board has-photo" aria-label="센터 안내">
+        <img class="board-photo" src="img/lobby-hero.webp" width="1200" height="800" alt="코엔이비인후과 로비 — 아치형 대기석과 접수 데스크, 라운드 테이블" fetchpriority="high" decoding="async" />
+        <div class="board-in">
+          <div class="board-top">
+            <b>센터 안내</b>
+            <span class="live"><span class="d" aria-hidden="true"></span>예약제 운영</span>
+          </div>
+          <div class="floors">
+            <div class="fl here">
+              <span class="code">5F</span>
+              <div>
+                <b>아동발달센터 <span class="tag">이 페이지</span></b>
+                <em>언어치료 · 감각통합치료 · 심리평가</em>
+              </div>
+            </div>
+            <div class="fl">
+              <span class="code">3F</span>
+              <div>
+                <b>코엔이비인후과</b>
+                <em>같은 건물 3층 · 접수·외래 진료실</em>
+              </div>
+            </div>
+            <div class="fl">
+              <span class="code">상담</span>
+              <div>
+                <b><a href="tel:051-728-1028">051-728-1028</a></b>
+                <em>전화 상담 · 예약</em>
+              </div>
+            </div>
+          </div>
+          <p class="board-note">상담과 치료는 예약제로 운영합니다. 아이 나이와 걱정되는 장면을 알려주시면 가능한 시간을 안내해 드립니다.</p>
         </div>
-        <div class="floors">
-          <div class="fl here">
-            <span class="code">5F</span>
-            <div>
-              <b>아동발달센터 <span class="tag">이 페이지</span></b>
-              <em>언어치료 · 감각통합치료 · 심리평가</em>
-            </div>
-          </div>
-          <div class="fl">
-            <span class="code">위치</span>
-            <div>
-              <b>정관로 395 금양프라자 5층</b>
-              <em>코엔이비인후과와 같은 건물</em>
-            </div>
-          </div>
-          <div class="fl">
-            <span class="code">주차</span>
-            <div>
-              <b>건물 지하 2·3층</b>
-              <em>면수가 적어 만차 시 모전리공영주차장</em>
-            </div>
-          </div>
-          <div class="fl">
-            <span class="code">상담</span>
-            <div>
-              <b><a href="tel:051-728-1028">051-728-1028</a></b>
-              <em>전화 상담 · 예약</em>
-            </div>
-          </div>
-        </div>
-        <p class="board-note">상담과 치료는 예약제로 운영합니다. 아이 나이와 걱정되는 장면을 알려주시면 가능한 시간을 안내해 드립니다.</p>
       </div>
     </div>
   </section>
@@ -498,7 +525,7 @@
         <div class="vpanel is-on" role="tabpanel" id="panel-path" aria-labelledby="tab-path" tabindex="0">
           <div class="vhead">
             <h3>부모님이 자주 하시는 이야기부터 봅니다</h3>
-            <p>같은 “말이 늦다”는 이야기도 아이마다 막힌 곳이 다릅니다.</p>
+            <p>같은 “말이 늦다”는 이야기도 아이마다 막힌 곳이 다릅니다. 이야기마다 무엇을 확인하고 어디를 목표로 삼는지 정리했습니다.</p>
           </div>
           <table class="ptable">
             <caption class="sr">부모님 고민별 확인 항목과 목표 예시</caption>
@@ -512,55 +539,64 @@
             <tbody>
               <tr>
                 <td class="sx">“두 돌이 지나도 두 낱말을 붙여 말하지 않아요.”</td>
-                <td data-th="확인하는 것">낱말 수, 두 낱말 조합, 몸짓·눈맞춤, 요구하기와 이름대기</td>
-                <td class="tgt" data-th="목표 예시">점심시간에 원하는 반찬을 두 낱말로 요구하기</td>
+                <td data-th="확인하는 것">낱말 수와 두 낱말 조합을 세어 보고, 몸짓·눈맞춤으로 요구하는 방식과 이름 대기, 따라 말하기를 놀이 상황에서 봅니다.</td>
+                <td class="tgt" data-th="목표 예시">점심시간에 원하는 반찬을 두 낱말로 요구하기 — 회기 기록으로 확인</td>
               </tr>
               <tr>
                 <td class="sx">“발음이 새서 무슨 말인지 모르겠어요.”</td>
-                <td data-th="확인하는 것">조음·음운 오류, 말의 속도, 발음할 때의 입 모양 관찰</td>
-                <td class="tgt" data-th="목표 예시">낯선 사람이 알아듣는 정도를 회기마다 기록</td>
+                <td data-th="확인하는 것">조음·음운 오류가 어느 소리에서 나는지, 말의 속도는 어떤지, 발음할 때의 입 모양과 혀의 움직임을 봅니다.</td>
+                <td class="tgt" data-th="목표 예시">낯선 사람이 알아듣는 정도를 회기마다 같은 기준으로 기록</td>
               </tr>
               <tr>
                 <td class="sx">“지시를 못 따르는 때가 있어요.”</td>
-                <td data-th="확인하는 것">수용언어 수준, 청각적 주의, 놀이 상황에서의 반응</td>
-                <td class="tgt" data-th="목표 예시">두 단계 지시를 듣고 수행하기</td>
+                <td data-th="확인하는 것">한 지시·두 단계 지시를 어디까지 알아듣는지, 청각적 주의가 얼마나 유지되는지, 놀이 중 반응을 봅니다.</td>
+                <td class="tgt" data-th="목표 예시">두 단계 지시를 듣고 순서대로 수행하기</td>
               </tr>
               <tr>
                 <td class="sx">“소리와 촉감에 예민하고 가만히 있기 어려워요.”</td>
-                <td data-th="확인하는 것">감각 반응과 조절, 일상 수행, 또래 상황에서의 반응</td>
+                <td data-th="확인하는 것">소리·촉감·움직임에 어떻게 반응하는지, 일상 수행(옷 입기·식사)은 어떤지, 또래 상황에서의 반응을 봅니다.</td>
                 <td class="tgt" data-th="목표 예시">옷 입기·식사·놀이 장면에서 스스로 조절하기</td>
               </tr>
             </tbody>
           </table>
-          <p class="vnote">네 가지 중 하나만 해당해도 상담은 충분합니다. 검사 없이 치료부터 권하지 않습니다.</p>
+          <div class="chips">
+            <span class="chip"><b>이런 이야기도</b> 낯선 곳에서 말이 줄어드는 아이</span>
+            <span class="chip"><b>이런 이야기도</b> 또래와 어울기 어려운 아이</span>
+            <span class="chip"><b>이런 이야기도</b> 같은 놀이만 반복하는 아이</span>
+          </div>
+          <p class="vnote">네 가지 중 하나만 해당해도 상담은 충분합니다. 검사 없이 치료부터 권하지 않습니다. 어느 영역부터 볼지는 상담에서 함께 정합니다.</p>
         </div>
 
         <!-- panel 2 -->
         <div class="vpanel" role="tabpanel" id="panel-proto" aria-labelledby="tab-proto" tabindex="0" hidden>
           <div class="vhead">
             <h3>전화 한 통에서 치료까지 이어집니다</h3>
-            <p>상담에서 정한 목표와 방법으로 회기를 진행합니다.</p>
+            <p>상담에서 정한 목표와 방법으로 회기를 진행합니다. 단계마다 무엇을 확인하는지 정리했습니다.</p>
           </div>
           <ol class="proto">
             <li class="pstep">
               <span class="pf">01</span>
               <h4>전화 문의</h4>
               <p>아이 나이와 걱정되는 장면을 듣고 상담 시간을 정합니다.</p>
+              <p class="pm">확인 · 아이 나이, 걱정되는 장면</p>
             </li>
             <li class="pstep">
               <span class="pf">02</span>
               <h4>초기 상담</h4>
               <p>발달 이력과 지금 걱정되는 장면을 듣습니다. 첫 시간은 보호자와 함께 앉습니다.</p>
+              <p class="pm">확인 · 가정·기관에서의 모습</p>
             </li>
             <li class="pstep">
               <span class="pf">03</span>
               <h4>언어·감각·심리 평가</h4>
               <p>수용·표현 언어와 조음, 감각 반응을 보고, 필요하면 1급 임상심리사가 <span class="nw">WPPSI-IV</span>·<span class="nw">K-WISC</span>·<span class="nw">SMS</span>를 시행합니다.</p>
+              <p class="pm">확인 · 언어 수준, 감각 반응</p>
             </li>
             <li class="pstep">
               <span class="pf c">04</span>
               <h4>개별 치료</h4>
               <p>목표를 서면으로 정하고 회기마다 기록합니다. 정한 시점에 같은 기준으로 다시 확인합니다.</p>
+              <p class="pm">확인 · 목표 대비 변화</p>
             </li>
           </ol>
           <p class="vnote">검사 종류·소요 시간·회기 구성은 아이 상태와 목표에 따라 상담에서 정합니다. 하지 않는 검사를 하는 것처럼 안내하지 않습니다.</p>
@@ -577,6 +613,7 @@
               <span class="dk">Speech &amp; Language</span>
               <h4>언어치료</h4>
               <p class="def">듣고, 이해하고, 표현하는 힘</p>
+              <p class="body">말이 늦는 아이, 발음이 부정확한 아이, 말은 하지만 대화가 이어지지 않는 아이에게 도움이 됩니다. 낱말을 몇 개 아는지보다 그 말을 생활에서 어떻게 쓰는지를 먼저 보고, 요구하기·대답하기·차례 주고받기·문장 늘리기의 순서로 목표를 세웁니다. 아이가 좋아하는 놀이와 그림책 속에서 연습하고, 발음이 뭉개지면 조음·음운 연습을 함께 합니다.</p>
               <dl>
                 <div><dt>대상</dt><dd>말이 늦는 아이, 발음이 부정확한 아이, 말이 막히는 아이</dd></div>
                 <div><dt>내용</dt><dd>수용·표현 언어, 조음·음운, 화용언어, 유창성</dd></div>
@@ -587,6 +624,7 @@
               <span class="dk">Sensory Integration</span>
               <h4>감각통합치료</h4>
               <p class="def">몸에서 들어오는 감각을 정리하는 힘</p>
+              <p class="body">소리·촉감·움직임 자극에 예민하거나 둔하게 반응하는 아이, 가만히 있기 어렵고 자꾸 부딪히는 아이, 몸의 균형과 협응이 서툰 아이에게 도움이 됩니다. 그네·매트·균형 활동 같은 놀이로 감각을 정리하는 힘을 키우고, 몸이 안정되면 앉아서 시선을 맞추고 말에 반응하는 힘도 함께 자랍니다. 달라진 점은 단추 채우기, 옷 입기, 놀이터 기구 타기처럼 생활 장면에서 확인합니다.</p>
               <dl>
                 <div><dt>대상</dt><dd>소리·촉감에 예민한 아이, 움직임 조절이 어려운 아이</dd></div>
                 <div><dt>내용</dt><dd>전정·고유수용·촉각 감각을 놀이로 다룸</dd></div>
@@ -597,6 +635,7 @@
               <span class="dk">Psychology</span>
               <h4>심리평가</h4>
               <p class="def">지능·사회성숙도 검사와 놀이 관찰</p>
+              <p class="body">지능과 사회성숙도를 같은 기준으로 확인해, 지금 아이가 어디에 서 있는지 정리합니다. 검사실 장면만 보지 않고 부모님께 들은 생활 모습과 놀이 관찰을 함께 놓고 해석합니다. 결과는 이름을 붙이는 데서 끝내지 않고, 치료 목표를 어디부터 세울지와 가정에서 무엇을 함께 연습할지로 이어집니다.</p>
               <dl>
                 <div><dt>시행</dt><dd>1급 임상심리사</dd></div>
                 <div><dt>도구</dt><dd>WPPSI-IV · K-WISC · SMS</dd></div>
@@ -609,17 +648,58 @@
             <span class="chip"><b>놀이·그림책 활동</b> 아이가 좋아하는 놀이와 그림책 속에서 목표에 다가갑니다</span>
             <span class="chip"><b>발달·언어 선별</b> 수용·표현, 어휘, 문장, 발음, 대화 주고받기</span>
           </div>
-          <p class="vnote">회기에서 다룬 내용은 가정과 기관에서 이어갈 수 있게 정리해 드립니다.</p>
+          <p class="vnote">회기에서 다룬 내용은 가정과 기관에서도 이어갈 수 있게 정리해 드립니다. 영역이 겹쳐 보이면 우선순위를 정해 함께 진행합니다.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 02 DIRECTOR -->
-  <section class="sec wash" id="director">
+  <!-- 02 TOUR -->
+  <section class="sec wash" id="tour" aria-labelledby="tour-title">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">02 · Director</div>
+        <div class="eyebrow">02 · Tour</div>
+        <h2 id="tour-title">아이가 머무는 공간을 먼저 보여드립니다</h2>
+        <p>처음 오시는 길에 낯설지 않도록, 센터가 있는 건물의 실제 모습을 담았습니다. 출입구와 5층 센터 문, 아치형 복도입니다.</p>
+      </div>
+
+      <div class="gal">
+        <figure class="shot">
+          <img src="img/entrance.webp" width="960" height="1200" alt="코엔이비인후과·수면다원센터 안내가 붙은 유리 출입구" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>건물 출입구</b>
+            <span>코엔이비인후과·수면다원센터 유리문입니다. 같은 건물 5층으로 올라오시면 됩니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/door.webp" width="960" height="1200" alt="층별 안내가 붙은 5층 유리문 — 5층 센터로 안내되어 있습니다" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>5층 센터 입구</b>
+            <span>문 옆 층 안내에 5층 센터가 표시되어 있습니다. 엘리베이터에서 5층으로 오시면 바로 보입니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/corridor.webp" width="960" height="1200" alt="둥근 아치가 이어지는 복도와 벤치, 수납 선반" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>아치형 복도</b>
+            <span>아치가 이어지는 복도에 벤치와 수납 선반이 있습니다. 이동하는 동안 잠깐 쉬어 갈 수 있습니다.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="gal-note">사진은 코엔이비인후과가 공개한 공식 사진입니다. 상담과 치료는 예약제로 진행하며, 방문 전 전화로 시간을 확인해 주세요. — <a href="https://pcmap.place.naver.com/place/21536011/photo" target="_blank" rel="noopener">네이버 플레이스에서 사진 더 보기</a></p>
+      <div class="tour-cta">
+        <a class="btn btn-sm btn-2" href="#hours">상담 안내·오시는 길 보기</a>
+        <a class="btn btn-sm" href="tel:051-728-1028">전화 상담 051-728-1028</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 DIRECTOR -->
+  <section class="sec" id="director">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">03 · Director</div>
         <h2>허승룡 센터장과 임상 기준</h2>
       </div>
 
@@ -669,12 +749,13 @@
     </div>
   </section>
 
-  <!-- 03 HOURS & LOCATION -->
-  <section class="sec" id="hours">
+  <!-- 04 HOURS & LOCATION -->
+  <section class="sec wash" id="hours">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">03 · Hours &amp; Location</div>
+        <div class="eyebrow">04 · Hours &amp; Location</div>
         <h2>상담 안내 · 오시는 길</h2>
+        <p>예약 방법과 첫 방문에 필요한 것, 주차와 오시는 길을 한 번에 정리했습니다.</p>
       </div>
 
       <div class="visit-grid">
@@ -740,14 +821,51 @@
           </dl>
         </div>
       </div>
+
+      <div class="guide">
+        <h3 class="guide-h">첫 방문 · 이용 안내</h3>
+        <p class="guide-sub">처음 오시는 보호자가 가장 많이 묻는 것부터 정리했습니다.</p>
+        <div class="guide-grid">
+          <article>
+            <span class="gk">예약</span>
+            <h4>전화로 시간을 정합니다</h4>
+            <p>상담과 치료는 예약제입니다. 아이 나이와 걱정되는 장면을 알려주시면 가능한 시간을 안내해 드립니다. 시간을 바꾸셔야 하면 미리 전화 주세요.</p>
+          </article>
+          <article>
+            <span class="gk">첫 상담</span>
+            <h4>첫 시간은 보호자와 함께</h4>
+            <p>아이가 공간과 사람에 익숙해지는 시간을 먼저 둡니다. 첫 시간은 보호자와 함께 앉는 것부터 시작하고, 다른 기관에서 받은 검사 결과가 있으면 함께 보여 주세요.</p>
+          </article>
+          <article>
+            <span class="gk">준비</span>
+            <h4>이야기해 주시면 좋은 것</h4>
+            <p>아이 나이, 언제부터였는지, 가정과 어린이집·유치원에서의 모습을 말씀해 주시면 상담이 짧아집니다. 아이가 좋아하는 놀이나 그림책이 있으면 알려 주세요.</p>
+          </article>
+          <article>
+            <span class="gk">주차</span>
+            <h4>지하 2·3층, 만차 시 공영주차장</h4>
+            <p>건물 지하 2·3층에 주차할 수 있습니다. 면수가 적어 만차가 잦으니 시간 여유를 두고 오시고, 만차 시 모전리공영주차장(유료)을 이용해 주세요.</p>
+          </article>
+          <article>
+            <span class="gk">비용</span>
+            <h4>검사·회기 구성에 따라 안내</h4>
+            <p>검사 항목과 회기 구성에 따라 달라 상담과 검사 후 안내드립니다. 상담 전에 전화로 먼저 물어보셔도 됩니다.</p>
+          </article>
+          <article>
+            <span class="gk">기록</span>
+            <h4>회기마다 남기는 기록</h4>
+            <p>정한 목표와 회기 내용, 달라진 점을 기록해 다음 목표에 반영합니다. 가정과 기관에서 이어갈 방법도 함께 정리해 드립니다.</p>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- 04 FAQ + BLOG -->
-  <section class="sec wash" id="faq">
+  <!-- 05 FAQ + BLOG -->
+  <section class="sec" id="faq">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">04 · FAQ</div>
+        <div class="eyebrow">05 · FAQ</div>
         <h2>자주 묻는 질문</h2>
         <p>상담 전에 많이 물으시는 질문입니다. 더 궁금한 점은 전화로 물어보셔도 됩니다.</p>
       </div>
@@ -776,6 +894,10 @@
         <details>
           <summary><span class="qn">Q6</span>주차와 오시는 길은 어떻게 되나요?<span class="plus" aria-hidden="true"></span></summary>
           <div class="a">정관로 395 금양프라자 5층입니다. 건물 지하 2·3층에 주차할 수 있고, 만차 시 모전리공영주차장(유료)을 이용해 주세요. 솔마루공원 정류장에서 내리면 건물이 바로 앞입니다.</div>
+        </details>
+        <details>
+          <summary><span class="qn">Q7</span>비용은 어떻게 확인하나요?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="a">검사 항목과 회기 구성에 따라 달라 상담과 검사 후 안내드립니다. 상담 전에 전화(051-728-1028)로 먼저 물어보셔도 됩니다.</div>
         </details>
       </div>
 
@@ -831,6 +953,7 @@
       <div class="fb">코엔이비인후과 부설 아동발달센터 <span style="font-family:var(--sans);font-size:10.5px;color:var(--muted);font-weight:500">5F</span></div>
       <nav class="fnav" aria-label="페이지 안내">
         <a href="#clinic">클리닉 안내</a>
+        <a href="#tour">센터 둘러보기</a>
         <a href="#director">센터장</a>
         <a href="#hours">상담 안내·오시는 길</a>
         <a href="#faq">자주 묻는 질문</a>
