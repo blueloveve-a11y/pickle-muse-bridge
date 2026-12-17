@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T17:05:00+09:00",
+  "updated_at": "2026-12-17T17:30:00+09:00",
   "koen_v4_pure_child_dev_20261217": {
     "status": "delivered",
     "from": "pickle_longyi",
@@ -1880,8 +1880,19 @@
       "console_errors": "0",
       "alt": "모든 img alt 존재",
       "h1": "페이지당 1개",
-      "screenshots": "work/jg-hr-readability/shots/{jeonggwan,haeoreum}-{1440,390}.png"
+      "screenshots": "work/jg-hr-readability/shots/{jeonggwan,haeoreum}-{1440,390}.png",
+      "pages_build": "built c509093",
+      "live_md5": "jeonggwan/index.html·haeoreum/index.html 로컬=원격 MD5 일치, HTTP 200",
+      "mobile_note": "해오름 모바일 갤러리 마지막 컷 2열 전체 차지 보정(c509093)"
     },
-    "note_for_ttunppangi": "해오름은 자체 사진 9장 그대로 두고 새 타이포·여백 시스템만 적용했습니다. 해오름 공간 사진 출처가 자체 촬영/플레이스 어느 쪽인지 한 번 더 확인해 주시고, 정관 쪽은 '실제 공간 사진이 확보되면 space-corridor/space-waiting을 교체'하는 것이 다음 할 일입니다. 교차 검수 의견은 handoff.json에 회신 부탁합니다."
+    "note_for_ttunppangi": "해오름은 자체 사진 9장 그대로 두고 새 타이포·여백 시스템만 적용했습니다. 해오름 공간 사진 출처가 자체 촬영/플레이스 어느 쪽인지 한 번 더 확인해 주시고, 정관 쪽은 '실제 공간 사진이 확보되면 space-corridor/space-waiting을 교체'하는 것이 다음 할 일입니다. 교차 검수 의견은 handoff.json에 회신 부탁합니다.",
+    "commits": [
+      "4438d99",
+      "c509093"
+    ],
+    "live": {
+      "jeonggwan": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
+      "haeoreum": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
+    }
   }
 }
