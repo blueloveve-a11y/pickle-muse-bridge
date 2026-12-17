@@ -179,8 +179,8 @@ def card1():
 
     y = 214
     txt(d, (88, y), "월말 엑셀 올리면", serif(78), CHAR, bold=1)
-    txt(d, (88, y + 100), "HWP 사유서 1쪽", serif(78), CHAR, bold=1)
-    wl = txt(d, (88, y + 200), "자동 완성", serif(78), SAGE, bold=1)
+    txt(d, (88, y + 100), "HWP 일지·일정표", serif(78), CHAR, bold=1)
+    wl = txt(d, (88, y + 200), "10분 완성", serif(78), SAGE, bold=1)
     d.rectangle([88, y + 296, 88 + wl, y + 304], fill=APRI)
 
     para(d, (88, 548), "발달재활·지역사회서비스 본인부담금부터\n교육청 마중물 서류까지 한 번에 정리합니다.",
@@ -218,13 +218,13 @@ def card1():
 
     # right side checklist
     cx, cy = 636, 700
-    for s in ("연속 수업은 자동 제외", "시간 겹침·보강·소급 판별", "일괄결제 사유까지 작성"):
+    for s in ("이상결제 대상 자동 탐지", "빈 사유서 양식 산출", "사유·일시는 센터 직접"):
         check(d, cx + 13, cy + 15, 13, SAGE)
         txt(d, (cx + 44, cy), s, sans(23), SOFT)
         cy += 56
     txt(d, (cx, cy + 26), "HWP 1쪽 · 인쇄 규격 그대로", sans(22), SAGE, bold=1)
 
-    footer(d, W, "센터 맞춤 수주형 · 일시불 140만 원", "01 / 04", 972)
+    footer(d, W, "일시불 도입 · 구독료 없음 · 직접 상담 후 안내", "01 / 04", 972)
     save(img, "voicevoucher-card-1.png")
 
 
@@ -274,7 +274,7 @@ def card3():
 
     blocks = [
         ("01", "월말 엑셀 → HWP 1쪽 맞춤",
-         "연속 수업은 제외하고, 시간 겹침·보강·소급·일괄결제 사유를 자동으로 판별해 작성합니다."),
+         "이상결제 대상을 자동으로 찾아 빈 사유서 양식까지 냅니다. 사유·일시는 센터가 직접 적습니다."),
         ("02", "음성·단어 메모 → 2~3줄 임상 일지",
          "치료사가 폰이나 PC에 남긴 메모를 AI가 상투구 없이 회기별 문장으로 정리합니다."),
         ("03", "작성률·서명률 한눈에",
@@ -308,19 +308,14 @@ def card4():
     card_rect(d, card, 30, WHITE, SAGE_T, 3, (237, 232, 222), 5)
 
     px = 136
-    txt(d, (px, 410), "정가", sans(24), MUTED)
-    wreg = txt(d, (px + 50, 406), "1,700,000원", sans(32), MUTED)
-    d.line([(px + 50, 428), (px + 50 + wreg, 428)], fill=MUTED, width=3)
+    txt(d, (px, 412), "구독료 없이 한 번 도입하는 방식", sans(26), MUTED)
+    txt(d, (px - 6, 456), "일시불 도입", serif(88), SAGE, bold=1)
 
-    txt(d, (px - 6, 460), "1,400,000", serif(92), SAGE, bold=1)
-    wnum = tlen(d, "1,400,000", serif(92))
-    txt(d, (px + wnum + 16, 486), "원", serif(38), SAGE, bold=1)
-
-    chip = "초기 30만 원 할인"
+    chip = "비용은 직접 상담 후 안내"
     cw = tlen(d, chip, sans(26)) + 54
     d.rounded_rectangle([px - 2, 600, px - 2 + cw, 656], 28, fill=APRI_T, outline=APRI, width=2)
     txt(d, (px - 2 + cw / 2, 610), chip, sans(26), APRI_D, anchor="ma", bold=1)
-    txt(d, (px + cw + 40, 614), "센터 맞춤 수주형 · 일시불", sans(24), SOFT)
+    txt(d, (px + cw + 40, 614), "센터 맞춤 수주형", sans(24), SOFT)
 
     items = [
         "원장님 구글 아이디로 무료 AI 키 · DB 분리",
@@ -379,7 +374,7 @@ def card5():
     txt(d, (R[2] - 30, R[1] + 32), "한 번 세팅", sans(20), SAGE, anchor="ra")
     right_steps = [
         "월말 엑셀 1회 업로드",
-        "HWP 1쪽 사유서 자동 생성",
+        "HWP 1쪽 사유서 대상·빈 양식",
         "음성·단어 메모 → 2~3줄 일지",
         "작성률·서명률로 남은 것만 확인",
     ]
@@ -420,12 +415,12 @@ def card5():
     d.rounded_rectangle([band[0] + 2, band[1] + 24, band[0] + 12, band[3] - 24], 5, fill=APRI)
 
     txt(d, (band[0] + 40, band[1] + 22), "센터 맞춤 수주형 · 일시불", sans(23), SOFT)
-    txt(d, (band[0] + 36, band[1] + 46), "140만 원", serif(60), SAGE, bold=1)
+    txt(d, (band[0] + 36, band[1] + 46), "일시불 도입", serif(56), SAGE, bold=1)
 
     txt(d, (band[2] - 34, band[1] + 30), "구독형처럼 매달 나가는", sans(22), SOFT, anchor="ra")
     txt(d, (band[2] - 34, band[1] + 66), "고정 유지비 없음", sans(26), SAGE, anchor="ra", bold=1)
 
-    txt(d, (band[0] + 40, band[1] + 160), "정가 170만 원 → 초기 30만 원 할인 · 소스코드 비공개", sans(21), MUTED)
+    txt(d, (band[0] + 40, band[1] + 160), "구독료 없음 · 비용은 직접 상담 후 안내 · 소스코드 비공개", sans(21), MUTED)
     txt(d, (band[0] + 40, band[1] + 192), "원장님 구글 아이디로 무료 AI 키 · DB 분리", sans(21), MUTED)
 
     footer(d, W, "발달재활 · 지역사회서비스 · 교육청 마중물 통합", "보이스바우처", 1224)
