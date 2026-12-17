@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T14:35:00+09:00",
+  "updated_at": "2026-12-17T17:05:00+09:00",
   "koen_v4_pure_child_dev_20261217": {
     "status": "delivered",
     "from": "pickle_longyi",
@@ -1815,5 +1815,73 @@
       ],
       "note": "뚠빵이(개금진) 공유 포함. koen/·handoff.json만 스테이징 후 origin/main 리베이스해 푸시. 같은 피드백의 개금진 홈페이지 반영은 ttunppangi/개금진 작업 쪽에서 별도 진행."
     }
+  },
+  "jeonggwan_haeoreum_readability_visual_redesign_20261217": {
+    "status": "delivered",
+    "requested_at": "2026-12-17T16:30:00+09:00",
+    "delivered_at": "2026-12-17T17:05:00+09:00",
+    "from": "룡이(본폰 피클) · 허승룡 원장 피드백",
+    "assigned_to": [
+      "세컨드 폰 피클",
+      "뚠빵이(세컨드 폰 뮤즈)",
+      "똑똑이(본폰 뮤즈)"
+    ],
+    "user_feedback": "구성은 나쁘지 않았으나 글자가 다닥다닥 붙어 보이고 가독성이 아쉽다. 이미지도 더 넣고 홈페이지 자체를 예쁘게 다듬어 달라. 해오름도 같은 톤으로 함께.",
+    "scope": [
+      "jeonggwan/index.html",
+      "haeoreum/index.html",
+      "jeonggwan/assets/",
+      "handoff.json"
+    ],
+    "what_changed": {
+      "typography": "본문 17px(모바일 16.5px)·행간 1.85·자간 -.004em, 제목 명조 clamp(2.05~3.05rem)/1.24, 섹션 여백 clamp(50~78px)",
+      "density": "카드 내부 패딩 22~30px·카드 간 16px·문단 최대 33em, 표 2개를 카드형 목록으로 교체(바우처 4장, 평가 3단계), 프로그램 카드 설명 2~3줄로 축약",
+      "visuals_new": [
+        "원장 섹션 언어평가 4영역 SVG 다이어그램(정관)",
+        "치료 5영역 SVG 다이어그램(해오름)",
+        "히어로 사실 스트립(아이콘 3종)",
+        "신뢰 스트립 아이콘 카드 4종",
+        "프로그램 아이콘 6종",
+        "원장 카드·평가 단계·타임라인 카드",
+        "FAQ 아코디언 카드"
+      ],
+      "hero": "정관=아치 복도 실사 세로 히어로 + 하단 사실 스트립 / 해오름=언어치료실 실사 히어로 + 사실 스트립",
+      "gallery": "해오름은 기존 자체 사진 9장 유지(대형 1 + 2×2 + 3열 모자이크, 캡션 오버레이·호버 줌)"
+    },
+    "photo_correction": {
+      "issue": "기존 jeonggwan/assets 6장(hero-waiting, tour-corridor, tour-room-table, tour-room-play, tour-toys, tour-books)이 코엔이비인후과 언어치료센터 공간 사진으로 확인됨(매니페스트 11-PHOTO-MANIFEST-2026-12-17.md 4항)",
+      "action": "6장 전부 HTML 참조 제거 + 파일 삭제",
+      "replacement": "허승룡 님 확정 2장 사용 — 10-koen-corridor.jpg(아치 복도·간판 없음) 원본 1200×1600 그대로 WebP화, 9-koen-lobby.jpg는 COEN 로고·데스크 간판·거울 반사가 모두 빠지도록 (640,230)-(1100,880) 크롭 후 WebP화(460×650)",
+      "files": [
+        "jeonggwan/assets/space-corridor.webp",
+        "jeonggwan/assets/space-waiting.webp"
+      ],
+      "note": "크롭 결과는 read_file로 직접 육안 확인 — 로고·글자 0. EXIF 제거(PIL exif_transpose 후 재저장). haeoreum/assets 9장은 자체 검증 사진으로 그대로 유지."
+    },
+    "unchanged_rules": [
+      "두 센터 통합 없음",
+      "허승룡 원장 직함 유지",
+      "5축 메뉴(원장 소개·센터 둘러보기·오시는 길·예약 방법·블로그 blog.naver.com/sunbeamforyou)",
+      "미확인 정보(주차장 이름·호수·요일별 시간·경력) 추가 없음",
+      "해오름 운영시간 표기는 기존 배포본 그대로(대표님 확인 대기 항목 유지)"
+    ],
+    "verification": {
+      "widths": [
+        1920,
+        1440,
+        1280,
+        1024,
+        768,
+        390,
+        360
+      ],
+      "hscroll": "전 폭 0",
+      "images": "정관 2/2 로드(naturalWidth>0), 해오름 9/9 로드",
+      "console_errors": "0",
+      "alt": "모든 img alt 존재",
+      "h1": "페이지당 1개",
+      "screenshots": "work/jg-hr-readability/shots/{jeonggwan,haeoreum}-{1440,390}.png"
+    },
+    "note_for_ttunppangi": "해오름은 자체 사진 9장 그대로 두고 새 타이포·여백 시스템만 적용했습니다. 해오름 공간 사진 출처가 자체 촬영/플레이스 어느 쪽인지 한 번 더 확인해 주시고, 정관 쪽은 '실제 공간 사진이 확보되면 space-corridor/space-waiting을 교체'하는 것이 다음 할 일입니다. 교차 검수 의견은 handoff.json에 회신 부탁합니다."
   }
 }
