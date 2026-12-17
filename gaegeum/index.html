@@ -37,13 +37,24 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
+  "@type": [
+    "MedicalClinic",
+    "LocalBusiness"
+  ],
+  "@id": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/#clinic",
   "name": "개금진한방병원 부설 아동발달센터",
-  "description": "부산 부산진구 개금동에서 언어치료·인지치료·감각통합치료·발달 상담으로 아이들의 발달을 돕는 한방병원 부설 아동발달센터입니다.",
+  "alternateName": [
+    "개금진 아동발달센터",
+    "개금진한방병원 부설아동발달센터"
+  ],
+  "description": "부산광역시 부산진구 가야대로 451, 개금메디칼빌딩 3층에 있는 개금진한방병원 부설 아동발달센터입니다. 지하철 2호선 개금역 2번 출구에서 53m. 1급 언어재활사 허승룡 센터장이 직접 대면해 초기 상담을 진행하고, 언어치료·인지치료·감각통합치료·발달 상담으로 아이의 발달을 돕습니다.",
   "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/",
   "telephone": "+82-51-976-1000",
-  "image": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/og-card.jpg",
-  "parentOrganization": { "@type": "Hospital", "name": "개금진한방병원", "url": "https://www.jinhospital.co.kr/" },
+  "image": [
+    "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/og-card.jpg",
+    "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/img/gg-01-sensory-room.webp"
+  ],
+  "logo": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/favicon.svg",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "가야대로 451, 개금메디칼빌딩 3층",
@@ -52,13 +63,169 @@
     "postalCode": "47268",
     "addressCountry": "KR"
   },
-  "areaServed": "부산광역시 부산진구",
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "20:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:30", "closes": "15:00" }
+  "hasMap": "https://map.naver.com/p/entry/place/2045732257",
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "부산광역시"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "부산광역시 부산진구"
+    },
+    {
+      "@type": "Place",
+      "name": "부산진구 개금동"
+    },
+    {
+      "@type": "Place",
+      "name": "개금역 일대"
+    }
   ],
-  "medicalSpecialty": ["언어치료", "인지치료", "감각통합치료", "발달 상담"],
-  "sameAs": ["https://www.jinhospital.co.kr/departments/child-development/"]
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:30",
+      "closes": "20:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:30",
+      "closes": "15:00"
+    }
+  ],
+  "availableService": [
+    {
+      "@type": "MedicalTherapy",
+      "name": "언어치료",
+      "description": "요구하기·대답하기·차례 주고받기·문장 넓히기로 말을 쓰는 힘을 키우고, 조음 연습을 함께 합니다."
+    },
+    {
+      "@type": "MedicalTherapy",
+      "name": "인지치료",
+      "description": "주의 집중, 기억하기, 규칙 이해, 문제 해결을 놀이와 과제로 연습합니다."
+    },
+    {
+      "@type": "MedicalTherapy",
+      "name": "감각통합치료",
+      "description": "그네·매트·균형 활동으로 감각 반응과 몸의 협응을 다듬습니다."
+    },
+    {
+      "@type": "MedicalTherapy",
+      "name": "발달 상담",
+      "description": "가정과 기관에서의 모습을 듣고 언어·인지·감각 중 어디부터 볼지와 필요한 검사를 안내합니다."
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "허승룡",
+    "jobTitle": "센터장",
+    "description": "1급 언어재활사. 부산가톨릭대학교 언어청각치료학과 겸임교수. 센터의 초기 상담과 언어·인지·감각 평가, 치료 목표 설정을 직접 맡습니다.",
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "license",
+        "name": "1급 언어재활사"
+      }
+    ],
+    "affiliation": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "부산가톨릭대학교 언어청각치료학과"
+      }
+    ]
+  },
+  "parentOrganization": {
+    "@type": "Hospital",
+    "name": "개금진한방병원",
+    "url": "https://www.jinhospital.co.kr/"
+  },
+  "sameAs": [
+    "https://www.jinhospital.co.kr/departments/child-development/",
+    "https://map.naver.com/p/entry/place/2045732257"
+  ],
+  "currenciesAccepted": "KRW",
+  "publicAccess": true
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/#faq",
+  "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/gaegeum/",
+  "name": "자주 묻는 질문",
+  "inLanguage": "ko",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "예약하고 가야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상담 시간을 먼저 잡으시는 편이 좋습니다. 051-976-1000으로 전화 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "아이가 낯을 가리는데 괜찮을까요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "첫 시간은 아이가 공간에 익숙해지는 데 씁니다. 보호자가 옆에 함께 앉습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주말이나 저녁에도 상담할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "병원은 평일 20:30, 토·일·공휴일 15:00까지 진료합니다. 센터 상담 일정은 전화로 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "검사와 치료 비용은 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "항목과 횟수에 따라 다릅니다. 상담할 때 필요한 항목과 비용을 함께 안내드립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부산진구 개금동에서 감각통합·언어발달 상담은 어떻게 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가야대로 451 개금메디칼빌딩 3층, 개금역 2번 출구에서 53m입니다. 051-976-1000으로 상담 시간을 정하시고, 아이 나이와 걱정되는 점을 알려주시면 언어·인지·감각 중 어디부터 볼지 상담에서 정합니다. 1급 언어재활사 허승룡 센터장이 직접 초기 상담을 맡습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "개금동에서 언어치료와 감각통합치료를 같이 받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 검사 결과에 따라 필요한 영역을 함께 진행합니다. 언어전반진단검사, 영유아발달검사(한국판 덴버)를 센터에서 시행합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "발달재활바우처·마중물·실비는 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "발달재활서비스(바우처), 부산광역시교육청 치료지원(마중물카드), 실비(실손) 보험 적용 여부와 본인부담은 아이 상황과 서비스 종류에 따라 다릅니다. 상담 전에 전화(051-976-1000)로 확인해 주세요."
+      }
+    }
+  ]
 }
 </script>
 
@@ -753,6 +920,18 @@
               <details>
                 <summary>검사와 치료 비용은 어떻게 되나요?</summary>
                 <div class="a">항목과 횟수에 따라 다릅니다. 상담할 때 필요한 항목과 비용을 함께 안내드립니다.</div>
+              </details>
+              <details>
+                <summary>부산진구 개금동에서 감각통합·언어발달 상담은 어떻게 받나요?</summary>
+                <div class="a">가야대로 451 개금메디칼빌딩 3층, 개금역 2번 출구에서 53m입니다. <a href="tel:051-976-1000">051-976-1000</a>으로 상담 시간을 정하시고, 아이 나이와 걱정되는 점을 알려주시면 언어·인지·감각 중 어디부터 볼지 상담에서 정합니다. 1급 언어재활사 허승룡 센터장이 직접 초기 상담을 맡습니다.</div>
+              </details>
+              <details>
+                <summary>개금동에서 언어치료와 감각통합치료를 같이 받을 수 있나요?</summary>
+                <div class="a">네. 검사 결과에 따라 필요한 영역을 함께 진행합니다. 언어전반진단검사, 영유아발달검사(한국판 덴버)를 센터에서 시행합니다.</div>
+              </details>
+              <details>
+                <summary>발달재활바우처·마중물·실비는 어떻게 되나요?</summary>
+                <div class="a">발달재활서비스(바우처), 부산광역시교육청 치료지원(마중물카드), 실비(실손) 보험 적용 여부와 본인부담은 아이 상황과 서비스 종류에 따라 다릅니다. 상담 전에 전화(<a href="tel:051-976-1000">051-976-1000</a>)로 확인해 주세요.</div>
               </details>
             </div>
           </div>

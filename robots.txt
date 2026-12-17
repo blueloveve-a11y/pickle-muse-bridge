@@ -1,0 +1,33 @@
+# https://blueloveve-a11y.github.io/pickle-muse-bridge/robots.txt
+# 센터 안내 페이지(정관·해오름·코엔·개금진)의 수집을 허용합니다.
+#
+# 참고: robots.txt는 호스트 루트(https://blueloveve-a11y.github.io/robots.txt)에 있어야
+# 검색 로봇이 읽습니다. 이 파일은 저장소 경로 아래에 있으므로 로봇이 자동으로 읽지 않습니다.
+# 사이트맵은 구글 서치콘솔·네이버 서치어드바이저에 아래 주소를 직접 제출해 주세요.
+
+User-agent: *
+Allow: /
+
+# AI 검색·답변 엔진 (생성형 검색 최적화): 센터 안내 인용 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://blueloveve-a11y.github.io/pickle-muse-bridge/sitemap.xml
