@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v6-talkative",
+    "concept": "단톡방 입만 산 놈 3종 — 내가 할게형 · 결론 없는 의견 제조기형 · 아는 척 빈 깡통형 (B급 도파민·팩폭 30초 쇼츠)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·실제 단톡방·아동/환자/상담 사례 금지 (가상 인물·가상 방만)"
+    ],
+    "tempo": 1.3,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "단톡방 입만 산 놈",
+      "cap": [
+        "단톡방",
+        "[입만 산 놈]"
+      ]
+    },
+    {
+      "id": "hook2",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "이 한 명 있으면 기 빨림",
+      "cap": [
+        "이 한 명 있으면",
+        "{기 빨림}ㅋㅋ"
+      ]
+    },
+    {
+      "id": "a1",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "첫째, 말부터 거창함",
+      "cap": [
+        "말부터",
+        "[거창함]"
+      ]
+    },
+    {
+      "id": "a2",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "이번 주까지 정리해 올릴게",
+      "cap": [
+        "{‘이번 주까지",
+        "정리해 올릴게’}"
+      ]
+    },
+    {
+      "id": "a3",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "사흘 뒤, 아 바빠서 아직 못 올렸는데",
+      "cap": [
+        "사흘 뒤 {‘아 바빠서",
+        "아직 못 올렸는데’}"
+      ]
+    },
+    {
+      "id": "a4",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "누가 대신 올려줄 수 있음?",
+      "cap": [
+        "누가 대신",
+        "[올려줄 수 있음?]"
+      ]
+    },
+    {
+      "id": "a5",
+      "sec": "type1",
+      "voice": "judge",
+      "spoken": "내가 할게형",
+      "cap": [
+        "내가 할게형"
+      ],
+      "stamp": "내가\n할게형"
+    },
+    {
+      "id": "b1",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "둘째, 의견만 많음",
+      "cap": [
+        "의견만",
+        "[많음]"
+      ]
+    },
+    {
+      "id": "b2",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "이건 이래서 아닌데",
+      "cap": [
+        "{‘이건 이래서",
+        "아닌데’}"
+      ]
+    },
+    {
+      "id": "b3",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "저건 저래서 별론데",
+      "cap": [
+        "{‘저건 저래서",
+        "별론데’}"
+      ]
+    },
+    {
+      "id": "b4",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "그래서 결론은 뭐임?",
+      "cap": [
+        "그래서 [결론은?]",
+        "{‘아직 모르겠음’}ㅋㅋ"
+      ]
+    },
+    {
+      "id": "b5",
+      "sec": "type2",
+      "voice": "judge",
+      "spoken": "결론 없는 의견 제조기",
+      "cap": [
+        "결론 없는 의견 제조기"
+      ],
+      "stamp": "결론 없는\n의견 제조기"
+    },
+    {
+      "id": "c1",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "셋째, 그거 내가 제일 잘 알아",
+      "cap": [
+        "{‘그거 내가",
+        "제일 잘 알아’}"
+      ]
+    },
+    {
+      "id": "c2",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "막상 물어보면",
+      "cap": [
+        "막상 물어보면"
+      ]
+    },
+    {
+      "id": "c3",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "아 그건 잘 모르겠음",
+      "cap": [
+        "{‘아 그건",
+        "잘 모르겠음’}ㅋㅋ"
+      ]
+    },
+    {
+      "id": "c4",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "그런데 다음날 또 아는 척",
+      "cap": [
+        "그런데 다음날 또",
+        "[아는 척]"
+      ]
+    },
+    {
+      "id": "c5",
+      "sec": "type3",
+      "voice": "judge",
+      "spoken": "빈 깡통형",
+      "cap": [
+        "빈 깡통형"
+      ],
+      "stamp": "아는 척\n빈 깡통형"
+    },
+    {
+      "id": "d1",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "우리 방에도 한 명은 있음, 아마 니네도",
+      "cap": [
+        "우리 방에도 {한 명} 있음",
+        "아마 니네도"
+      ]
+    },
+    {
+      "id": "d2",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "누가 말만 많은지 궁금하면",
+      "cap": [
+        "누가 말만 많은지",
+        "궁금하면"
+      ]
+    },
+    {
+      "id": "d3",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "카톡 내보내기 한 번 해봐",
+      "cap": [
+        "카톡 [내보내기]",
+        "한 번 해봐"
+      ]
+    },
+    {
+      "id": "d4",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "말만 산 놈 일 등 다 나옴",
+      "cap": [
+        "{말만 산 놈}",
+        "1등 다 나옴ㅋㅋ"
+      ]
+    },
+    {
+      "id": "d5",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "톡해부",
+      "cap": [
+        "{톡해부}"
+      ]
+    }
+  ]
+}

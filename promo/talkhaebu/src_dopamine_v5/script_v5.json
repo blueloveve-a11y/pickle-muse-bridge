@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v5-villains2",
+    "concept": "모임·동창·취미 단톡방 빌런 3종 2탄 — 잠수 유령형 · 부업 전도사형 · 불참 선언형 (B급 도파민·팩폭 30초 쇼츠)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·실제 단톡방·아동/환자/상담 사례 금지 (가상 인물·가상 방만)"
+    ],
+    "tempo": 1.3,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "모임 단톡방 빌런",
+      "cap": ["모임 단톡방", "[빌런]"]
+    },
+    {
+      "id": "hook2",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "이 셋이면 모임이 조용해짐",
+      "cap": ["이 셋이면", "모임이 {조용해짐}ㅋㅋ"]
+    },
+    {
+      "id": "a1",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "첫째, 가입은 해놓고 일 년째 잠수",
+      "cap": ["가입은 해놓고", "[1년째] 잠수"]
+    },
+    {
+      "id": "a2",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "공지 뜨면 크크 한 글자",
+      "cap": ["공지 뜨면", "{‘ㅋㅋ’} 한 글자"]
+    },
+    {
+      "id": "a3",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "뭐라고 해도 크크",
+      "cap": ["뭐라고 해도", "{‘ㅋㅋ’}"]
+    },
+    {
+      "id": "a4",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "나가지는 않음",
+      "cap": ["나가지는 [않음]"]
+    },
+    {
+      "id": "a5",
+      "sec": "type1",
+      "voice": "judge",
+      "spoken": "잠수 유령형",
+      "cap": ["잠수 유령형"],
+      "stamp": "잠수\n유령형"
+    },
+    {
+      "id": "b1",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "둘째, 십 년 만에 등장해서",
+      "cap": ["10년 만에", "[등장]"]
+    },
+    {
+      "id": "b2",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "안부 묻더니",
+      "cap": ["안부 묻더니"]
+    },
+    {
+      "id": "b3",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "얘들아 이거 진짜 꿀임",
+      "cap": ["{‘얘들아 이거", "진짜 꿀임’}"]
+    },
+    {
+      "id": "b4",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "아는 지인 소개라며 링크 투척",
+      "cap": ["‘아는 지인 소개’", "라며 [링크 투척]"]
+    },
+    {
+      "id": "b5",
+      "sec": "type2",
+      "voice": "judge",
+      "spoken": "부업 전도사형",
+      "cap": ["부업 전도사형"],
+      "stamp": "부업\n전도사형"
+    },
+    {
+      "id": "c1",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "셋째, 모임 공지가 뜨면",
+      "cap": ["모임 공지가 뜨면"]
+    },
+    {
+      "id": "c2",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "누구보다 빠르게 불참 선언",
+      "cap": ["누구보다 빠르게", "[불참 선언]"]
+    },
+    {
+      "id": "c3",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "이번엔 진짜 못 가요",
+      "cap": ["{‘이번엔 진짜", "못 가요 ㅠㅠ’}"]
+    },
+    {
+      "id": "c4",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "그리고 그 다음은 안 옴",
+      "cap": ["그리고 그 ‘다음’은", "[안 옴]"]
+    },
+    {
+      "id": "c5",
+      "sec": "type3",
+      "voice": "judge",
+      "spoken": "불참 선언형",
+      "cap": ["불참 선언형"],
+      "stamp": "불참\n선언형"
+    },
+    {
+      "id": "d1",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "우리 모임도 셋 다 있음, 아마 니네도",
+      "cap": ["우리 모임은 {셋 다} 있음", "아마 니네도"]
+    },
+    {
+      "id": "d2",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "진짜 빌런이 누군지 궁금하면",
+      "cap": ["진짜 빌런이", "누군지 궁금하면"]
+    },
+    {
+      "id": "d3",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "카톡 내보내기 한 번만 해봐",
+      "cap": ["카톡 [내보내기]", "한 번만 해봐"]
+    },
+    {
+      "id": "d4",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "누가 제일 잠수인지 다 나옴",
+      "cap": ["누가 제일 많이", "{잠수}인지 다 나옴ㅋㅋ"]
+    },
+    {
+      "id": "d5",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "톡해부",
+      "cap": ["{톡해부}"]
+    }
+  ]
+}

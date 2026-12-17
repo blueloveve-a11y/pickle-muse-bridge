@@ -1,0 +1,311 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v5-villains2",
+ "tempo": 1.3183,
+ "gap": 0.05,
+ "duration": 29.873,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.372,
+   "cap": [
+    "모임 단톡방",
+    "[빌런]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.422,
+   "dur": 1.4854,
+   "cap": [
+    "이 셋이면",
+    "모임이 {조용해짐}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.9573,
+   "dur": 2.0046,
+   "cap": [
+    "가입은 해놓고",
+    "[1년째] 잠수"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 5.0119,
+   "dur": 1.4442,
+   "cap": [
+    "공지 뜨면",
+    "{‘ㅋㅋ’} 한 글자"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 6.5061,
+   "dur": 0.9989,
+   "cap": [
+    "뭐라고 해도",
+    "{‘ㅋㅋ’}"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 7.555,
+   "dur": 0.9153,
+   "cap": [
+    "나가지는 [않음]"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 8.5203,
+   "dur": 1.0353,
+   "cap": [
+    "잠수 유령형"
+   ],
+   "stamp": "잠수\n유령형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 9.6055,
+   "dur": 1.3988,
+   "cap": [
+    "10년 만에",
+    "[등장]"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 11.0543,
+   "dur": 0.725,
+   "cap": [
+    "안부 묻더니"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 11.8294,
+   "dur": 1.0946,
+   "cap": [
+    "{‘얘들아 이거",
+    "진짜 꿀임’}"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 12.974,
+   "dur": 1.7126,
+   "cap": [
+    "‘아는 지인 소개’",
+    "라며 [링크 투척]"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 14.7366,
+   "dur": 0.8068,
+   "cap": [
+    "부업 전도사형"
+   ],
+   "stamp": "부업\n전도사형",
+   "line": 11
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 15.5934,
+   "dur": 1.2392,
+   "cap": [
+    "모임 공지가 뜨면"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 16.8826,
+   "dur": 1.3822,
+   "cap": [
+    "누구보다 빠르게",
+    "[불참 선언]"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 18.3149,
+   "dur": 1.4228,
+   "cap": [
+    "{‘이번엔 진짜",
+    "못 가요 ㅠㅠ’}"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 19.7876,
+   "dur": 1.2917,
+   "cap": [
+    "그리고 그 ‘다음’은",
+    "[안 옴]"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 21.1294,
+   "dur": 0.7158,
+   "cap": [
+    "불참 선언형"
+   ],
+   "stamp": "불참\n선언형",
+   "line": 16
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 21.8952,
+   "dur": 1.852,
+   "cap": [
+    "우리 모임은 {셋 다} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 23.7971,
+   "dur": 1.5929,
+   "cap": [
+    "진짜 빌런이",
+    "누군지 궁금하면"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 25.44,
+   "dur": 1.2283,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번만 해봐"
+   ],
+   "stamp": null,
+   "line": 19
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 26.7182,
+   "dur": 1.7823,
+   "cap": [
+    "누가 제일 많이",
+    "{잠수}인지 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 28.5506,
+   "dur": 0.3721,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 21
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.422,
+  "a1": 2.9573,
+  "a2": 5.0119,
+  "a3": 6.5061,
+  "a4": 7.555,
+  "a5": 8.5203,
+  "b1": 9.6055,
+  "b2": 11.0543,
+  "b3": 11.8294,
+  "b4": 12.974,
+  "b5": 14.7366,
+  "c1": 15.5934,
+  "c2": 16.8826,
+  "c3": 18.3149,
+  "c4": 19.7876,
+  "c5": 21.1294,
+  "d1": 21.8952,
+  "d2": 23.7971,
+  "d3": 25.44,
+  "d4": 26.7182,
+  "d5": 28.5506
+ }
+}

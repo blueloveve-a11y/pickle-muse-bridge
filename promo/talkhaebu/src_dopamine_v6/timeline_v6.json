@@ -1,0 +1,313 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v6-talkative",
+ "tempo": 1.3159,
+ "gap": 0.05,
+ "duration": 29.902,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.24,
+   "cap": [
+    "단톡방",
+    "[입만 산 놈]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.29,
+   "dur": 1.2964,
+   "cap": [
+    "이 한 명 있으면",
+    "{기 빨림}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.6364,
+   "dur": 1.1033,
+   "cap": [
+    "말부터",
+    "[거창함]"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 3.7898,
+   "dur": 1.2941,
+   "cap": [
+    "{‘이번 주까지",
+    "정리해 올릴게’}"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 5.1338,
+   "dur": 2.3833,
+   "cap": [
+    "사흘 뒤 {‘아 바빠서",
+    "아직 못 올렸는데’}"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 7.5672,
+   "dur": 1.2835,
+   "cap": [
+    "누가 대신",
+    "[올려줄 수 있음?]"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 8.9006,
+   "dur": 0.5193,
+   "cap": [
+    "내가 할게형"
+   ],
+   "stamp": "내가\n할게형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 9.4699,
+   "dur": 1.1622,
+   "cap": [
+    "의견만",
+    "[많음]"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 10.6821,
+   "dur": 1.3568,
+   "cap": [
+    "{‘이건 이래서",
+    "아닌데’}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 12.0889,
+   "dur": 1.6044,
+   "cap": [
+    "{‘저건 저래서",
+    "별론데’}"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 13.7433,
+   "dur": 1.1721,
+   "cap": [
+    "그래서 [결론은?]",
+    "{‘아직 모르겠음’}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 14.9654,
+   "dur": 1.2962,
+   "cap": [
+    "결론 없는 의견 제조기"
+   ],
+   "stamp": "결론 없는\n의견 제조기",
+   "line": 11
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 16.3117,
+   "dur": 1.3538,
+   "cap": [
+    "{‘그거 내가",
+    "제일 잘 알아’}"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 17.7155,
+   "dur": 1.104,
+   "cap": [
+    "막상 물어보면"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 18.8695,
+   "dur": 0.9678,
+   "cap": [
+    "{‘아 그건",
+    "잘 모르겠음’}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 19.8873,
+   "dur": 1.2901,
+   "cap": [
+    "그런데 다음날 또",
+    "[아는 척]"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 21.2274,
+   "dur": 0.7968,
+   "cap": [
+    "빈 깡통형"
+   ],
+   "stamp": "아는 척\n빈 깡통형",
+   "line": 16
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 22.0741,
+   "dur": 2.0382,
+   "cap": [
+    "우리 방에도 {한 명} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 24.1623,
+   "dur": 1.6225,
+   "cap": [
+    "누가 말만 많은지",
+    "궁금하면"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 25.8348,
+   "dur": 1.1732,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번 해봐"
+   ],
+   "stamp": null,
+   "line": 19
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 27.058,
+   "dur": 1.4022,
+   "cap": [
+    "{말만 산 놈}",
+    "1등 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 28.5103,
+   "dur": 0.4417,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 21
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.29,
+  "a1": 2.6364,
+  "a2": 3.7898,
+  "a3": 5.1338,
+  "a4": 7.5672,
+  "a5": 8.9006,
+  "b1": 9.4699,
+  "b2": 10.6821,
+  "b3": 12.0889,
+  "b4": 13.7433,
+  "b5": 14.9654,
+  "c1": 16.3117,
+  "c2": 17.7155,
+  "c3": 18.8695,
+  "c4": 19.8873,
+  "c5": 21.2274,
+  "d1": 22.0741,
+  "d2": 24.1623,
+  "d3": 25.8348,
+  "d4": 27.058,
+  "d5": 28.5103
+ }
+}
