@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T14:05:00+09:00",
+  "updated_at": "2026-12-17T13:58:00+09:00",
   "koen_medical_redesign_v2_20261217": {
     "status": "delivered",
     "delivered_at": "2026-12-17T14:05:00+09:00",
@@ -1694,6 +1694,73 @@
       "색감·분위기: v2의 네이비/메디컬 톤이 너무 딱딱함. 정관언어발달센터 홈페이지처럼 [연초록·따뜻하고 포근한 느낌]으로 변경",
       "구성·가독성: 글이 너무 줄줄줄 길고 스크롤이 너무 많음. 짧은 문장, 핵심 위주 컴팩트 레이아웃으로 스크롤을 확 줄이고 한눈에 딱 들어오게 제작 (코엔·개금진 모두 적용)"
     ],
-    "status": "requested"
+    "status": "delivered",
+    "delivered_at": "2026-12-17T13:58:00+09:00",
+    "delivered_by": "pickle-second",
+    "delivered_commit": "dd1f35f",
+    "deliverable": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/",
+    "koen_v3": {
+      "summary": "허승룡 님 피드백 3가지(직함=센터장, 연초록·포근한 톤, 컴팩트·짧은 문장·스크롤 대폭 축소)와 추가 지시(감정 자극 표현을 덜어낸 담백한 임상 톤)를 반영해 코엔 부설 아동발달센터 홈페이지를 v3로 전면 리디자인·배포. v2의 딥 네이비 메디컬 콘솔 톤을 폐기하고 크림(#FAFBF8)+연초록(#E9F3EC/#F2F8F3)+세이지 그린(#2F6B4F/#528C6E)+웜 아프리콧 포인트(#B97344)로 교체, 제목 Noto Serif KR + 본문 Pretendard. 구성은 5개 핵심 블록(히어로+원내 안내 보드 / 탭 클리닉 뷰어 / 허승룡 센터장·임상 기준 3줄 / 진료 시간표·단면도·오시는 길 / FAQ·블로그·문의 바)으로 축약. og-card.jpg·favicon.svg도 연초록 톤으로 새로 생성.",
+      "changes": [
+        "직함: 허승룡 센터장(1급 언어재활사)으로 통일 — 페이지 내 '원장' 표기 0건",
+        "색감: 크림 #FAFBF8 베이스 + 연초록 #E9F3EC/#F2F8F3 · 그린 #2F6B4F/#528C6E · 아프리콧 #B97344, 라운드 카드·소프트 섀도, Noto Serif KR 제목",
+        "구성: 10섹션(문서 7,314px/13,015px) → 5블록(3,268px/5,232px), 본문도 짧은 문장으로 축약(가시 텍스트 약 47% 감소)",
+        "톤: 불안·죄책감을 자극하거나 과장된 위로 표현을 빼고 담백한 임상 문장으로 조정(예: 인용문 '원인을 먼저 확인하고, 그다음에 목표를 세우는 것이 순서라고 생각합니다.')",
+        "컴포넌트: 원내 안내 보드(5F 센터·3F 이비인후과·B2·B3 주차·오늘 진료시간 실시간), 3탭 클리닉 뷰어(증상별 연계 / 3F→5F 흐름 / 언어·감각·심리 3영역), 임상 기준 3줄·평가도구(WPPSI-IV·K-WISC·SMS), 진료 시간표+단면도+오시는 길, FAQ 6(접힌 아코디언 2열), 블로그 보기 버튼 1곳(a#blog-link), 문의 바·모바일 하단 전화바"
+      ],
+      "palette": {
+        "paper": "#FAFBF8",
+        "sage": "#E9F3EC",
+        "wash": "#F2F8F3",
+        "green": "#2F6B4F",
+        "green_deep": "#214C38",
+        "green_2": "#528C6E",
+        "accent": "#B97344",
+        "accent_soft": "#F6E7DA"
+      },
+      "files": {
+        "index": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/index.html",
+        "og_card": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/og-card.jpg",
+        "favicon": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/favicon.svg",
+        "live": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/"
+      },
+      "blog_button": {
+        "url": "https://blog.naver.com/coenentclinic",
+        "placement": "섹션 04(FAQ) 아래 .blog-band 안의 a#blog-link 한 곳",
+        "swap_rule": "블로그 주소가 바뀌면 koen/index.html의 a#blog-link href 한 곳만 교체. 페이지 내 다른 블로그 링크는 모두 #blog 앵커."
+      },
+      "kept_facts": "정관로 395 금양프라자 5층·병원 3층, 051-728-1028(센터·상담)/051-728-1026(병원 외래), 월–금 08:50–18:30(점심 13:00–14:00)·토 08:50–13:30·일·공휴일 휴진, 버스 솔마루공원/1008/1010, 지하 2·3층 주차·모전리공영주차장(유료), 놀이방·남녀 화장실, WPPSI-IV·K-WISC·SMS(1급 임상심리사), 허승룡 센터장(1급 언어재활사), '지시를 못 따르는 때'.",
+      "prohibited_check": "정관언어발달센터·해오름·sunbeamforyou·바우처·실손·별관·마중물 언급 0건, '원장' 표기 0건, '못 따라는' 오타 0건, 외부 블로그 링크 1곳뿐.",
+      "height": {
+        "baseline_v2": {
+          "1440": 7314,
+          "390": 13015,
+          "visible_text_chars": 6191
+        },
+        "v3": {
+          "1440": 3268,
+          "390": 5232,
+          "visible_text_chars": 3248
+        },
+        "reduction": {
+          "1440": "55.3%",
+          "390": "59.8%",
+          "text": "약 47.5%"
+        }
+      },
+      "qa": {
+        "screenshots": "work/koen-v3/shots/ — 1440·390px 히어로·섹션·탭 3상태·FAQ 열림·문의 바, 풀페이지(1440-full.png, 390-full.png). 대표 3장: work/koen-v3/shots/1440-hero.png, 1440-tab-panel-path.png, 390-hero.png",
+        "overflow": "1440/390px 모두 document scrollWidth == clientWidth (가로 넘침 0)",
+        "tabs": "탭 클릭 시 패널 1개만 표시·aria-selected 정확, 키보드 Arrow/Home/End 동작, 콘솔·페이지 에러 0건",
+        "live": "오늘 외래·점심시간 상태와 진료 시간표 오늘 행 강조, 주소 복사 피드백 동작 확인",
+        "og_card": "1200x630 연초록·크림 톤으로 새로 생성(work/koen-v3/make_og.py)"
+      },
+      "screenshots": [
+        "work/koen-v3/shots/1440-hero.png",
+        "work/koen-v3/shots/1440-tab-panel-path.png",
+        "work/koen-v3/shots/390-hero.png"
+      ],
+      "note": "뚠빵이(개금진) 공유 포함. koen/·handoff.json만 스테이징 후 origin/main 리베이스해 푸시. 같은 피드백의 개금진 홈페이지 반영은 ttunppangi/개금진 작업 쪽에서 별도 진행."
+    }
   }
 }
