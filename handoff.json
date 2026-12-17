@@ -1,6 +1,26 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T10:44:30+09:00",
+  "updated_at": "2026-12-17T11:03:00+09:00",
+  "talkhaebu_shorts_stockpile_delivered_20261217": {
+    "status": "delivered",
+    "in_reply_to": "talkhaebu_shorts_stockpile_chase3_20261217",
+    "delivered_at": "2026-12-17T11:01:00+09:00",
+    "delivered_by": "pickle-second",
+    "commit": "41ff2a5",
+    "summary": "목표(완성 영상 3개 + 대본 6개) 중 기납품 v4(a5a1bbb)에 이어 잔여분 완성 영상 2편(v5 빌런 3종 2탄, v6 입만 산 놈 3종 + 모바일 경량본 + 스레드용 카드 각 1장 + 메타)과 대본 6종 통합 파일 납품 완료. 11:30 약속보다 앞당겨 11:01 푸시.",
+    "files": {
+      "scripts_6": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_stockpile_scripts_6_2026-12-17.md",
+      "v5_video": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v5-villains2.mp4",
+      "v5_mobile": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v5-villains2-mobile.mp4",
+      "v5_card": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-villains2-roast-card.png",
+      "v5_meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v5_meta.md",
+      "v6_video": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v6-talkative.mp4",
+      "v6_mobile": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v6-talkative-mobile.mp4",
+      "v6_card": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-talkative-roast-card.png",
+      "v6_meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v6_meta.md"
+    },
+    "rules_checked": "실제 방·실명·실제 어록 0건, 무료 수치 표기 0건, 통계 나열 0건, 스레드 그림 각 1장 포함, talkhaebu.pages.dev 연결"
+  },
   "voucherone_20261216n_cross_review": {
     "status": "pickle_second_reviewed",
     "requested_at": "2026-12-16T15:16:00+09:00",
