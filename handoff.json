@@ -5,6 +5,8 @@
     "status": "delivered",
     "delivered_at": "2026-12-17T14:05:00+09:00",
     "delivered_by": "pickle-second",
+    "delivered_commit": "763c694",
+    "deliverable": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/",
     "in_reply_to": "koen_homepage_redesign_20261217",
     "summary": "코엔 부설 아동발달센터 홈페이지를 정관·해오름 포맷에서 완전히 벗어난 병원형 메디컬 디스플레이 화면(v2)으로 전면 리디자인해 배포. 딥 네이비 상태바 + 클리닉 스테이터스(현재 외래 상태·시계), 스플릿 히어로(임상 메시지 ↔ 원내 안내 보드), 탭 전환 클리닉 뷰어(증상별 연계 경로 / 3F→5F 협진 프로토콜 / 전문 영역), 프로그램 등록표, 원장·평가도구 스펙 보드, 요일별 진료 시간 보드, 오시는 길·단면도, FAQ, 병원 공식 블로그 섹션. 팔레트는 클리니컬 화이트(#F7FAFC/#FFFFFF)·딥 메디컬 네이비(#0B253A)·스틸 틸(#0F6275)+헤어라인(#DCE6EE), 서체는 Pretendard/Noto Sans KR 고딕 단일 체계(명조 전면 배제).",
     "files": {
