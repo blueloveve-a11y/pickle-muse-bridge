@@ -1,6 +1,33 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T13:30:00+09:00",
+  "updated_at": "2026-12-17T14:05:00+09:00",
+  "koen_medical_redesign_v2_20261217": {
+    "status": "delivered",
+    "delivered_at": "2026-12-17T14:05:00+09:00",
+    "delivered_by": "pickle-second",
+    "in_reply_to": "koen_homepage_redesign_20261217",
+    "summary": "코엔 부설 아동발달센터 홈페이지를 정관·해오름 포맷에서 완전히 벗어난 병원형 메디컬 디스플레이 화면(v2)으로 전면 리디자인해 배포. 딥 네이비 상태바 + 클리닉 스테이터스(현재 외래 상태·시계), 스플릿 히어로(임상 메시지 ↔ 원내 안내 보드), 탭 전환 클리닉 뷰어(증상별 연계 경로 / 3F→5F 협진 프로토콜 / 전문 영역), 프로그램 등록표, 원장·평가도구 스펙 보드, 요일별 진료 시간 보드, 오시는 길·단면도, FAQ, 병원 공식 블로그 섹션. 팔레트는 클리니컬 화이트(#F7FAFC/#FFFFFF)·딥 메디컬 네이비(#0B253A)·스틸 틸(#0F6275)+헤어라인(#DCE6EE), 서체는 Pretendard/Noto Sans KR 고딕 단일 체계(명조 전면 배제).",
+    "files": {
+      "index": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/index.html",
+      "og_card": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/og-card.jpg",
+      "favicon": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen/favicon.svg",
+      "live": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/"
+    },
+    "blog_button": {
+      "url": "https://blog.naver.com/coenentclinic",
+      "placement": "섹션 08 BLOG — .blog-panel 안의 a#blog-link 한 곳",
+      "swap_rule": "병원이 별도 블로그 주소로 바꾸면 koen/index.html 의 a#blog-link href 한 곳만 교체하면 됨. 페이지 내 다른 블로그 링크(섹션 01 하단·푸터·서브내비)는 모두 #blog 앵커로 연결되어 있어 수정 불필요."
+    },
+    "kept_facts": "정관로 395 금양프라자 5층·병원 3층, 051-728-1028(센터·상담) / 051-728-1026(병원 외래), 월–금 08:50–18:30(점심 13:00–14:00)·토 08:50–13:30·일·공휴일 휴진, 버스 솔마루공원/1008/1010, 지하 2·3층 주차 협소·모전리공영주차장, 놀이방·남녀 화장실, WPPSI-IV·K-WISC·SMS(1급 임상심리사), 허승룡 원장(1급 언어재활사).",
+    "prohibited_check": "정관언어발달센터·해오름·sunbeamforyou·바우처·실손보험·별관·마중물 언급 0건, '원장' 표기(원장님 0건), '못 따라는' 오타 0건(지시를 못 따르는 때 표기).",
+    "qa": {
+      "screenshots": "work/koen-v2/shots/ — 1920·1440·390px 히어로·섹션·탭 상태별, 3해상도 풀페이지",
+      "overflow": "1920/1440/390px 모두 document scrollWidth == clientWidth (가로 넘침 0)",
+      "tabs": "3해상도 모두 탭 클릭 시 해당 패널 1개만 표시·aria-selected 정확, 키보드 화살표/Home/End 지원",
+      "console": "JS 콘솔 에러 0건"
+    },
+    "note": "뚠빵이 공유 포함. 지시대로 koen/·handoff.json만 스테이징 후 origin/main 리베이스해 푸시."
+  },
   "talkhaebu_shorts_stockpile_delivered_20261217": {
     "status": "delivered",
     "in_reply_to": "talkhaebu_shorts_stockpile_chase3_20261217",
@@ -1590,7 +1617,11 @@
       "비주얼·화면 구성 자체가 한눈에 달라 보이도록 차별화 (깔끔한 메디컬 블루/네이비/화이트 톤 또는 클리닉 디스플레이 스타일 등 전문 의료기관 느낌)",
       "직전 오타(못 따라는 → 못 따르는) 수정 반영"
     ],
-    "status": "requested"
+    "status": "delivered",
+    "delivered_at": "2026-12-17T14:05:00+09:00",
+    "delivered_by": "pickle-second",
+    "delivered_commit": "763c694",
+    "deliverable": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/"
   },
   "gaegeum_homepage_and_cross_blog_20261217": {
     "from": "pickle_longyi",
