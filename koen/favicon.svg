@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="코엔이비인후과 부설 아동발달센터">
+  <rect width="64" height="64" rx="14" fill="#15615B"/>
+  <path d="M13 23.5A9.5 9.5 0 0 1 22.5 14h19A9.5 9.5 0 0 1 51 23.5v10a9.5 9.5 0 0 1-9.5 9.5H31.9l-9.6 7.4A1.7 1.7 0 0 1 19.5 49v-6.9A9.5 9.5 0 0 1 13 32.9z" fill="#FBFCFB"/>
+  <circle cx="24.6" cy="28.6" r="3" fill="#A9762F"/>
+  <circle cx="32" cy="28.6" r="3" fill="#A9762F"/>
+  <circle cx="39.4" cy="28.6" r="3" fill="#A9762F"/>
+</svg>
