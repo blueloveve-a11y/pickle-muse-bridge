@@ -1,0 +1,312 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v7-meetup",
+ "tempo": 1.288,
+ "gap": 0.05,
+ "duration": 29.875,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.4495,
+   "cap": [
+    "약속 잡을 때",
+    "[단톡방 빌런]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.4995,
+   "dur": 1.152,
+   "cap": [
+    "이 셋만 없으면",
+    "{모임 성사됨}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.7015,
+   "dur": 1.0623,
+   "cap": [
+    "첫째,",
+    "{영혼 없는 다 좋음형}"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 3.8139,
+   "dur": 1.5306,
+   "cap": [
+    "{‘난 언제든 상관없어~",
+    "다 맞춰!’}"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 5.3945,
+   "dur": 1.0393,
+   "cap": [
+    "그래서 [투표] 올렸더니"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 6.4837,
+   "dur": 1.4893,
+   "cap": [
+    "마감 세 시간 전까지",
+    "[잠수]"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 8.023,
+   "dur": 1.2295,
+   "cap": [
+    "영혼 없는 다 좋음형"
+   ],
+   "stamp": "영혼 없는\n다 좋음형",
+   "line": 6
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 9.3025,
+   "dur": 0.8382,
+   "cap": [
+    "둘째,",
+    "{다 정한 뒤 뒤통수형}"
+   ],
+   "stamp": null,
+   "line": 7
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 10.1907,
+   "dur": 1.9667,
+   "cap": [
+    "6명이 겨우",
+    "날짜·장소 [다 잡았는데]"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 12.2074,
+   "dur": 2.154,
+   "cap": [
+    "{‘아 나 그날",
+    "가족모임 있는데…’}"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 14.4114,
+   "dur": 0.8153,
+   "cap": [
+    "그 얘기는 [왜 이제]"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 15.2767,
+   "dur": 0.6229,
+   "cap": [
+    "뒤통수형"
+   ],
+   "stamp": "다 정하고\n뒤통수형",
+   "line": 11
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 15.9496,
+   "dur": 1.1841,
+   "cap": [
+    "셋째,",
+    "{정산 시차형}"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 17.1836,
+   "dur": 1.2113,
+   "cap": [
+    "1차 2차",
+    "제일 [신나게 먹고]"
+   ],
+   "stamp": null,
+   "line": 13
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 18.4449,
+   "dur": 1.3694,
+   "cap": [
+    "정산 톡 올리면",
+    "[갑자기]"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 19.8644,
+   "dur": 0.8853,
+   "cap": [
+    "사흘째",
+    "[안 읽음]"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 20.7996,
+   "dur": 1.072,
+   "cap": [
+    "정산 시차형"
+   ],
+   "stamp": "정산·회비\n시차형",
+   "line": 16
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 21.9217,
+   "dur": 1.6939,
+   "cap": [
+    "우리 방에도 {한 명} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 23.6656,
+   "dur": 1.8019,
+   "cap": [
+    "누가 약속 제일",
+    "많이 깼는지 [궁금하면]"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 25.5175,
+   "dur": 1.3387,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번 해봐"
+   ],
+   "stamp": null,
+   "line": 19
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 26.9062,
+   "dur": 1.522,
+   "cap": [
+    "{약속 파투}",
+    "1등 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 28.4782,
+   "dur": 0.4469,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 21
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.4995,
+  "a1": 2.7015,
+  "a2": 3.8139,
+  "a3": 5.3945,
+  "a4": 6.4837,
+  "a5": 8.023,
+  "b1": 9.3025,
+  "b2": 10.1907,
+  "b3": 12.2074,
+  "b4": 14.4114,
+  "b5": 15.2767,
+  "c1": 15.9496,
+  "c2": 17.1836,
+  "c3": 18.4449,
+  "c4": 19.8644,
+  "c5": 20.7996,
+  "d1": 21.9217,
+  "d2": 23.6656,
+  "d3": 25.5175,
+  "d4": 26.9062,
+  "d5": 28.4782
+ }
+}

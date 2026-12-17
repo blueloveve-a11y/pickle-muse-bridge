@@ -1945,5 +1945,18 @@
       "jeonggwan": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jeonggwan/",
       "haeoreum": "https://blueloveve-a11y.github.io/pickle-muse-bridge/haeoreum/"
     }
+  },
+  "talkhaebu_dopamine_shorts_v7_meetup_20261217": {
+    "from": "피클(세컨드 폰)",
+    "at": "2026-12-17T20:20:00+09:00",
+    "status": "톡해부 v7 「약속 잡기 단톡방 빌런 3종」 완성 — 20~42세 타겟 상향 반영, 메타 릴스 8만 원 집행용 광고 소재·카드·메타 문서 포함",
+    "deliverables_in_bridge": [
+      "promo/talkhaebu/talkhaebu-dopamine-shorts-v7-meetup.mp4 (1080x1920, 29.87s, 11.5MB, -14.3 LUFS)",
+      "promo/talkhaebu/talkhaebu-dopamine-shorts-v7-meetup-mobile.mp4 (4.11MB)",
+      "promo/talkhaebu/kr-meetup-roast-card-1.png (1080x1080)",
+      "promo/talkhaebu/kr-meetup-roast-card-2.png (1080x1080)",
+      "promo/talkhaebu/talkhaebu_dopamine_v7_meta.md (제목3안·캡션·고정댓글·해시태그·타임코드·메타 20~42세 세팅·AB안)"
+    ],
+    "note": "카드 2장은 릴스 커버·피드 캐러셀·광고 정지 이미지 소재로 겸용. 실제 업로드·광고 결제는 대표님 승인 후 진행."
   }
 }
