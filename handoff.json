@@ -1649,5 +1649,37 @@
       "sources": "정관맘·일기맘 카페 실제 보호자 고민 + 공신력 있는 발달/치료 검색 자료 기반"
     },
     "status": "requested"
+  },
+  "master_context_sync_20261217": {
+    "updated_at": "2026-12-17T13:47:00+09:00",
+    "from": "pickle_longyi",
+    "director": {
+      "name": "허승룡",
+      "title": "원장 (센터장 금지)",
+      "centers": [
+        "정관언어발달센터",
+        "해오름아동발달센터",
+        "코엔이비인후과 부설 아동발달센터",
+        "개금진한방병원 부설 아동발달센터"
+      ]
+    },
+    "core_rules": [
+      "AI 티 전면 금지(영어 괄호 병기 금지)",
+      "진단명 임의 추정 금지",
+      "아동 서류·사진 절대 보존",
+      "sunbeamforyou 네이버 세션 로그아웃 금지",
+      "블로그·홈페이지 제작은 세컨드 폰(세컨드 피클·뚠빵이) 전담"
+    ],
+    "blog_schedule": "4곳 모두 주 2회 (매주 월·목요일) · 6개월 뒤 정관/해오름 ↔ 코엔/개금진 상호 크로스 발행",
+    "koen_gaegeum_blog_focus": [
+      "실제 아동 언어발달",
+      "사회적 상호작용",
+      "감각통합",
+      "리플리 증후군 등 비관련 주제 금지"
+    ],
+    "systems": {
+      "voucherone": "https://voucherone.onrender.com (임시 일지함 + 결제회기 분배 + 이어서 생성 진행 중)",
+      "chartone": "https://voucherone.onrender.com/chartone (구글 드라이브 브리지 v5 + 한 달 일지 쓰기 진행 중)"
+    }
   }
 }
