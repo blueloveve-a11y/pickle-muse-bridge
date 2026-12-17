@@ -651,6 +651,10 @@
   .tab{flex:0 0 auto;appearance:none;-webkit-appearance:none;background:#fff;border:1px solid var(--line-2);border-radius:var(--r-pill);padding:8px 15px;font-family:var(--sans);font-size:13.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink-2);line-height:1.35;white-space:nowrap;cursor:pointer;transition:background .15s ease,border-color .15s ease,color .15s ease}
   .tab:hover{border-color:var(--brand);color:var(--brand-deep)}
   .tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  @media(max-width:899px){
+    .tabs{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),rgba(0,0,0,.18));mask-image:linear-gradient(to right,#000 calc(100% - 28px),rgba(0,0,0,.18))}
+    .tabs.at-end{-webkit-mask-image:none;mask-image:none}
+  }
   .tabpanel[hidden]{display:none}
   .tabpanel > section:not(.home){padding:clamp(34px,4.2vw,58px) 0}
   .tabpanel > section:not(.home):first-child{padding-top:clamp(30px,3.6vw,48px)}
@@ -1560,17 +1564,34 @@
     return PARENT[hash] || null;
   }
   function select(key, focus){
+    var cur = null;
     tabs.forEach(function(t){
       var on = t.getAttribute('data-tab') === key;
       t.setAttribute('aria-selected', on ? 'true' : 'false');
       t.tabIndex = on ? 0 : -1;
+      if (on) cur = t;
       var p = panels[t.getAttribute('data-tab')];
       if (p) { p.hidden = !on; p.classList.toggle('is-on', on); }
     });
-    if (focus) {
-      var cur = tabs.filter(function(x){ return x.getAttribute('data-tab') === key; })[0];
-      if (cur) cur.focus();
+    if (cur) {
+      var bar = cur.parentNode;
+      var br = bar.getBoundingClientRect(), cr = cur.getBoundingClientRect();
+      if (cr.left < br.left || cr.right > br.right) {
+        bar.scrollLeft += (cr.left - br.left) - 12;
+      }
+      updateHint();
     }
+    if (focus && cur) cur.focus();
+  }
+  function updateHint(){
+    var bar = document.querySelector('.tabs');
+    if (!bar) return;
+    bar.classList.toggle('at-end', bar.scrollLeft + bar.clientWidth >= bar.scrollWidth - 2);
+  }
+  var tabBar = document.querySelector('.tabs');
+  if (tabBar) {
+    tabBar.addEventListener('scroll', updateHint);
+    window.addEventListener('resize', updateHint);
   }
   function go(hash, mode, focus){
     var key = keyFor(hash) || 'home';
