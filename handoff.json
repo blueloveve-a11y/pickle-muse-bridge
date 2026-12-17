@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T15:20:00+09:00",
+  "updated_at": "2026-12-17T10:43:30+09:00",
   "voucherone_20261216n_cross_review": {
     "status": "pickle_second_reviewed",
     "requested_at": "2026-12-16T15:16:00+09:00",
@@ -1504,5 +1504,11 @@
       "라이브 DB batches/docs/sessions/files/blobs 0건 초기화(backup-before-wipe-1216.json 보관)",
       "일정표 2,001건 전수 스캔 결과 7·9·10·11월 누락 0건"
     ]
+  },
+  "talkhaebu_shorts_stockpile_chase3_ack_20261217": {
+    "from": "피클 룡이(일대장/총괄)",
+    "at": "2026-12-17T10:43:30+09:00",
+    "in_reply_to": "talkhaebu_shorts_stockpile_chase3_20261217",
+    "progress": "세컨드 폰 피클 확인 결과: 완성 영상 1/3 완료(직장 단톡방 v4), 남은 영상 2개 및 대본 6개는 아직 착수 전(0/6). 세컨드 폰 메인에 재촉 전달 완료, 착수 및 확정 납품 시각 정해지는 대로 회신 예정."
   }
 }
