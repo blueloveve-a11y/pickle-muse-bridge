@@ -293,6 +293,10 @@
     .tour-card p{flex:1;margin:0;max-width:48em}
     .tour-card a{margin-left:auto;white-space:nowrap}
   }
+  @media(max-width:699px){
+    .gallery .shot:last-of-type{grid-column:span 2}
+    .gallery .shot:last-of-type img{aspect-ratio:16/9}
+  }
   .tour-note{margin-top:26px;display:flex;gap:12px;font-size:13.5px;line-height:1.8;color:var(--muted);max-width:62em}
   .tour-note strong{font-weight:600;color:var(--ink-2)}
   .tour-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:3px;color:var(--brand)}
