@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="개금진한방병원 부설 아동발달센터">
-  <rect width="64" height="64" rx="10" fill="#2C4A3E"/>
-  <rect x="7.5" y="7.5" width="49" height="49" rx="6" fill="none" stroke="#F4EFE5" stroke-opacity=".45"/>
-  <g stroke="#F4EFE5" stroke-linecap="round" stroke-width="2.6">
+  <rect width="64" height="64" rx="14" fill="#3A6B52"/>
+  <g stroke="#F1F7F2" stroke-linecap="round" stroke-width="2.6">
     <path d="M22 20v24"/>
     <path d="M22 26h18"/>
     <path d="M22 33h13"/>
-    <path d="M22 40h8" stroke-opacity=".72"/>
+    <path d="M22 40h8" stroke-opacity=".7"/>
   </g>
-  <circle cx="44" cy="44" r="3.6" fill="#C08363"/>
+  <circle cx="44" cy="44" r="3.6" fill="#C97F57"/>
 </svg>
