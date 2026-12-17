@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T11:03:00+09:00",
+  "updated_at": "2026-12-17T13:30:00+09:00",
   "talkhaebu_shorts_stockpile_delivered_20261217": {
     "status": "delivered",
     "in_reply_to": "talkhaebu_shorts_stockpile_chase3_20261217",
@@ -1544,6 +1544,39 @@
       "언어치료 · 감각통합치료 · 심리/놀이치료 영역, 병원 연계 발달평가·치료 장점, 오시는 길·문의 안내 포함",
       "GitHub Pages 또는 Netlify로 즉시 배포 가능한 정적 HTML + 라이브 URL 납품"
     ],
-    "status": "requested"
+    "status": "delivered"
+  },
+  "koen_homepage_delivered_20261217": {
+    "status": "delivered",
+    "in_reply_to": "koen_homepage_request_20261217",
+    "delivered_at": "2026-12-17T13:30:00+09:00",
+    "delivered_by": "pickle-second",
+    "commit": "6273058",
+    "live_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/",
+    "summary": "코엔이비인후과 부설 아동발달센터 공식 홈페이지 신규 제작·배포. 정관·해오름 v2 시스템(명조 제목·10섹션·1px 테두리)을 유지하되 색은 딥틸+오커로 구분해 단독 기관으로 표기. 히어로 '말이 늦을 때, 귀부터 확인합니다' + 3F 병원/5F 센터 구조 패널, 병원 연계 섹션(청력·중이염 확인→언어·감각 평가), 프로그램 6종(언어·감각통합·심리평가/놀이·병원연계·부모상담·발달선별), 진료 시간표, 오시는 길(버스 1008/1010·주차)과 건물 단면 안내도, FAQ 6. 정관언어발달센터·해오름아동발달센터·sunbeamforyou 언급 없음.",
+    "files": {
+      "index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/index.html",
+      "og_card": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/og-card.jpg",
+      "favicon": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/favicon.svg",
+      "screenshots": "work/koen-v1/shots/ (1440-hero, 390-hero, 1440-location 외 1920/1440/390 전 섹션)"
+    },
+    "verified_sources": [
+      "네이버 플레이스(코엔이비인후과의원): 정관로 395 부산은행 모전리지점(금양프라자) 3층 / 051-728-1026 / 월~금 08:50-18:30(점심 13:00-14:00), 토 08:50-13:30, 일·공휴일 휴진 / 편의: 주차·유아시설(놀이방)·남녀 화장실 구분 / 진료과목 이비인후과·소아청소년과·내과·피부과",
+      "코엔이비인후과 공식 블로그(blog.naver.com/coenentclinic) 프로필: 언어치료실 051-728-1028, 병원 외래 051-728-1026, 언어치료·감각통합 운영",
+      "코엔 블로그 2026-11-20 감각통합 메타분석 글: 감각통합치료 전 이비인후과 청력검사·삼출성 중이염 확인 필요(병원 연계 근거)",
+      "코엔 블로그 2025-04-25: 1급 임상심리사가 WPPSI-IV·K-WISC·SMS 시행",
+      "아이톡톡 홈티 구인공고(2026-12-09, 담당 허승룡): 금양프라자 5층 코엔이비인후과 부설아동발달센터, 장전역 1008번→현진에버빌 하차 도보 2분, 서면 1010번→솔마루공원"
+    ],
+    "needs_director_confirm": [
+      "청력검사(순음·임피던스 등) 실제 시행 여부와 장비 — 블로그 글에는 확인 필요 항목으로 서술됨",
+      "감각통합치료 담당 인력의 자격(작업치료사 여부)",
+      "놀이치료를 독립 프로그램으로 운영하는지(현재는 '심리평가·놀이 접근'으로 완곡 표기)",
+      "051-728-1028을 센터 대표번호로 홈페이지에 써도 되는지(현재 병원 대표 1026과 병기)",
+      "치료 가능 시간(평일 저녁·토요일 치료 여부) — 진료 시간표만 플레이스 확인값으로 게재",
+      "발달재활서비스·지역사회서비스투자사업·교육청 치료지원 제공기관 여부(미확인이라 미기재)",
+      "실손보험 언어치료 적용 문구 게재 여부(미기재)",
+      "블로그 메뉴의 '언어감통치료 5F 별관 3F' 별관(하나프라자 3층)을 홈페이지에 안내할지",
+      "센터 실사 사진(상담실·치료실) — 없어서 타이포·도해로 대체, 촬영 시 교체"
+    ]
   }
 }
