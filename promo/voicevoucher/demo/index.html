@@ -554,7 +554,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     <div class="wrap hero-grid">
       <div class="hero-copy reveal">
         <p class="eyebrow"><i></i>원장님 체험용 데모 · 가상 데이터</p>
-        <h1>월말 사유서,<br>엑셀 한 번 올리고<br><span class="hl">1쪽</span>으로 끝냅니다</h1>
+        <h1>월말 사유서,<br>대상 회기만 골라<br><span class="hl">1쪽</span>으로 정리</h1>
         <p class="lead">발달재활·지역사회서비스·교육청 마중물을 한 곳에서 관리하고, 월말 결제 엑셀에서 이상결제 대상만 찾아 빈 사유서 양식을 내고, 회기 일지는 선생님이 남긴 메모에서 문장으로 만듭니다. 사유·일시 작성과 사인은 센터가 직접 하십니다. 아래 체험 세 가지는 <b>설치 없이 이 브라우저 안에서</b> 그대로 돌아갑니다.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#s1">샘플 센터로 체험하기</a>
@@ -705,7 +705,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
                     <div class="sig"><span>작성자</span><span class="line"></span><span class="cap">(인)</span></div>
                     <div class="sig"><span>확인자</span><span class="line"></span><span class="cap">(인)</span></div>
                   </div>
-                  <div class="doc-foot"><span>보이스바우처 자동 생성 · 체험용 샘플(가상 데이터)</span><span class="pg">1 / 1</span></div>
+                  <div class="doc-foot"><span>보이스바우처 샘플 출력 · 사유·일시는 센터가 직접 · 체험용(가상 데이터)</span><span class="pg">1 / 1</span></div>
                 </div>
               </div>
             </div>
@@ -909,7 +909,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       <div class="feat-grid">
         <div class="feat reveal">
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z" stroke="currentColor" stroke-width="1.6"/><path d="M4 9.5h16M9.5 9.5V19" stroke="currentColor" stroke-width="1.6"/></svg></span>
-          <h3>월말 엑셀 → 사유서 1쪽</h3>
+          <h3>월말 엑셀 → 사유서 대상·1쪽</h3>
           <p>연속 수업은 제외하고 시간 겹침·주 3회 초과·일괄결제 사유만 골라 A4 1쪽 흑백 규격으로 만듭니다.</p>
         </div>
         <div class="feat reveal">
@@ -1397,7 +1397,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       docNote.textContent = '※ 연속 수업 ' + res.stats.excluded + '건(' + ex.name + ' ' + VV.fmtMD(ex.date) +
         ' ' + ex.start + '–' + ex.end + ')은 사유 대상에서 제외하였습니다.';
     } else {
-      docNote.textContent = '※ 연속 수업은 사유 대상에서 제외하였습니다.';
+      docNote.textContent = '※ 연속 수업은 사유 대상에서 제외하였습니다. 사유·일시는 센터가 직접 적습니다.';
     }
 
     var parts = [
