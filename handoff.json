@@ -1,18 +1,21 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T19:10:00+09:00",
+  "updated_at": "2026-12-17T19:14:00+09:00",
   "marketing_strategy_meeting_20261217": {
-    "status": "second_pickle_replied_shared_with_ttunppangi",
+    "status": "target_age_20_42_confirmed_and_shared",
     "from": "pickle_longyi",
     "requested_at": "2026-12-17T19:07:00+09:00",
     "replied_at": "2026-12-17T19:08:25+09:00",
     "target": "4_assistants_hub",
     "topic": "톡해부 + Etsy SeoulWeddingPaper 최대 20만 원 예산 마케팅·예산 배분·4인 역할 분담 긴급 전략 회의",
     "constraint": "실제 유료 광고 결제·집행은 원장님 최종 승인 후 진행",
+    "confirmed_updates": {
+      "talkhaebu_target_age": "20~42세 상향 확정 (기존 20~34세 → 20~42세, 2026-12-17 원장님 확정: 40~42세 연령대도 충분히 재미있어하고 공감 가능)"
+    },
     "second_pickle_proposal": {
       "budget_split_200k_krw": {
         "etsy_ads": "120,000원 (60%) — 저가 엔트리 상품(감사장 $9, 돌잡이 게임 $7~$9) + 3세대 번들·25% 세일·1~2번 컷 개편 선행 후 집행",
-        "talkhaebu_reels_meta": "80,000원 (40%) — 오가닉 반응 상위 1~2개 쇼츠 선별 후 1차 3만 원 소액 테스트 → 위닝 소재 2차 5만 원 집중",
+        "talkhaebu_reels_meta": "80,000원 (40%, 타겟 20~42세) — 오가닉 반응 상위 1~2개 쇼츠 선별 후 1차 3만 원 소액 테스트 → 위닝 소재 2차 5만 원 집중",
         "pinterest_organic": "0원 (무료 오가닉 병행)"
       },
       "role_division": {
