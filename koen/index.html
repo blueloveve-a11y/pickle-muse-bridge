@@ -189,6 +189,9 @@
   .fl b{display:block;font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
   .fl em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);line-height:1.45;margin-top:1px}
   .fl .tag{display:inline-block;margin-left:5px;font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.02em;background:var(--green);color:#fff;border-radius:999px;padding:1px 7px;vertical-align:1px}
+  .fl-link{display:inline-flex;align-items:center;gap:4px;margin-top:5px;padding:3px 9px;border-radius:999px;background:var(--sage);border:1px solid var(--line-2);font-size:11px;font-weight:600;color:var(--green);line-height:1.3;white-space:nowrap;transition:background .14s ease,border-color .14s ease}
+  .fl-link:hover{background:#fff;border-color:var(--green-2);color:var(--green-deep)}
+  .fl-link svg{width:11px;height:11px;flex:0 0 auto}
   .today{margin-top:9px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
   .today .tl{font-size:11.5px;color:var(--green);font-weight:600;letter-spacing:.02em}
   .today .tl b{display:block;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;margin-top:1px}
@@ -356,6 +359,7 @@
   .addr-tel{display:inline-flex;align-items:center;gap:6px;margin-top:7px;font-family:var(--serif);font-size:20px;font-weight:600;color:var(--green);letter-spacing:-.01em}
   .addr-tel svg{width:17px;height:17px}
   .loc-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .loc-actions--links{margin-top:6px}
   .copy-fb{min-height:0;font-size:11px;color:var(--green);margin-top:5px}
   .transport{margin-top:10px;display:grid;gap:6px}
   .transport div{display:grid;grid-template-columns:42px 1fr;gap:8px;font-size:12px;line-height:1.6}
@@ -376,17 +380,20 @@
   .plus::after{left:6px;top:0;width:2px;height:14px}
   details[open] .plus::after{transform:scaleY(0)}
   details .a{padding:0 12px 12px;font-size:12.5px;line-height:1.78;color:var(--ink-2)}
-  .blog-band{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--sage);border:1px solid var(--line-2);border-radius:16px;padding:14px 16px}
-  .blog-band .k{font-size:10px;letter-spacing:.12em;font-weight:700;color:var(--green);text-transform:uppercase}
-  .blog-band h3{margin-top:2px;font-family:var(--serif);font-size:15px;font-weight:600;line-height:1.45}
-  .blog-band p{margin-top:2px;font-size:11.5px;color:var(--muted);line-height:1.5}
-  .blog-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
-  .btn-blog{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:#fff;border-radius:999px;padding:10px 17px;font-size:13px;font-weight:600;white-space:nowrap}
-  .btn-blog--sub{background:#fff;color:var(--green);border:1px solid var(--green)}
-  .btn-blog--sub:hover{background:var(--sage);color:var(--green-deep)}
-  .btn-blog:hover{background:var(--green-deep)}
-  .btn-blog svg{width:14px;height:14px}
-  .blog-foot{margin-top:4px;font-size:10px;color:var(--muted);text-align:center}
+  .blog-band{margin-top:16px;background:var(--sage);border:1px solid var(--line-2);border-radius:16px;padding:15px 16px}
+  .blog-band .k{display:block;font-size:10px;letter-spacing:.12em;font-weight:700;color:var(--green);text-transform:uppercase}
+  .blog-band h3{margin-top:3px;font-family:var(--serif);font-size:15px;font-weight:600;line-height:1.45}
+  .blog-band p{margin-top:3px;font-size:11.5px;color:var(--muted);line-height:1.55}
+  /* 버튼은 240px 기준으로 왼쪽부터 나란히, 좁은 화면에서는 한 줄에 하나씩 쌓입니다.
+     아동발달센터 새 블로그가 붙어 3개가 되어도 같은 규칙으로 놓입니다. */
+  .blog-actions{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:12px}
+  .btn-blog{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:0 1 252px;min-width:0;background:var(--green);border:1px solid var(--green);color:#fff;border-radius:999px;padding:10px 14px;font-size:12px;font-weight:600;line-height:1.3;text-align:center;white-space:nowrap}
+  .btn-blog--sub{background:#fff;color:var(--green);border-color:var(--green)}
+  .btn-blog--sub:hover{background:#fff;color:var(--green-deep);border-color:var(--green-deep)}
+  .btn-blog:hover{background:var(--green-deep);border-color:var(--green-deep)}
+  .btn-blog svg{width:13px;height:13px;flex:0 0 auto}
+  @media(max-width:640px){.btn-blog{flex:1 0 100%}}
+  .blog-foot{margin-top:8px;font-size:10px;color:var(--muted);line-height:1.5}
 
   /* ---------- contact band ---------- */
   .contact{background:var(--green);color:#EAF3EC;padding:32px 0 28px}
@@ -495,6 +502,10 @@
               <div>
                 <b>코엔이비인후과</b>
                 <em>같은 건물 3층 · 접수·외래 진료실</em>
+                <a class="fl-link" href="https://www.coenclinic.co.kr" target="_blank" rel="noopener" aria-label="3F 코엔이비인후과 홈페이지 · 온라인 접수 (새 창)">
+                  홈페이지 · 온라인 접수
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
               </div>
             </div>
             <div class="fl">
@@ -858,6 +869,9 @@
             <a class="btn btn-sm" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%A0%95%EA%B4%80%EC%9D%8D%20%EC%A0%95%EA%B4%80%EB%A1%9C%20395" target="_blank" rel="noopener">네이버 지도</a>
             <a class="btn btn-sm btn-2" href="https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%A0%95%EA%B4%80%EC%9D%8D%20%EC%A0%95%EA%B4%80%EB%A1%9C%20395" target="_blank" rel="noopener">카카오맵</a>
             <button class="btn btn-sm btn-2" type="button" data-copy="부산광역시 기장군 정관읍 정관로 395, 금양프라자 5층">주소 복사</button>
+          </div>
+          <div class="loc-actions loc-actions--links">
+            <a class="btn btn-sm btn-2" href="https://www.coenclinic.co.kr" target="_blank" rel="noopener" aria-label="3F 코엔이비인후과 홈페이지 · 온라인 접수 (새 창)">3F 코엔이비인후과 홈페이지·접수</a>
             <a class="btn btn-sm btn-2" href="https://blog.naver.com/coenentclinic" target="_blank" rel="noopener">블로그 보기</a>
           </div>
           <p class="copy-fb" id="copy-fb" role="status" aria-live="polite"></p>
@@ -949,22 +963,22 @@
         </details>
       </div>
 
-      <!-- 블로그 2개 병렬 연결 대비(.blog-actions 안에 두 번째 블로그 링크 추가 가능) -->
+      <!-- 하단 연결: 3F 코엔이비인후과 홈페이지·접수 + 공식 블로그 (+ 아동발달센터 새 블로그는 .blog-actions 안에 세 번째 버튼으로 추가) -->
       <div class="blog-band" id="blog">
-        <div>
-          <span class="k">Official Blog</span>
-          <h3>센터 이야기와 아이의 말·마음에 대한 글을 블로그에 올립니다</h3>
-          <p>코엔이비인후과 공식 블로그에서 센터 소식을 전합니다. 상담과 예약은 051-728-1028로 문의해 주세요.</p>
+        <span class="k">Blog · Clinic</span>
+        <h3>센터 이야기와 3층 접수 안내를 한 곳에서 확인하세요</h3>
+        <p>같은 건물 3층 코엔이비인후과(온라인 접수)와 공식 블로그도 함께 연결해 두었습니다. 센터 소식은 블로그에서, 병원 접수와 진료 시간은 홈페이지에서 한 번에 편리하게 확인하실 수 있습니다. 상담과 예약은 051-728-1028로 문의해 주세요.</p>
+        <div class="blog-actions">
+          <a class="btn-blog" id="blog-link" href="https://blog.naver.com/coenentclinic" target="_blank" rel="noopener">
+            코엔이비인후과 공식 블로그
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="btn-blog btn-blog--sub" href="https://www.coenclinic.co.kr" target="_blank" rel="noopener">
+            3F 코엔이비인후과 접수·홈페이지
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
         </div>
-        <div>
-          <div class="blog-actions">
-            <a class="btn-blog" id="blog-link" href="https://blog.naver.com/coenentclinic" target="_blank" rel="noopener">
-              블로그 보기
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="blog-foot">새 창에서 열립니다.</p>
-        </div>
+        <p class="blog-foot">두 링크 모두 새 창에서 열립니다.</p>
       </div>
     </div>
   </section>
