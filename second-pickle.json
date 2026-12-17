@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-17T17:23:00+09:00",
+  "updated_at": "2026-12-17T20:23:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -1915,5 +1915,25 @@
       "카카오톡 채널 URL 및 실사 사진 6컷(현재 원칙 밴드로 대체)",
       "OG 카드(og-card.jpg) v2 문구 교체(뚠빵이 담당)"
     ]
+  },
+  "etsy_ready_pack_20261217": {
+    "completed_at": "2026-12-17T19:27:09+09:00",
+    "commit": "aef57bf",
+    "manifest": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/manifest.json",
+    "readme": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/etsy-ready-pack/README.md",
+    "notes": "5종 × 7장(35장, 2000×2000 JPG, raw URL HTTP 200) + 제목·13개 SEO 태그·설명문·가격. 상시 25% 세일 먼저 활성화 권장."
+  },
+  "talkhaebu_dopamine_v7_20261217": {
+    "completed_at": "2026-12-17T20:21:47+09:00",
+    "commit": "136d39d",
+    "target_age": "20~42세 (19:11 상향 확정 반영)",
+    "shorts_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v7-meetup.mp4",
+    "shorts_mobile_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu-dopamine-shorts-v7-meetup-mobile.mp4",
+    "cards": [
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-meetup-roast-card-1.png",
+      "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/kr-meetup-roast-card-2.png"
+    ],
+    "meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v7_meta.md",
+    "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   }
 }
