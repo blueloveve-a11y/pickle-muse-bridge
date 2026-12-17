@@ -13,8 +13,8 @@ v2 2편(`villains` = 친구 단톡방 성격 3종 / `crush` = 썸 대화 분석)
 
 | 구분 | 파일 | 길이 | 용량 | 해상도/프레임 | 오디오 |
 |---|---|---|---|---|---|
-| 본편 | `promo/talkhaebu/tiktok-global-roast-v3-work.mp4` | 24.63초 | 10.5MB (11,049,569B) | 1080×1920 / 30fps / H.264 High 4.2 | AAC LC 48kHz 스테레오 192k, **-14.8 LUFS**, TP -2.9dB |
-| 경량 | `promo/talkhaebu/tiktok-global-roast-v3-work-mobile.mp4` | 24.63초 | **4.6MB** (4,604,573B) | 동일 (1080×1920 유지) | AAC 96k, 1.50Mbps |
+| 본편 | `promo/talkhaebu/tiktok-global-roast-v3-work.mp4` | 24.63초 | 10.5MB (11,055,103B) | 1080×1920 / 30fps / H.264 High 4.2 | AAC LC 48kHz 스테레오 192k, **-14.8 LUFS**, TP -2.9dB |
+| 경량 | `promo/talkhaebu/tiktok-global-roast-v3-work-mobile.mp4` | 24.63초 | **4.6MB** (4,588,790B) | 동일 (1080×1920 유지) | AAC 96k, 1.50Mbps |
 
 - 프레임 수 739, 0.55초 이상 무음 **0건**(silencedetect -38dB 기준).
 - 내레이션: 영문 TTS **1.250배속** (Puck 내레이션 / Charon AI 판정 2인 체제), 150BPM 합성 BGM + VO 구간 사이드체인 덕킹, 컷마다 합성 효과음 **52큐**.
