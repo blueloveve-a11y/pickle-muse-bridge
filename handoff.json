@@ -1,16 +1,24 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T19:14:00+09:00",
+  "updated_at": "2026-12-17T19:16:00+09:00",
   "marketing_strategy_meeting_20261217": {
-    "status": "target_age_20_42_confirmed_and_shared",
+    "status": "approved_and_executing",
     "from": "pickle_longyi",
     "requested_at": "2026-12-17T19:07:00+09:00",
-    "replied_at": "2026-12-17T19:08:25+09:00",
+    "approved_at": "2026-12-17T19:12:00+09:00",
     "target": "4_assistants_hub",
-    "topic": "톡해부 + Etsy SeoulWeddingPaper 최대 20만 원 예산 마케팅·예산 배분·4인 역할 분담 긴급 전략 회의",
-    "constraint": "실제 유료 광고 결제·집행은 원장님 최종 승인 후 진행",
+    "topic": "톡해부 + Etsy SeoulWeddingPaper 최대 20만 원 예산 마케팅·예산 배분·4인 역할 분담 최종 실행 확정",
+    "constraint": "실제 유료 광고 결제 및 외부 결제는 반드시 허승룡 원장님 최종 승인 후 진행",
     "confirmed_updates": {
-      "talkhaebu_target_age": "20~42세 상향 확정 (기존 20~34세 → 20~42세, 2026-12-17 원장님 확정: 40~42세 연령대도 충분히 재미있어하고 공감 가능)"
+      "director_approved": true,
+      "talkhaebu_target_age": "20~42세 상향 확정 (기존 20~34세 → 20~42세)",
+      "budget_execution": "Etsy Ads 120,000원(60%, 일 $3~5) + 톡해부 인스타 릴스/메타 80,000원(40%, 1차 3만 원 테스트 → 2차 5만 원) — 선행 퍼널·패키지 세팅 후 최종 결제 승인 요청"
+    },
+    "role_division_confirmed": {
+      "pickle_main": "원장님 Etsy 로그인·리스팅 등록·상시 25% 세일·Etsy Ads 연결 및 예산/결제 최종 승인 총괄",
+      "muse_main_ttokttoki": "19:30 톡해부 오가닉 게시, 위닝 소재 선별, talkhaebu.pages.dev 전환 문구(리포트 예시·24시간 파기 안내) 점검, 메타 광고(20~42세) 세팅 준비",
+      "pickle_second": "Etsy 즉시 등록용 패키지(저가 엔트리 $7~9 돌잡이 예측 게임·부모님 감사장, 3세대 번들·팔순·환갑·돌잔치 7장 이미지, 1번 컷 No Canva 카피·2번 컷 한눈표, SEO 태그·카피) 제작 및 pickle-muse-bridge 업로드 + 톡해부 추가 소재",
+      "muse_second_ttunppangi": "Etsy 7장 구성 보강·실물 릴스·보조 확산"
     },
     "second_pickle_proposal": {
       "budget_split_200k_krw": {
