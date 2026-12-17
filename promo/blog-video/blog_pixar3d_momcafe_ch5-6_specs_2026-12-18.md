@@ -81,6 +81,7 @@
 - 전반(엄마 시범): `source/ch5-6/prompts/ch5-a.txt`, `ch6-a.txt`
 - 후반(아이 차례): `source/ch5-6/prompts/ch5-b.txt`, `ch6-b.txt` (전반부 마지막 프레임을 `--image`로 넣고 10초 생성)
 - 이어붙이기(영상만): `source/ch5-6/joinv.sh` · 음성·기악·정규화: `source/ch5-6/mixone.py`
+- 중간 산출물(기준/첫 프레임 PNG, 10초 클립 mp4)은 저장소에 올리지 않았고 작업 폴더 `work/ch5-6/source-keep/`에 보관했습니다. 같은 그림을 다시 만들려면 `frame-ch5.txt`·`frame-ch6b.txt`를 2편 0.2초 프레임에 `images --edit`로 적용하면 됩니다.
 - 영상 프롬프트에는 2~4편과 같이 **"no audible dialogue, no voices, only soft upbeat instrumental music"** 을 넣어 모델 음성을 배제하고 TTS로 대사를 얹었습니다.
 
 ## 6. 게시 방법
