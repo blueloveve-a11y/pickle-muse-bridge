@@ -276,7 +276,7 @@
   @media(min-width:860px){.head-grid{grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,3.4vw,44px)}}
 
   /* tour gallery */
-  .gal{display:grid;gap:12px;margin-top:22px}
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
   .shot{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
   .shot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--mint-2);transition:transform .6s cubic-bezier(.2,.7,.3,1)}
   .shot:hover img{transform:scale(1.03)}
@@ -285,14 +285,32 @@
   .shot span{font-size:12.3px;color:var(--muted);line-height:1.62}
   .shot--wide{grid-column:1/-1}
   .shot--wide img{aspect-ratio:16/10;object-position:50% 58%}
+  .gal .shot:first-child{grid-column:1/-1}
+  .gal .shot:first-child img{aspect-ratio:16/10}
   @media(min-width:700px){
     .gal{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-    .shot--wide img{aspect-ratio:16/9}
-    .shot--tall img{aspect-ratio:4/5}
+    .gal .shot:first-child{grid-column:auto}
+    .gal .shot:first-child img{aspect-ratio:4/3}
     .shot b{font-size:15px}
   }
   .gal-note{margin-top:14px;font-size:12.5px;line-height:1.7;color:var(--muted)}
   .gal-note a{color:var(--leaf);border-bottom:1px solid var(--line-2);padding-bottom:1px}
+
+  /* reviews */
+  .rev-grid{display:grid;gap:12px;margin-top:20px}
+  .rev{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 20px;box-shadow:0 10px 24px -22px rgba(39,73,58,.6)}
+  .rev-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;font-size:11.5px;line-height:1.5;color:var(--muted)}
+  .rev-blog{font-size:12px;font-weight:700;letter-spacing:-.01em;color:var(--leaf)}
+  .rev-tag{font-size:10.5px;font-weight:700;color:var(--apricot);background:rgba(201,127,87,.12);border-radius:999px;padding:2px 8px;line-height:1.6}
+  .rev-date{margin-left:auto;white-space:nowrap}
+  .rev h3{margin-top:10px;font-family:var(--serif);font-size:15px;line-height:1.55}
+  .rev p{margin-top:8px;font-size:13.4px;line-height:1.75;color:var(--ink-2)}
+  .rev-link{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:5px;font-size:12.8px;font-weight:700;color:var(--apricot);align-self:flex-start}
+  .rev-link:hover{color:#A9653F}
+  .rev-link svg{width:12px;height:12px;flex:0 0 auto}
+  .rev-note{margin-top:14px;font-size:12.3px;line-height:1.7;color:var(--muted)}
+  @media(min-width:620px){.rev-grid{grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}}
+  @media(min-width:620px){.rev-grid .rev:last-child:nth-child(odd){grid-column:1/-1}}
 
   /* visit */
   .visit{display:grid;gap:22px;margin-top:20px}
@@ -387,6 +405,7 @@
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#center">센터 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#care">상담·치료</a>
       <a href="#head">센터장</a>
       <a href="#visit">오시는 길</a>
@@ -401,6 +420,7 @@
     <div class="mnav-in">
       <a href="#center">센터 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#care">상담·치료</a>
       <a href="#first">첫 방문</a>
       <a href="#head">센터장</a>
@@ -427,7 +447,7 @@
         </div>
       </div>
       <div class="hero-card hero-card--media">
-        <img class="hero-photo" src="img/entrance-hero.webp" width="1200" height="800" alt="개금진한방병원 3층 아동발달 부설센터 입구, '아동발달 부설센터' 사인과 1번 치료실 문" fetchpriority="high" decoding="async" />
+        <img class="hero-photo" src="img/gg-01-sensory-room.webp" width="1200" height="900" alt="개금진한방병원 부설 아동발달센터 감각통합·놀이치료실 — 그네와 트램폴린, 클라이밍 사다리와 매트" fetchpriority="high" decoding="async" />
         <dl>
           <dt>위치</dt>
           <dd>가야대로 451, 개금메디칼빌딩 3층</dd>
@@ -483,33 +503,130 @@
         <p class="lede">상담과 치료가 이루어지는 실제 센터 모습입니다. 처음 오시는 길에 공간을 미리 살펴보세요.</p>
 
         <div class="gal">
-          <figure class="shot shot--wide">
-            <img src="img/sensory-room.webp" width="1100" height="855" alt="감각통합실 — 그네, 트램폴린, 클라이밍 사다리와 매트가 놓인 넓은 치료 공간" loading="lazy" decoding="async" />
-            <figcaption><b>감각통합실</b><span>그네·트램폴린·클라이밍과 매트로 몸의 균형과 협응을 다룹니다.</span></figcaption>
+          <figure class="shot">
+            <img src="img/gg-01-sensory-room.webp" width="1200" height="900" alt="개금진한방병원 부설 아동발달센터 감각통합실 — 그네와 트램폴린, 클라이밍 사다리와 매트" loading="lazy" decoding="async" />
+            <figcaption><b>감각통합실</b><span>그네·트램폴린·클라이밍과 매트</span></figcaption>
           </figure>
-          <figure class="shot shot--tall">
-            <img src="img/entrance-desk.webp" width="900" height="1350" alt="센터 입구 안내데스크와 '아동발달 부설센터' 사인" loading="lazy" decoding="async" />
-            <figcaption><b>센터 입구</b><span>3층 안내데스크 옆, 아동발달 부설센터 사인.</span></figcaption>
+          <figure class="shot">
+            <img src="img/gg-07-lobby.webp" width="900" height="1200" alt="개금진한방병원 부설 아동발달센터 로비·접수 — 센터 로고와 검사실 문" loading="lazy" decoding="async" />
+            <figcaption><b>로비 · 접수</b><span>3층 로비와 접수대</span></figcaption>
           </figure>
-          <figure class="shot shot--tall">
-            <img src="img/lobby.webp" width="900" height="1350" alt="보호자와 아이가 앉아 기다리는 대기 라운지 소파와 책장" loading="lazy" decoding="async" />
-            <figcaption><b>보호자 대기 라운지</b><span>상담을 기다리는 동안 앉아 쉬는 자리입니다.</span></figcaption>
+          <figure class="shot">
+            <img src="img/gg-04-waiting-lounge.webp" width="1067" height="1600" alt="개금진한방병원 부설 아동발달센터 보호자 대기 라운지 — 아치 벽감과 쿠션 벤치" loading="lazy" decoding="async" />
+            <figcaption><b>보호자 대기 라운지</b><span>아치 벽감과 쿠션 벤치를 둔 자리</span></figcaption>
           </figure>
-          <figure class="shot shot--tall">
-            <img src="img/therapy-room.webp" width="900" height="1350" alt="언어·인지 치료실의 교구와 그림책이 정리된 수납장과 책상" loading="lazy" decoding="async" />
-            <figcaption><b>언어·인지 치료실</b><span>회기마다 꺼내 쓰는 교구와 그림책이 정리되어 있습니다.</span></figcaption>
+          <figure class="shot">
+            <img src="img/gg-06-room1-door.webp" width="1200" height="800" alt="개금진한방병원 부설 아동발달센터 1번 검사실 문 — 센터 로고" loading="lazy" decoding="async" />
+            <figcaption><b>1번 검사실</b><span>센터 로고가 있는 검사실 문</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/gg-08-corridor.webp" width="866" height="1155" alt="개금진한방병원 부설 아동발달센터 복도 — 검사실 문이 이어지는 내부" loading="lazy" decoding="async" />
+            <figcaption><b>복도 · 검사실</b><span>검사실이 이어지는 복도</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/gg-03-toy-shelf.webp" width="1067" height="1600" alt="개금진한방병원 부설 아동발달센터 개별치료실 교구 수납장" loading="lazy" decoding="async" />
+            <figcaption><b>개별치료실 교구</b><span>회기마다 꺼내 쓰는 교구와 그림책</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/gg-05-counsel-table.webp" width="1200" height="800" alt="개금진한방병원 부설 아동발달센터 검사·상담 테이블 — 창가 자리" loading="lazy" decoding="async" />
+            <figcaption><b>검사 · 상담 테이블</b><span>창가에서 검사와 상담을 합니다</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/gg-02-climbing-wall.webp" width="933" height="1400" alt="개금진한방병원 부설 아동발달센터 클라이밍월 — 사다리와 볼더링으로 균형·협응 활동" loading="lazy" decoding="async" />
+            <figcaption><b>클라이밍월</b><span>사다리와 볼더링으로 균형·협응을 다룹니다</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/gg-09-director-play.webp" width="900" height="1200" alt="개금진한방병원 부설 아동발달센터 센터장이 바닥에서 아이와 놀이하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+            <figcaption><b>센터장 놀이 상담</b><span>바닥에서 아이와 놀이하며 반응을 봅니다</span></figcaption>
           </figure>
         </div>
 
-        <p class="gal-note">사진은 센터 공식 사진이며, 네이버 플레이스에서 더 볼 수 있습니다. — <a href="https://map.naver.com/p/entry/place/2045732257" target="_blank" rel="noopener">개금진한방병원 부설 아동발달센터 사진 보기</a></p>
+        <p class="gal-note">사진에 아이의 얼굴은 담지 않았습니다. 네이버 플레이스에서 센터 사진을 더 볼 수 있습니다. — <a href="https://map.naver.com/p/entry/place/2045732257" target="_blank" rel="noopener noreferrer">개금진한방병원 부설 아동발달센터 사진 보기</a></p>
       </div>
     </div>
   </section>
 
-  <!-- 03 상담·치료 -->
+  <!-- 03 보호자 후기 -->
+  <section class="sec sec--mint" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap row">
+      <div class="idx"><span class="num">03</span><span class="lbl">보호자 후기</span></div>
+      <div class="rv">
+        <h2 id="reviews-title">다녀가신 보호자분들의 실제 후기</h2>
+        <p class="lede">개금진한방병원 부설 아동발달센터를 다녀가신 보호자분들이 네이버 블로그에 남긴 글입니다. 카드마다 원문 링크를 달았습니다.</p>
+
+        <div class="rev-grid">
+          <article class="rev">
+            <div class="rev-top">
+              <span class="rev-blog">시리처리 양산부산한끼</span>
+              <time class="rev-date" datetime="2026-12-04">2026.12.04</time>
+            </div>
+            <h3>부산 개금진한방병원 아동발달센터 언어치료 후기, 12월생 아이와 함께한 소통의 시간</h3>
+            <p>12월생 아이의 언어치료 상담 후기입니다.</p>
+            <a class="rev-link" href="https://blog.naver.com/gustlf66/224503407877" target="_blank" rel="noopener noreferrer">후기 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="rev">
+            <div class="rev-top">
+              <span class="rev-blog">백설의 취향</span>
+              <span class="rev-tag">체험단</span>
+              <time class="rev-date" datetime="2026-11-21">2026.11.21</time>
+            </div>
+            <h3>24개월 말 늦을까? 부산 개금 아동발달센터 SELSI 언어발달검사 후기</h3>
+            <p>체험단으로 방문한 글입니다. 24개월 아이의 SELSI 영유아 언어발달검사와 센터장 놀이 상담을 담았고, 놀이수업 대기처럼 아쉬웠던 점도 적었습니다.</p>
+            <a class="rev-link" href="https://blog.naver.com/ohsuyoung7/224485993555" target="_blank" rel="noopener noreferrer">후기 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="rev">
+            <div class="rev-top">
+              <span class="rev-blog">하루하루기록</span>
+              <time class="rev-date" datetime="2026-11-06">2026.11.06</time>
+            </div>
+            <h3>아기 언어발달이 고민인데, 후기 좋은 곳을 찾는다고? 개금진한방병원 부설아동발달센터</h3>
+            <p>30개월 아기의 언어발달 상담 후기로, 감각통합 이야기도 함께 담았습니다.</p>
+            <a class="rev-link" href="https://blog.naver.com/apples1026/224467099389" target="_blank" rel="noopener noreferrer">후기 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="rev">
+            <div class="rev-top">
+              <span class="rev-blog">나와 당신, 우리의 계절</span>
+              <span class="rev-tag">체험단</span>
+              <time class="rev-date" datetime="2026-10-09">2026.10.09</time>
+            </div>
+            <h3>부산언어발달센터 추천. 개금진한방병원 부설아동발달센터 영유아 언어발달검사</h3>
+            <p>'짜니 출산·육아 체험단'으로 방문한 글입니다. 35주 이른둥이 아이의 영유아 언어발달검사·베일리 검사 후기입니다.</p>
+            <a class="rev-link" href="https://blog.naver.com/sdj8438716/224436266206" target="_blank" rel="noopener noreferrer">후기 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="rev">
+            <div class="rev-top">
+              <span class="rev-blog">하루하루에 스며드는, 진짜 나의 이야기</span>
+              <time class="rev-date" datetime="2026-10-09">2026.10.09</time>
+            </div>
+            <h3>개금진한방병원 아동발달센터 영유아 언어발달검사 후기</h3>
+            <p>'하량'님의 영유아 언어발달검사와 센터장 상담 후기로, 놀이 공간·교구 사진과 검사 진행 과정을 담았습니다.</p>
+            <a class="rev-link" href="https://blog.naver.com/grilrin_love/224436194625" target="_blank" rel="noopener noreferrer">후기 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <p class="rev-note">보호자분들이 직접 쓴 네이버 블로그 글을 링크로 소개합니다. 글과 사진의 저작권은 각 블로거에게 있으며, 후기 내용은 그분의 경험입니다. 체험단으로 작성된 글은 카드에 표시했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 상담·치료 -->
   <section class="sec sec--mint" id="care" aria-labelledby="care-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">03</span><span class="lbl">상담 · 치료</span></div>
+      <div class="idx"><span class="num">04</span><span class="lbl">상담 · 치료</span></div>
       <div class="rv">
         <h2 id="care-title">지금 필요한 것부터 정합니다</h2>
         <p class="lede">영역을 눌러 내용을 확인하실 수 있습니다. 프로그램과 횟수는 상담과 검사 결과를 보고 정합니다.</p>
@@ -543,10 +660,10 @@
     </div>
   </section>
 
-  <!-- 04 첫 방문 -->
+  <!-- 05 첫 방문 -->
   <section class="sec" id="first" aria-labelledby="first-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">04</span><span class="lbl">첫 방문</span></div>
+      <div class="idx"><span class="num">05</span><span class="lbl">첫 방문</span></div>
       <div class="rv">
         <h2 id="first-title">상담부터 치료까지 네 단계</h2>
         <ol class="steps">
@@ -559,10 +676,10 @@
     </div>
   </section>
 
-  <!-- 05 센터장 -->
+  <!-- 06 센터장 -->
   <section class="sec sec--mint" id="head" aria-labelledby="head-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">05</span><span class="lbl">센터장</span></div>
+      <div class="idx"><span class="num">06</span><span class="lbl">센터장</span></div>
       <div class="rv">
         <h2 id="head-title">확인한 다음에 목표를 정합니다</h2>
         <div class="head-grid">
@@ -583,10 +700,10 @@
     </div>
   </section>
 
-  <!-- 06 오시는 길 -->
+  <!-- 07 오시는 길 -->
   <section class="sec" id="visit" aria-labelledby="visit-title">
     <div class="wrap row">
-      <div class="idx"><span class="num">06</span><span class="lbl">오시는 길</span></div>
+      <div class="idx"><span class="num">07</span><span class="lbl">오시는 길</span></div>
       <div class="rv">
         <h2 id="visit-title">개금역 2번 출구에서 53미터</h2>
         <div class="visit">

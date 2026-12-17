@@ -255,11 +255,16 @@
   }
 
   /* ---------- 4. tour ---------- */
-  .visit-grid{display:grid;gap:18px;margin-top:44px;align-items:stretch}
-  .visit-photo{position:relative;margin:0;border-radius:var(--r-xl);overflow:hidden;background:var(--wash-2);box-shadow:var(--shadow-sm);isolation:isolate}
-  .visit-photo img{width:100%;height:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:center 44%}
-  .visit-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 18px;background:linear-gradient(to top,rgba(12,26,19,.8),rgba(12,26,19,.38) 55%,rgba(12,26,19,0));color:#fff;font-size:13px;line-height:1.65;letter-spacing:-.005em}
-  .visit-list{display:flex;flex-direction:column;gap:12px}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:40px}
+  .shot{position:relative;margin:0;border-radius:var(--r-md);overflow:hidden;background:var(--wash-2);box-shadow:var(--shadow-sm);isolation:isolate}
+  .shot img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 45%;transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+  .shot:hover img{transform:scale(1.04)}
+  .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 13px 11px;background:linear-gradient(to top,rgba(12,26,19,.84),rgba(12,26,19,.42) 55%,rgba(12,26,19,0));color:#fff}
+  .shot figcaption b{display:block;font-family:var(--serif);font-size:14px;font-weight:600;letter-spacing:-.01em;line-height:1.4}
+  .shot figcaption span{display:block;margin-top:3px;font-size:11px;line-height:1.5;color:rgba(255,255,255,.86)}
+  .gallery .shot:first-child{grid-column:1/-1}
+  .gallery .shot:first-child img{aspect-ratio:16/9}
+  .visit-list{display:grid;gap:12px;margin-top:18px}
   .visit-item{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 22px;box-shadow:var(--shadow-sm)}
   .visit-item .ico{width:40px;height:40px;flex:0 0 auto;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:flex;align-items:center;justify-content:center}
   .visit-item .ico svg{width:20px;height:20px}
@@ -268,14 +273,35 @@
   .visit-more{display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:16px 22px;border-radius:var(--r-lg);background:var(--brand);color:#fff;font-size:14.5px;font-weight:600;align-self:flex-start;transition:background .15s ease}
   .visit-more:hover{background:var(--brand-deep)}
   .visit-more svg{width:14px;height:14px}
-  @media(min-width:860px){
-    .visit-grid{grid-template-columns:.92fr 1.08fr;gap:24px}
-    .visit-photo img{aspect-ratio:4/3.45;height:auto;min-height:0;object-position:center 50%}
-    .visit-item{padding:20px 24px}
+  .tour-more{margin-top:18px}
+  @media(min-width:760px){
+    .gallery{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+    .gallery .shot:first-child{grid-column:auto}
+    .gallery .shot:first-child img{aspect-ratio:4/3}
+    .shot figcaption{padding:44px 16px 14px}
+    .shot figcaption b{font-size:15.5px}
+    .shot figcaption span{font-size:12.5px}
+    .visit-list{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+    .visit-item{padding:20px 22px}
   }
   .tour-note{margin-top:24px;display:flex;gap:12px;font-size:13.5px;line-height:1.8;color:var(--muted);max-width:62em}
   .tour-note strong{font-weight:600;color:var(--ink-2)}
   .tour-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:3px;color:var(--brand)}
+
+  /* ---------- 4-2. reviews ---------- */
+  .reviews-grid{display:grid;gap:14px;margin-top:40px}
+  .review{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;box-shadow:var(--shadow-sm)}
+  .review .r-top{display:flex;flex-wrap:wrap;align-items:center;gap:7px 10px;font-size:12px;line-height:1.5;color:var(--muted)}
+  .review .r-blog{font-size:12.5px;font-weight:600;letter-spacing:.01em;color:var(--brand)}
+  .review .r-tag{font-size:10.5px;font-weight:600;letter-spacing:.02em;color:var(--accent);background:var(--accent-soft);border-radius:var(--r-pill);padding:3px 9px;line-height:1.6}
+  .review .r-date{margin-left:auto;font-size:11.5px;letter-spacing:.02em;color:var(--muted);white-space:nowrap}
+  .review h3{margin-top:12px;font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.55;letter-spacing:-.015em;color:var(--brand-deep)}
+  .review p{margin-top:10px;font-size:14.2px;line-height:1.8;color:var(--ink-2)}
+  .review .r-link{margin-top:auto;padding-top:16px;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--accent);align-self:flex-start}
+  .review .r-link:hover{color:var(--accent-hover)}
+  .review .r-link svg{width:13px;height:13px;flex:0 0 auto}
+  .reviews-note{margin-top:18px;font-size:13px;line-height:1.8;color:var(--muted);max-width:64em}
+  @media(min-width:700px){.reviews-grid{grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}}
 
   /* ---------- 5. stories ---------- */
   .stories-grid{display:grid;gap:16px;margin-top:44px}
@@ -489,6 +515,7 @@
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#director">원장 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#location">오시는 길</a>
       <a href="#booking">예약 방법</a>
       <a class="nav-blog" href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -503,6 +530,7 @@
     <nav class="subnav" aria-label="빠른 이동 메뉴">
       <a href="#director">원장 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#location">오시는 길</a>
       <a href="#booking">예약 방법</a>
       <a href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그</a>
@@ -534,9 +562,9 @@
       <figure class="hero-figure">
         <span class="hero-ring" aria-hidden="true"></span>
         <div class="hero-photo">
-          <img src="assets/space-corridor.webp" width="1200" height="1600" alt="정관언어발달센터 — 아치형 천장과 번호가 붙은 개별 치료실 문이 이어지는 복도" fetchpriority="high" decoding="async" />
+          <img src="assets/jg-01-director-consult.webp" width="900" height="1200" alt="정관언어발달센터 원장이 책상에서 아이와 보호자를 만나 이야기를 듣고 상담하는 모습" fetchpriority="high" decoding="async" />
         </div>
-        <figcaption class="hero-badge"><span class="dot"></span>하나프라자 5층 · 아치형 복도와 개별 치료실</figcaption>
+        <figcaption class="hero-badge"><span class="dot"></span>하나프라자 5층 · 원장 상담과 개별 치료실</figcaption>
       </figure>
     </div>
 
@@ -692,16 +720,49 @@
       <div class="sec-head">
         <span class="eyebrow">Center Tour</span>
         <h2 id="tour-title">센터 둘러보기</h2>
-        <p>정관로 391 하나프라자 5층입니다. 아치형 천장의 복도를 따라 번호가 붙은 개별 치료실이 이어지고, 기다리는 자리에는 아치형 벽감과 쿠션 벤치를 두었습니다.</p>
+        <p>정관로 391 하나프라자 5층입니다. 상담실과 개별 치료실, 교구 수납장까지 아이가 머무는 공간을 사진으로 담았습니다.</p>
       </div>
 
-      <div class="visit-grid">
-        <figure class="visit-photo">
-          <img src="assets/space-waiting.webp" width="460" height="650" alt="정관언어발달센터 — 아치형 벽감과 쿠션 벤치, 작은 테이블이 있는 기다림 공간" loading="lazy" decoding="async" />
-          <figcaption>아치형 벽감과 쿠션 벤치를 둔 기다림 공간</figcaption>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="assets/jg-05-entrance.webp" width="900" height="900" alt="정관언어발달센터 입구 — '정관 언어발달 센터' 사인과 그림이 붙은 유리문" loading="lazy" decoding="async" />
+          <figcaption><b>센터 입구</b><span>하나프라자 5층, '정관 언어발달 센터' 사인</span></figcaption>
         </figure>
+        <figure class="shot">
+          <img src="assets/jg-04-bookshelf-corner.webp" width="900" height="900" alt="정관언어발달센터 대기 공간 — 그림책과 상담 자료를 둔 책장 코너" loading="lazy" decoding="async" />
+          <figcaption><b>대기 공간</b><span>그림책과 상담 자료를 둔 책장 코너</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-06-room-desk.webp" width="900" height="900" alt="정관언어발달센터 개별 치료실 — 책상과 의자, 매트가 놓인 방" loading="lazy" decoding="async" />
+          <figcaption><b>개별 치료실</b><span>책상·의자와 매트를 둔 개별 치료실</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-07-room-toys.webp" width="900" height="900" alt="정관언어발달센터 개별 치료실 — 교구와 그림책을 둔 선반과 테이블" loading="lazy" decoding="async" />
+          <figcaption><b>개별 치료실</b><span>교구와 그림책을 둔 선반과 테이블</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-08-room-mat.webp" width="900" height="900" alt="정관언어발달센터 개별 치료실 — 매트와 테이블, 블라인드를 둔 방" loading="lazy" decoding="async" />
+          <figcaption><b>개별 치료실</b><span>매트와 테이블, 블라인드를 둔 방</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-09-toy-shelf.webp" width="900" height="1200" alt="정관언어발달센터 교구 수납장 — 목표에 맞춰 꺼내 쓰는 장난감과 교구" loading="lazy" decoding="async" />
+          <figcaption><b>교구 수납장</b><span>목표에 맞춰 꺼내 쓰는 장난감과 교구</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-01-director-consult.webp" width="900" height="1200" alt="정관언어발달센터 원장이 책상에서 아이와 보호자를 만나 상담하는 모습" loading="lazy" decoding="async" />
+          <figcaption><b>원장 상담</b><span>책상에서 아이와 보호자의 이야기를 듣습니다</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-02-director-record.webp" width="900" height="1200" alt="정관언어발달센터 원장이 상담 내용을 컴퓨터와 서면으로 기록하는 모습" loading="lazy" decoding="async" />
+          <figcaption><b>상담 기록</b><span>상담 내용을 그 자리에서 기록합니다</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/jg-03-play-card.webp" width="900" height="1200" alt="정관언어발달센터 원장이 카드와 집게로 아이와 놀이하며 반응을 살피는 장면" loading="lazy" decoding="async" />
+          <figcaption><b>놀이 관찰</b><span>카드와 교구를 들어 아이 반응을 확인합니다</span></figcaption>
+        </figure>
+      </div>
 
-        <div class="visit-list">
+      <div class="visit-list">
           <article class="visit-item">
             <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
             <div>
@@ -723,16 +784,79 @@
               <p>상담 가능한 시간은 전화로 확인해 주세요(평일 상담). 어린이집·유치원 등원 시간과 겹치지 않게 조율합니다.</p>
             </div>
           </article>
-          <a class="visit-more" href="#location">오시는 길 · 약도 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </div>
       </div>
+
+      <p class="tour-more"><a class="visit-more" href="#location">오시는 길 · 약도 보기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a></p>
 
       <p class="tour-note">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-2.9 8.2-7 9.5-4.1-1.3-7-5.1-7-9.5V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
-        <span><strong>사진에는 센터 공간만 담았습니다.</strong> 아이의 얼굴, 상담 내용, 보호자 정보는 어떤 경우에도 홈페이지에 올리지 않습니다.</span>
+        <span><strong>사진에 아이의 얼굴은 담지 않았습니다.</strong> 상담 내용과 보호자 정보도 어떤 경우에도 홈페이지에 올리지 않습니다.</span>
       </p>
+    </div>
+  </section>
+
+  <!-- 4-2. 보호자 후기 -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="reviews-title">다녀가신 보호자분들의 실제 후기</h2>
+        <p>정관언어발달센터를 다녀가신 보호자분들이 네이버 블로그에 남긴 글입니다. 카드마다 원문 링크를 달았습니다.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">호랭이의 맛집 트래블</span>
+            <time class="r-date" datetime="2026-09-13">2026.09.13</time>
+          </div>
+          <h3>부산 기장언어치료 아동발달 '정관언어발달센터'</h3>
+          <p>토요일에 방문해 치료실과 교실을 둘러보고, 원장님께 아이의 언어·놀이·상호작용을 관찰한 상담을 받은 후기입니다.</p>
+          <a class="r-link" href="https://blog.naver.com/wondeok9/224410337117" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">범사에 감사</span>
+            <time class="r-date" datetime="2026-09-29">2026.09.29</time>
+          </div>
+          <h3>정관언어발달센터에서 전문적인 부산언어치료</h3>
+          <p>예약이 꽉 차 일주일 뒤에 방문했습니다. 1급 언어재활사이자 언어치료학과 겸임교수인 원장님과 상담이 전문적이었다는 후기로, 아이의 놀이·감각통합 관찰 장면 사진이 함께 있습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/bt1990/224425937878" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">마음이 머무는 순간들</span>
+            <time class="r-date" datetime="2026-10-03">2026.10.03</time>
+          </div>
+          <h3>부산언어치료 | 정관언어발달센터 6세 상담 솔직후기</h3>
+          <p>만 5세(6세) 아이의 발음·언어발달 상담 후기입니다. 아이의 놀이를 관찰한 뒤 상담 피드백까지 받은 과정을 담았습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/humming_js/224430356730" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">소소취향록</span>
+            <time class="r-date" datetime="2026-10-27">2026.10.27</time>
+          </div>
+          <h3>정관언어치료·기장언어치료 정관언어발달센터 | 4살 조카 상담 후기</h3>
+          <p>네 살 조카와 함께 언어·조음 상담을 받은 후기로, 대기 공간과 치료실 사진, 조음·유창성·학습 프로그램 안내가 담겨 있습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/sosovia/224454787348" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+      </div>
+
+      <p class="reviews-note">보호자분들이 직접 쓴 네이버 블로그 글을 링크로 소개합니다. 글과 사진의 저작권은 각 블로거에게 있으며, 후기 내용은 그분의 경험입니다.</p>
     </div>
   </section>
 
@@ -1188,6 +1312,7 @@
       <nav class="fnav" aria-label="페이지 안내">
         <a href="#director">원장 소개</a>
         <a href="#tour">센터 둘러보기</a>
+        <a href="#reviews">보호자 후기</a>
         <a href="#stories">상담 안내</a>
         <a href="#assessment">평가</a>
         <a href="#programs">프로그램</a>

@@ -281,9 +281,7 @@
   .tour-card a:hover{color:var(--accent-hover)}
   .tour-card a svg{width:14px;height:14px}
   @media(min-width:700px){
-    .gallery{grid-template-columns:1.32fr 1fr 1fr;gap:16px}
-    .shot--tall{grid-column:auto;grid-row:span 2}
-    .shot--tall img{aspect-ratio:auto;height:100%;min-height:100%}
+    .gallery{grid-template-columns:repeat(3,1fr);gap:16px}
     .shot img{aspect-ratio:4/3}
     .shot figcaption{padding:52px 20px 18px}
     .shot figcaption b{font-size:16px}
@@ -294,12 +292,28 @@
     .tour-card a{margin-left:auto;white-space:nowrap}
   }
   @media(max-width:699px){
-    .gallery .shot:last-of-type{grid-column:span 2}
-    .gallery .shot:last-of-type img{aspect-ratio:16/9}
+    .gallery .shot:first-of-type{grid-column:span 2}
+    .gallery .shot:first-of-type img{aspect-ratio:16/9}
   }
   .tour-note{margin-top:26px;display:flex;gap:12px;font-size:13.5px;line-height:1.8;color:var(--muted);max-width:62em}
   .tour-note strong{font-weight:600;color:var(--ink-2)}
   .tour-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:3px;color:var(--brand)}
+
+  /* ---------- 4-2. reviews ---------- */
+  .reviews-grid{display:grid;gap:14px;margin-top:44px}
+  .review{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;box-shadow:var(--shadow-sm)}
+  .review .r-top{display:flex;flex-wrap:wrap;align-items:center;gap:7px 10px;font-size:12px;line-height:1.5;color:var(--muted)}
+  .review .r-blog{font-size:12.5px;font-weight:600;letter-spacing:.01em;color:var(--brand)}
+  .review .r-tag{font-size:10.5px;font-weight:600;letter-spacing:.02em;color:var(--accent);background:var(--accent-soft);border-radius:var(--r-pill);padding:3px 9px;line-height:1.6}
+  .review .r-date{margin-left:auto;font-size:11.5px;letter-spacing:.02em;color:var(--muted);white-space:nowrap}
+  .review h3{margin-top:12px;font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.55;letter-spacing:-.015em;color:var(--brand-deep)}
+  .review p{margin-top:10px;font-size:14.2px;line-height:1.8;color:var(--ink-2)}
+  .review .r-link{margin-top:auto;padding-top:16px;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--accent);align-self:flex-start}
+  .review .r-link:hover{color:var(--accent-hover)}
+  .review .r-link svg{width:13px;height:13px;flex:0 0 auto}
+  .reviews-note{margin-top:18px;font-size:13px;line-height:1.8;color:var(--muted);max-width:64em}
+  @media(min-width:700px){.reviews-grid{grid-template-columns:1fr 1fr;gap:16px}}
+  @media(min-width:1000px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
 
   /* ---------- 5. stories ---------- */
   .stories-grid{display:grid;gap:16px;margin-top:44px}
@@ -516,6 +530,7 @@
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#director">원장 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#location">오시는 길</a>
       <a href="#booking">예약 방법</a>
       <a class="nav-blog" href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -530,6 +545,7 @@
     <nav class="subnav" aria-label="빠른 이동 메뉴">
       <a href="#director">원장 소개</a>
       <a href="#tour">센터 둘러보기</a>
+      <a href="#reviews">보호자 후기</a>
       <a href="#location">오시는 길</a>
       <a href="#booking">예약 방법</a>
       <a href="https://blog.naver.com/sunbeamforyou" target="_blank" rel="noopener">블로그</a>
@@ -561,9 +577,9 @@
       <figure class="hero-figure">
         <span class="hero-ring" aria-hidden="true"></span>
         <div class="hero-photo">
-          <img src="assets/hero-therapy.webp" width="1800" height="1350" alt="해오름아동발달센터 언어치료실 — 아이 키에 맞춘 책상과 의자, 교구 선반과 화이트보드" fetchpriority="high" decoding="async" />
+          <img src="assets/hr-06-entrance.webp" width="900" height="675" alt="해오름아동발달센터 6층 입구 — '해오름 아동발달센터' 안내판과 유리문" fetchpriority="high" decoding="async" />
         </div>
-        <figcaption class="hero-badge"><span class="dot"></span>6층 언어치료실 · 아이 키에 맞춘 책상과 교구</figcaption>
+        <figcaption class="hero-badge"><span class="dot"></span>기장읍 읍내로 92 · 6층 센터 입구</figcaption>
       </figure>
     </div>
 
@@ -724,41 +740,45 @@
       <div class="sec-head">
         <span class="eyebrow">Center Tour</span>
         <h2 id="tour-title">센터 둘러보기</h2>
-        <p>기장읍 읍내로 92, 1층에 우리은행이 있는 건물의 6층입니다. 대기 공간과 아이들이 노는 공간, 집 모양 문틀의 치료실 복도가 이어집니다. 언어치료실 6실과 놀이·미술·감각통합·그룹치료실을 갖추고 있습니다.</p>
+        <p>기장읍 읍내로 92, 1층에 우리은행이 있는 건물의 6층입니다. 상담실과 치료실, 교구 수납장까지 실제 공간을 사진으로 담았습니다. 언어치료실 6실과 놀이·미술·감각통합·그룹치료실을 갖추고 있습니다.</p>
       </div>
 
       <div class="gallery">
-        <figure class="shot shot--tall">
-          <img src="assets/tour-corridor.webp" width="1200" height="900" alt="해오름아동발달센터 치료실 복도 — 집 모양 문틀과 치료실 문" loading="lazy" decoding="async" />
-          <figcaption><b>치료실 복도</b><span>집 모양 문틀을 따라 치료실이 이어집니다.</span></figcaption>
+        <figure class="shot">
+          <img src="assets/hr-06-entrance.webp" width="900" height="675" alt="해오름아동발달센터 6층 입구 — '해오름 아동발달센터' 안내판과 유리문" loading="lazy" decoding="async" />
+          <figcaption><b>센터 입구</b><span>6층, '해오름 아동발달센터' 안내판이 있는 입구</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-waiting.webp" width="1200" height="900" alt="해오름아동발달센터 대기실 — 창가를 따라 놓인 긴 소파와 그림책 선반" loading="lazy" decoding="async" />
-          <figcaption><b>대기실</b><span>창가를 따라 긴 소파와 그림책 선반을 둔 기다림 공간.</span></figcaption>
+          <img src="assets/hr-09-room-door.webp" width="900" height="1200" alt="해오름아동발달센터 치료실 복도 — 집 모양 문틀과 치료실 문" loading="lazy" decoding="async" />
+          <figcaption><b>치료실 복도</b><span>집 모양 문틀을 따라 치료실이 이어집니다</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-language.webp" width="1200" height="900" alt="해오름아동발달센터 언어치료실 — 고래 모양 의자와 아이 키에 맞춘 책상, 교구 선반" loading="lazy" decoding="async" />
-          <figcaption><b>언어치료실</b><span>아이 키에 맞춘 책상과 교구 선반. 언어치료실 6실.</span></figcaption>
+          <img src="assets/hr-07-room-whiteboard.webp" width="900" height="1200" alt="해오름아동발달센터 치료실 — 화이트보드와 교구 선반" loading="lazy" decoding="async" />
+          <figcaption><b>치료실</b><span>화이트보드와 교구 선반을 둔 치료실</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-sensory.webp" width="1200" height="900" alt="해오름아동발달센터 감각통합치료실 — 클라이밍 벽과 그네, 트램폴린" loading="lazy" decoding="async" />
-          <figcaption><b>감각통합치료실</b><span>클라이밍 벽·그네·트램폴린으로 몸을 움직이며 감각을 조절합니다.</span></figcaption>
+          <img src="assets/hr-08-toy-shelf.webp" width="900" height="675" alt="해오름아동발달센터 교구 수납장 — 장난감과 보드게임, 역할놀이 교구" loading="lazy" decoding="async" />
+          <figcaption><b>교구 수납장</b><span>목표에 맞춰 꺼내 쓰는 장난감과 보드게임</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-ballpit.webp" width="1200" height="900" alt="해오름아동발달센터 감각통합실 볼풀 — 알록달록한 공과 큰 보라색 볼" loading="lazy" decoding="async" />
-          <figcaption><b>볼풀</b><span>알록달록한 공과 큰 볼로 감각 자극을 즐겁게 받아들이는 공간.</span></figcaption>
+          <img src="assets/hr-01-director-consult.webp" width="900" height="1200" alt="해오름아동발달센터 원장이 책상에서 아이와 보호자를 만나 상담하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+          <figcaption><b>원장 상담</b><span>책상에서 아이와 보호자의 이야기를 듣습니다</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-art.webp" width="1200" height="900" alt="해오름아동발달센터 미술치료실 — 만들기 작업대와 화이트보드, 미술 도구" loading="lazy" decoding="async" />
-          <figcaption><b>미술치료실</b><span>그리기·만들기, 3D펜과 클레이 활동을 하는 방.</span></figcaption>
+          <img src="assets/hr-02-director-explain.webp" width="900" height="1200" alt="해오름아동발달센터 원장이 상담 중 아이 반응을 보며 설명하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+          <figcaption><b>상담 장면</b><span>아이 반응을 보며 하나씩 설명합니다</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-toys.webp" width="1200" height="900" alt="해오름아동발달센터 놀이 교구 선반 — 장난감과 보드게임, 역할놀이 교구" loading="lazy" decoding="async" />
-          <figcaption><b>놀이 교구</b><span>목표에 맞춰 꺼내 쓰는 장난감과 보드게임, 분기별 교체·소독.</span></figcaption>
+          <img src="assets/hr-03-director-record.webp" width="900" height="675" alt="해오름아동발달센터 원장이 상담 내용을 서면으로 기록하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+          <figcaption><b>상담 기록</b><span>상담 내용을 그 자리에서 기록합니다</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/tour-bunnies.webp" width="1200" height="900" alt="해오름아동발달센터 대기 공간 소품 — 꽃바구니와 토끼 인형" loading="lazy" decoding="async" />
-          <figcaption><b>대기 공간 소품</b><span>처음 오는 아이가 편안하도록 대기 공간에 둔 토끼 인형.</span></figcaption>
+          <img src="assets/hr-04-director-floorplay.webp" width="900" height="1200" alt="해오름아동발달센터 원장이 바닥에 앉아 아이와 놀이하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+          <figcaption><b>바닥 놀이</b><span>바닥에 앉아 아이와 같은 높이에서 놀이합니다</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/hr-05-director-floorplay2.webp" width="900" height="1200" alt="해오름아동발달센터 원장이 블록·교구로 아이와 놀이하는 모습(아이 얼굴은 가림)" loading="lazy" decoding="async" />
+          <figcaption><b>교구 놀이</b><span>블록과 교구로 함께 놀이하며 반응을 봅니다</span></figcaption>
         </figure>
 
         <div class="tour-card">
@@ -775,8 +795,84 @@
 
       <p class="tour-note">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-2.9 8.2-7 9.5-4.1-1.3-7-5.1-7-9.5V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
-        <span><strong>사진에는 센터 공간만 담았습니다.</strong> 아이의 얼굴, 상담 내용, 보호자 정보는 어떤 경우에도 홈페이지에 올리지 않습니다. 네이버 플레이스에 공개된 센터 사진 가운데 아이와 보호자가 나오지 않는 컷만 골랐습니다.</span>
+        <span><strong>사진에 아이의 얼굴은 담지 않았습니다.</strong> 아이 얼굴이 나온 사진은 가렸습니다. 상담 내용과 보호자 정보도 어떤 경우에도 홈페이지에 올리지 않습니다.</span>
       </p>
+    </div>
+  </section>
+
+  <!-- 4-2. 보호자 후기 -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="reviews-title">다녀가신 보호자분들의 실제 후기</h2>
+        <p>해오름아동발달센터를 다녀가신 보호자분들이 네이버 블로그에 남긴 글입니다. 카드마다 원문 링크를 달았습니다.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">오늘도 행복해</span>
+            <time class="r-date" datetime="2026-10-28">2026.10.28</time>
+          </div>
+          <h3>부산 해오름아동발달센터 / 38개월 후기</h3>
+          <p>38개월 아이의 언어발달 상담 후기입니다. 센터 내부와 원장님 상담 장면 사진 여러 장이 함께 있고, 아이 얼굴은 블로거가 가렸습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/skyhong0235/224456421501" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">건우네 블로그</span>
+            <time class="r-date" datetime="2026-10-09">2026.10.09</time>
+          </div>
+          <h3>기장언어치료 부산언어치료 언어발달 : 해오름아동발달센터</h3>
+          <p>21개월 아기의 언어발달 상담 후기입니다. 만족도 5점과 재방문 의사를 적었고, 교구를 활용한 상담 장면을 담았습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/parkjummi/224436532393" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">민블씨(MINBLOG)</span>
+            <time class="r-date" datetime="2026-09-22">2026.09.22</time>
+          </div>
+          <h3>기장언어치료 해오름아동발달센터 16개월 아기 언어발달 상담 후기</h3>
+          <p>3차 영유아검진에서 '추적관찰'을 받고 베일리검사를 거쳐 방문한 상담 후기입니다. 주차·발렛 등 이용 정보도 함께 적었습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/minbeulssi/224419451597" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">목포유발리</span>
+            <time class="r-date" datetime="2026-09-18">2026.09.18</time>
+          </div>
+          <h3>부산 언어 치료, 기장 해오름 아동발달센터, 54개월 아이 발음교정 상담 기록</h3>
+          <p>54개월 아이의 발음(조음) 교정 상담 기록입니다. 유치원 하원 후 방문했고, 주차 지원 안내가 담겨 있습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/0516um/224415932048" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="review">
+          <div class="r-top">
+            <span class="r-blog">지아로그</span>
+            <span class="r-tag">협찬 글</span>
+            <time class="r-date" datetime="2026-08-25">2026.08.25</time>
+          </div>
+          <h3>기장 발달센터 언어치료 전문 정부인증 해오름 아동발달센터</h3>
+          <p>협찬으로 작성된 방문 글입니다. 보건복지부 인증·기장군 우수상담센터 안내와 상담 장면을 담았습니다.</p>
+          <a class="r-link" href="https://blog.naver.com/zandblog/224390024789" target="_blank" rel="noopener noreferrer">후기 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+      </div>
+
+      <p class="reviews-note">보호자분들이 직접 쓴 네이버 블로그 글을 링크로 소개합니다. 글과 사진의 저작권은 각 블로거에게 있으며, 후기 내용은 그분의 경험입니다. 협찬으로 작성된 글은 카드에 표시했습니다.</p>
     </div>
   </section>
 
@@ -1242,6 +1338,7 @@
       <nav class="fnav" aria-label="페이지 안내">
         <a href="#director">원장 소개</a>
         <a href="#tour">센터 둘러보기</a>
+        <a href="#reviews">보호자 후기</a>
         <a href="#stories">상담 안내</a>
         <a href="#assessment">평가</a>
         <a href="#programs">프로그램</a>
