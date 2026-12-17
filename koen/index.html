@@ -276,10 +276,18 @@
   .chip b{color:var(--green-deep);font-weight:700;white-space:nowrap}
 
   /* ---------- tour gallery ---------- */
-  .gal{display:grid;gap:10px;margin-top:18px}
+  .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
   @media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}}
   .shot{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 30px -28px rgba(33,76,56,.34)}
-  .shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--sage);transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+  .shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;background:var(--sage);transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+  .shot--wide{grid-column:span 2}
+  .shot--wide img{aspect-ratio:8/5;object-position:center 46%}
+  .gal .shot:last-child{grid-column:span 2}
+  .gal .shot:last-child img{aspect-ratio:1/1;object-position:center 42%}
+  @media(min-width:760px){
+    .gal .shot:last-child{grid-column:auto}
+    .gal .shot:last-child img{aspect-ratio:4/5;object-position:center}
+  }
   .shot:hover img{transform:scale(1.03)}
   .shot figcaption{padding:12px 14px 15px;display:grid;gap:4px}
   .shot b{font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--green-deep);line-height:1.42}
@@ -660,7 +668,7 @@
       <div class="sec-head">
         <div class="eyebrow">02 · Tour</div>
         <h2 id="tour-title">아이가 머무는 공간을 먼저 보여드립니다</h2>
-        <p>처음 오시는 길에 낯설지 않도록, 센터가 있는 건물의 실제 모습을 담았습니다. 출입구와 5층 센터 문, 아치형 복도입니다.</p>
+        <p>처음 오시는 길에 낯설지 않도록, 센터가 있는 건물의 실제 모습과 아이가 머무는 치료실 안쪽을 담았습니다. 출입구와 5층 센터 문, 아치형 복도에서 시작해 상담 자리와 놀이 공간, 교구와 그림책까지 이어집니다.</p>
       </div>
 
       <div class="gal">
@@ -685,9 +693,44 @@
             <span>아치가 이어지는 복도에 벤치와 수납 선반이 있습니다. 이동하는 동안 잠깐 쉬어 갈 수 있습니다.</span>
           </figcaption>
         </figure>
+        <figure class="shot">
+          <img src="img/session-highfive.webp" width="960" height="1280" alt="책상을 사이에 두고 아이와 하이파이브하는 치료사" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>상담 자리의 하이파이브</b>
+            <span>책상 건너에서 아이와 눈을 맞추고 손을 맞잡습니다. 검사지에 적기 전에 아이가 어떤 표정인지부터 봅니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot shot--wide">
+          <img src="img/play-floor.webp" width="900" height="675" alt="치료실 바닥에 앉아 아이와 마주 보고 놀이하는 치료사" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>바닥에서 함께 놀기</b>
+            <span>자리에 앉기 어려운 아이는 바닥에서 놀이로 먼저 마음을 엽니다. 놀이 속에서 아이가 쓰는 말과 몸짓을 살펴봅니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/room-overview.webp" width="960" height="1280" alt="작은 책상과 놀이 공간이 함께 있는 치료실 전경 — 보호자와 아이가 앉아 있고 치료사가 기록 중" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>치료실 전경</b>
+            <span>한쪽에는 책상과 기록 자리, 다른 쪽에는 놀이 공간을 두었습니다. 보호자와 아이가 함께 앉는 자리도 이 안에 있습니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/toys-shelf.webp" width="900" height="1200" alt="교구가 정리된 교구장과 마켓 놀이대" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>교구장과 놀이대</b>
+            <span>아이의 나이와 목표에 맞춰 교구를 골라 쓰고, 마켓 놀이 같은 역할 놀이도 함께 합니다.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/books-bench.webp" width="960" height="1280" alt="그림책이 꽂힌 책장과 창가 쿠션 벤치" loading="lazy" decoding="async" />
+          <figcaption>
+            <b>그림책 책장과 쿠션 벤치</b>
+            <span>그림책을 아이 눈높이에 꽂아 두었습니다. 책장 옆 쿠션 벤치에서 잠깐 기다리거나 책을 펼쳐 볼 수 있습니다.</span>
+          </figcaption>
+        </figure>
       </div>
 
-      <p class="gal-note">사진은 코엔이비인후과가 공개한 공식 사진입니다. 상담과 치료는 예약제로 진행하며, 방문 전 전화로 시간을 확인해 주세요. — <a href="https://pcmap.place.naver.com/place/21536011/photo" target="_blank" rel="noopener">네이버 플레이스에서 사진 더 보기</a></p>
+      <p class="gal-note">건물 사진은 코엔이비인후과가 공개한 공식 사진이고, 치료실 안쪽 사진은 센터에서 제공해 주신 실제 모습입니다. 아이 얼굴은 초상권 보호를 위해 모자이크했습니다. 상담과 치료는 예약제로 진행하며, 방문 전 전화로 시간을 확인해 주세요. — <a href="https://pcmap.place.naver.com/place/21536011/photo" target="_blank" rel="noopener">네이버 플레이스에서 사진 더 보기</a></p>
       <div class="tour-cta">
         <a class="btn btn-sm btn-2" href="#hours">상담 안내·오시는 길 보기</a>
         <a class="btn btn-sm" href="tel:051-728-1028">전화 상담 051-728-1028</a>
