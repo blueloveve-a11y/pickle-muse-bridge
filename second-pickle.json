@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-19T02:13:00+09:00",
+  "updated_at": "2026-12-19T08:42:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-11-haeoreum-08-blog-20261219",
+      "title": "정관 11호(장난감 빼앗기·감정 말하기)·해오름 8호(시지각·눈-손 협응) 블로그 원고 2편 + 수채화 삽화 4장",
+      "commit": "0f2ff60",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-11-words-before-hands.md",
+        "blog-content/jeonggwan/images/jeonggwan-11-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-11-2.png",
+        "blog-content/haeoreum/haeoreum-08-visual-motor-play.md",
+        "blog-content/haeoreum/images/haeoreum-08-1.png",
+        "blog-content/haeoreum/images/haeoreum-08-2.png"
+      ]
+    },
+    {
+      "id": "commerce-january-seollal-rd-cards-20261219",
+      "title": "1월 설(2/7)·신학기(3/2) 저반품 위탁·제휴(쇼핑커넥트·쿠팡파트너스) R&D 팩 + 비교 카드 2종",
+      "commit": "e99752c",
+      "files": [
+        "promo/commerce/commerce-january-gift-card.png",
+        "promo/commerce/commerce-channel-split-card.png",
+        "promo/commerce/commerce_january_promo_2026-12-19.md",
+        "research/commerce_january_seollal_channel_rd_2026-12-19.md"
+      ]
+    },
     {
       "id": "etsy-seollal-pins-13-14-20261219",
       "title": "Etsy SeoulWeddingPaper 1월 설·신년 Pinterest 핀 #13(세배·덕담 카드)·#14(가족 의례 가이드) + 커뮤니티 카피 2종",
