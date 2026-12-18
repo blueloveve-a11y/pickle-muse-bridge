@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-18T14:48:00+09:00",
+  "updated_at": "2026-12-18T17:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "talkhaebu-global-v4-ghost-39s-20261218",
+      "title": "톡해부 글로벌 v4 'The Sounds Good Ghost' 단일 결 39.66초(19컷) 영문 쇼츠·모바일본·대표 카드·메타",
+      "commit": "c57d7a6",
+      "files": [
+        "promo/talkhaebu/tiktok-global-roast-v4-ghost.mp4",
+        "promo/talkhaebu/tiktok-global-roast-v4-ghost-mobile.mp4",
+        "promo/talkhaebu/global-v4-ghost-card.png",
+        "promo/talkhaebu/global_roast_v4_meta.md"
+      ]
+    },
+    {
+      "id": "koen-04-gaegeum-04-blog-20261218",
+      "title": "코엔 4호(3분 그림책 상호작용)·개금진 4호(구강·촉각 예민 놀이) 블로그 원고 2편 + 수채화 삽화 4장",
+      "commit": "a1ac8ea",
+      "files": [
+        "blog-content/koen/koen-04-reading-together-questions.md",
+        "blog-content/koen/images/koen-04-1.png",
+        "blog-content/koen/images/koen-04-2.png",
+        "blog-content/gaegeum/gaegeum-04-oral-sensory-picky-eating.md",
+        "blog-content/gaegeum/images/gaegeum-04-1.png",
+        "blog-content/gaegeum/images/gaegeum-04-2.png"
+      ]
+    },
     {
       "id": "blog-pixar3d-ch7-ch8-20261218",
       "title": "맘카페·블로그 픽사 3D 20초 연속 영상 7·8편(촉감 상자·비눗방울) + 모바일본 + 사양서",
