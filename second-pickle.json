@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-18T13:54:00+09:00",
+  "updated_at": "2026-12-18T14:48:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "blog-pixar3d-ch7-ch8-20261218",
+      "title": "맘카페·블로그 픽사 3D 20초 연속 영상 7·8편(촉감 상자·비눗방울) + 모바일본 + 사양서",
+      "commit": "11a710f",
+      "files": [
+        "promo/blog-video/pixar-3d-ch7-touch-box-words-20s.mp4",
+        "promo/blog-video/pixar-3d-ch7-touch-box-words-20s-mobile.mp4",
+        "promo/blog-video/pixar-3d-ch8-bubbles-request-20s.mp4",
+        "promo/blog-video/pixar-3d-ch8-bubbles-request-20s-mobile.mp4",
+        "promo/blog-video/blog_pixar3d_momcafe_ch7-8_specs_2026-12-18.md"
+      ]
+    },
+    {
+      "id": "talkhaebu-v11-singlefocus-42s-20261218",
+      "title": "톡해부 v11 '정산 미루기 빌런' 단일 결 42.37초(20컷) 쇼츠·모바일본·대표 카드·메타",
+      "commit": "74196be",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-v11-splitbill.mp4",
+        "promo/talkhaebu/talkhaebu-roast-v11-splitbill-mobile.mp4",
+        "promo/talkhaebu/kr-v11-splitbill-card.png",
+        "promo/talkhaebu/talkhaebu_v11_meta.md"
+      ]
+    },
     {
       "id": "talkhaebu-v10-singlefocus-40s-20261218",
       "title": "톡해부 v10 '아무거나 빌런' 단일 결 40.66초(19컷) 쇼츠·모바일본·대표 카드·메타 (신규 35~45초 기준)",
