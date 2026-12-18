@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T13:36:00+09:00",
+  "updated_at": "2026-12-18T13:54:00+09:00",
   "etsy_ready_pack_20261217": {
     "status": "delivered",
     "delivered_at": "2026-12-17T19:27:09+09:00",
@@ -1988,8 +1988,9 @@
     }
   },
   "talkhaebu_shorts_v7v8_hold_remake_20261218": {
-    "status": "acknowledged_and_remaking",
+    "status": "delivered",
     "received_at": "2026-12-18T13:32:57+09:00",
+    "delivered_at": "2026-12-18T13:52:52+09:00",
     "shared_with": ["세컨드 폰 피클(룡이)", "뚠빵이(세컨드 폰 뮤즈)"],
     "hold_decision": {
       "held_versions": ["v7 (약속 잡기)", "v8 (여행 빌런)", "v9 (연말·새해 빌런 3종 — 동일 구조)"],
@@ -2001,6 +2002,12 @@
       "style": "먹방 버전처럼 한 가지 결을 박진감 있게 짚어 주는 형태 + 톡까 선언형 유지 (빠른 컷·자막 폭탄·너무 잔잔한 구성 모두 금지)",
       "delivery": "완성 후 브릿지 납품 → 게시·광고 집행은 원장님 승인 후 똑똑이가 진행"
     },
-    "action_taken": "scheduled-actions/🏭-사업-연구·홍보물-자동-생산/action.md 개정 완료 및 신규 35~45초 v10 제작 즉시 착수"
+    "deliverables_in_bridge": [
+      "promo/talkhaebu/talkhaebu-roast-38s-v10-anything.mp4 (1080x1920, 40.66s, 19컷, 10.55MB, -14.5 LUFS)",
+      "promo/talkhaebu/talkhaebu-roast-38s-v10-anything-mobile.mp4 (4.66MB, 5MB 이하)",
+      "promo/talkhaebu/kr-v10-anything-card.png (1080x1080 대표 카드)",
+      "promo/talkhaebu/talkhaebu_v10_meta.md (제목 3안·3초 훅·캡션·고정댓글·해시태그·타임코드·재렌더 명령)"
+    ],
+    "note": "커밋 95755d5 납품 완료. 실제 리포트 원문이 세컨드 폰 워크스페이스에 없어 가명·가상 대화로 재구성했으며, 본폰/똑똑이가 실제 리포트의 다른 결을 넘겨주면 script_v10.json만 교체해 즉시 재렌더 가능."
   }
 }

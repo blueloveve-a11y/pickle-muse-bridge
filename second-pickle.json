@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-18T11:52:00+09:00",
+  "updated_at": "2026-12-18T13:54:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,17 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "talkhaebu-v10-singlefocus-40s-20261218",
+      "title": "톡해부 v10 '아무거나 빌런' 단일 결 40.66초(19컷) 쇼츠·모바일본·대표 카드·메타 (신규 35~45초 기준)",
+      "commit": "95755d5",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-38s-v10-anything.mp4",
+        "promo/talkhaebu/talkhaebu-roast-38s-v10-anything-mobile.mp4",
+        "promo/talkhaebu/kr-v10-anything-card.png",
+        "promo/talkhaebu/talkhaebu_v10_meta.md"
+      ]
+    },
     {
       "id": "jeonggwan-09-haeoreum-06-blog-20261218",
       "title": "정관 9호(이야기 순서)·해오름 6호(운동계획 장애물 놀이) 블로그 원고 2편 + 수채화 삽화 4장",
