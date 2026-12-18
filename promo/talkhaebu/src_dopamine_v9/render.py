@@ -513,9 +513,9 @@ def sc_chat(items, cap=None, cap_size=84, cy=780, fs=56, step_times=None, pop=0.
                     col = (255, 60, 50, int(235 * a))
                     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                     od = ImageDraw.Draw(ov)
-                    od.ellipse([max(10, x - 16), int(top) + y + 2,
-                                min(W - 10, x + bw + 16), int(top) + y + bh - 2],
-                               outline=col, width=9)
+                    od.ellipse([max(6, x - 34), int(top) + y - 18,
+                                min(W - 6, x + bw + 34), int(top) + y + bh + 18],
+                               outline=col, width=8)
                     fr.alpha_composite(ov)
         if cap_s:
             k = min(len(cap_s) - 1, int(lt / 0.045))
