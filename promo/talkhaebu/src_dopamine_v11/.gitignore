@@ -1,0 +1,9 @@
+tts/
+build/
+qc/
+mix_v11.wav
+mix_v11_norm.wav
+mix_v11_final.wav
+__pycache__/
+*.pyc
+ffmpeg2pass-*

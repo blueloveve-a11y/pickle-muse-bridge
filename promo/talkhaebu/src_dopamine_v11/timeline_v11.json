@@ -1,0 +1,308 @@
+{
+ "name": "talkhaebu-roast-v11-splitbill",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.45,
+ "duration": 42.384,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.2758,
+   "hold": 0.1,
+   "span": 2.3758,
+   "cap": [
+    "단톡방에 꼭 있는",
+    "{‘정산 미루기’ 빌런}"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.4258,
+   "dur": 1.9066,
+   "hold": 0.0,
+   "span": 1.9066,
+   "cap": [
+    "회식 끝나고",
+    "{영수증}이 올라온다"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.3824,
+   "dur": 1.5832,
+   "hold": 0.2,
+   "span": 1.7832,
+   "cap": [
+    "그 순간",
+    "제일 먼저 [답한다]"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.2157,
+   "dur": 1.4061,
+   "hold": 0.35,
+   "span": 1.7561,
+   "cap": [
+    "“오케이, 바로 보낼게~”",
+    "{쿨한 척}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.0217,
+   "dur": 2.1958,
+   "hold": 0.1,
+   "span": 2.2958,
+   "cap": [
+    "이때까지만 해도",
+    "참 {착해} 보인다"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 10.3675,
+   "dur": 1.8359,
+   "hold": 0.1,
+   "span": 1.9359,
+   "cap": [
+    "문제는 3일이 지나도",
+    "{조용}하다"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 12.3534,
+   "dur": 1.593,
+   "hold": 0.2,
+   "span": 1.793,
+   "cap": [
+    "총대가 조심스럽게",
+    "{물어본다}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 14.1964,
+   "dur": 2.1531,
+   "hold": 0.0,
+   "span": 2.1531,
+   "cap": [
+    "답이 온다",
+    "“어? {계좌가 뭐였지?}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 16.3995,
+   "dur": 1.7776,
+   "hold": 0.0,
+   "span": 1.7776,
+   "cap": [
+    "그리고 금세",
+    "딴 [화제]를 꺼낸다"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 18.2271,
+   "dur": 1.4463,
+   "hold": 0.35,
+   "span": 1.7963,
+   "cap": [
+    "그리고 다시",
+    "깔끔하게 [잠수]"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 20.0734,
+   "dur": 1.811,
+   "hold": 0.0,
+   "span": 1.811,
+   "cap": [
+    "2주 뒤",
+    "총대가 다시 [말을 꺼낸다]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 21.9344,
+   "dur": 1.9851,
+   "hold": 0.2,
+   "span": 2.1851,
+   "cap": [
+    "“아 맞다,",
+    "{월급날 보낼게}ㅎㅎ”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 24.1695,
+   "dur": 2.1698,
+   "hold": 0.0,
+   "span": 2.1698,
+   "cap": [
+    "그 순간 총대가",
+    "오히려 [눈치를 본다]"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 26.3892,
+   "dur": 1.9743,
+   "hold": 0.15,
+   "span": 2.1243,
+   "cap": [
+    "빌려준 쪽이 오히려",
+    "[사과한다]"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.5635,
+   "dur": 2.3537,
+   "hold": 0.0,
+   "span": 2.3537,
+   "cap": [
+    "이게 정산 미루기 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.9672,
+   "dur": 2.2267,
+   "hold": 0.0,
+   "span": 2.2267,
+   "cap": [
+    "안 갚는 게 아니라",
+    "{기억을 위탁}하는 놈"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.244,
+   "dur": 2.1467,
+   "hold": 0.1,
+   "span": 2.2467,
+   "cap": [
+    "기억은 위탁",
+    "지갑은 내 것, [책임은 총대]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.5406,
+   "dur": 2.1216,
+   "hold": 0.15,
+   "span": 2.2716,
+   "cap": [
+    "총대가 미안해지면",
+    "그 순간 [지는 거다]"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.8622,
+   "dur": 1.5479,
+   "hold": 0.55,
+   "span": 2.0979,
+   "cap": [
+    "[톡까 판결]",
+    "정산 미루기 빌런"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.0101,
+   "dur": 0.9235,
+   "hold": 0.0,
+   "span": 0.9235,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.4258,
+  "first2": 4.3824,
+  "first3": 6.2157,
+  "first4": 8.0217,
+  "mid1": 10.3675,
+  "mid2": 12.3534,
+  "mid3": 14.1964,
+  "mid4": 16.3995,
+  "mid5": 18.2271,
+  "endt1": 20.0734,
+  "endt2": 21.9344,
+  "endt3": 24.1695,
+  "endt4": 26.3892,
+  "verdict1": 28.5635,
+  "verdict2": 30.9672,
+  "verdict3": 33.244,
+  "verdict4": 35.5406,
+  "verdict5": 37.8622,
+  "end": 40.0101
+ }
+}
