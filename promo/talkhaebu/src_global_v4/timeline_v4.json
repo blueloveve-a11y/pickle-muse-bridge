@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v4-ghost",
+ "tempo": 1.2326,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 39.659,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.4389,
+   "hold": 0.0,
+   "span": 2.4389,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“SOUNDS GOOD”} GHOST"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.4889,
+   "dur": 2.306,
+   "hold": 0.1,
+   "span": 2.406,
+   "cap": [
+    "FRIDAY MORNING",
+    "MIN POSTS THE PLAN + {THE POLL}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.9449,
+   "dur": 1.7147,
+   "hold": 0.2,
+   "span": 1.9147,
+   "cap": [
+    "JAY ANSWERS {FIRST}",
+    "“SOUNDS GOOD! COUNT ME IN!!”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.9096,
+   "dur": 1.6684,
+   "hold": 0.15,
+   "span": 1.8184,
+   "cap": [
+    "SO POLITE. SO EXCITED.",
+    "SO… {AVAILABLE}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "vanish1",
+   "sec": "vanish",
+   "audio": "tts/vanish1.wav",
+   "start": 8.778,
+   "dur": 1.1821,
+   "hold": 0.55,
+   "span": 1.7321,
+   "cap": [
+    "THEN THE POLL GOES LIVE",
+    "{FRIDAY} OR SATURDAY?"
+   ],
+   "line": 4
+  },
+  {
+   "id": "vanish2",
+   "sec": "vanish",
+   "audio": "tts/vanish2.wav",
+   "start": 10.56,
+   "dur": 2.3012,
+   "hold": 0.1,
+   "span": 2.4012,
+   "cap": [
+    "MIN ASKS JAY DIRECTLY",
+    "“FRIDAY 7PM {WORKS?}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "vanish3",
+   "sec": "vanish",
+   "audio": "tts/vanish3.wav",
+   "start": 13.0113,
+   "dur": 2.2388,
+   "hold": 0.15,
+   "span": 2.3888,
+   "cap": [
+    "READ IN ONE MINUTE",
+    "GONE FOR {48 HOURS}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "vanish4",
+   "sec": "vanish",
+   "audio": "tts/vanish4.wav",
+   "start": 15.45,
+   "dur": 2.2827,
+   "hold": 0.15,
+   "span": 2.4327,
+   "cap": [
+    "THE CHAT PINGS AGAIN",
+    "READ. {NO REPLY.}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "vanish5",
+   "sec": "vanish",
+   "audio": "tts/vanish5.wav",
+   "start": 17.9328,
+   "dur": 2.0961,
+   "hold": 0.15,
+   "span": 2.2461,
+   "cap": [
+    "HE READS EVERYTHING",
+    "HE ANSWERS [{NOTHING}]"
+   ],
+   "line": 8
+  },
+  {
+   "id": "blow1",
+   "sec": "blow",
+   "audio": "tts/blow1.wav",
+   "start": 20.2288,
+   "dur": 1.2954,
+   "hold": 0.4,
+   "span": 1.6954,
+   "cap": [
+    "SO THE GROUP DECIDES",
+    "WITHOUT {HIM}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "blow2",
+   "sec": "blow",
+   "audio": "tts/blow2.wav",
+   "start": 21.9743,
+   "dur": 1.6635,
+   "hold": 0.2,
+   "span": 1.8635,
+   "cap": [
+    "BOOKED. FRIDAY, 7PM.",
+    "TABLE FOR {FIVE}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "blow3",
+   "sec": "blow",
+   "audio": "tts/blow3.wav",
+   "start": 23.8877,
+   "dur": 1.7976,
+   "hold": 0.2,
+   "span": 1.9976,
+   "cap": [
+    "THURSDAY · 11:47 PM",
+    "THE GHOST {RETURNS}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "blow4",
+   "sec": "blow",
+   "audio": "tts/blow4.wav",
+   "start": 25.9353,
+   "dur": 1.2147,
+   "hold": 0.45,
+   "span": 1.6647,
+   "cap": [
+    "“WAIT, I THOUGHT",
+    "WE SAID {SATURDAY}?”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "blow5",
+   "sec": "blow",
+   "audio": "tts/blow5.wav",
+   "start": 27.6501,
+   "dur": 1.7874,
+   "hold": 0.1,
+   "span": 1.8874,
+   "cap": [
+    "THREE DAYS LATE",
+    "WITH A {STRONG OPINION}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.5874,
+   "dur": 1.6617,
+   "hold": 0.2,
+   "span": 1.8617,
+   "cap": [
+    "THAT'S THE",
+    "{“SOUNDS GOOD”} GHOST"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.4991,
+   "dur": 1.0726,
+   "hold": 0.65,
+   "span": 1.7226,
+   "cap": [
+    "ZERO {DECISIONS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.2717,
+   "dur": 1.8766,
+   "hold": 0.25,
+   "span": 2.1266,
+   "cap": [
+    "100% [{VETO POWER}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.4483,
+   "dur": 1.4506,
+   "hold": 0.55,
+   "span": 2.0006,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“SOUNDS GOOD”} GHOST"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 37.499,
+   "dur": 0.6099,
+   "hold": 0.0,
+   "span": 0.6099,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.4889,
+  "first2": 4.9449,
+  "first3": 6.9096,
+  "vanish1": 8.778,
+  "vanish2": 10.56,
+  "vanish3": 13.0113,
+  "vanish4": 15.45,
+  "vanish5": 17.9328,
+  "blow1": 20.2288,
+  "blow2": 21.9743,
+  "blow3": 23.8877,
+  "blow4": 25.9353,
+  "blow5": 27.6501,
+  "verdict1": 29.5874,
+  "verdict2": 31.4991,
+  "verdict3": 33.2717,
+  "verdict4": 35.4483,
+  "end": 37.499
+ }
+}

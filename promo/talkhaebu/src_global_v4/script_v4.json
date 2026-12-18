@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v4-ghost",
+    "concept": "The \"Sounds Good\" Ghost — one single group-chat villain dissected in 4 courses: first impression with \"Sounds good! Count me in!\" → vanishes for 48 hours when the poll and \"Friday 7pm works?\" drop → Thursday 11:47 PM comes back with \"Wait, I thought we said Saturday?\" → Talkhaebu verdict: zero decisions, 100% veto power (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics",
+      "no explanatory service introduction (end card URL line only)",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: Weekend Crew / JAY / MIN / ALEX)",
+      "no 3-type list — one single villain from start to finish"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 39.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "first",
+      "voice": "main",
+      "spoken": "Every chat has a \"Sounds good\" ghost.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“SOUNDS GOOD”} GHOST"
+      ],
+      "hold": 0.0
+    },
+    {
+      "id": "first1",
+      "sec": "first",
+      "voice": "main",
+      "spoken": "Friday morning. Min posts the plan and a poll.",
+      "cap": [
+        "FRIDAY MORNING",
+        "MIN POSTS THE PLAN + {THE POLL}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "first2",
+      "sec": "first",
+      "voice": "main",
+      "spoken": "Jay answers first: \"Sounds good! Count me in!\"",
+      "cap": [
+        "JAY ANSWERS {FIRST}",
+        "“SOUNDS GOOD! COUNT ME IN!!”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "first3",
+      "sec": "first",
+      "voice": "main",
+      "spoken": "Polite. Excited. Available.",
+      "cap": [
+        "SO POLITE. SO EXCITED.",
+        "SO… {AVAILABLE}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish1",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Then the poll goes live.",
+      "cap": [
+        "THEN THE POLL GOES LIVE",
+        "{FRIDAY} OR SATURDAY?"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "vanish2",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Min asks Jay directly: Friday 7pm works?",
+      "cap": [
+        "MIN ASKS JAY DIRECTLY",
+        "“FRIDAY 7PM {WORKS?}”"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "vanish3",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Read in one minute. Gone for forty-eight hours.",
+      "cap": [
+        "READ IN ONE MINUTE",
+        "GONE FOR {48 HOURS}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish4",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "The chat pings again. Read. No reply.",
+      "cap": [
+        "THE CHAT PINGS AGAIN",
+        "READ. {NO REPLY.}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish5",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "He reads everything. He answers nothing.",
+      "cap": [
+        "HE READS EVERYTHING",
+        "HE ANSWERS [{NOTHING}]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "blow1",
+      "sec": "blow",
+      "voice": "main",
+      "spoken": "So the group decides without him.",
+      "cap": [
+        "SO THE GROUP DECIDES",
+        "WITHOUT {HIM}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "blow2",
+      "sec": "blow",
+      "voice": "main",
+      "spoken": "Booked. Friday, 7pm. Table for five.",
+      "cap": [
+        "BOOKED. FRIDAY, 7PM.",
+        "TABLE FOR {FIVE}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "blow3",
+      "sec": "blow",
+      "voice": "main",
+      "spoken": "Thursday night. The ghost returns.",
+      "cap": [
+        "THURSDAY · 11:47 PM",
+        "THE GHOST {RETURNS}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "blow4",
+      "sec": "blow",
+      "voice": "judge",
+      "spoken": "Wait, I thought we said Saturday?",
+      "cap": [
+        "“WAIT, I THOUGHT",
+        "WE SAID {SATURDAY}?”"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "blow5",
+      "sec": "blow",
+      "voice": "main",
+      "spoken": "Three days late, with a strong opinion.",
+      "cap": [
+        "THREE DAYS LATE",
+        "WITH A {STRONG OPINION}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the \"Sounds good\" ghost.",
+      "cap": [
+        "THAT'S THE",
+        "{“SOUNDS GOOD”} GHOST"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero decisions.",
+      "cap": [
+        "ZERO {DECISIONS}"
+      ],
+      "hold": 0.65
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "One hundred percent veto power.",
+      "cap": [
+        "100% [{VETO POWER}]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Verdict: the \"Sounds good\" ghost.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“SOUNDS GOOD”} GHOST"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": []
+    }
+  ]
+}
