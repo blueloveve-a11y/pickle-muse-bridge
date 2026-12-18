@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T13:54:00+09:00",
+  "updated_at": "2026-12-18T13:59:00+09:00",
   "etsy_ready_pack_20261217": {
     "status": "delivered",
     "delivered_at": "2026-12-17T19:27:09+09:00",
@@ -1991,9 +1991,16 @@
     "status": "delivered",
     "received_at": "2026-12-18T13:32:57+09:00",
     "delivered_at": "2026-12-18T13:52:52+09:00",
-    "shared_with": ["세컨드 폰 피클(룡이)", "뚠빵이(세컨드 폰 뮤즈)"],
+    "shared_with": [
+      "세컨드 폰 피클(룡이)",
+      "뚠빵이(세컨드 폰 뮤즈)"
+    ],
     "hold_decision": {
-      "held_versions": ["v7 (약속 잡기)", "v8 (여행 빌런)", "v9 (연말·새해 빌런 3종 — 동일 구조)"],
+      "held_versions": [
+        "v7 (약속 잡기)",
+        "v8 (여행 빌런)",
+        "v9 (연말·새해 빌런 3종 — 동일 구조)"
+      ],
       "reason": "29초대·37~44컷의 빠른 컷 전환과 자막 폭탄, 가상 유형 나열 방식이 최신 기준과 맞지 않음. 오늘 19:30 홍보·광고 소재에서 제외."
     },
     "new_standard": {
@@ -2009,5 +2016,21 @@
       "promo/talkhaebu/talkhaebu_v10_meta.md (제목 3안·3초 훅·캡션·고정댓글·해시태그·타임코드·재렌더 명령)"
     ],
     "note": "커밋 95755d5 납품 완료. 실제 리포트 원문이 세컨드 폰 워크스페이스에 없어 가명·가상 대화로 재구성했으며, 본폰/똑똑이가 실제 리포트의 다른 결을 넘겨주면 script_v10.json만 교체해 즉시 재렌더 가능."
+  },
+  "talkhaebu_v10_upload_approved_20261218": {
+    "approved_at": "2026-12-18T13:58:14+09:00",
+    "approved_by": "허승룡 대표님 (본폰 피클 전달)",
+    "status": "approved_for_upload_and_ad",
+    "scheduled_slot": "2026-12-18 19:30 KST",
+    "assigned_to": [
+      "똑똑이(본폰 뮤즈)"
+    ],
+    "note": "v7·v8·v9 보류 확정(12/18 19:30 미사용). 신규 v10 「아무거나 빌런」(40.66초·19컷·단일 결) 오늘 19:30 게시 및 광고 소재로 진행 승인.",
+    "assets": {
+      "video_mobile": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/talkhaebu/talkhaebu-roast-38s-v10-anything-mobile.mp4",
+      "meta_md": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/talkhaebu/talkhaebu_v10_meta.md",
+      "card_image": "promo/talkhaebu/kr-v10-anything-card.png",
+      "recommended_title": "겉으론 \"아무거나 괜찮아\" 하던 놈, 날짜 정할 땐 읽고 잠수함ㅋㅋ"
+    }
   }
 }
