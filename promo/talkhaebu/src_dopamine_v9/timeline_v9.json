@@ -1,0 +1,350 @@
+{
+ "name": "talkhaebu-dopamine-shorts-v9-yearend",
+ "tempo": 1.3173,
+ "gap": 0.045,
+ "duration": 29.931,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "hook",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.4163,
+   "cap": [
+    "12월만 되면",
+    "[단톡방 빌런]"
+   ],
+   "stamp": null,
+   "line": 0
+  },
+  {
+   "id": "hook2",
+   "sec": "hook",
+   "audio": "tts/hook2.wav",
+   "start": 1.4613,
+   "dur": 1.2575,
+   "cap": [
+    "이 셋만 없으면",
+    "{새해 시작 성공}ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "sec": "type1",
+   "audio": "tts/a1.wav",
+   "start": 2.7638,
+   "dur": 1.2851,
+   "cap": [
+    "첫째,",
+    "{영구 미룬이형}"
+   ],
+   "stamp": null,
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "sec": "type1",
+   "audio": "tts/a2.wav",
+   "start": 4.0939,
+   "dur": 1.2089,
+   "cap": [
+    "{‘1월엔 진짜 밥 먹자’}"
+   ],
+   "stamp": null,
+   "line": 3
+  },
+  {
+   "id": "a3",
+   "sec": "type1",
+   "audio": "tts/a3.wav",
+   "start": 5.3477,
+   "dur": 0.9751,
+   "cap": [
+    "1월 내내",
+    "[잠수]"
+   ],
+   "stamp": null,
+   "line": 4
+  },
+  {
+   "id": "a4",
+   "sec": "type1",
+   "audio": "tts/a4.wav",
+   "start": 6.3678,
+   "dur": 1.1166,
+   "cap": [
+    "2월 되면 또",
+    "{‘새해엔 꼭 보자’}"
+   ],
+   "stamp": null,
+   "line": 5
+  },
+  {
+   "id": "a5",
+   "sec": "type1",
+   "audio": "tts/a5.wav",
+   "start": 7.5295,
+   "dur": 1.2468,
+   "cap": [
+    "결론",
+    "1년에 한 번 [보는 사이]"
+   ],
+   "stamp": null,
+   "line": 6
+  },
+  {
+   "id": "a6",
+   "sec": "type1",
+   "audio": "tts/a6.wav",
+   "start": 8.8212,
+   "dur": 0.7267,
+   "cap": [
+    "영구 미룬이형"
+   ],
+   "stamp": "영구\n미룬이형",
+   "line": 7
+  },
+  {
+   "id": "b1",
+   "sec": "type2",
+   "audio": "tts/b1.wav",
+   "start": 9.593,
+   "dur": 1.1995,
+   "cap": [
+    "둘째,",
+    "{N빵 눈치형}"
+   ],
+   "stamp": null,
+   "line": 8
+  },
+  {
+   "id": "b2",
+   "sec": "type2",
+   "audio": "tts/b2.wav",
+   "start": 10.8374,
+   "dur": 1.2602,
+   "cap": [
+    "메뉴는 [제일 비싼 걸로]"
+   ],
+   "stamp": null,
+   "line": 9
+  },
+  {
+   "id": "b3",
+   "sec": "type2",
+   "audio": "tts/b3.wav",
+   "start": 12.1426,
+   "dur": 1.1039,
+   "cap": [
+    "먹을 때는 [다 같이]"
+   ],
+   "stamp": null,
+   "line": 10
+  },
+  {
+   "id": "b4",
+   "sec": "type2",
+   "audio": "tts/b4.wav",
+   "start": 13.2916,
+   "dur": 1.2719,
+   "cap": [
+    "{‘나 아까 먼저 나갔잖아’}"
+   ],
+   "stamp": null,
+   "line": 11
+  },
+  {
+   "id": "b5",
+   "sec": "type2",
+   "audio": "tts/b5.wav",
+   "start": 14.6085,
+   "dur": 1.5621,
+   "cap": [
+    "그 메뉴는",
+    "[누가 시켰냐고]"
+   ],
+   "stamp": null,
+   "line": 12
+  },
+  {
+   "id": "b6",
+   "sec": "type2",
+   "audio": "tts/b6.wav",
+   "start": 16.2155,
+   "dur": 0.7066,
+   "cap": [
+    "말로만 엔빵형"
+   ],
+   "stamp": "말로만\nN빵형",
+   "line": 13
+  },
+  {
+   "id": "c1",
+   "sec": "type3",
+   "audio": "tts/c1.wav",
+   "start": 16.9671,
+   "dur": 1.234,
+   "cap": [
+    "셋째,",
+    "{복붙 대량살포형}"
+   ],
+   "stamp": null,
+   "line": 14
+  },
+  {
+   "id": "c2",
+   "sec": "type3",
+   "audio": "tts/c2.wav",
+   "start": 18.2461,
+   "dur": 0.9565,
+   "cap": [
+    "새해 인사 [장문 복사]"
+   ],
+   "stamp": null,
+   "line": 15
+  },
+  {
+   "id": "c3",
+   "sec": "type3",
+   "audio": "tts/c3.wav",
+   "start": 19.2476,
+   "dur": 1.0855,
+   "cap": [
+    "열 군데 방에 [돌림]"
+   ],
+   "stamp": null,
+   "line": 16
+  },
+  {
+   "id": "c4",
+   "sec": "type3",
+   "audio": "tts/c4.wav",
+   "start": 20.3781,
+   "dur": 0.9688,
+   "cap": [
+    "답장 오면",
+    "[읽씹]"
+   ],
+   "stamp": null,
+   "line": 17
+  },
+  {
+   "id": "c5",
+   "sec": "type3",
+   "audio": "tts/c5.wav",
+   "start": 21.3919,
+   "dur": 1.3334,
+   "cap": [
+    "복은 본인이",
+    "[혼자 다 받음]"
+   ],
+   "stamp": null,
+   "line": 18
+  },
+  {
+   "id": "c6",
+   "sec": "type3",
+   "audio": "tts/c6.wav",
+   "start": 22.7704,
+   "dur": 0.8495,
+   "cap": [
+    "복붙 대량살포형"
+   ],
+   "stamp": "복붙\n대량살포형",
+   "line": 19
+  },
+  {
+   "id": "d1",
+   "sec": "outro",
+   "audio": "tts/d1.wav",
+   "start": 23.6648,
+   "dur": 1.0564,
+   "cap": [
+    "우리 방에도 {한 명} 있음",
+    "아마 니네도"
+   ],
+   "stamp": null,
+   "line": 20
+  },
+  {
+   "id": "d2",
+   "sec": "outro",
+   "audio": "tts/d2.wav",
+   "start": 24.7662,
+   "dur": 1.4152,
+   "cap": [
+    "올해 누가 제일",
+    "많이 [빼먹었는지]"
+   ],
+   "stamp": null,
+   "line": 21
+  },
+  {
+   "id": "d3",
+   "sec": "outro",
+   "audio": "tts/d3.wav",
+   "start": 26.2265,
+   "dur": 0.8881,
+   "cap": [
+    "카톡 [내보내기]",
+    "한 번 해봐"
+   ],
+   "stamp": null,
+   "line": 22
+  },
+  {
+   "id": "d4",
+   "sec": "outro",
+   "audio": "tts/d4.wav",
+   "start": 27.1595,
+   "dur": 1.3623,
+   "cap": [
+    "{연말 빼먹기}",
+    "1등 다 나옴ㅋㅋ"
+   ],
+   "stamp": null,
+   "line": 23
+  },
+  {
+   "id": "d5",
+   "sec": "outro",
+   "audio": "tts/d5.wav",
+   "start": 28.5668,
+   "dur": 0.4145,
+   "cap": [
+    "{톡해부}"
+   ],
+   "stamp": null,
+   "line": 24
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "hook2": 1.4613,
+  "a1": 2.7638,
+  "a2": 4.0939,
+  "a3": 5.3477,
+  "a4": 6.3678,
+  "a5": 7.5295,
+  "a6": 8.8212,
+  "b1": 9.593,
+  "b2": 10.8374,
+  "b3": 12.1426,
+  "b4": 13.2916,
+  "b5": 14.6085,
+  "b6": 16.2155,
+  "c1": 16.9671,
+  "c2": 18.2461,
+  "c3": 19.2476,
+  "c4": 20.3781,
+  "c5": 21.3919,
+  "c6": 22.7704,
+  "d1": 23.6648,
+  "d2": 24.7662,
+  "d3": 26.2265,
+  "d4": 27.1595,
+  "d5": 28.5668
+ }
+}

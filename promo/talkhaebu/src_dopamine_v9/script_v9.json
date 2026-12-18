@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "name": "talkhaebu-dopamine-shorts-v9-yearend",
+    "concept": "연말·새해 단톡방 빌런 3종 — 영구 미룬이형 · N빵 눈치형 · 복붙 대량살포형 (B급 도파민·팩폭 30초 쇼츠 / 타겟 20~42세)",
+    "rules": [
+      "퍼센트·통계 나열 금지",
+      "설명식 서비스 소개 금지",
+      "'무료' 표기 금지",
+      "실명·실제 단톡방·아동/환자/상담 사례 금지 (가상 인물·가상 방만)"
+    ],
+    "tempo": 1.3,
+    "voice_main": "ko-kr-podcaster-4",
+    "voice_judge": "ko-kr-assistant-5"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "연말 단톡방 빌런",
+      "cap": [
+        "12월만 되면",
+        "[단톡방 빌런]"
+      ]
+    },
+    {
+      "id": "hook2",
+      "sec": "hook",
+      "voice": "main",
+      "spoken": "이 셋만 없으면 성공",
+      "cap": [
+        "이 셋만 없으면",
+        "{새해 시작 성공}ㅋㅋ"
+      ]
+    },
+    {
+      "id": "a1",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "첫째, 영구 미룬이형",
+      "cap": [
+        "첫째,",
+        "{영구 미룬이형}"
+      ]
+    },
+    {
+      "id": "a2",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "일월엔 진짜 밥 먹자",
+      "cap": [
+        "{‘1월엔 진짜 밥 먹자’}"
+      ]
+    },
+    {
+      "id": "a3",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "일월 내내 잠수",
+      "cap": [
+        "1월 내내",
+        "[잠수]"
+      ]
+    },
+    {
+      "id": "a4",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "이월엔 또 꼭 보자",
+      "cap": [
+        "2월 되면 또",
+        "{‘새해엔 꼭 보자’}"
+      ]
+    },
+    {
+      "id": "a5",
+      "sec": "type1",
+      "voice": "main",
+      "spoken": "일 년에 한 번 보는 사이",
+      "cap": [
+        "결론",
+        "1년에 한 번 [보는 사이]"
+      ]
+    },
+    {
+      "id": "a6",
+      "sec": "type1",
+      "voice": "judge",
+      "spoken": "영구 미룬이",
+      "cap": [
+        "영구 미룬이형"
+      ],
+      "stamp": "영구\n미룬이형"
+    },
+    {
+      "id": "b1",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "둘째, 엔빵 눈치형",
+      "cap": [
+        "둘째,",
+        "{N빵 눈치형}"
+      ]
+    },
+    {
+      "id": "b2",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "메뉴는 제일 비싼 걸로",
+      "cap": [
+        "메뉴는 [제일 비싼 걸로]"
+      ]
+    },
+    {
+      "id": "b3",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "먹을 때는 다 같이",
+      "cap": [
+        "먹을 때는 [다 같이]"
+      ]
+    },
+    {
+      "id": "b4",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "나 아까 먼저 나갔잖아",
+      "cap": [
+        "{‘나 아까 먼저 나갔잖아’}"
+      ]
+    },
+    {
+      "id": "b5",
+      "sec": "type2",
+      "voice": "main",
+      "spoken": "그 메뉴는 누가 시켰냐고",
+      "cap": [
+        "그 메뉴는",
+        "[누가 시켰냐고]"
+      ]
+    },
+    {
+      "id": "b6",
+      "sec": "type2",
+      "voice": "judge",
+      "spoken": "말로만 엔빵",
+      "cap": [
+        "말로만 엔빵형"
+      ],
+      "stamp": "말로만\nN빵형"
+    },
+    {
+      "id": "c1",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "셋째, 복붙 대량살포형",
+      "cap": [
+        "셋째,",
+        "{복붙 대량살포형}"
+      ]
+    },
+    {
+      "id": "c2",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "장문 복사해서",
+      "cap": [
+        "새해 인사 [장문 복사]"
+      ]
+    },
+    {
+      "id": "c3",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "열 군데 방에 돌리고",
+      "cap": [
+        "열 군데 방에 [돌림]"
+      ]
+    },
+    {
+      "id": "c4",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "답장 오면 읽씹",
+      "cap": [
+        "답장 오면",
+        "[읽씹]"
+      ]
+    },
+    {
+      "id": "c5",
+      "sec": "type3",
+      "voice": "main",
+      "spoken": "복은 혼자 다 받음",
+      "cap": [
+        "복은 본인이",
+        "[혼자 다 받음]"
+      ]
+    },
+    {
+      "id": "c6",
+      "sec": "type3",
+      "voice": "judge",
+      "spoken": "복붙 대량살포형",
+      "cap": [
+        "복붙 대량살포형"
+      ],
+      "stamp": "복붙\n대량살포형"
+    },
+    {
+      "id": "d1",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "우리 방에도 한 명 있음",
+      "cap": [
+        "우리 방에도 {한 명} 있음",
+        "아마 니네도"
+      ]
+    },
+    {
+      "id": "d2",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "누가 제일 많이 빼먹었냐",
+      "cap": [
+        "올해 누가 제일",
+        "많이 [빼먹었는지]"
+      ]
+    },
+    {
+      "id": "d3",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "카톡 내보내기 해봐",
+      "cap": [
+        "카톡 [내보내기]",
+        "한 번 해봐"
+      ]
+    },
+    {
+      "id": "d4",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "연말 빼먹기 일 등",
+      "cap": [
+        "{연말 빼먹기}",
+        "1등 다 나옴ㅋㅋ"
+      ]
+    },
+    {
+      "id": "d5",
+      "sec": "outro",
+      "voice": "main",
+      "spoken": "톡해부",
+      "cap": [
+        "{톡해부}"
+      ]
+    }
+  ]
+}
