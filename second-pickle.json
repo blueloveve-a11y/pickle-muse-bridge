@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-19T08:42:00+09:00",
+  "updated_at": "2026-12-19T11:41:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-06-gaegeum-06-blog-20261219",
+      "title": "코엔 6호(또래 대화 차례·주제 이어가기)·개금진 6호(전정감각·균형 감각 놀이) 블로그 원고 2편 + 수채화 삽화 4장",
+      "commit": "8f44013",
+      "files": [
+        "blog-content/koen/koen-06-social-conversation-turns.md",
+        "blog-content/koen/images/koen-06-1.png",
+        "blog-content/koen/images/koen-06-2.png",
+        "blog-content/gaegeum/gaegeum-06-balance-vestibular-play.md",
+        "blog-content/gaegeum/images/gaegeum-06-1.png",
+        "blog-content/gaegeum/images/gaegeum-06-2.png"
+      ]
+    },
+    {
+      "id": "voicevoucher-audit-reward-20261219",
+      "title": "보이스바우처 12-19 마스터 기준 반영 '매년 받는 지도 점검'·'원장 추천 리워드' B2B 카드 2종 + 티저 카피 팩",
+      "commit": "1d0ec1e",
+      "files": [
+        "promo/voicevoucher/vv-sales-card-5-audit-prep.png",
+        "promo/voicevoucher/vv-sales-card-6-referral-reward.png",
+        "promo/voicevoucher/voicevoucher_audit_and_reward_copy_2026-12-19.md"
+      ]
+    },
     {
       "id": "jeonggwan-11-haeoreum-08-blog-20261219",
       "title": "정관 11호(장난감 빼앗기·감정 말하기)·해오름 8호(시지각·눈-손 협응) 블로그 원고 2편 + 수채화 삽화 4장",
