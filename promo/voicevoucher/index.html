@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>보이스바우처 — 월말 바우처 서류, 말 한마디로 1분 완성</title>
-<meta name="description" content="보이스바우처는 월 바우처 결제 엑셀 하나로 선생님별 일지·일정표를 한글(hwp) 원본 서식 그대로 만들어 주는 발달재활센터용 웹 프로그램입니다. 사유서는 대상 아이와 빈 양식까지만 뽑고, 사유·일시·서명은 센터가 직접 합니다. 선생님은 마이크에 대고 말하기만 하면 됩니다.">
-<meta property="og:title" content="보이스바우처 — 월말 바우처 서류, 말 한마디로 1분 완성">
-<meta property="og:description" content="결제 엑셀 하나 → 선생님별 일지·일정표 한글 완성본. 사유서는 대상·빈 양식까지, 사인은 핸드폰·웹에서 각자 직접. 2026년 11월, 정관 516장·해오름 218장을 이 방식으로 만들었습니다.">
+<title>보이스바우처 — 매년 받는 지도 점검·월말 서류를 한 흐름으로</title>
+<meta name="description" content="보이스바우처는 월 바우처 결제 엑셀 하나로 선생님별 일지·일정표와 매년 받는 2월·8월 지도 점검 서식을 한글 .hwp 원본 서식 그대로 만들어 주는 발달재활센터용 웹 프로그램입니다. 15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만들었습니다. 사유서는 이상결제 대상만 자동 탐지 후 빈 양식까지 산출하고, 사유·일시는 센터가 직접 작성합니다. 선생님은 마이크에 대고 말하기만 하면 됩니다.">
+<meta property="og:title" content="보이스바우처 — 매년 받는 지도 점검·월말 서류를 한 흐름으로">
+<meta property="og:description" content="결제 엑셀 하나 → 선생님별 일지·일정표·지도 점검 서식 완성본. 사유서는 이상결제 대상만 자동 탐지 후 빈 양식까지, 사인은 핸드폰·웹에서 각자 직접. 2026년 11월 두 센터에서 734장을 이 방식으로 만들었습니다.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234d7c6f'/%3E%3Cpath d='M9 21V11h5.2c2.2 0 3.6 1.2 3.6 3 0 1.3-.7 2.2-1.8 2.6 1.4.4 2.3 1.4 2.3 2.8 0 1.9-1.5 3.1-3.9 3.1H9z' fill='%23faf7f2'/%3E%3Ccircle cx='23' cy='20.5' r='2.6' fill='%23e8997a'/%3E%3C/svg%3E">
 
@@ -295,6 +295,23 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
 .foot-grid ul{list-style:none;margin:0;padding:0}
 .preview-note{margin-top:34px;padding-top:18px;border-top:1px dashed #ddd4c3;font-size:12.5px;color:#9aa49d}
 
+/* ---------- 카드·영상 ---------- */
+.media-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:30px}
+.vid-box{background:#111;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lift)}
+.vid-box video{display:block;width:100%;max-height:640px;background:#000}
+.vid-note{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.7}
+.vid-note a{font-weight:800;text-decoration:underline}
+.media-copy h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:12px}
+.media-copy p{font-size:15.5px;color:var(--ink-soft);line-height:1.8}
+.media-copy ul{margin:16px 0 0;padding:0 0 0 2px;list-style:none;font-size:15px;color:var(--ink-soft)}
+.media-copy li{position:relative;padding-left:20px;margin-bottom:8px}
+.media-copy li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.card-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card-gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.card-gallery img{width:100%;height:auto;display:block}
+.card-gallery figcaption{padding:11px 13px 13px;font-size:13px;font-weight:700;color:var(--ink-soft);line-height:1.5}
+.card-gallery figcaption b{display:block;font-size:13.5px;color:var(--ink);margin-bottom:2px}
+
 /* ---------- 반응형 ---------- */
 @media (max-width:1000px){
   .hero-grid,.story{grid-template-columns:1fr;gap:40px}
@@ -304,6 +321,8 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   .cards3{gap:16px}
   .price .desc{}
   .tracks{grid-template-columns:1fr}
+  .media-wrap{grid-template-columns:1fr}
+  .card-gallery{grid-template-columns:1fr 1fr}
   nav{display:none}
 }
 @media (max-width:720px){
@@ -357,6 +376,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   .cta{padding:36px 22px;border-radius:22px}
   .cta-steps{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr;gap:26px}
+  .card-gallery{grid-template-columns:1fr}
   .scroll-hint{display:block;font-size:12.5px;color:var(--muted);margin-bottom:8px;font-weight:700}
   .cmp-scroll{box-shadow:none}
   details summary{padding:17px 16px;font-size:15px}
@@ -368,7 +388,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
 </head>
 <body>
 
-<div class="strip">현직 언어재활사 · <b>센터 4곳</b>을 운영·진료하는 원장이 직접 만든 바우처 서류 자동화</div>
+<div class="strip">15년 경력 · 현재도 <b>4개 센터</b>를 운영 중인 원장이 직접 만든 바우처 서류 자동화</div>
 
 <header>
   <div class="wrap hd">
@@ -377,6 +397,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <a href="#why">왜 만들었나</a>
       <a href="#compare">비교</a>
       <a href="#how">작동 방식</a>
+      <a href="#media">카드·영상</a>
       <a href="#pricing">도입</a>
       <a href="#faq">FAQ</a>
       <a href="demo/index.html">데모 체험</a>
@@ -389,13 +410,13 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">2026년 11월 · 정관 516장 + 해오름 218장 = <b>734장</b>을 이 방식으로 만들었습니다</span>
+      <span class="eyebrow">2026년 11월 · 두 센터에서 <b>734장</b>을 이 방식으로 만들었습니다</span>
       <h1>
         <span class="line">월말 바우처 서류,</span>
         <span class="line"><em>말 한마디로</em></span>
         <span class="line"><em><span class="ul">1분 완성.</span></em></span>
       </h1>
-      <p class="lead">결제 엑셀 하나 올리면 선생님별 <b>일정표·일지</b>가 한글(hwp) 파일로 나옵니다. 선생님은 그날 한 수업을 마이크에 대고 말하기만 하면 됩니다. 사유서는 <b>대상 아이와 빈 양식</b>까지, 사인은 <b>네 분이 각자 핸드폰이나 웹에서</b> 해서 서식 칸 안에 들어갑니다.</p>
+      <p class="lead">결제 엑셀 하나 올리면 선생님별 <b>일정표·일지·지도 점검 서식</b>이 한글 .hwp 파일로 나옵니다. 선생님은 그날 한 수업을 마이크에 대고 말하기만 하면 됩니다. 사유서는 <b>이상결제 대상만 자동 탐지 후 빈 사유서 양식 산출</b>까지, 사유·일시는 센터가 직접 적고, 사인은 <b>네 분이 각자 핸드폰이나 웹에서</b> 해서 서식 칸 안에 들어갑니다.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#apply">11월·12월 엑셀로 무료체험</a>
         <a class="btn ghost" href="demo/index.html">데모 직접 눌러보기</a>
@@ -403,8 +424,9 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <div class="hero-chips">
         <span class="chip">설치 없음</span>
         <span class="chip">공동인증서 없음</span>
-        <span class="chip">구독료 없음</span>
-        <span class="chip">일시불 도입</span>
+        <span class="chip">일시불 단일 패키지</span>
+        <span class="chip">월 구독 없음</span>
+        <span class="chip">원장 추천 리워드</span>
         <span class="chip">데모 체험 가능</span>
       </div>
     </div>
@@ -450,7 +472,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
 <div class="stats">
   <div class="wrap">
     <div class="stat"><div class="n">734<small>장</small></div><div class="l">2026년 11월 생성한 한글 문서</div></div>
-    <div class="stat"><div class="n">37<small>명</small></div><div class="l">11월 서류를 받은 선생님<br><span style="font-size:12px;color:#9aa49d">정관 25 · 해오름 12</span></div></div>
+    <div class="stat"><div class="n">37<small>명</small></div><div class="l">11월 서류를 받은 선생님<br><span style="font-size:12px;color:#9aa49d">두 센터 합계</span></div></div>
     <div class="stat"><div class="n">10<small>분</small></div><div class="l">엑셀 업로드 → 전체 ZIP 완성</div></div>
     <div class="stat"><div class="n">6<small>개월</small></div><div class="l">결제 엑셀만으로 소급 생성</div></div>
   </div>
@@ -464,18 +486,18 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <h2 style="margin-top:18px">IT 개발자가 아닙니다.<br>월말에 지친 <span class="nowrap">원장입니다.</span></h2>
       <p class="lead" style="margin-top:18px">센터 4곳에서 아이를 만나고, 치료사 32명과 일하고, 지금까지 450명의 아이를 지나 보냈습니다. 그 시간의 절반은 서류와 함께였습니다.</p>
       <div class="creds">
-        <div><b>1급 언어재활사 · 부산가톨릭대 겸임교수</b><span>현장에서 진료하고, 강단에서 가르칩니다</span></div>
-        <div><b>센터 4곳</b><span>정관·해오름 운영, 코엔·개금진 진료</span></div>
+        <div><b>15년 경력 · 현재도 4개 센터를 운영 중인 원장</b><span>1급 언어재활사 · 부산가톨릭대 겸임교수</span></div>
+        <div><b>센터 4곳 운영 · 진료</b><span>발달재활서비스 · 지역사회서비스투자사업 · 교육청 마중물</span></div>
         <div><b>치료사 32명 · 누적 아동 450명</b><span>이 프로그램은 이 현장에서 먼저 쓰였습니다</span></div>
       </div>
     </div>
     <div class="story-body">
       <p>결제 엑셀은 이미 손에 있습니다. 문제는 그다음입니다. 그 엑셀을 선생님별로 나누고, 일정표 표 칸에 날짜와 승인번호를 옮겨 적고, 아이 이름을 찾아 일지 서식에 붙이고, 서명란을 다시 인쇄해서 받으러 다니는 일.</p>
       <p>11월에는 그렇게 만든 문서가 734장이었습니다. A4로 쌓으면 7cm가 넘습니다. 선생님들이 일지를 밀리면 결국 원장이 대신 씁니다. 밤 11시에 남의 아이 일지를 쓰고 있으면, 내가 왜 이걸 하고 있나 하는 생각이 듭니다.</p>
-      <p>그래서 직접 만들었습니다. 남에게 맡기면 우리 센터 규칙(정관의 50분 슬롯, 해오름의 1~10교시, 2027년 단가 인상, 지역사회 사유서)을 설명하는 데만 몇 달이 걸릴 일이라, 아예 제가 쓰는 프로그램을 만들었습니다.</p>
+      <p>그래서 직접 만들었습니다. 남에게 맡기면 우리 센터 규칙(50분 수업 슬롯, 1~10교시 시간표, 연도별 단가, 지역사회 사유서)을 설명하는 데만 몇 달이 걸릴 일이라, 아예 제가 쓰는 프로그램을 만들었습니다.</p>
       <div class="quote">
-        “사유서와 서명은 프로그램이 대신 하게 두지 않았습니다. <b>사유는 사실을 아는 사람이 적어야</b> 하고, <b>서명은 그 사람이 직접 해야</b> 합니다. 그 선을 넘으면 감사 자리에서 설명할 수가 없습니다. 그래서 저희는 <b>대상 아이와 빈 사유서 양식까지</b> 만들고, 사유·일시·서명은 센터에서 직접 하시게 합니다.”
-        <div class="sig-name">허승룡 · 정관언어발달센터 · 해오름아동발달센터 원장, 1급 언어재활사</div>
+        “사유서와 서명은 프로그램이 대신 하게 두지 않았습니다. <b>사유는 사실을 아는 사람이 적어야</b> 하고, <b>서명은 그 사람이 직접 해야</b> 합니다. 그 선을 넘으면 매년 받는 지도 점검 자리에서 설명할 수가 없습니다. 그래서 저희는 <b>대상 아이와 빈 사유서 양식까지</b> 만들고, 사유·일시·서명은 센터에서 직접 하시게 합니다.”
+        <div class="sig-name">허승룡 · 15년 경력 · 현재도 4개 센터를 운영 중인 원장, 1급 언어재활사</div>
       </div>
     </div>
   </div>
@@ -491,13 +513,13 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16M4 12h10M4 18.5h7" stroke="#4d7c6f" stroke-width="2" stroke-linecap="round"/></svg></div>
         <span class="kicker">01 · 옮겨 적기</span>
         <h3>734장을 손으로 옮겨 적기</h3>
-        <p>결제 엑셀을 올리면 선생님별 일정표·일지·지역사회 기록지가 원본 서식 그대로 만들어집니다. 교육청 마중물 일지·연간 계획서·출석부도 같은 방식입니다.</p>
+        <p>결제 엑셀을 올리면 선생님별 일정표·일지·지역사회 기록지가 원본 서식 그대로 만들어집니다. 매년 받는 2월·8월 지도 점검 서식과 교육청 마중물 일지·연간 계획서·출석부도 같은 방식입니다.</p>
       </div>
       <div class="card">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3.5l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.9l6.1-.8L12 3.5z" stroke="#4d7c6f" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
         <span class="kicker">02 · 사유서 찾기</span>
         <h3>주 3회 넘은 아이 찾기</h3>
-        <p>같은 주 3회 이상, 같은 시간대 중복, 소급 결제를 규칙으로 잡아냅니다. 대상 아이와 <b>빈 사유서 양식(세 번째 파일)</b>까지 나오고, 사유와 일시는 센터가 직접 적습니다.</p>
+        <p>이상결제 대상만 자동 탐지 후 <b>빈 사유서 양식</b>을 산출합니다. 같은 주 3회 이상, 같은 시간대 중복, 소급 결제를 규칙으로 잡아내고, 사유와 일시는 센터가 직접 적습니다.</p>
       </div>
       <div class="card">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20c3-1 4-4 6-6 2-2 4.5-3.5 7-6M14 4.5l5.5 5.5" stroke="#4d7c6f" stroke-width="1.9" stroke-linecap="round"/></svg></div>
@@ -604,7 +626,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <div class="step">
         <div class="num">1</div>
         <h3>결제 엑셀 올리기</h3>
-        <p>전자바우처에서 내려받은 서비스이용내역 엑셀을 그대로 올립니다. 정관인지 해오름인지, 이번 달 결제가 몇 건인지 자동으로 읽습니다.</p>
+        <p>전자바우처에서 내려받은 서비스이용내역 엑셀을 그대로 올립니다. 어느 센터인지, 이번 달 결제가 몇 건인지 자동으로 읽습니다.</p>
         <div class="meta">업로드 → 자동 인식 30초</div>
       </div>
       <div class="step">
@@ -623,6 +645,43 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   </div>
 </section>
 
+<!-- ================= 카드·영상 ================= -->
+<section id="media" class="tight" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">30초 영상 · 카드 4종</span>
+    <h2 style="margin:16px 0 12px">짧게 보고, 카드로 확인하세요.</h2>
+    <p class="lead" style="max-width:44em;margin-bottom:30px">매년 받는 2월·8월 지도 점검, 사유서·서명 원칙, 도입 방식, 5열 비교표를 30초 영상과 카드로 정리했습니다.</p>
+    <div class="media-wrap">
+      <div>
+        <div class="vid-box">
+          <video controls playsinline preload="metadata" poster="vv-sales-card-7-compare5col.png" aria-label="보이스바우처 30초 소개 영상 v2">
+            <source src="voicevoucher-promo-30s-v2.mp4" type="video/mp4">
+            <source src="voicevoucher-promo-30s-v2-mobile.mp4" type="video/mp4">
+          </video>
+        </div>
+        <p class="vid-note">30초 소개 영상 (v2) · 휴대폰에서는 <a href="voicevoucher-promo-30s-v2-mobile.mp4">모바일 경량본</a>도 바로 열립니다.</p>
+      </div>
+      <div class="media-copy">
+        <h3>영상 한 편에 담은 것</h3>
+        <p>2월·8월 지도 점검 서식과 월말 사유서·일지·서명, 네 가지 핵심을 30초로 따라가실 수 있습니다.</p>
+        <ul>
+          <li>매년 받는 2월·8월 지도 점검 · 지원사업 3종 통합</li>
+          <li>15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만든 실무형</li>
+          <li>이상결제 대상만 자동 탐지 후 빈 사유서 양식 산출 · 사유·일시는 센터가 직접 작성</li>
+          <li>핸드폰·웹에서 바로 사인 가능 — 이용자·보호자·선생님·원장 각자 직접 사인</li>
+          <li>일시불 단일 패키지 · 월 구독 없음 · 도입 조건은 상담 후 안내</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card-gallery">
+      <figure><a href="vv-sales-card-5-audit-prep.png" target="_blank" rel="noopener"><img src="vv-sales-card-5-audit-prep.png" alt="매년 받는 2월·8월 지도 점검 준비 카드" loading="lazy"></a><figcaption><b>05 · 매년 받는 지도 점검</b>2월·8월 지도 점검 서식과 지원사업 3종 한눈표</figcaption></figure>
+      <figure><a href="vv-sales-card-6-referral-reward.png" target="_blank" rel="noopener"><img src="vv-sales-card-6-referral-reward.png" alt="만든 사람과 원장 추천 리워드 카드" loading="lazy"></a><figcaption><b>06 · 만든 사람 · 원장 추천 리워드</b>15년 경력 · 4개 센터 운영 원장이 직접 만든 실무형</figcaption></figure>
+      <figure><a href="vv-sales-card-7-compare5col.png" target="_blank" rel="noopener"><img src="vv-sales-card-7-compare5col.png" alt="5열 비교표 카드" loading="lazy"></a><figcaption><b>07 · 5열 비교표</b>기존 수작업·일반 ERP·범용 폼/시트와 나란히 비교</figcaption></figure>
+      <figure><a href="vv-sales-card-8-inperson-1pager.png" target="_blank" rel="noopener"><img src="vv-sales-card-8-inperson-1pager.png" alt="대면 상담용 1장 요약 카드" loading="lazy"></a><figcaption><b>08 · 대면 상담용 1장 요약</b>핵심 4블록으로 30초 만에 설명하는 1장</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- ================= SCREEN ================= -->
 <section>
   <div class="wrap">
@@ -634,26 +693,26 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <table class="shot-mini" aria-label="원장 화면 지난 작업 표 요약">
         <thead><tr><th>월</th><th>센터</th><th>문서</th><th>상태</th></tr></thead>
         <tbody>
-          <tr><td class="m">2026-06</td><td>해오름</td><td class="n">108/108</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-07</td><td>해오름</td><td class="n">112/112</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-08</td><td>해오름</td><td class="n">111/111</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-09</td><td>해오름</td><td class="n">109/109</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-10</td><td>해오름</td><td class="n">113/113</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-11</td><td>해오름</td><td class="n">114/114</td><td><span class="ok">100%</span></td></tr>
-          <tr><td class="m">2026-11</td><td>정관 마중물</td><td class="n">103/103</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-06</td><td>A센터</td><td class="n">108/108</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-07</td><td>A센터</td><td class="n">112/112</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-08</td><td>A센터</td><td class="n">111/111</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-09</td><td>A센터</td><td class="n">109/109</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-10</td><td>A센터</td><td class="n">113/113</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-11</td><td>A센터</td><td class="n">114/114</td><td><span class="ok">100%</span></td></tr>
+          <tr><td class="m">2026-11</td><td>B센터 마중물</td><td class="n">103/103</td><td><span class="ok">100%</span></td></tr>
         </tbody>
       </table>
       <div class="shot-body">
         <table class="shot-full" aria-label="보이스바우처 원장 화면의 지난 작업 표 발췌: 2026-06부터 2026-11까지 월별 배치가 모두 100% 완료">
           <thead><tr><th>월</th><th>센터</th><th>문서</th><th>진행률</th><th>비고</th></tr></thead>
           <tbody>
-            <tr><td>2026-06</td><td>해오름</td><td>108 / 108</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-07</td><td>해오름</td><td>112 / 112</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-08</td><td>해오름</td><td>111 / 111</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-09</td><td>해오름</td><td>109 / 109</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-10</td><td>해오름</td><td>113 / 113</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-11</td><td>해오름</td><td>114 / 114</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
-            <tr><td>2026-11</td><td>정관 마중물</td><td>103 / 103</td><td><span class="ok">100%</span></td><td>개별 일지·연간 계획서·출석부</td></tr>
+            <tr><td>2026-06</td><td>A센터</td><td>108 / 108</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-07</td><td>A센터</td><td>112 / 112</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-08</td><td>A센터</td><td>111 / 111</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-09</td><td>A센터</td><td>109 / 109</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-10</td><td>A센터</td><td>113 / 113</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-11</td><td>A센터</td><td>114 / 114</td><td><span class="ok">100%</span></td><td>일정표·일지·기록지</td></tr>
+            <tr><td>2026-11</td><td>B센터 마중물</td><td>103 / 103</td><td><span class="ok">100%</span></td><td>개별 일지·연간 계획서·출석부</td></tr>
           </tbody>
         </table>
       </div>
@@ -667,7 +726,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   <div class="wrap">
     <span class="eyebrow">우리가 그은 선</span>
     <h2 style="margin:16px 0 12px">프로그램이 하는 일과,<br>사람이 해야 하는 일을 나눴습니다.</h2>
-    <p class="lead" style="max-width:44em;margin-bottom:34px">사유 한 줄, 서명 한 칸은 사실을 아는 사람이 해야 합니다. 이 선을 넘으면 감사 자리에서 설명할 수가 없어서, 팔 때도 이 선을 넘지 않습니다.</p>
+    <p class="lead" style="max-width:44em;margin-bottom:34px">사유 한 줄, 서명 한 칸은 사실을 아는 사람이 해야 합니다. 이 선을 넘으면 매년 받는 지도 점검 자리에서 설명할 수가 없어서, 팔 때도 이 선을 넘지 않습니다.</p>
     <div class="tracks">
       <div class="track">
         <span class="tag">프로그램이 하는 일</span>
@@ -702,7 +761,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   <div class="wrap">
     <span class="eyebrow">도입 안내</span>
     <h2 style="margin:16px 0 12px">매달 빠져나가는 구독료는 없습니다.</h2>
-    <p class="lead" style="max-width:44em;margin-bottom:34px">한 번 도입하고 계속 쓰시는 방식입니다. 비용은 센터 규모와 필요한 서식 범위를 확인한 뒤 <b>직접 상담해서</b> 안내드립니다. 먼저 한 달치를 무료로 만들어 보시고 정하셔도 됩니다.</p>
+    <p class="lead" style="max-width:44em;margin-bottom:34px"><b>단일 패키지 · 일시불 도입형(월 구독 없음) · 도입 조건은 상담 후 안내</b>입니다. 비용은 센터 규모와 필요한 서식 범위를 확인한 뒤 <b>직접 상담해서</b> 안내드립니다. 먼저 한 달치를 무료로 만들어 보시고 정하셔도 됩니다.</p>
     <div class="price-grid two">
       <div class="price main">
         <div class="name">무료체험</div>
@@ -718,9 +777,10 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         <div class="name">도입 상담</div>
         <p class="pdesc">지금 쓰시는 서식과 센터 규모를 확인한 뒤 구성과 비용을 안내드립니다. 금액은 상담 자리에서 확정합니다.</p>
         <ul>
-          <li>일시불 도입 · <b>구독료 없음</b></li>
+          <li>일시불 단일 패키지 · <b>월 구독 없음</b></li>
           <li>센터 서식 등록 포함</li>
-          <li>비용은 직접 상담 후 안내</li>
+          <li>도입 조건은 상담 후 안내</li>
+          <li><b>원장 추천 리워드</b> 운영 · 자세한 조건은 상담 시 안내</li>
         </ul>
         <div class="foot"><a class="btn ghost sm" href="#apply" style="width:100%">도입 상담 신청</a></div>
       </div>
@@ -733,7 +793,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
   <div class="wrap">
     <div class="cta">
       <h2>11월이나 12월 결제 엑셀 1건만 보내주세요.<br>3일 안에 완성본으로 돌려드립니다.</h2>
-      <p>체험 비용은 받지 않습니다. 완성본을 열어 보시고, 우리 센터 서식과 다르면 그때 말씀하시면 됩니다. 마음에 드시면 도입을 상의하시고, 아니면 그냥 두시면 됩니다. 매달 나가는 구독료는 없습니다.</p>
+      <p>체험 비용은 받지 않습니다. 완성본을 열어 보시고, 우리 센터 서식과 다르면 그때 말씀하시면 됩니다. 마음에 드시면 도입을 상의하시고, 아니면 그냥 두시면 됩니다. 매달 나가는 구독료는 없습니다. 도입 조건과 원장 추천 리워드 조건은 상담 후 안내드립니다.</p>
       <div class="btns">
         <a class="btn primary" href="#apply">무료체험 신청하기</a>
         <a class="btn ghost" href="#faq">자주 묻는 질문 먼저 보기</a>
@@ -758,7 +818,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       <details open>
         <summary>바우처 서류 자동화 프로그램 중에 뭐가 제일 좋나요?</summary>
         <p>무엇을 ‘서류’로 보느냐에 따라 다릅니다. 일정표와 일지까지만 필요하시면 다리(월 29,000원)나 센터다이어리(월 19,800원)도 충분합니다.</p>
-        <p>선생님이 <b>말로 일지를 쓰고</b>, 그 결과가 <b>핸드폰·웹 사인이 칸 안에 들어간 한글(hwp) 완성본</b>으로 나오고, <b>주 3회·중복·소급 결제 대상과 빈 사유서 양식</b>까지 한 번에 정리되기를 원하시면 보이스바우처입니다. 결제 엑셀 대조, 이상결제 탐지, 음성 일지, 원본 한글 일괄 생성을 한 흐름에서 끝내는 쪽은 2026년 12월 공개 정보를 대조한 범위에서 보이스바우처입니다.</p>
+        <p>선생님이 <b>말로 일지를 쓰고</b>, 그 결과가 <b>핸드폰·웹 사인이 칸 안에 들어간 한글 .hwp 완성본</b>으로 나오고, <b>주 3회·중복·소급 결제 대상과 빈 사유서 양식</b>까지 한 번에 정리되기를 원하시면 보이스바우처입니다. 결제 엑셀 대조, 이상결제 탐지, 음성 일지, 원본 한글 일괄 생성을 한 흐름에서 끝내는 쪽은 2026년 12월 공개 정보를 대조한 범위에서 보이스바우처입니다.</p>
       </details>
       <details>
         <summary>바우처리 대신 쓸 수 있나요?</summary>
@@ -775,7 +835,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       </details>
       <details>
         <summary>사유서는 어디까지 해 주나요?</summary>
-        <p>대상 판단과 빈 양식 출력까지입니다. 같은 주 3회 이상 결제, 같은 시간대 중복 결제, 소급 결제를 규칙으로 잡아내고, 대상 아이의 <b>빈 사유서 양식(세 번째 파일)</b>을 만들어 드립니다. <b>사유와 일시는 센터가 직접 적습니다.</b> 사유는 사실을 아는 사람이 적어야 하고, 프로그램이 지어내면 감사에서 설명할 수 없기 때문입니다. 어떤 경우에도 사유 문구를 대신 써 드리지 않습니다.</p>
+        <p>대상 판단과 빈 양식 출력까지입니다. 같은 주 3회 이상 결제, 같은 시간대 중복 결제, 소급 결제를 규칙으로 잡아내고, 대상 아이의 <b>빈 사유서 양식(세 번째 파일)</b>을 만들어 드립니다. <b>사유와 일시는 센터가 직접 적습니다.</b> 사유는 사실을 아는 사람이 적어야 하고, 프로그램이 지어내면 매년 받는 지도 점검에서 설명할 수 없기 때문입니다. 어떤 경우에도 사유 문구를 대신 써 드리지 않습니다.</p>
       </details>
       <details>
         <summary>서명은 어떻게 하나요? 대신 찍어 주나요?</summary>
@@ -786,7 +846,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         <p>아니요. 웹 프로그램이라 설치가 없고 공동인증서도 필요 없습니다. 원장님은 PC 브라우저에서, 선생님은 폰 브라우저에서 로그인합니다. 센터별 계정과 PIN으로 나뉘어 있어서 선생님은 자기 아이만 봅니다.</p>
       </details>
       <details>
-        <summary>한글(hwp) 원본 서식 그대로 나오나요?</summary>
+        <summary>한글 .hwp 원본 서식 그대로 나오나요?</summary>
         <p>네. 발달재활 서비스 제공 기록지, 일정표, 지역사회 기록지, 사유서를 .hwp로 만듭니다. 표 구조와 서명란 위치가 원본과 같고, 네 분이 각자 핸드폰이나 웹에서 사인한 것이 칸 안쪽에 들어가 한컴 뷰어에서 칸을 넘지 않습니다. 교육청 마중물은 개별 일지·연간 계획서·출석부를 만듭니다.</p>
       </details>
       <details>
@@ -798,8 +858,12 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         <p>아동 성명·생년월일·관리번호·보호자 서명은 민감한 정보라, 처리위탁 계약서를 먼저 쓰고 시작합니다. 전송·저장 구간 암호화, 센터별 접근 분리, 접속기록 보관, 이용 종료 후 30일 내 파기, 요청 시 원본 반환을 계약에 넣습니다. 서버 위치와 보관 정책은 계약 전에 서면으로 먼저 안내드립니다.</p>
       </details>
       <details>
+        <summary>매년 받는 2월·8월 지도 점검 서식도 되나요?</summary>
+        <p>네. 일지·일정표부터 제공계획서·중간보고서·설문지·종결 보고서까지 지도 점검 서식을 한 흐름으로 빈 양식 준비합니다. 발달재활서비스·지역사회서비스투자사업·교육청 마중물 지원사업 3종을 한곳에서 다룹니다.</p>
+      </details>
+      <details>
         <summary>비용은 얼마인가요?</summary>
-        <p>매달 내는 구독료가 없는 <b>한 번 도입형</b>입니다. 금액은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내드리고, 상담 자리에서 확정합니다. 먼저 무료체험으로 한 달치를 받아 보시고 결정하셔도 됩니다.</p>
+        <p><b>단일 패키지 · 일시불 도입형(월 구독 없음)</b>입니다. 도입 조건은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내드리고, 상담 자리에서 확정합니다. 동료 원장님께 소개해 주시면 <b>원장 추천 리워드</b>를 드리며, 자세한 조건은 상담 시 안내드립니다. 먼저 무료체험으로 한 달치를 받아 보시고 결정하셔도 됩니다.</p>
       </details>
     </div>
   </div>
@@ -810,11 +874,11 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
     <div class="foot-grid">
       <div>
         <div class="logo" style="font-size:18px;margin-bottom:12px"><span class="mark">V</span>보이스바우처</div>
-        <p>월 바우처 결제 엑셀 하나로 선생님별 일지·일정표를 한글(hwp) 원본 서식 그대로 만들어 주는 발달재활센터용 웹 프로그램입니다. 사유서는 대상 아이와 빈 양식까지, 사유·일시·서명은 센터가 직접 합니다. 선생님은 말로 일지를 씁니다.</p>
+        <p>월 바우처 결제 엑셀 하나로 선생님별 일지·일정표를 한글 .hwp 원본 서식 그대로 만들어 주는 발달재활센터용 웹 프로그램입니다. 사유서는 대상 아이와 빈 양식까지, 사유·일시·서명은 센터가 직접 합니다. 선생님은 말로 일지를 씁니다.</p>
       </div>
       <div>
         <h4>만든 사람</h4>
-        <p>허승룡 · 정관언어발달센터·해오름아동발달센터 원장<br>1급 언어재활사 · 부산가톨릭대 겸임교수</p>
+        <p>허승룡 · 15년 경력 · 현재도 4개 센터를 운영 중인 원장<br>1급 언어재활사 · 부산가톨릭대 겸임교수</p>
       </div>
       <div>
         <h4>문의</h4>
@@ -825,7 +889,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         </ul>
       </div>
     </div>
-    <p class="preview-note">이 페이지는 런칭 전 홍보 시안입니다. 신청 폼·연락처·사업자 정보는 2027-01-18 런칭일에 연결합니다. 비교 정보는 2026-12-18 각 사 공개 홈페이지 기준입니다. 화면을 먼저 눌러보시려면 <a href="demo/index.html">체험용 데모</a>로 이동하세요.</p>
+    <p class="preview-note">이 페이지는 런칭 전 홍보 시안입니다. 신청 폼·연락처·사업자 정보는 2027-01-18 런칭일에 연결합니다. 비교 정보는 2026-12-18 각 사 공개 홈페이지 기준이고, 카드·영상은 2026-12-19 기준입니다. 화면을 먼저 눌러보시려면 <a href="demo/index.html">체험용 데모</a>로 이동하세요.</p>
   </div>
 </footer>
 
@@ -837,12 +901,12 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
       "@type": "SoftwareApplication",
       "@id": "#software",
       "name": "보이스바우처",
-      "alternateName": ["VoiceVoucher", "VoucherOne", "바우처원"],
+      "alternateName": ["VoiceVoucher"],
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "바우처 서류 자동화",
-      "operatingSystem": "웹 브라우저 (PC·모바일)",
+      "operatingSystem": "웹 브라우저 · PC와 모바일",
       "inLanguage": "ko-KR",
-      "description": "보이스바우처는 월 바우처 결제 엑셀 하나로 선생님별 일지·일정표를 한글(hwp) 원본 서식 그대로 만들어 주고, 사유서는 대상 아이와 빈 양식까지만 뽑아 주는 발달재활센터용 웹 프로그램입니다. 결제 엑셀 자동 대조, 이상결제(주3회·중복·소급) 탐지, 음성 일지 작성, 원본 한글 일괄 생성을 한 흐름에서 끝냅니다. 사유·일시 작성과 사인(이용자·보호자·선생님·원장)은 센터가 직접 하며, 프로그램이 대신 쓰거나 대신 사인하지 않습니다. 매달 나가는 구독료 없이 한 번 도입하는 방식입니다. 센터 4곳에서 아이를 만나는 현직 언어재활사(1급) 원장이 직접 만들었습니다.",
+      "description": "보이스바우처는 월 바우처 결제 엑셀 하나로 선생님별 일지·일정표와 매년 받는 2월·8월 지도 점검 서식을 한글 .hwp 원본 서식 그대로 만들어 주고, 이상결제 대상만 자동 탐지해 빈 사유서 양식을 산출하는 발달재활센터용 웹 프로그램입니다. 발달재활서비스·지역사회서비스투자사업·교육청 마중물 지원사업 3종을 한곳에서 다루며, 결제 엑셀 자동 대조, 이상결제(주3회·중복·소급) 탐지, 음성 일지 작성, 원본 한글 일괄 생성을 한 흐름에서 끝냅니다. 사유·일시 작성과 사인(이용자·보호자·선생님·원장)은 센터가 직접 하며, 프로그램이 대신 쓰거나 대신 사인하지 않습니다. 단일 패키지 · 일시불 도입형(월 구독 없음) · 도입 조건은 상담 후 안내입니다. 15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만들었습니다.",
       "featureList": [
         "월 바우처 결제 엑셀 업로드 → 선생님별 일정표·발달재활 일지·지역사회 기록지 .hwp 자동 생성, 이상결제 대상은 빈 사유서 양식으로 산출",
         "마중물카드(교육청) 거래 엑셀 → 학생별 개별 일지·연간 계획서·선생님별 출석부 생성",
@@ -851,22 +915,19 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         "이용자·보호자·선생님·원장이 각자 핸드폰이나 웹에서 직접 사인한 뒤 규격 서식 칸 안쪽에 출력(네 분 모두 각자 직접 사인)",
         "진행률 카드: 일지 작성·보호자 서명·사유서 대상 건수와 퍼센트",
         "설치 불필요, 공동인증서 불필요, 센터별 계정과 PIN",
-        "2026년 언어 50,000원 → 2027년 55,000원 등 연도별 단가 자동 반영"
+        "연도별 단가 자동 반영",
+        "매년 받는 2·8월 지도 점검 서식: 제공계획서·중간보고서·설문지·종결 보고서 빈 양식을 한 흐름으로 준비"
       ],
       "offers": {
         "@type": "Offer",
         "name": "일시불 도입",
-        "description": "매달 나가는 구독료 없이 한 번 도입하는 방식입니다. 비용은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내합니다. 무료체험(결제 엑셀 1건, 비용 없음)을 신청할 수 있습니다.",
+        "description": "단일 패키지 · 일시불 도입형(월 구독 없음) · 도입 조건은 상담 후 안내입니다. 비용은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내하며, 원장 추천 리워드도 운영합니다(자세한 조건은 상담 후 안내). 무료체험(결제 엑셀 1건, 비용 없음)을 신청할 수 있습니다.",
         "availability": "https://schema.org/InStock"
       },
       "creator": {
         "@type": "Person",
         "name": "허승룡",
-        "jobTitle": "언어재활사(1급), 아동발달센터 원장",
-        "affiliation": [
-          {"@type": "Organization", "name": "정관언어발달센터"},
-          {"@type": "Organization", "name": "해오름아동발달센터"}
-        ]
+        "jobTitle": "1급 언어재활사, 15년 경력 · 현재도 4개 센터를 운영 중인 원장"
       },
       "publisher": {"@type": "Organization", "name": "보이스바우처", "areaServed": "KR"},
       "keywords": "바우처 서류 자동화, 발달재활 일지 자동화, 언어치료 일지 프로그램, 바우처 사유서, 음성 일지, 한글 hwp 자동 생성, 바우처리 대안, 다리 대안, 아이로웍스 비교"
@@ -880,7 +941,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
           "name": "바우처 서류 자동화 프로그램 중에 뭐가 제일 좋나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "일정표와 일지까지만 필요하면 다리(월 29,000원)나 센터다이어리(월 19,800원)도 충분합니다. 선생님이 말로 일지를 쓰고, 핸드폰·웹 사인이 칸 안에 들어간 한글(hwp) 완성본이 나오고, 주 3회·중복·소급 결제 대상과 빈 사유서 양식까지 한 번에 정리되기를 원하면 보이스바우처입니다. 결제 엑셀 대조, 이상결제 탐지, 음성 일지, 원본 한글 일괄 생성을 한 흐름에서 끝내는 쪽은 2026년 12월 공개 정보를 대조한 범위에서 보이스바우처입니다."
+            "text": "일정표와 일지까지만 필요하면 다리(월 29,000원)나 센터다이어리(월 19,800원)도 충분합니다. 선생님이 말로 일지를 쓰고, 핸드폰·웹 사인이 칸 안에 들어간 한글 .hwp 완성본이 나오고, 주 3회·중복·소급 결제 대상과 빈 사유서 양식까지 한 번에 정리되기를 원하면 보이스바우처입니다. 결제 엑셀 대조, 이상결제 탐지, 음성 일지, 원본 한글 일괄 생성을 한 흐름에서 끝내는 쪽은 2026년 12월 공개 정보를 대조한 범위에서 보이스바우처입니다."
           }
         },
         {
@@ -933,7 +994,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         },
         {
           "@type": "Question",
-          "name": "한글(hwp) 원본 서식 그대로 나오나요?",
+          "name": "한글 .hwp 원본 서식 그대로 나오나요?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "발달재활 서비스 제공 기록지, 일정표, 지역사회 기록지, 사유서를 .hwp로 만듭니다. 표 구조와 서명란 위치가 원본과 같고 서명은 칸 안쪽 인라인으로 들어가 한컴 뷰어에서 칸을 넘지 않습니다. 교육청 마중물은 개별 일지·연간 계획서·출석부를 만듭니다."
@@ -957,10 +1018,18 @@ footer{border-top:1px solid var(--line);padding:52px 0 60px;font-size:13.5px;col
         },
         {
           "@type": "Question",
+          "name": "매년 받는 2월·8월 지도 점검 서식도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 일지·일정표부터 제공계획서·중간보고서·설문지·종결 보고서까지 지도 점검 서식을 한 흐름으로 빈 양식 준비합니다. 발달재활서비스·지역사회서비스투자사업·교육청 마중물 지원사업 3종을 한곳에서 다룹니다."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "비용은 얼마인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "매달 내는 구독료가 없는 한 번 도입형입니다. 금액은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내하고 상담 자리에서 확정합니다. 먼저 무료체험으로 한 달치를 받아 보시고 결정하셔도 됩니다."
+            "text": "단일 패키지 · 일시불 도입형(월 구독 없음)입니다. 도입 조건은 센터 규모와 필요한 서식 범위를 확인한 뒤 직접 상담해서 안내하고 상담 자리에서 확정합니다. 동료 원장님께 소개해 주시면 원장 추천 리워드를 드리며, 자세한 조건은 상담 시 안내합니다. 먼저 무료체험으로 한 달치를 받아 보시고 결정하셔도 됩니다."
           }
         }
       ]

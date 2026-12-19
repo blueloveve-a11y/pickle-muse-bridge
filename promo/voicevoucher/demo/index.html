@@ -362,7 +362,7 @@ textarea#memo:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px r
 .toggle[aria-pressed="true"] b{background:rgba(255,255,255,.22);border-color:transparent;color:#fff}
 .filter-count{margin-left:auto;font-size:12px;color:var(--muted)}
 .kid-list{display:grid;gap:8px}
-.kid{display:grid;grid-template-columns:36px minmax(96px,1.1fr) minmax(140px,1.5fr) auto;
+.kid{display:grid;grid-template-columns:36px minmax(96px,1.1fr) minmax(138px,1.5fr) auto;
   align-items:center;gap:12px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;
   background:#fff;transition:.18s}
 .kid:hover{border-color:var(--sage-t2);box-shadow:0 8px 20px -18px rgba(36,50,46,.6)}
@@ -555,7 +555,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       <div class="hero-copy reveal">
         <p class="eyebrow"><i></i>원장님 체험용 데모 · 가상 데이터</p>
         <h1>월말 사유서,<br>대상 회기만 골라<br><span class="hl">1쪽</span>으로 정리</h1>
-        <p class="lead">발달재활·지역사회서비스·교육청 마중물을 한 곳에서 관리하고, 월말 결제 엑셀에서 이상결제 대상만 찾아 빈 사유서 양식을 내고, 회기 일지는 선생님이 남긴 메모에서 문장으로 만듭니다. 사유·일시 작성과 사인은 센터가 직접 하십니다. 아래 체험 세 가지는 <b>설치 없이 이 브라우저 안에서</b> 그대로 돌아갑니다.</p>
+        <p class="lead">발달재활서비스·지역사회서비스투자사업·교육청 마중물 지원사업 3종을 한 곳에서 관리하고, 매년 받는 2월·8월 지도 점검 서식과 월말 결제 엑셀에서 이상결제 대상만 찾아 낸 빈 사유서 양식까지 한 흐름으로 다룹니다. 회기 일지는 선생님이 남긴 메모에서 문장으로 만듭니다. 사유·일시 작성과 사인은 센터가 직접 하십니다. 15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만들었습니다. 아래 체험 세 가지는 <b>설치 없이 이 브라우저 안에서</b> 그대로 돌아갑니다.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#s1">샘플 센터로 체험하기</a>
           <a class="btn btn-ghost" href="#pricing">도입 조건 보기</a>
@@ -565,7 +565,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
           <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>사유서는 A4 1쪽·흑백 인쇄 규격 그대로 조판합니다.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>적은 메모는 이 화면 밖으로 나가지 않습니다. 서버 전송 없음.</span></li>
         </ul>
-        <p class="hero-note">※ 이 페이지는 정적 체험 시안이며, 실제 운영 중인 센터 프로그램과는 별개의 화면입니다.</p>
+        <p class="hero-note">※ 이 페이지는 정적 체험 시안이며, 실제 운영 중인 센터 프로그램과는 별개의 화면입니다. 15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만들었습니다.</p>
       </div>
 
       <div class="mock reveal" aria-label="원장 홈 화면 예시 (가상 데이터)">
@@ -634,7 +634,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
           </div>
           <div class="xl-toolbar">
             <button class="btn btn-primary btn-sm" id="btnLoad">샘플 월말 엑셀 불러오기</button>
-            <button class="btn btn-ghost btn-sm" id="btnCsv">샘플 엑셀(.csv) 받기</button>
+            <button class="btn btn-ghost btn-sm" id="btnCsv">샘플 엑셀 .csv 받기</button>
           </div>
           <div class="xl-scroll">
             <table class="xl" id="xlTable">
@@ -876,10 +876,11 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
             <h3>센터 맞춤 수주형 일시불</h3>
             <p class="sub">센터마다 쓰는 사유서·일지 양식이 달라서, 납품할 때 원장님 센터 양식에 맞춰 조정합니다. 구독료는 따로 없습니다.</p>
             <ul class="checks">
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>일시불 도입 · 매달 나가는 구독료 없음</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>비용은 센터 규모와 서식 범위를 확인한 뒤 <b>직접 상담 후 안내</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>일시불 단일 패키지 · 매달 나가는 구독료 없음</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>도입 조건은 센터 규모와 서식 범위를 확인한 뒤 <b>상담 후 안내</b></span></li>
               <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>사유·일시는 센터가 직접, 사인은 네 분이 각자 핸드폰·웹에서 직접</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>원장님 구글 아이디로 무료 AI 키·DB를 분리해 드립니다</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>원장 추천 리워드</b> 운영 · 자세한 조건은 상담 시 안내</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>센터별 독립 웹 주소 · 독립 DB · 본인 AI 키 연동</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>소스코드는 비공개로 유지합니다</span></li>
             </ul>
           </div>
@@ -903,7 +904,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         <span class="step-no">＋</span>
         <div>
           <h2>한 곳에서 이어지는 월말 행정</h2>
-          <p>사유서와 일지만 따로 있지 않고, 회기 기록에서 서류까지 같은 데이터로 이어집니다.</p>
+          <p>매년 받는 2월·8월 지도 점검 서식과 월말 사유서·일지·서명이 하나의 흐름으로 이어집니다.</p>
         </div>
       </div>
       <div class="feat-grid">
@@ -953,6 +954,10 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       </div>
       <div class="faq-list">
         <details>
+          <summary>매년 받는 2월·8월 지도 점검 서식도 되나요?</summary>
+          <p>네. 일지·일정표부터 제공계획서·중간보고서·설문지·종결 보고서까지 지도 점검 서식을 한 흐름으로 빈 양식 준비합니다. 발달재활서비스·지역사회서비스투자사업·교육청 마중물 지원사업 3종을 한곳에서 다룹니다. 이 데모에서는 사유서·회기 일지·진행률 체험을 먼저 보여 드립니다.</p>
+        </details>
+        <details>
           <summary>이 데모에 실제 센터 데이터가 들어 있나요?</summary>
           <p>아니요. 아동 이름은 김OO·박OO 같은 가상 표기이고, 회기·서명·진행률도 모두 예시 값입니다. 실제 센터 아동·보호자·치료사 정보는 한 건도 넣지 않았습니다.</p>
         </details>
@@ -962,7 +967,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         </details>
         <details>
           <summary>매달 내는 비용이 있나요?</summary>
-          <p>구독료는 없습니다. 센터 맞춤 수주형 일시불이며, 원장님 구글 아이디로 무료 AI 키와 DB를 분리해 드리기 때문에 별도 월 고정 유지비가 없는 구조입니다.</p>
+          <p>구독료는 없습니다. 센터 맞춤 일시불 단일 패키지이며, 도입 조건은 상담 후 안내드립니다. 원장님 구글 아이디로 무료 AI 키와 DB를 분리해 드리기 때문에 별도 월 고정 유지비가 없는 구조입니다.</p>
         </details>
         <details>
           <summary>발달재활·바우처 시스템과 연동되나요?</summary>
@@ -996,7 +1001,9 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
         </span>
         <b>보이스바우처 (VoiceVoucher)</b>
       </div>
-      <p class="foot-txt" style="margin-top:10px">발달재활 · 지역사회서비스 · 교육청 마중물 통합 관리와 월말 사유서 대상 탐지·회기 일지 작성.<br>
+      <p class="foot-txt" style="margin-top:10px">발달재활 · 지역사회서비스 · 교육청 마중물 통합 관리와 매년 받는 2월·8월 지도 점검·월말 사유서 대상 탐지·회기 일지 작성.<br>
+      15년 경력 · 현재도 4개 센터를 운영 중인 원장이 직접 만들었습니다.<br>
+
       <b>체험용 데모</b> · 모든 아동·회기·진행률 데이터는 가상이며 실제 센터 정보가 아닙니다. 이 페이지는 100% 정적 시안으로, 입력한 내용을 어디로도 전송하지 않습니다.</p>
     </div>
     <p class="foot-txt" style="text-align:right">© 2026 보이스바우처 · 체험용 시안</p>
@@ -1507,7 +1514,7 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
       trs[idx].scrollIntoView({ block:'nearest', behavior:'smooth' });
       trs[idx].style.outline = '2px solid #C9764F';
       trs[idx].style.outlineOffset = '-2px';
-      setTimeout(function(){ trs[idx].style.outline = 'none'; }, 1400);
+      setTimeout(function(){ trs[idx].style.outline = 'none'; }, 1500);
     }
   });
 
