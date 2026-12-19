@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-20T07:28:00+09:00",
+  "updated_at": "2026-12-20T08:44:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-14-haeoreum-11-blog-20261220",
+      "title": "정관 14호(이야기 이어말하기)·해오름 11호(감정 쉼터 루틴) 블로그 원고 2편 + 삽화 4장",
+      "commit": "e2fa347",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-14-narrative-retelling.md",
+        "blog-content/jeonggwan/images/jeonggwan-14-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-14-2.png",
+        "blog-content/haeoreum/haeoreum-11-anger-calm-corner-routine.md",
+        "blog-content/haeoreum/images/haeoreum-11-1.png",
+        "blog-content/haeoreum/images/haeoreum-11-2.png"
+      ]
+    },
+    {
+      "id": "voicevoucher-landing-1pager-20261220",
+      "title": "보이스바우처 랜딩·데모 12-19 마스터 기준 정비 + 대면 상담 1장 요약 카드 8·상담 가이드",
+      "commit": "4713fab",
+      "files": [
+        "promo/voicevoucher/vv-sales-card-8-inperson-1pager.png",
+        "promo/voicevoucher/voicevoucher_1pager_consultation_guide_2026-12-20.md",
+        "promo/voicevoucher/index.html",
+        "promo/voicevoucher/demo/index.html"
+      ]
+    },
     {
       "id": "pixar-3d-ch11-12-20261220",
       "title": "맘카페·블로그 픽사 3D 20초 연속 영상 11편(간식 확장 대화)·12편(거실 쿠션 힘 조절) + 사양서",
