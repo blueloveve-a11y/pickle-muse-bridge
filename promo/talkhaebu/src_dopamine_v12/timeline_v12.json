@@ -1,0 +1,308 @@
+{
+ "name": "talkhaebu-roast-38s-v12-offtopic",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.45,
+ "duration": 42.588,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.0906,
+   "hold": 0.1,
+   "span": 2.1906,
+   "cap": [
+    "단톡방에 꼭 있는",
+    "{‘딴소리’ 빌런}"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.2406,
+   "dur": 2.1216,
+   "hold": 0.0,
+   "span": 2.1216,
+   "cap": [
+    "토요일 약속 잡는 방",
+    "{시끌시끌}하다"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.4122,
+   "dur": 1.8426,
+   "hold": 0.0,
+   "span": 1.8426,
+   "cap": [
+    "“여섯 시 어때?”",
+    "“어디서 [만날까?]”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.3048,
+   "dur": 1.8049,
+   "hold": 0.0,
+   "span": 1.8049,
+   "cap": [
+    "그런데 이 녀석",
+    "다 읽고 {잠수}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.1597,
+   "dur": 1.7494,
+   "hold": 0.15,
+   "span": 1.8994,
+   "cap": [
+    "네 명이 떠드는데",
+    "얘가 [툭]"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 10.1091,
+   "dur": 1.878,
+   "hold": 0.2,
+   "span": 2.078,
+   "cap": [
+    "“야, 나 어제",
+    "{신발 샀는데} 개이쁨ㅋㅋ”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 12.2371,
+   "dur": 2.0707,
+   "hold": 0.0,
+   "span": 2.0707,
+   "cap": [
+    "그 순간",
+    "다들 [신발 구경]에 빠진다"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 14.3578,
+   "dur": 2.1275,
+   "hold": 0.15,
+   "span": 2.2775,
+   "cap": [
+    "약속 얘기가 나오면",
+    "또 {읽씹}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 16.6854,
+   "dur": 1.8427,
+   "hold": 0.2,
+   "span": 2.0427,
+   "cap": [
+    "다음 날",
+    "또 한 번 [툭]"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 18.778,
+   "dur": 2.1854,
+   "hold": 0.15,
+   "span": 2.3354,
+   "cap": [
+    "“얘들아 나 오늘",
+    "{소개팅 잡혔음}ㅋㅋ”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 21.1634,
+   "dur": 1.7561,
+   "hold": 0.1,
+   "span": 1.8561,
+   "cap": [
+    "정신 차려보니",
+    "약속 [전날 밤]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 23.0695,
+   "dur": 2.4691,
+   "hold": 0.0,
+   "span": 2.4691,
+   "cap": [
+    "“내일 몇 시에",
+    "{어디서 보는 거지?}”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 25.5886,
+   "dur": 1.5421,
+   "hold": 0.3,
+   "span": 1.8421,
+   "cap": [
+    "“아 나 그날",
+    "{안 되는 것 같은데?}ㅎㅎ”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 27.4807,
+   "dur": 1.7188,
+   "hold": 0.15,
+   "span": 1.8688,
+   "cap": [
+    "결국 약속은",
+    "[공중분해]"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.3995,
+   "dur": 1.9614,
+   "hold": 0.0,
+   "span": 1.9614,
+   "cap": [
+    "이게 딴소리 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.4109,
+   "dur": 1.8343,
+   "hold": 0.0,
+   "span": 1.8343,
+   "cap": [
+    "약속엔 {읽씹}",
+    "자기 얘기엔 [초고속 답장]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.2952,
+   "dur": 2.3428,
+   "hold": 0.0,
+   "span": 2.3428,
+   "cap": [
+    "약속은 남의 것",
+    "대화는 내 것, [관심은 내 얘기뿐]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.688,
+   "dur": 2.3281,
+   "hold": 0.0,
+   "span": 2.3281,
+   "cap": [
+    "다 같이 정한 약속이",
+    "한 명의 [툭]에 날아간다"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.0661,
+   "dur": 1.471,
+   "hold": 0.55,
+   "span": 2.021,
+   "cap": [
+    "[톡까 판결]",
+    "읽씹 딴소리 빌런"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.1371,
+   "dur": 1.0005,
+   "hold": 0.0,
+   "span": 1.0005,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.2406,
+  "first2": 4.4122,
+  "first3": 6.3048,
+  "first4": 8.1597,
+  "mid1": 10.1091,
+  "mid2": 12.2371,
+  "mid3": 14.3578,
+  "mid4": 16.6854,
+  "mid5": 18.778,
+  "endt1": 21.1634,
+  "endt2": 23.0695,
+  "endt3": 25.5886,
+  "endt4": 27.4807,
+  "verdict1": 29.3995,
+  "verdict2": 31.4109,
+  "verdict3": 33.2952,
+  "verdict4": 35.688,
+  "verdict5": 38.0661,
+  "end": 40.1371
+ }
+}
