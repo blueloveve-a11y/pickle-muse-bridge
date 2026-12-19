@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-20T07:20:00+09:00",
+  "updated_at": "2026-12-20T07:28:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,18 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "pixar-3d-ch11-12-20261220",
+      "title": "맘카페·블로그 픽사 3D 20초 연속 영상 11편(간식 확장 대화)·12편(거실 쿠션 힘 조절) + 사양서",
+      "commit": "2237f22",
+      "files": [
+        "promo/blog-video/pixar-3d-ch11-word-expansion-snack-20s.mp4",
+        "promo/blog-video/pixar-3d-ch11-word-expansion-snack-20s-mobile.mp4",
+        "promo/blog-video/pixar-3d-ch12-heavy-work-cushion-20s.mp4",
+        "promo/blog-video/pixar-3d-ch12-heavy-work-cushion-20s-mobile.mp4",
+        "promo/blog-video/blog_pixar3d_momcafe_ch11-12_specs_2026-12-20.md"
+      ]
+    },
     {
       "id": "koen-08-gaegeum-08-blog-20261220",
       "title": "코엔 8호(낯가림·긴장 3단계 소통 놀이)·개금진 8호(손가락 힘과 양손 협응 5분 소근육 놀이) 블로그 원고 2편 + 수채화 삽화 4장",
