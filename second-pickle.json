@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-19T14:58:00+09:00",
+  "updated_at": "2026-12-19T17:50:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-07-gaegeum-07-blog-20261219",
+      "title": "코엔 7호(기능적 의사소통)·개금진 7호(환경 자극 조절) 블로그 원고 2편 + 수채화 삽화 4장",
+      "commit": "e6770ab",
+      "files": [
+        "blog-content/koen/koen-07-functional-communication-echolalia.md",
+        "blog-content/koen/images/koen-07-1.png",
+        "blog-content/koen/images/koen-07-2.png",
+        "blog-content/gaegeum/gaegeum-07-auditory-visual-sensory-overload.md",
+        "blog-content/gaegeum/images/gaegeum-07-1.png",
+        "blog-content/gaegeum/images/gaegeum-07-2.png"
+      ]
+    },
+    {
+      "id": "talkhaebu-v12-offtopic-20261219",
+      "title": "톡해부 v12 「단톡방 읽씹 후 딴소리 빌런」 42.59초 단일 결 쇼츠·모바일본·대표 카드·메타",
+      "commit": "9da1278",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-38s-v12-offtopic.mp4",
+        "promo/talkhaebu/talkhaebu-roast-38s-v12-offtopic-mobile.mp4",
+        "promo/talkhaebu/kr-v12-offtopic-card.png",
+        "promo/talkhaebu/talkhaebu_v12_meta.md"
+      ]
+    },
     {
       "id": "jeonggwan-12-haeoreum-09-blog-20261219",
       "title": "정관 12호(두 단계 지시 이해)·해오름 9호(양손 협응·정중선 교차) 블로그 원고 2편 + 수채화 삽화 4장",
