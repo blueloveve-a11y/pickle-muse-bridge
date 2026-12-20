@@ -243,6 +243,19 @@
     border-top:1px dashed var(--line-strong);padding-top:14px;margin:0;
     font-size:.86rem;font-weight:600;color:var(--wood);line-height:1.5;
   }
+  @media (max-width:900px){
+    .hero .wrap{
+      grid-template-columns:1fr;gap:30px;
+      padding-top:clamp(34px,7vw,56px);padding-bottom:clamp(30px,5vw,48px);
+    }
+    .hero-card{max-width:540px}
+    .hero h1{font-size:clamp(2rem,8.4vw,3rem)}
+  }
+  @media (max-width:560px){
+    .hero .btn-row .btn{flex:1 1 100%}
+    .hero-card{padding:24px 20px 20px}
+    .hero-card h2{padding-right:48px}
+  }
 
   /* ---------- facts strip ---------- */
   .facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,253,248,.72)}
