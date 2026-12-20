@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-21T08:31:00+09:00",
+  "updated_at": "2026-12-21T08:52:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-17-haeoreum-14-blog-20261221",
+      "title": "정관 17호(맥락 파악·대화 이어가기)·해오름 14호(전정감각·중력불안 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "ccb884c",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-17-topic-maintenance-conversation.md",
+        "blog-content/jeonggwan/images/jeonggwan-17-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-17-2.png",
+        "blog-content/haeoreum/haeoreum-14-vestibular-gravitational-insecurity.md",
+        "blog-content/haeoreum/images/haeoreum-14-1.png",
+        "blog-content/haeoreum/images/haeoreum-14-2.png"
+      ]
+    },
+    {
+      "id": "talkhaebu-v14-parrot-20261221",
+      "title": "톡해부 v14 42.6초 단일 결 쇼츠「앵무새 빌런」+ 대표 카드 + 메타",
+      "commit": "055e9cf",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-38s-v14-parrot.mp4",
+        "promo/talkhaebu/talkhaebu-roast-38s-v14-parrot-mobile.mp4",
+        "promo/talkhaebu/kr-v14-parrot-card.png",
+        "promo/talkhaebu/talkhaebu_v14_meta.md"
+      ]
+    },
     {
       "id": "jecheolmarket-gift-v2-pure-fruit-20261221",
       "title": "우리동네제철마켓 설 선물세트 v2 순수 과일 스튜디오 실사 3종 (사과·배 / 부사 사과 단면 / 샤인머스켓)",
