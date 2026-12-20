@@ -1,0 +1,291 @@
+{
+ "name": "talkhaebu-global-38s-v5-ghost-reply",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 40.406,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "read",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.0799,
+   "hold": 0.1,
+   "span": 2.1799,
+   "cap": [
+    "EVERY FRIEND GROUP HAS ONE",
+    "THE {3-DAY MEME} GHOST"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "read",
+   "audio": "tts/first1.wav",
+   "start": 2.2299,
+   "dur": 1.74,
+   "hold": 0.1,
+   "span": 1.84,
+   "cap": [
+    "YOU TEXT YOUR FRIEND",
+    "“ARE YOU COMING {SATURDAY?}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "read",
+   "audio": "tts/first2.wav",
+   "start": 4.1199,
+   "dur": 2.2328,
+   "hold": 0.2,
+   "span": 2.4328,
+   "cap": [
+    "DELIVERED. {READ} AT 9:02.",
+    "SO HE'S DEFINITELY ALIVE."
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "read",
+   "audio": "tts/first3.wav",
+   "start": 6.6027,
+   "dur": 1.6472,
+   "hold": 0.2,
+   "span": 1.8472,
+   "cap": [
+    "HE STARTS TYPING…",
+    "AND THEN… {NOTHING}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "vanish1",
+   "sec": "vanish",
+   "audio": "tts/vanish1.wav",
+   "start": 8.4999,
+   "dur": 1.8479,
+   "hold": 0.15,
+   "span": 1.9979,
+   "cap": [
+    "WEDNESDAY · YOU ASK AGAIN",
+    "READ. {NO REPLY.}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "vanish2",
+   "sec": "vanish",
+   "audio": "tts/vanish2.wav",
+   "start": 10.5478,
+   "dur": 2.187,
+   "hold": 0.15,
+   "span": 2.337,
+   "cap": [
+    "THURSDAY · ONE YES OR NO",
+    "READ. {STILL NOTHING.}"
+   ],
+   "line": 5
+  },
+  {
+   "id": "vanish3",
+   "sec": "vanish",
+   "audio": "tts/vanish3.wav",
+   "start": 12.9348,
+   "dur": 2.2317,
+   "hold": 0.15,
+   "span": 2.3817,
+   "cap": [
+    "THREE DAYS OF THAT",
+    "{SEEN EVERYTHING} · SENT NOTHING"
+   ],
+   "line": 6
+  },
+  {
+   "id": "vanish4",
+   "sec": "vanish",
+   "audio": "tts/vanish4.wav",
+   "start": 15.3665,
+   "dur": 1.8759,
+   "hold": 0.1,
+   "span": 1.9759,
+   "cap": [
+    "IS HE OKAY? IS HE MAD?",
+    "DID YOU DO {SOMETHING?}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "blow1",
+   "sec": "meme",
+   "audio": "tts/blow1.wav",
+   "start": 17.3924,
+   "dur": 1.7892,
+   "hold": 0.25,
+   "span": 2.0392,
+   "cap": [
+    "SATURDAY · 9:03 AM",
+    "3 DAYS LATER… {TYPING…}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "blow2",
+   "sec": "meme",
+   "audio": "tts/blow2.wav",
+   "start": 19.4816,
+   "dur": 1.7811,
+   "hold": 0.35,
+   "span": 2.1311,
+   "cap": [
+    "HE FINALLY REPLIES",
+    "IT'S A {MEME}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "blow3",
+   "sec": "meme",
+   "audio": "tts/blow3.wav",
+   "start": 21.6627,
+   "dur": 1.783,
+   "hold": 0.25,
+   "span": 2.033,
+   "cap": [
+    "NO “YES.” NO “NO.”",
+    "JUST A {RANDOM MEME}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "blow4",
+   "sec": "meme",
+   "audio": "tts/blow4.wav",
+   "start": 23.7458,
+   "dur": 1.9673,
+   "hold": 0.2,
+   "span": 2.1673,
+   "cap": [
+    "YOU: “SO… IS THAT A {YES?}”",
+    "HE'S {GONE AGAIN}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "blow5",
+   "sec": "meme",
+   "audio": "tts/blow5.wav",
+   "start": 25.9631,
+   "dur": 2.3454,
+   "hold": 0.0,
+   "span": 2.3454,
+   "cap": [
+    "3 DAYS OF SILENCE",
+    "{1 MEME} · 0 ANSWERS"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.3585,
+   "dur": 1.3209,
+   "hold": 0.45,
+   "span": 1.7709,
+   "cap": [
+    "THAT'S THE",
+    "{3-DAY MEME} GHOST"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.1793,
+   "dur": 1.7735,
+   "hold": 0.35,
+   "span": 2.1235,
+   "cap": [
+    "READS IN {2 SECONDS}",
+    "REPLIES IN [3 DAYS]"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.3528,
+   "dur": 0.9919,
+   "hold": 0.85,
+   "span": 1.8419,
+   "cap": [
+    "ZERO {ANSWERS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.2447,
+   "dur": 1.3377,
+   "hold": 0.5,
+   "span": 1.8377,
+   "cap": [
+    "100% [{MEMES}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 36.1324,
+   "dur": 1.5628,
+   "hold": 0.5,
+   "span": 2.0628,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {3-DAY MEME} GHOST"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 38.2452,
+   "dur": 0.6107,
+   "hold": 0.0,
+   "span": 0.6107,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.2299,
+  "first2": 4.1199,
+  "first3": 6.6027,
+  "vanish1": 8.4999,
+  "vanish2": 10.5478,
+  "vanish3": 12.9348,
+  "vanish4": 15.3665,
+  "blow1": 17.3924,
+  "blow2": 19.4816,
+  "blow3": 21.6627,
+  "blow4": 23.7458,
+  "blow5": 25.9631,
+  "verdict1": 28.3585,
+  "verdict2": 30.1793,
+  "verdict3": 32.3528,
+  "verdict4": 34.2447,
+  "verdict5": 36.1324,
+  "end": 38.2452
+ }
+}

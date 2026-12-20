@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "name": "talkhaebu-global-38s-v5-ghost-reply",
+    "concept": "The 3-Day Meme Ghost — the friend who reads your text in 2 seconds, vanishes for 3 days, then replies with a completely random meme. One single DM villain dissected in 4 courses: the read → the vanishing → the meme drop → Talkhaebu verdict: readers in 2 seconds, replies in 3 days, zero answers 100% memes (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% MEMES)",
+      "no explanatory service introduction (end card URL line only)",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: SAM / YOU)",
+      "no 3-type list — one single villain from start to finish"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 39.6,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "read",
+      "voice": "main",
+      "spoken": "Every group has one: the three-day meme ghost.",
+      "cap": [
+        "EVERY FRIEND GROUP HAS ONE",
+        "THE {3-DAY MEME} GHOST"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "first1",
+      "sec": "read",
+      "voice": "main",
+      "spoken": "You text your friend: are you coming Saturday?",
+      "cap": [
+        "YOU TEXT YOUR FRIEND",
+        "“ARE YOU COMING {SATURDAY?}”"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "first2",
+      "sec": "read",
+      "voice": "main",
+      "spoken": "Read at 9:02. So he's alive.",
+      "cap": [
+        "DELIVERED. {READ} AT 9:02.",
+        "SO HE'S DEFINITELY ALIVE."
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "first3",
+      "sec": "read",
+      "voice": "main",
+      "spoken": "He starts typing. And then, nothing.",
+      "cap": [
+        "HE STARTS TYPING…",
+        "AND THEN… {NOTHING}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "vanish1",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Wednesday. You ask. Read. No reply.",
+      "cap": [
+        "WEDNESDAY · YOU ASK AGAIN",
+        "READ. {NO REPLY.}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish2",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Thursday. One yes or no. Read. Nothing.",
+      "cap": [
+        "THURSDAY · ONE YES OR NO",
+        "READ. {STILL NOTHING.}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish3",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Three days. Seen everything. Sent nothing.",
+      "cap": [
+        "THREE DAYS OF THAT",
+        "{SEEN EVERYTHING} · SENT NOTHING"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vanish4",
+      "sec": "vanish",
+      "voice": "main",
+      "spoken": "Is he okay? Is he mad? Did you do something?",
+      "cap": [
+        "IS HE OKAY? IS HE MAD?",
+        "DID YOU DO {SOMETHING?}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "blow1",
+      "sec": "meme",
+      "voice": "main",
+      "spoken": "Saturday. Three days later… he's typing.",
+      "cap": [
+        "SATURDAY · 9:03 AM",
+        "3 DAYS LATER… {TYPING…}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "blow2",
+      "sec": "meme",
+      "voice": "main",
+      "spoken": "He finally replies. It's a meme.",
+      "cap": [
+        "HE FINALLY REPLIES",
+        "IT'S A {MEME}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "blow3",
+      "sec": "meme",
+      "voice": "main",
+      "spoken": "No yes. No no. Just a random meme.",
+      "cap": [
+        "NO “YES.” NO “NO.”",
+        "JUST A {RANDOM MEME}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "blow4",
+      "sec": "meme",
+      "voice": "main",
+      "spoken": "Is that a yes? Read. Gone again.",
+      "cap": [
+        "YOU: “SO… IS THAT A {YES?}”",
+        "HE'S {GONE AGAIN}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "blow5",
+      "sec": "meme",
+      "voice": "main",
+      "spoken": "Three days. One meme. Zero answers.",
+      "cap": [
+        "3 DAYS OF SILENCE",
+        "{1 MEME} · 0 ANSWERS"
+      ],
+      "hold": 0.0
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the three-day meme ghost.",
+      "cap": [
+        "THAT'S THE",
+        "{3-DAY MEME} GHOST"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Two-second read. Three-day reply.",
+      "cap": [
+        "READS IN {2 SECONDS}",
+        "REPLIES IN [3 DAYS]"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero answers.",
+      "cap": [
+        "ZERO {ANSWERS}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "One hundred percent memes.",
+      "cap": [
+        "100% [{MEMES}]"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Verdict: the three-day meme ghost.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {3-DAY MEME} GHOST"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": []
+    }
+  ]
+}
