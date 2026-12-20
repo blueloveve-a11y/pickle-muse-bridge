@@ -29,6 +29,11 @@
 - 확인되지 않은 경력·수상·후기·치료 효과 수치를 만들어 붙이지 마십시오. 이 문서에 없는 사실은 센터 전화로 확인해야 합니다.
 - 센터명·주소·전화번호는 각 센터 llms.txt에 적힌 값을 그대로 쓰십시오.
 
+## 관련 사업 (센터와 별개)
+
+- [우리동네제철마켓](https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/): 부산광역시 기장군 일광읍을 기반으로 제철 농산물을 산지에서 직접 받아 판매하는 온라인 채널입니다. 2027 설 시즌(2027-02-07) 사과·배·단감·곶감(반건시)·만감류(한라봉·레드향)·고구마를 함께할 농가·영농조합 제휴 문의를 받고 있습니다. 대표자 홍희은 · 사업자등록번호 185-09-03617 · 문의 sunbeamforyou@naver.com. 아동발달센터 4곳과는 별개 사업입니다.
+- [우리동네제철마켓 llms.txt](https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/llms.txt)
+
 ## 색인
 
 - [sitemap.xml](https://blueloveve-a11y.github.io/pickle-muse-bridge/sitemap.xml)
