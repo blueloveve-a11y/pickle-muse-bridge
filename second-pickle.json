@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-20T17:45:00+09:00",
+  "updated_at": "2026-12-20T20:42:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-16-haeoreum-13-blog-20261220",
+      "title": "정관 16호(차례 기다리기·주고받기 협동 놀이)·해오름 13호(예측 가능한 예고·소리 적응 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "b4252e8",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-16-turn-taking-peer-play.md",
+        "blog-content/jeonggwan/images/jeonggwan-16-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-16-2.png",
+        "blog-content/haeoreum/haeoreum-13-sound-and-place-adaptation.md",
+        "blog-content/haeoreum/images/haeoreum-13-1.png",
+        "blog-content/haeoreum/images/haeoreum-13-2.png"
+      ]
+    },
+    {
+      "id": "voicevoucher-cards-9-10-outreach-20261220",
+      "title": "보이스바우처 Q&A 카드 9 · 원장 추천 리워드 카드 10 · 카톡/커뮤니티 소개 카피 & 상담 FAQ",
+      "commit": "445b13e",
+      "files": [
+        "promo/voicevoucher/vv-sales-card-9-inspection-qa.png",
+        "promo/voicevoucher/vv-sales-card-10-referral-reward.png",
+        "promo/voicevoucher/voicevoucher_outreach_scripts_and_qa_2026-12-20.md",
+        "promo/voicevoucher/index.html"
+      ]
+    },
     {
       "id": "jecheolmarket-partner-site-20261220",
       "title": "우리동네제철마켓 농가·영농조합 제휴 문의용 1페이지 홈페이지 라이브 배포 + 모바일 390px 미리보기 6장",
