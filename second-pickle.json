@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-20T11:48:00+09:00",
+  "updated_at": "2026-12-20T13:14:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,25 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jecheolmarket-benchmark-suppliers-20261220",
+      "title": "우리동네제철마켓 2027 설 5만 원 미만 경쟁가·상세 벤치마킹 + 추가 위탁 공급처 13곳 리서치",
+      "commit": "f4af030",
+      "files": [
+        "research/jecheolmarket_seol_benchmark_and_suppliers_2026-12-20.md"
+      ]
+    },
+    {
+      "id": "jecheolmarket-promo-assets-copy-20261220",
+      "title": "우리동네제철마켓 썸네일·당근 광고 카드·상세 템플릿 3종 + 카피/2주 테스트 가이드",
+      "commit": "8500e32",
+      "files": [
+        "promo/jecheolmarket/jecheolmarket-thumb-seol-citrus.png",
+        "promo/jecheolmarket/jecheolmarket-ad-danggeun.png",
+        "promo/jecheolmarket/jecheolmarket-detail-template.png",
+        "promo/jecheolmarket/jecheolmarket_ad_copy_and_detail_template_2026-12-20.md"
+      ]
+    },
     {
       "id": "koen-09-gaegeum-09-blog-20261220",
       "title": "코엔 9호(공동주의 놀이)·개금진 9호(촉각 적응 루틴) 블로그 원고 2편 + 삽화 4장",
