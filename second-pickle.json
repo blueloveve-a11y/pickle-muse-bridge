@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-21T02:16:00+09:00",
+  "updated_at": "2026-12-21T08:31:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,16 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jecheolmarket-gift-v2-pure-fruit-20261221",
+      "title": "우리동네제철마켓 설 선물세트 v2 순수 과일 스튜디오 실사 3종 (사과·배 / 부사 사과 단면 / 샤인머스켓)",
+      "commit": "e13552a",
+      "files": [
+        "promo/jecheolmarket/jecheolmarket-gift-apple-pear-v2.png",
+        "promo/jecheolmarket/jecheolmarket-gift-apple-busa-v2.png",
+        "promo/jecheolmarket/jecheolmarket-gift-shine-muscat-v2.png"
+      ]
+    },
     {
       "id": "koen-11-gaegeum-11-blog-20261221",
       "title": "코엔 11호(선택·표현 놀이)·개금진 11호(일상 문장 확장 대화법) 블로그 원고 2편 + 삽화 4장",
