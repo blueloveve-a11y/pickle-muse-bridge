@@ -1,0 +1,308 @@
+{
+ "name": "talkhaebu-roast-38s-v13-noshow",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.3,
+ "duration": 42.121,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.3131,
+   "hold": 0.1,
+   "span": 2.4131,
+   "cap": [
+    "약속 당일 아침",
+    "{1시간 전 파토} 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.4631,
+   "dur": 2.0222,
+   "hold": 0.0,
+   "span": 2.0222,
+   "cap": [
+    "며칠 전 단톡방",
+    "제일 {신나게} 시간 잡던 녀석"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.5352,
+   "dur": 1.8123,
+   "hold": 0.15,
+   "span": 1.9623,
+   "cap": [
+    "“나는 아무 때나 좋아”",
+    "“무조건 [간다]ㅋㅋ”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.5475,
+   "dur": 1.7765,
+   "hold": 0.0,
+   "span": 1.7765,
+   "cap": [
+    "토요일 두 시 · 성수역",
+    "약속 {확정}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.3741,
+   "dur": 1.7989,
+   "hold": 0.15,
+   "span": 1.9489,
+   "cap": [
+    "그날 아침까지",
+    "다들 {설레었다}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 10.3729,
+   "dur": 2.0184,
+   "hold": 0.0,
+   "span": 2.0184,
+   "cap": [
+    "약속 1시간 전",
+    "다들 [출발하려는데]"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 12.4413,
+   "dur": 2.0588,
+   "hold": 0.15,
+   "span": 2.2088,
+   "cap": [
+    "“어젯밤에 갑자기",
+    "{몸살}이 나서 못 가겠대ㅠㅠ”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 14.7002,
+   "dur": 2.023,
+   "hold": 0.1,
+   "span": 2.123,
+   "cap": [
+    "그리고 그대로",
+    "답장 없이 {잠수}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 16.8732,
+   "dur": 1.9436,
+   "hold": 0.15,
+   "span": 2.0936,
+   "cap": [
+    "다들 준비 다 해놓고",
+    "1시간 전에 [취소 통보]"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 19.0168,
+   "dur": 1.9432,
+   "hold": 0.15,
+   "span": 2.0932,
+   "cap": [
+    "그런데 그날 밤",
+    "얘 [스토리]가 올라온다"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 21.16,
+   "dur": 1.7833,
+   "hold": 0.15,
+   "span": 1.9333,
+   "cap": [
+    "아침엔 {몸살}",
+    "밤엔 [다른 동네]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 23.1433,
+   "dur": 1.9779,
+   "hold": 0.0,
+   "span": 1.9779,
+   "cap": [
+    "약속방은 그제야 안다",
+    "몸살은 [핑계]였단 걸"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 25.1712,
+   "dur": 1.5966,
+   "hold": 0.3,
+   "span": 1.8966,
+   "cap": [
+    "다음 날 다시 온 카톡",
+    "“어제 진짜 [미안해ㅠㅠ]”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 27.1178,
+   "dur": 2.0826,
+   "hold": 0.0,
+   "span": 2.0826,
+   "cap": [
+    "그 ‘다음에’도",
+    "아마 또 [{몸살}]"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.2504,
+   "dur": 2.0441,
+   "hold": 0.0,
+   "span": 2.0441,
+   "cap": [
+    "이게 1시간 전 파토 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.3445,
+   "dur": 2.0245,
+   "hold": 0.0,
+   "span": 2.0245,
+   "cap": [
+    "약속 잡을 땐 {무조건 간다}",
+    "당일 아침엔 [몸살ㅠㅠ]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.419,
+   "dur": 1.8089,
+   "hold": 0.0,
+   "span": 1.8089,
+   "cap": [
+    "파토는 {갑자기}",
+    "스토리는 [정시]에 올린다"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.2779,
+   "dur": 2.2302,
+   "hold": 0.0,
+   "span": 2.2302,
+   "cap": [
+    "다 같이 맞춘 약속이",
+    "한 명의 {몸살}로 날아간다"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.5581,
+   "dur": 1.9202,
+   "hold": 0.55,
+   "span": 2.4702,
+   "cap": [
+    "[톡까 판결]",
+    "1시간 전 파토 빌런"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.0783,
+   "dur": 0.743,
+   "hold": 0.0,
+   "span": 0.743,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.4631,
+  "first2": 4.5352,
+  "first3": 6.5475,
+  "first4": 8.3741,
+  "mid1": 10.3729,
+  "mid2": 12.4413,
+  "mid3": 14.7002,
+  "mid4": 16.8732,
+  "mid5": 19.0168,
+  "endt1": 21.16,
+  "endt2": 23.1433,
+  "endt3": 25.1712,
+  "endt4": 27.1178,
+  "verdict1": 29.2504,
+  "verdict2": 31.3445,
+  "verdict3": 33.419,
+  "verdict4": 35.2779,
+  "verdict5": 37.5581,
+  "end": 40.0783
+ }
+}
