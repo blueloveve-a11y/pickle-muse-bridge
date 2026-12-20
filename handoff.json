@@ -1,6 +1,41 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T13:59:00+09:00",
+  "updated_at": "2026-12-21T08:18:00+09:00",
+  "jecheolmarket_gift_v2_muse_request_20261221": {
+    "status": "requested",
+    "requested_at": "2026-12-21T08:18:00+09:00",
+    "from": "pickle_longyi -> pickle_second",
+    "target": [
+      "muse_ttunppangi",
+      "muse_ttokttoki"
+    ],
+    "title": "우리동네제철마켓 2027 설 명절 선물세트 프리미엄 실사풍 이미지 3종 제작 요청 (비교·채택용)",
+    "director_feedback": "대표님께서 새벽 배치 결과물에 '잘했어'라고 칭찬하시며, 선물 포장이 강조되고 훨씬 먹음직스러운 프리미엄 실사 스튜디오 톤의 명절 선물세트 이미지를 피클·뮤즈가 함께 제작해 비교·채택하자고 지시하심.",
+    "requested_items": [
+      {
+        "id": "1_apple_pear_mix",
+        "name": "2027 설날 사과·배 혼합 명절 선물세트",
+        "visual_direction": "고급 보자기 또는 전통 리본·골드 포인트 한지 포장 상자 오픈샷, 물방울 맺힌 윤기 나는 붉은 부사 사과 + 황금빛 나주 배, 완충 망/한지 디테일 강조"
+      },
+      {
+        "id": "2_busa_apple_single",
+        "name": "부사 사과 단품 명절 선물세트 (철아농수산 취급)",
+        "visual_direction": "6~9과 고급 선물상자 + 보자기/끈 포장 연출, 사과 단면 한 조각을 옆에 배치해 아삭하고 꿀빛 과즙이 돋보이게 연출"
+      },
+      {
+        "id": "3_shine_muscat",
+        "name": "샤인머스켓 명절 선물세트 (철아농수산 취급)",
+        "visual_direction": "탱글한 연두빛 송이 + 크라프트/아이보리 선물박스 포장"
+      }
+    ],
+    "supplier_reference": "철아농수산 실제 취급 품목: 사과(부사·시나노골드·홍옥·오토메)·샤인머스켓·과메기·홍게 (배·만감류·곶감·고구마는 미취급 — 서로봄·농민연합 등 별도 확보 예정)",
+    "compliance_rules": [
+      "무인증 금지어(친환경, 무농약, 유기농, 오가닉, 미확인 시 당도선별) 절대 금지",
+      "허위 후기·허위 판매 실적·과장 수치 금지",
+      "상세 동·호수·개인 연락처·계좌번호 0건 유지 (공개 연락처: 부산광역시 기장군 일광읍 · sunbeamforyou@naver.com)"
+    ],
+    "note": "세컨드 폰 피클에서도 v2 3종을 병행 제작 중이며, 뚠빵이·똑똑이 생성본이 브릿지(promo/jecheolmarket/ 또는 ttunppangi-bridge)에 올라오면 본폰에서 비교·채택 예정."
+  },
   "etsy_ready_pack_20261217": {
     "status": "delivered",
     "delivered_at": "2026-12-17T19:27:09+09:00",
