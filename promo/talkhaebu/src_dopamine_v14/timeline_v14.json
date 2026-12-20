@@ -1,0 +1,293 @@
+{
+ "name": "talkhaebu-roast-38s-v14-parrot",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.3,
+ "duration": 42.597,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.5622,
+   "hold": 0.0,
+   "span": 2.5622,
+   "cap": [
+    "공지 다 해놨는데",
+    "{5분 뒤에} 묻는 앵무새 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.6122,
+   "dur": 2.1865,
+   "hold": 0.0,
+   "span": 2.1865,
+   "cap": [
+    "금요일 저녁 단톡방",
+    "공지가 {올라온다}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.8487,
+   "dur": 2.3371,
+   "hold": 0.15,
+   "span": 2.4871,
+   "cap": [
+    "토요일 세 시",
+    "시청역 {3번 출구}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 7.3857,
+   "dur": 2.0547,
+   "hold": 0.1,
+   "span": 2.1547,
+   "cap": [
+    "회비 만 원 · 준비물까지",
+    "전부 {적혀 있다}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 9.5904,
+   "dur": 2.2261,
+   "hold": 0.15,
+   "span": 2.3761,
+   "cap": [
+    "다들 확인하고",
+    "읽음 표시가 {줄줄이} 붙는다"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 12.0165,
+   "dur": 1.6027,
+   "hold": 0.15,
+   "span": 1.7527,
+   "cap": [
+    "그런데 공지 올리고",
+    "{5분} 뒤"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 13.8193,
+   "dur": 1.8574,
+   "hold": 0.0,
+   "span": 1.8574,
+   "cap": [
+    "한 녀석이 조용히",
+    "질문을 {던진다}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 15.7267,
+   "dur": 1.7492,
+   "hold": 0.2,
+   "span": 1.9492,
+   "cap": [
+    "“그래서 몇 시",
+    "[어디임?]”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 17.7259,
+   "dur": 2.1651,
+   "hold": 0.1,
+   "span": 2.2651,
+   "cap": [
+    "방금 올린 공지를",
+    "{한 글자도} 안 읽고"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 20.041,
+   "dur": 2.4238,
+   "hold": 0.1,
+   "span": 2.5238,
+   "cap": [
+    "누가 다시 정리해 준다",
+    "토요일 세 시 · {시청역}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 22.6149,
+   "dur": 2.2437,
+   "hold": 0.1,
+   "span": 2.3437,
+   "cap": [
+    "그리고 또 5분 뒤",
+    "또 {묻는다}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 25.0086,
+   "dur": 2.1906,
+   "hold": 0.15,
+   "span": 2.3406,
+   "cap": [
+    "“몇 시였더라?”",
+    "“어디였더라?”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 27.3991,
+   "dur": 2.2515,
+   "hold": 0.05,
+   "span": 2.3015,
+   "cap": [
+    "공지에 다 써 있는데",
+    "대답해 줘도 [또 묻는다]"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.7506,
+   "dur": 1.7009,
+   "hold": 0.1,
+   "span": 1.8009,
+   "cap": [
+    "이게 앵무새 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.6015,
+   "dur": 2.1039,
+   "hold": 0.0,
+   "span": 2.1039,
+   "cap": [
+    "공지는 {스크롤}도 안 하고",
+    "질문만 [복사]한다"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.7554,
+   "dur": 1.8675,
+   "hold": 0.1,
+   "span": 1.9675,
+   "cap": [
+    "눈은 {안 읽고}",
+    "입은 먼저 [묻는다]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.7729,
+   "dur": 2.1006,
+   "hold": 0.0,
+   "span": 2.1006,
+   "cap": [
+    "스크롤 한 번이면 끝날 일을",
+    "매번 {다시} 묻는다"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.9236,
+   "dur": 1.8861,
+   "hold": 0.5,
+   "span": 2.3861,
+   "cap": [
+    "[톡까 판결]",
+    "‘몇 시 어디임’ 앵무새 빌런"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.3596,
+   "dur": 0.9373,
+   "hold": 0.0,
+   "span": 0.9373,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.6122,
+  "first2": 4.8487,
+  "first3": 7.3857,
+  "first4": 9.5904,
+  "mid1": 12.0165,
+  "mid2": 13.8193,
+  "mid3": 15.7267,
+  "mid4": 17.7259,
+  "mid5": 20.041,
+  "endt1": 22.6149,
+  "endt2": 25.0086,
+  "endt3": 27.3991,
+  "verdict1": 29.7506,
+  "verdict2": 31.6015,
+  "verdict3": 33.7554,
+  "verdict4": 35.7729,
+  "verdict5": 37.9236,
+  "end": 40.3596
+ }
+}
