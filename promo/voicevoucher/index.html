@@ -198,8 +198,8 @@ em{font-style:normal}
 .brand svg{display:block;flex:0 0 auto}
 .brand-ko{font-family:var(--serif);font-size:25px;font-weight:600;letter-spacing:-.02em;color:var(--cream)}
 .brand-en{font-size:11.5px;font-weight:600;letter-spacing:.32em;color:rgba(247,241,227,.45);margin-left:2px}
-.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
-.nav a{padding:9px 13px;border-radius:999px;font-size:15px;font-weight:600;color:rgba(247,241,227,.72);letter-spacing:-.01em;transition:color .15s,background .15s}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav a{padding:9px 11px;border-radius:999px;font-size:15px;font-weight:600;color:rgba(247,241,227,.72);letter-spacing:-.01em;transition:color .15s,background .15s}
 .nav a:hover,.nav a:focus-visible{color:var(--gold);background:rgba(242,196,109,.10)}
 .header-cta{margin-left:6px;flex:0 0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;letter-spacing:-.02em;line-height:1.15;border-radius:14px;padding:12px 20px;font-size:16px;white-space:nowrap;transition:transform .15s,box-shadow .15s,background .15s}
@@ -384,6 +384,14 @@ em{font-style:normal}
 .dlist li::before{content:"";position:absolute;left:0;top:.4em;width:15px;height:15px;border-radius:50%;background:var(--gold2);box-shadow:inset 0 0 0 4px rgba(10,31,26,.9)}
 .dlist li em{color:var(--gold2);font-weight:800}
 
+/* ---------- real teacher reviews (카톡 캡처) ---------- */
+.reviews{padding:56px 0 12px}
+.rv-stack{margin:28px auto 0;width:100%;max-width:560px;display:grid;grid-template-columns:1fr;gap:26px;justify-items:center}
+.rv-shot{position:relative;width:100%;margin:0;border-radius:20px;overflow:hidden;background:#B2C7DA;border:1px solid rgba(242,196,109,.28);box-shadow:0 30px 60px -34px rgba(0,0,0,.85)}
+.rv-shot.rv-tall{max-width:460px}
+.rv-shot img{display:block;width:100%;height:auto}
+.rv-note{margin-top:16px;text-align:center;font-size:13.5px;font-weight:600;color:rgba(247,241,227,.52);letter-spacing:-.01em}
+
 /* ---------- faq ---------- */
 .faq{margin-top:24px;display:grid;gap:10px}
 .faq details{border-radius:18px;border:1px solid var(--line);background:var(--card);overflow:hidden}
@@ -509,6 +517,10 @@ em{font-style:normal}
   .ser-dur{font-size:12.5px}
   .ser-title{margin-top:16px;font-size:19px}
   .ser-cap{font-size:15px}
+  .reviews{padding:42px 0 10px}
+  .rv-stack{margin-top:20px;gap:18px}
+  .rv-shot{border-radius:16px}
+  .rv-note{font-size:12.5px}
   .statement{margin-top:20px;padding:20px 20px;border-radius:20px}
   .statement .st-2{white-space:normal}
   .stats-grid{grid-template-columns:1fr 1fr;padding:8px 6px}
@@ -560,6 +572,7 @@ em{font-style:normal}
       <a href="#features">핵심 기능</a>
       <a href="#series">시리즈 영상</a>
       <a href="#compare">비교표</a>
+      <a href="#reviews">선생님 반응</a>
       <a href="#director">원장 소개</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -893,6 +906,28 @@ em{font-style:normal}
           <p>보호자·선생님·원장이 <em>폰·웹에서 직접 서명</em>.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eyebrow">실제 반응</p>
+        <h2 class="sec-title" id="reviewsTitle">실제 현장에서 먼저 써 보신 <span class="gold">선생님들 반응</span></h2>
+        <p class="sec-desc">한 달 먼저 써 보신 선생님들이 직접 보내 주신 카톡입니다.</p>
+      </div>
+      <div class="rv-stack" role="list" aria-label="보이스바우처를 먼저 써 본 선생님들의 실제 카카오톡 반응 캡처 3장">
+        <figure class="rv-shot" role="listitem">
+          <img src="media/review-1.jpg" width="1080" height="460" loading="lazy" decoding="async" alt="선생님이 보내 주신 실제 카카오톡 캡처 1 — 우와~ 원장님! 천재... 대박입니다~~ 진짜 섬세하게 잘만드셨네요~~ (이름 가림)" />
+        </figure>
+        <figure class="rv-shot" role="listitem">
+          <img src="media/review-2.jpg" width="1080" height="778" loading="lazy" decoding="async" alt="선생님이 보내 주신 실제 카카오톡 캡처 2 — 너무 편해여… 진짜 누워서 일지 쓰는 세상이 와서 너무 놀라워하고있어여… (이름 가림)" />
+        </figure>
+        <figure class="rv-shot rv-tall" role="listitem">
+          <img src="media/review-3.jpg" width="864" height="1330" loading="lazy" decoding="async" alt="선생님이 보내 주신 실제 카카오톡 캡처 3 — 대단하다는 반응과 짱 최고 이모티콘, 체감하고 있는 1인입니다! 대박적 달인이십니다 (이름·센터명 가림)" />
+        </figure>
+      </div>
+      <p class="rv-note">이름·센터명만 가린 실제 카카오톡 캡처입니다.</p>
     </div>
   </section>
 
