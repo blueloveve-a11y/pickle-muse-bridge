@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v6-omw",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 40.976,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.1857,
+   "hold": 0.1,
+   "span": 2.2857,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“ON MY WAY”} LIAR"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.3357,
+   "dur": 2.052,
+   "hold": 0.2,
+   "span": 2.252,
+   "cap": [
+    "6:50 PM · WEEKEND SQUAD",
+    "“JUST LEFT. {10 MINS AWAY!}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.6376,
+   "dur": 2.243,
+   "hold": 0.2,
+   "span": 2.443,
+   "cap": [
+    "EVERYONE BELIEVES HIM",
+    "SO EVERYONE {HEADS OUT}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 7.1307,
+   "dur": 1.6985,
+   "hold": 0.2,
+   "span": 1.8985,
+   "cap": [
+    "7:00 PM · EVERYONE'S AT THE TABLE",
+    "NO {CHRIS}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "unravel1",
+   "sec": "unravel",
+   "audio": "tts/unravel1.wav",
+   "start": 9.0791,
+   "dur": 1.8735,
+   "hold": 0.2,
+   "span": 2.0735,
+   "cap": [
+    "7:05 PM · 15 MINS LATER",
+    "HIS LOCATION: {STILL AT HOME}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "unravel2",
+   "sec": "unravel",
+   "audio": "tts/unravel2.wav",
+   "start": 11.2026,
+   "dur": 2.1748,
+   "hold": 0.2,
+   "span": 2.3748,
+   "cap": [
+    "7:12 PM · THE UPDATE",
+    "“TRAFFIC IS {INSANE RN}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "unravel3",
+   "sec": "unravel",
+   "audio": "tts/unravel3.wav",
+   "start": 13.6274,
+   "dur": 1.3425,
+   "hold": 0.5,
+   "span": 1.8425,
+   "cap": [
+    "WHAT HE'S ACTUALLY DOING",
+    "JUST FINISHED THE {HAIR DRYER}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "unravel4",
+   "sec": "unravel",
+   "audio": "tts/unravel4.wav",
+   "start": 15.5199,
+   "dur": 1.9362,
+   "hold": 0.2,
+   "span": 2.1362,
+   "cap": [
+    "7:20 PM · “WHERE ARE YOU?”",
+    "READ. {NO REPLY.}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "entrance1",
+   "sec": "entrance",
+   "audio": "tts/entrance1.wav",
+   "start": 17.7061,
+   "dur": 1.6963,
+   "hold": 0.25,
+   "span": 1.9463,
+   "cap": [
+    "7:30 PM · ONE LAST UPDATE",
+    "“ALMOST THERE. {2 MINS!!}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "entrance2",
+   "sec": "entrance",
+   "audio": "tts/entrance2.wav",
+   "start": 19.7024,
+   "dur": 2.2356,
+   "hold": 0.2,
+   "span": 2.4356,
+   "cap": [
+    "7:35 PM · 40 MINUTES LATE",
+    "THE DOOR {FINALLY OPENS}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "entrance3",
+   "sec": "entrance",
+   "audio": "tts/entrance3.wav",
+   "start": 22.188,
+   "dur": 2.0066,
+   "hold": 0.25,
+   "span": 2.2566,
+   "cap": [
+    "IN HIS HAND:",
+    "ONE {ICED COFFEE} · ZERO APOLOGY"
+   ],
+   "line": 10
+  },
+  {
+   "id": "entrance4",
+   "sec": "entrance",
+   "audio": "tts/entrance4.wav",
+   "start": 24.4946,
+   "dur": 0.974,
+   "hold": 0.8,
+   "span": 1.774,
+   "cap": [
+    "“WAIT, DID YOU GUYS",
+    "{JUST GET HERE?}”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "entrance5",
+   "sec": "entrance",
+   "audio": "tts/entrance5.wav",
+   "start": 26.3186,
+   "dur": 1.3191,
+   "hold": 0.45,
+   "span": 1.7691,
+   "cap": [
+    "THE WHOLE TABLE STARES",
+    "NOT A SINGLE {SORRY}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.1377,
+   "dur": 1.4048,
+   "hold": 0.45,
+   "span": 1.8548,
+   "cap": [
+    "THAT'S THE",
+    "THE {“ON MY WAY”} LIAR"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.0425,
+   "dur": 0.8961,
+   "hold": 0.85,
+   "span": 1.7461,
+   "cap": [
+    "ZERO {TIME SENSE}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 31.8386,
+   "dur": 2.04,
+   "hold": 0.35,
+   "span": 2.39,
+   "cap": [
+    "100% [{ICED COFFEE PRIORITY}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.2786,
+   "dur": 1.9022,
+   "hold": 0.25,
+   "span": 2.1522,
+   "cap": [
+    "“JUST LEFT” AT {6:50}",
+    "ARRIVED AT [7:35]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 36.4808,
+   "dur": 1.8502,
+   "hold": 0.5,
+   "span": 2.3502,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“ON MY WAY”} LIAR"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 38.8811,
+   "dur": 0.5454,
+   "hold": 0.0,
+   "span": 0.5454,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.3357,
+  "open2": 4.6376,
+  "open3": 7.1307,
+  "unravel1": 9.0791,
+  "unravel2": 11.2026,
+  "unravel3": 13.6274,
+  "unravel4": 15.5199,
+  "entrance1": 17.7061,
+  "entrance2": 19.7024,
+  "entrance3": 22.188,
+  "entrance4": 24.4946,
+  "entrance5": 26.3186,
+  "verdict1": 28.1377,
+  "verdict2": 30.0425,
+  "verdict3": 31.8386,
+  "verdict4": 34.2786,
+  "verdict5": 36.4808,
+  "end": 38.8811
+ }
+}

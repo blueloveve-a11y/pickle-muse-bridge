@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v6-omw",
+    "concept": "The 'On My Way' Liar — the group chat regular who texts 'Just left, 10 mins away!' at 6:50 PM, is still at home at 7:05 (just turned off the hair dryer), sends 'traffic is insane rn', and finally shows up 40 minutes late with an iced coffee: 'Wait, did you guys just get here?' One single villain dissected in 4 courses: the opening text -> the slow unraveling -> the grand entrance -> Talkhaebu verdict: ZERO TIME SENSE · 100% ICED COFFEE PRIORITY · ROAST CERTIFIED (36-43s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% ICED COFFEE PRIORITY)",
+      "no explanatory service introduction (end card URL line only)",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: WEEKEND SQUAD / CHRIS / MAYA / SAM)",
+      "no 3-type list — one single villain from start to finish"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 39.6,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has one: the on-my-way liar.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“ON MY WAY”} LIAR"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "6:50 PM. Chris sends the text.",
+      "cap": [
+        "6:50 PM · WEEKEND SQUAD",
+        "“JUST LEFT. {10 MINS AWAY!}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Everyone believes him, so everyone leaves.",
+      "cap": [
+        "EVERYONE BELIEVES HIM",
+        "SO EVERYONE {HEADS OUT}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "At seven, everyone's there. No Chris.",
+      "cap": [
+        "7:00 PM · EVERYONE'S AT THE TABLE",
+        "NO {CHRIS}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "unravel1",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "7:05. His location is still home.",
+      "cap": [
+        "7:05 PM · 15 MINS LATER",
+        "HIS LOCATION: {STILL AT HOME}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "unravel2",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "He sends: traffic is insane right now.",
+      "cap": [
+        "7:12 PM · THE UPDATE",
+        "“TRAFFIC IS {INSANE RN}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "unravel3",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "He just finished the hair dryer.",
+      "cap": [
+        "WHAT HE'S ACTUALLY DOING",
+        "JUST FINISHED THE {HAIR DRYER}"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "unravel4",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "7:20. Maya asks. Read. No reply.",
+      "cap": [
+        "7:20 PM · “WHERE ARE YOU?”",
+        "READ. {NO REPLY.}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "entrance1",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "7:30. Almost there. Two mins.",
+      "cap": [
+        "7:30 PM · ONE LAST UPDATE",
+        "“ALMOST THERE. {2 MINS!!}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "entrance2",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "7:35. Forty minutes late.",
+      "cap": [
+        "7:35 PM · 40 MINUTES LATE",
+        "THE DOOR {FINALLY OPENS}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "entrance3",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "One iced coffee. No apology.",
+      "cap": [
+        "IN HIS HAND:",
+        "ONE {ICED COFFEE} · ZERO APOLOGY"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "entrance4",
+      "sec": "entrance",
+      "voice": "judge",
+      "spoken": "Wait, did you guys just get here?",
+      "cap": [
+        "“WAIT, DID YOU GUYS",
+        "{JUST GET HERE?}”"
+      ],
+      "hold": 0.8
+    },
+    {
+      "id": "entrance5",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "The whole table just stares.",
+      "cap": [
+        "THE WHOLE TABLE STARES",
+        "NOT A SINGLE {SORRY}"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the on-my-way liar.",
+      "cap": [
+        "THAT'S THE",
+        "THE {“ON MY WAY”} LIAR"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero time sense.",
+      "cap": [
+        "ZERO {TIME SENSE}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent iced coffee priority.",
+      "cap": [
+        "100% [{ICED COFFEE PRIORITY}]"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Left at 6:50. Showed at 7:35.",
+      "cap": [
+        "“JUST LEFT” AT {6:50}",
+        "ARRIVED AT [7:35]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "On-my-way liar. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“ON MY WAY”} LIAR"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.0
+    }
+  ]
+}
