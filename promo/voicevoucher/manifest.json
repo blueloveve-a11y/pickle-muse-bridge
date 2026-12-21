@@ -1,0 +1,25 @@
+{
+  "name": "보이스바우처",
+  "short_name": "보이스바우처",
+  "description": "치료사도 편하지만, 원장님이 제일 편합니다",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#123125",
+  "background_color": "#123125",
+  "icons": [
+    {
+      "src": "media/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "media/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
