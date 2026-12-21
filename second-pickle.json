@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-21T20:45:00+09:00",
+  "updated_at": "2026-12-22T02:13:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-14-gaegeum-14-blog-20261222",
+      "title": "코엔 14호(원인·결과 이야기 순서 놀이)·개금진 14호(고유수용감각·힘 조절 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "49c5404",
+      "files": [
+        "blog-content/koen/koen-14-cause-effect-storytelling.md",
+        "blog-content/koen/images/koen-14-1.png",
+        "blog-content/koen/images/koen-14-2.png",
+        "blog-content/gaegeum/gaegeum-14-proprioceptive-heavy-work-play.md",
+        "blog-content/gaegeum/images/gaegeum-14-1.png",
+        "blog-content/gaegeum/images/gaegeum-14-2.png"
+      ]
+    },
+    {
+      "id": "voicevoucher-ep2-5-qa-and-homepage-fix-20261222",
+      "title": "보이스바우처 2~5탄 영상 검수 + 홍보 홈페이지 5탄 금지어 정비 + 2탄 업로드 초안",
+      "commit": "bd9e7dd",
+      "files": [
+        "promo/voicevoucher/index.html",
+        "promo/voicevoucher/llms.txt",
+        "promo/voicevoucher/voicevoucher_ep2_upload_copy_2026-12-22.md"
+      ]
+    },
     {
       "id": "jeonggwan-19-haeoreum-16-blog-20261221",
       "title": "정관 19호(3분 조음·발음 놀이)·해오름 16호(시각 예고·감각 전환 루틴) 블로그 원고 2편 + 삽화 4장",
