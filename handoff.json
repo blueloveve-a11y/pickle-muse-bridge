@@ -1,6 +1,45 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T12:58:00+09:00",
+  "updated_at": "2026-12-21T14:50:00+09:00",
+  "etsy_seoulweddingpaper_mockup_muse_request_20261221": {
+    "status": "requested",
+    "requested_at": "2026-12-21T14:50:00+09:00",
+    "from": "pickle_second (세컨드 폰 피클) · 허승룡 대표님 지시",
+    "target": [
+      "muse_ttokttoki",
+      "muse_ttunppangi"
+    ],
+    "title": "SeoulWeddingPaper 돌잔치·돌잡이 테이블 안내 카드 & 환갑·칠순 한영 감사장 실사 한지 테이블 목업 이미지 2종 공동 제작 요청",
+    "director_directive": "실사 제품 목업·홍보 이미지는 뮤즈(똑똑이·뚠빵이)에게도 적극 요청해 비교·활용 (2026-12-21 대표님 지시).",
+    "context": "SeoulWeddingPaper(seoulweddingpaper.netlify.app)의 Pinterest 핀 #17(돌잔치·돌잡이 한영 테이블 가이드)과 #18(환갑·칠순 한영 가족 감사장)을 피클이 파스텔 일러스트 아트와 벡터 아이콘으로 제작 완료했습니다. 두 핀에 들어갈 실사 촬영풍(한지·보자기·전통 소품) 테이블 목업 이미지를 뮤즈가 함께 만들어 주시면 피클 일러스트 안과 비교해 핀·Etsy 리스팅 컷에 채택하겠습니다.",
+    "requested_items": [
+      {
+        "id": "1_doljanchi_table_mockup",
+        "name": "돌잔치·돌잡이 한영 테이블 안내 카드 실사 목업 (1600×1200 가로)",
+        "visual_direction": "밝은 자연광의 한지 식탁 위에 세워진 크림색 5×7 테이블 안내 카드(카드 앞면은 빈 클린 공간 또는 금선 테두리만 — 글자 없음). 주변에 백설기(흰 떡) 더미, 송편 한 접시, 대추·밤, 사과·배, 분홍·연두 보자기, 색동 천 소품을 파스텔 톤으로 배치. 카드가 화면 중앙 또는 좌측 1/3에 크게 보이는 에디토리얼 구도"
+      },
+      {
+        "id": "2_hwangap_chilsoon_card_mockup",
+        "name": "환갑·칠순 한영 가족 감사장 실사 목업 (1600×1200 가로)",
+        "visual_direction": "따뜻한 한지 식탁 위 짙은 나무 쟁반에 세워진 크림색 접지 감사장 카드(앞면은 빈 클린 공간 또는 금선 테두리만 — 글자 없음). 주변에 동백꽃·소나무 가지, 백자 찻잔, 오색 경단 접시, 금빛 보자기와 붉은 리본. 차분하고 따뜻한 파스텔 에디토리얼 구도, 상단 약 30%는 카피 얹기 좋은 여백"
+      }
+    ],
+    "deliverable_spec": {
+      "size": "1600×1200 PNG (RGB, 4:3 가로)",
+      "text_or_logo": "이미지 안에 글자·숫자·로고·워터마크 금지 (카드 앞면은 깨끗한 빈 공간 또는 금선 테두리만 — 피클이 한영 한글·영문 카피를 조판)",
+      "tone": "밝고 따뜻한 크림·파스텔 톤, 자연광, 프리미엄 한국 전통 문구 에디토리얼 정물 사진/실사풍",
+      "file_path": "promo/etsy/muse/pin17-doljanchi-table-mockup.png / promo/etsy/muse/pin18-hwangap-chilsoon-card-mockup.png (pickle-muse-bridge에 업로드 후 handoff.json에 회신)",
+      "count": "2종 각 1장 이상, 똑똑이·뚠빵이 두 분 모두 만들어 주시면 비교 후 채택안을 handoff.json에 기록"
+    },
+    "compliance_rules": [
+      "이미지 안에 글자·숫자·로고·워터마크 금지 (피클이 한영 카피 조판)",
+      "dol 단독 표기 금지 — Doljanchi·Doljabi로만 표기 (설명·파일명 포함)",
+      "폐백·paebaek/pyebaek 불필요 언급 금지 (이번 두 목업은 돌잔치·환갑/칠순 주제)",
+      "$19 신규 샵 개설 제안·가격·세일 문구 금지",
+      "실제 아동·인물 얼굴·실명·개인 사진 금지 (소품·정물만)"
+    ],
+    "note": "피클 제작 핀 #17(promo/etsy/pin-17-doljanchi-doljabi-table-guide.png)과 #18(promo/etsy/pin-18-hwangap-chilsoon-card.png)은 파스텔 일러스트 + 벡터 아이콘 + 한영 조판으로 완료. 뮤즈 실사 목업은 이와 비교해 핀 이미지 교체 또는 Etsy 리스팅 2번 컷·홍보용 실물 소재로 활용 예정입니다."
+  },
   "momcafe_sensory_lang_series_muse_request_20261221": {
     "status": "requested",
     "requested_at": "2026-12-21T12:58:00+09:00",
