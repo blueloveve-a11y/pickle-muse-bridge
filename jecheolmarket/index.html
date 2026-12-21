@@ -16,14 +16,16 @@
 <meta property="og:url" content="https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/" />
 <meta property="og:title" content="우리동네제철마켓 | 2027 설 시즌을 함께할 농가·영농조합을 찾습니다" />
 <meta property="og:description" content="부산 기장군 일광읍 기반 산지 직송 제철 농산물 온라인 판매 채널. 농장주님은 재배·품질·포장에만 집중하시고, 홍보·상세페이지·판매·고객응대는 마켓이 전담합니다. 문의 sunbeamforyou@naver.com" />
-<meta property="og:image" content="https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/jecheolmarket-thumb-seol-citrus.png" />
-<meta property="og:image:width" content="1080" />
-<meta property="og:image:height" content="1080" />
-<meta property="og:image:alt" content="우리동네제철마켓 2027 설 시즌 홍보 시안" />
+<meta property="og:image" content="https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/images/jecheolmarket-og.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="우리동네제철마켓 대표 이미지 — 제철 사과와 배" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="우리동네제철마켓 | 2027 설 시즌을 함께할 농가·영농조합을 찾습니다" />
 <meta name="twitter:description" content="부산 기장군 일광읍 기반 산지 직송 제철 농산물 온라인 판매 채널 · 문의 sunbeamforyou@naver.com" />
-<meta name="twitter:image" content="https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/jecheolmarket-thumb-seol-citrus.png" />
+<meta name="twitter:image" content="https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/images/jecheolmarket-og.jpg" />
+<meta name="twitter:image:alt" content="우리동네제철마켓 대표 이미지 — 제철 사과와 배" />
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="favicon.svg" />
@@ -46,6 +48,7 @@
       "description": "부산광역시 기장군 일광읍을 기반으로 제철 농산물을 산지에서 바로 판매하는 온라인 채널입니다. 농장주님은 재배·품질·포장에 집중하시고, 홍보·상세페이지 제작·판매·고객응대·주문 취합은 마켓이 전담합니다. 2027 설 시즌 사과·배·단감·곶감(반건시)·만감류(한라봉·레드향)·고구마를 함께할 농가·영농조합을 찾고 있습니다.",
       "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/",
       "logo": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/favicon.svg",
+      "image": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/images/jecheolmarket-og.jpg",
       "email": "sunbeamforyou@naver.com",
       "founder": {
         "@type": "Person",
@@ -87,7 +90,10 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/jecheolmarket-thumb-seol-citrus.png"
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/jecheolmarket/images/jecheolmarket-og.jpg",
+        "width": 1200,
+        "height": 630,
+        "caption": "우리동네제철마켓 대표 이미지 — 제철 사과와 배"
       }
     }
   ]
@@ -213,17 +219,14 @@
     position:relative;isolation:isolate;
     background:linear-gradient(158deg,#FFFEF9 0%,#FBF1E0 100%);
     border:1px solid var(--line);border-radius:26px;
-    padding:28px 24px 24px;box-shadow:var(--shadow);
+    padding:18px 18px 22px;box-shadow:var(--shadow);
   }
-  .hero-card::before{
-    content:"";position:absolute;z-index:-1;right:-14px;top:-16px;width:86px;height:86px;border-radius:50%;
-    background:radial-gradient(circle at 34% 32%, #F8BC7B, #DE7A2B 72%);
-    box-shadow:inset -7px -9px 14px rgba(150,66,10,.32);
+  .hero-photo{
+    margin:0 0 20px;border-radius:18px;overflow:hidden;
+    background:#FAFAFC;border:1px solid var(--line);aspect-ratio:1/1;
   }
-  .hero-card::after{
-    content:"";position:absolute;z-index:-1;right:44px;top:-30px;width:34px;height:20px;border-radius:100% 0 100% 0;
-    background:var(--leaf);transform:rotate(-22deg);
-  }
+  .hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-body{padding:0 6px}
   .seal{
     display:inline-block;background:var(--citrus-deep);color:#fff;
     font-size:.76rem;font-weight:700;letter-spacing:.05em;
@@ -231,7 +234,7 @@
   }
   .hero-card h2{
     font-family:"Noto Serif KR",serif;font-size:clamp(1.28rem,2.8vw,1.5rem);
-    letter-spacing:-.025em;margin:14px 0 6px;line-height:1.35;padding-right:56px;
+    letter-spacing:-.025em;margin:14px 0 6px;line-height:1.35;
   }
   .hero-card .date{margin:0;font-size:.94rem;font-weight:600;color:var(--ink-2)}
   .tag-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:18px 0 20px}
@@ -253,8 +256,9 @@
   }
   @media (max-width:560px){
     .hero .btn-row .btn{flex:1 1 100%}
-    .hero-card{padding:24px 20px 20px}
-    .hero-card h2{padding-right:48px}
+    .hero-card{padding:14px 14px 18px}
+    .hero-photo{margin-bottom:16px}
+    .hero-body{padding:0 4px}
   }
 
   /* ---------- facts strip ---------- */
@@ -337,6 +341,22 @@
   .note.leaf{background:var(--leaf-soft);border-color:#D5E1D6;color:#33503D}
 
   /* items */
+  .showcase{list-style:none;margin:0 0 clamp(16px,2.4vw,24px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .showcase-item{
+    background:var(--paper);border:1px solid var(--line);border-radius:18px;
+    overflow:hidden;display:flex;flex-direction:column;min-width:0;margin:0;
+  }
+  .showcase-photo{aspect-ratio:1/1;background:#FAFAFC;border-bottom:1px solid var(--line)}
+  .showcase-photo img{display:block;width:100%;height:100%;object-fit:cover}
+  .showcase-cap{padding:14px 16px 15px}
+  .showcase-cap strong{display:block;font-size:1.02rem;letter-spacing:-.02em;line-height:1.4}
+  .showcase-cap span{display:block;font-size:.82rem;color:var(--muted);line-height:1.5;margin-top:2px}
+  @media (max-width:820px){
+    .showcase{grid-template-columns:1fr;gap:10px}
+    .showcase-item{flex-direction:row;align-items:stretch}
+    .showcase-photo{flex:0 0 136px;width:136px;height:136px;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}
+    .showcase-cap{display:flex;flex-direction:column;justify-content:center;padding:12px 14px}
+  }
   .items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
   .item{
     background:var(--paper);border:1px solid var(--line);border-radius:18px;
@@ -542,18 +562,26 @@
       </div>
 
       <aside class="hero-card" aria-label="2027 설 시즌 협업 안내">
-        <span class="seal">2027 설 시즌</span>
-        <h2>함께할 농가·영농조합을 기다립니다</h2>
-        <p class="date">설날 · 2027년 2월 7일 (일)</p>
-        <ul class="tag-list">
-          <li>사과</li>
-          <li>배</li>
-          <li>단감</li>
-          <li>곶감(반건시)</li>
-          <li>한라봉·레드향</li>
-          <li>고구마</li>
-        </ul>
-        <p class="hero-card-foot">문의는 이메일 한 통으로 시작됩니다 · sunbeamforyou@naver.com</p>
+        <figure class="hero-photo">
+          <picture>
+            <source srcset="images/jecheolmarket-hero-apple-pear.webp" type="image/webp" />
+            <img src="images/jecheolmarket-hero-apple-pear.jpg" width="1000" height="1000" alt="제철 사과와 배" fetchpriority="high" decoding="async" />
+          </picture>
+        </figure>
+        <div class="hero-body">
+          <span class="seal">2027 설 시즌</span>
+          <h2>함께할 농가·영농조합을 기다립니다</h2>
+          <p class="date">설날 · 2027년 2월 7일 (일)</p>
+          <ul class="tag-list">
+            <li>사과</li>
+            <li>배</li>
+            <li>단감</li>
+            <li>곶감(반건시)</li>
+            <li>한라봉·레드향</li>
+            <li>고구마</li>
+          </ul>
+          <p class="hero-card-foot">문의는 이메일 한 통으로 시작됩니다 · sunbeamforyou@naver.com</p>
+        </div>
       </aside>
     </div>
   </section>
@@ -693,6 +721,45 @@
         </p>
       </div>
 
+      <ul class="showcase" aria-label="대표 품목 사진">
+        <li class="showcase-item">
+          <div class="showcase-photo">
+            <picture>
+              <source srcset="images/jecheolmarket-item-apple-pear.webp" type="image/webp" />
+              <img src="images/jecheolmarket-item-apple-pear.jpg" width="800" height="800" alt="사과와 배" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <div class="showcase-cap">
+            <strong>사과 · 배</strong>
+            <span>선물용·실속용 구성 상담</span>
+          </div>
+        </li>
+        <li class="showcase-item">
+          <div class="showcase-photo">
+            <picture>
+              <source srcset="images/jecheolmarket-item-apple-busa.webp" type="image/webp" />
+              <img src="images/jecheolmarket-item-apple-busa.jpg" width="800" height="800" alt="부사 사과" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <div class="showcase-cap">
+            <strong>부사 사과</strong>
+            <span>품종·중량은 상담에서</span>
+          </div>
+        </li>
+        <li class="showcase-item">
+          <div class="showcase-photo">
+            <picture>
+              <source srcset="images/jecheolmarket-item-shine-muscat.webp" type="image/webp" />
+              <img src="images/jecheolmarket-item-shine-muscat.jpg" width="800" height="800" alt="샤인머스켓" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <div class="showcase-cap">
+            <strong>샤인머스켓</strong>
+            <span>출고 시기·구성 상담</span>
+          </div>
+        </li>
+      </ul>
+
       <ul class="items" aria-label="2027 설 시즌 주요 협업 품목">
         <li class="item">
           <svg viewBox="0 0 48 48" aria-hidden="true">
@@ -761,7 +828,7 @@
 
       <p class="note leaf">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-8 0-14 4-14 12 0 1.4.2 2.7.7 4 5.6-1 10-4 12.3-9.4"/><path d="M4 20c2-4 5-7 9-9"/></svg>
-        <span>카드에 적힌 구성과 품종은 상담에서 정하는 예시입니다. 가공품(곶감·반건시)은 표시사항과 영업신고 여부를 확인한 뒤 등록합니다.</span>
+        <span>사진과 카드에 적힌 구성·품종은 상담에서 정하는 예시이며, 사진은 품목 안내용 대표 이미지입니다. 가공품(곶감·반건시)은 표시사항과 영업신고 여부를 확인한 뒤 등록합니다.</span>
       </p>
     </div>
   </section>
