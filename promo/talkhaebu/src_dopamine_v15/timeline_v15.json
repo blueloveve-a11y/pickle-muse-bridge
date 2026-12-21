@@ -1,0 +1,293 @@
+{
+ "name": "talkhaebu-roast-v15-nophoto",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.15,
+ "duration": 41.908,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.2839,
+   "hold": 0.0,
+   "span": 2.2839,
+   "cap": [
+    "사진 100장 찍어놓고",
+    "{3주째} 안 보내는 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.3339,
+   "dur": 2.4528,
+   "hold": 0.0,
+   "span": 2.4528,
+   "cap": [
+    "모임 시작부터",
+    "{셔터 장인 모드}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.8367,
+   "dur": 1.8185,
+   "hold": 0.1,
+   "span": 1.9185,
+   "cap": [
+    "각도 · 구도 · 조명까지",
+    "{완벽 체크}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.8052,
+   "dur": 2.2288,
+   "hold": 0.15,
+   "span": 2.3788,
+   "cap": [
+    "찰칵 · {100장} 연사",
+    "셔터가 {안 멈춘다}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 9.234,
+   "dur": 1.7947,
+   "hold": 0.05,
+   "span": 1.8447,
+   "cap": [
+    "“이 컷은 {인생샷}”",
+    "하나 더, [또 하나 더]"
+   ],
+   "line": 4
+  },
+  {
+   "id": "first5",
+   "sec": "first",
+   "audio": "tts/first5.wav",
+   "start": 11.1287,
+   "dur": 1.9886,
+   "hold": 0.05,
+   "span": 2.0386,
+   "cap": [
+    "사진을 달라니",
+    "집 가서 {바로} 보낸다고"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 13.2173,
+   "dur": 2.0254,
+   "hold": 0.05,
+   "span": 2.0754,
+   "cap": [
+    "그날 밤 단톡방에",
+    "“오면 바로 보낼게!”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 15.3426,
+   "dur": 2.0508,
+   "hold": 0.15,
+   "span": 2.2008,
+   "cap": [
+    "“원본 폭탄",
+    "곧 투하!”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 17.5934,
+   "dur": 2.3694,
+   "hold": 0.1,
+   "span": 2.4694,
+   "cap": [
+    "밤 11시 → 새벽 1시",
+    "아무것도 {안 온다}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 20.1128,
+   "dur": 2.4711,
+   "hold": 0.05,
+   "span": 2.5211,
+   "cap": [
+    "1주 차",
+    "{파일이 너무 커서} 오늘 밤에"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 22.6839,
+   "dur": 1.5928,
+   "hold": 0.22,
+   "span": 1.8128,
+   "cap": [
+    "2주 차",
+    "{폰 바꿨더니} 사라졌대"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 24.5467,
+   "dur": 2.0051,
+   "hold": 0.05,
+   "span": 2.0551,
+   "cap": [
+    "3주 차",
+    "“아 맞다 {까먹었다}” 내일 꼭"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 26.6517,
+   "dur": 2.4235,
+   "hold": 0.05,
+   "span": 2.4735,
+   "cap": [
+    "만나서 달라니",
+    "{깜빡}했네, 다음에"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.1753,
+   "dur": 1.9909,
+   "hold": 0.05,
+   "span": 2.0409,
+   "cap": [
+    "이게 사진 안 보내는 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.2661,
+   "dur": 2.2386,
+   "hold": 0.05,
+   "span": 2.2886,
+   "cap": [
+    "셔터는 {장인}",
+    "전송은 [실종]"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.6047,
+   "dur": 1.915,
+   "hold": 0.05,
+   "span": 1.965,
+   "cap": [
+    "사진은 자기 폰에",
+    "추억은 [{인질}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.6197,
+   "dur": 1.7873,
+   "hold": 0.05,
+   "span": 1.8373,
+   "cap": [
+    "결국 내가",
+    "내 폰 [셀카]로 건진다"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.507,
+   "dur": 1.8972,
+   "hold": 0.35,
+   "span": 2.2472,
+   "cap": [
+    "[톡까 판결]",
+    "‘추억 인질’ 빌런"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.8042,
+   "dur": 0.954,
+   "hold": 0.0,
+   "span": 0.954,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.3339,
+  "first2": 4.8367,
+  "first3": 6.8052,
+  "first4": 9.234,
+  "first5": 11.1287,
+  "mid1": 13.2173,
+  "mid2": 15.3426,
+  "mid3": 17.5934,
+  "endt1": 20.1128,
+  "endt2": 22.6839,
+  "endt3": 24.5467,
+  "endt4": 26.6517,
+  "verdict1": 29.1753,
+  "verdict2": 31.2661,
+  "verdict3": 33.6047,
+  "verdict4": 35.6197,
+  "verdict5": 37.507,
+  "end": 39.8042
+ }
+}
