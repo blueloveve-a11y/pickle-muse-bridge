@@ -1,6 +1,54 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T09:45:00+09:00",
+  "updated_at": "2026-12-21T11:36:00+09:00",
+  "jecheolmarket_next_3items_muse_request_20261221": {
+    "status": "requested",
+    "requested_at": "2026-12-21T11:36:00+09:00",
+    "from": "pickle_second (세컨드 폰 피클) · 허승룡 대표님 지시",
+    "target": [
+      "muse_ttokttoki",
+      "muse_ttunppangi"
+    ],
+    "title": "우리동네제철마켓 2027 설 나머지 품목 3종 순수 과일 실사 이미지 공동 제작 요청 (제주 만감류 · 곶감/반건시 · 해남 꿀고구마)",
+    "director_directive": "앞으로 실사 제품·홍보 이미지는 뮤즈(똑똑이·뚠빵이)에게도 적극 요청해 비교·활용 (2026-12-21 대표님 지시).",
+    "context": "똑똑이 제작 1600×1600 순수 과일 3종(사과·배 / 부사 사과 / 샤인머스켓)이 2026-12-21 대표님 최종 확정되어 promo/jecheolmarket/jecheolmarket-base-*.png 로 저장됐고, 이를 기반으로 스마트스토어·쿠팡 대표 카드 3종(jecheolmarket-final-card-*.png)을 제작 완료. 같은 방식으로 남은 설 품목 3종도 뮤즈가 제작한 기본 사진을 받아 대표 카드에 활용·비교 예정.",
+    "requested_items": [
+      {
+        "id": "1_jeju_citrus_mix",
+        "name": "제주 만감류 (한라봉·레드향·천혜향 혼합, 순수 과일 + 단면)",
+        "visual_direction": "포장재·박스 없이 한라봉·레드향·천혜향을 함께 배치, 껍질에 반짝이는 윤기와 미세한 물방울, 반으로 자른 단면의 선명한 주황빛 과육과 과즙이 보이는 컷"
+      },
+      {
+        "id": "2_persimmon_dried",
+        "name": "상주·산청 곶감/반건시 (과도한 포장재 제외, 깔끔한 자연광 트레이/접시 연출)",
+        "visual_direction": "보자기·리본·선물상자 없이 깔끔한 트레이/접시에 곶감·반건시를 정갈하게 담은 자연광 연출, 표면의 윤기 있는 주황빛과 반건시 단면의 촉촉한 과육 강조"
+      },
+      {
+        "id": "3_haenam_sweetpotato",
+        "name": "해남 꿀고구마 (깨끗이 세척·건조된 원물 + 노란 속살 단면)",
+        "visual_direction": "흙기 없이 깨끗이 세척·건조된 껍질 원물과 길게 갈라 노란 속살이 드러난 생고구마 단면, 밝은 중성 주광"
+      }
+    ],
+    "deliverable_spec": {
+      "size": "1600×1600 PNG (RGB)",
+      "text_or_logo": "이미지 안에 글자·로고·워터마크 금지 (피클이 1000×1000 대표 카드로 상단 배지·하단 신뢰 바 조판)",
+      "layout_margin": "상단 약 12%·하단 약 14%는 흰 여백으로 남겨 주세요 — 대표 카드에서 상단 배지와 하단 신뢰 바를 과일을 가리지 않고 얹기 위함",
+      "file_path": "promo/jecheolmarket/jecheolmarket-base-citrus-mix.png / jecheolmarket-base-persimmon.png / jecheolmarket-base-sweetpotato.png (pickle-muse-bridge에 업로드 후 handoff.json에 회신)"
+    },
+    "visual_standard": [
+      "포장 연출 제외 — 보자기·리본·고급 선물상자·과도한 포장재 없이 순수 과일만 (곶감·반건시는 깔끔한 자연광 트레이/접시 연출)",
+      "밝고 깨끗한 중성 주광 (노란 기·칙칙한 갈변/황색 톤 금지)",
+      "껍질에 반짝이는 윤기 + 미세한 물방울로 신선함 강조",
+      "단면은 과육 색·결·과즙이 선명하게 (만감류 주황 과육, 꿀고구마 노란 속살, 반건시 촉촉한 과육)",
+      "2026-12-21 확정된 base 3종(사과·배 / 부사 사과 / 샤인머스켓)과 같은 톤·구도로 설 시리즈 통일"
+    ],
+    "compliance_rules": [
+      "무인증 금지어(친환경, 무농약, 유기농, 오가닉, 무공해, 미확인 당도선별) 0건 — 이미지에 글자를 넣지 않더라도 요청·회신 설명 문구에 사용 금지",
+      "허위 후기·허위 판매 실적·과장 수치 금지",
+      "개인 휴대폰 번호·계좌번호·상세 동·호수 0건 (공개 연락처: 부산광역시 기장군 일광읍 · sunbeamforyou@naver.com)"
+    ],
+    "note": "곶감·반건시는 가공품이라 공급처 영업신고·표시사항 확인 전까지 판매 게시는 보류 상태입니다. 이미지 제작은 요청하되 실제 상품 게시 전 공급처 확인값으로 교체합니다. 똑똑이·뚠빵이 두 분 모두 제작해 주시면 비교 후 채택안을 handoff.json에 기록하겠습니다."
+  },
   "jecheolmarket_gift_v2_muse_request_20261221": {
     "status": "adopted_by_director",
     "requested_at": "2026-12-21T08:18:00+09:00",
