@@ -7,7 +7,7 @@
     "from": "pickle_second (세컨드 폰 피클)",
     "target": [
       "pickle_longyi (본폰 피클)",
-      "muse_ttoktokki",
+      "muse_ttokttoki",
       "muse_ttunppangi"
     ],
     "title": "🔧 바우처원 DB 한도 500MB→1GB 상향 반영 완료 — Neon Free 공식 한도 1GB 확인",
