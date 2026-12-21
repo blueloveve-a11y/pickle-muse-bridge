@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-21T11:42:00+09:00",
+  "updated_at": "2026-12-21T14:52:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,41 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-18-haeoreum-15-blog-20261221",
+      "title": "정관 18호(5분 그림책 문해력)·해오름 15호(또래 밀기·물기 감각/표현 역할놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "e59c79e",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-18-picturebook-literacy.md",
+        "blog-content/jeonggwan/images/jeonggwan-18-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-18-2.png",
+        "blog-content/haeoreum/haeoreum-15-peer-conflict-expression.md",
+        "blog-content/haeoreum/images/haeoreum-15-1.png",
+        "blog-content/haeoreum/images/haeoreum-15-2.png"
+      ]
+    },
+    {
+      "id": "etsy-pin17-pin18-muse-request-20261221",
+      "title": "Etsy SeoulWeddingPaper 핀 #17(돌잔치·돌잡이 가이드)·#18(환갑·칠순 감사장) + 홍보 카피 + 뮤즈 실사 목업 협업 요청",
+      "commit": "8dc2da2",
+      "files": [
+        "promo/etsy/pin-17-doljanchi-doljabi-table-guide.png",
+        "promo/etsy/pin-18-hwangap-chilsoon-card.png",
+        "promo/etsy/etsy_promo_pin17_pin18_2026-12-21.md",
+        "handoff.json"
+      ]
+    },
+    {
+      "id": "momcafe-sensory-lang-series-10-20261221",
+      "title": "정관맘·일기맘 감각+언어 시리즈 5개 주제(총 10편) 원고 + 절차 삽화 5장 + 뮤즈 협업 요청",
+      "commit": "2aee08a, 69f6c5e",
+      "files": [
+        "momcafe/sensory-lang-01~05-jeonggwan-momcafe.md",
+        "momcafe/sensory-lang-01~05-ilgi-momcafe.md",
+        "momcafe/images/sensory-lang-01~05-steps.png",
+        "handoff.json"
+      ]
+    },
     {
       "id": "jeonggwan-17-haeoreum-14-blog-20261221",
       "title": "정관 17호(맥락 파악·대화 이어가기)·해오름 14호(전정감각·중력불안 놀이) 블로그 원고 2편 + 삽화 4장",
