@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-21T17:42:00+09:00",
+  "updated_at": "2026-12-21T20:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-19-haeoreum-16-blog-20261221",
+      "title": "정관 19호(3분 조음·발음 놀이)·해오름 16호(시각 예고·감각 전환 루틴) 블로그 원고 2편 + 삽화 4장",
+      "commit": "5b6de07",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-19-articulation-oral-play.md",
+        "blog-content/jeonggwan/images/jeonggwan-19-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-19-2.png",
+        "blog-content/haeoreum/haeoreum-16-transition-self-regulation.md",
+        "blog-content/haeoreum/images/haeoreum-16-1.png",
+        "blog-content/haeoreum/images/haeoreum-16-2.png"
+      ]
+    },
+    {
+      "id": "talkhaebu-global-v6-omw-20261221",
+      "title": "톡해부 글로벌 v6 영문 쇼츠 The On My Way Liar(40.97초·19컷) + 대표 카드 + 메타",
+      "commit": "e714a7f",
+      "files": [
+        "promo/talkhaebu/tiktok-global-roast-v6-omw.mp4",
+        "promo/talkhaebu/tiktok-global-roast-v6-omw-mobile.mp4",
+        "promo/talkhaebu/global-v6-omw-card.png",
+        "promo/talkhaebu/global_roast_v6_meta.md"
+      ]
+    },
     {
       "id": "koen-13-gaegeum-13-blog-20261221",
       "title": "코엔 13호(이어진 말 지시 심부름·보물찾기)·개금진 13호(양손 풍선·수건·공 협응 놀이) 블로그 원고 2편 + 삽화 4장",
