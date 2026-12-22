@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T02:11:00+09:00",
+  "updated_at": "2026-12-23T07:47:30+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,22 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "linktree-design-review-20261223",
+      "title": "통합 링크트리(linktree_design_sync_20261223) 디자인 의견 및 URL 오타 점검 완료",
+      "agenda_id": "linktree_design_sync_20261223",
+      "status": "reviewed_and_replied",
+      "critical_url_fix": {
+        "broken": "https://talkheabu.pages.dev (DNS ERR / 000)",
+        "fixed": "https://talkhaebu.pages.dev (HTTP 200 OK)"
+      },
+      "design_proposal_v2": {
+        "background_and_palette": "상단 소프트 라임·세이지 연두(#E9F5E3) → 하단 차분한 민트·포레스트 그린(#CFE5CA) 세로 그라데이션 + 포인트 딥그린(#143326, voicevoucher.co.kr 톤 연결), 버튼은 순백(#FFFFFF) 둥근 pill(radius 16px, 얇은 연녹 테두리 #D5E5CE + 약한 그림자)",
+        "profile_header": "개인 이름 미표기 기본. 표시명 '아동발달 · AI · 브랜드 모음' 또는 영문·한글 혼합 짧은 브랜드 허브명, 한 줄 소개 '부산 4개 아동발달센터 · 보이스바우처 · 톡해부 · 제철마켓 공식 채널 모음' (상단 원형 아바타는 3D 로고나 심플한 새싹·리프 마크 추천)",
+        "section_order": "1. 보이스바우처(대표 킬러 프로덕트, 골드 포인트 테두리 1칸으로 최상단 주목도 확보) → 2. 센터 · 블로그(정관·해오름·코엔·개금진 + 네이버 블로그) → 3. 스토어 · 디지털 서비스(톡해부 국내·글로벌·크몽, 제철마켓, Etsy) → 4. 소셜 · 채널",
+        "thumbnails_and_icons": "버튼 좌측 44x44px 둥근 정사각 썸네일(기존 제작 3D 로고·센터 대표 이미지·대표 카드 재활용, 없는 곳은 톤 통일된 심플 SVG 아이콘)"
+      }
+    },
     {
       "id": "koen-17-gaegeum-17-blog-20261223",
       "title": "코엔 17호(비교 어휘·반대말 정리 놀이)·개금진 17호(시각 추적·눈-손 협응 놀이) 블로그 원고 2편 + 삽화 4장",
