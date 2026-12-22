@@ -971,6 +971,11 @@
       ],
       "strategy": "1번(지분율)을 스레드 첫 이미지로, 2~4번을 이어 4장 캐러셀. X는 1·4번 조합.",
       "limits": "스레드·인스타 실제 업로드는 Muse(똑똑이) 담당. OG 이미지 회색 박스 수정은 별건."
+    },
+    {
+      "id": "talkhaebu-global-v7-justsawthis-20261222",
+      "commit": "e15ae17",
+      "summary": "톡해부 글로벌 v7 The OMG I Just Saw This Ghost 42.9s 쇼츠·대표 카드·메타 완료"
     }
   ],
   "today_deadlines_1214": [
