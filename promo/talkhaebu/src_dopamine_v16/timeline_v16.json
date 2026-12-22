@@ -1,0 +1,293 @@
+{
+ "name": "talkhaebu-roast-v16-amaitda",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.15,
+ "duration": 42.77,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.3273,
+   "hold": 0.05,
+   "span": 2.3773,
+   "cap": [
+    "약속 잡을 땐 {신났고}",
+    "전날 밤 11시에 [사라지는] 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.4273,
+   "dur": 1.9389,
+   "hold": 0.1,
+   "span": 2.0389,
+   "cap": [
+    "약속 잡는 날",
+    "얘가 제일 {신난다}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.5161,
+   "dur": 1.873,
+   "hold": 0.05,
+   "span": 1.923,
+   "cap": [
+    "“나 이날 {완전 가능}”",
+    "“무조건 [간다]ㅋㅋ”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.4891,
+   "dur": 2.3199,
+   "hold": 0.05,
+   "span": 2.3699,
+   "cap": [
+    "메뉴 검색은 기본",
+    "예약도 {먼저 잡자고}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.909,
+   "dur": 2.1949,
+   "hold": 0.05,
+   "span": 2.2449,
+   "cap": [
+    "토요일 저녁 7시",
+    "약속 {완벽 확정}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "first5",
+   "sec": "first",
+   "audio": "tts/first5.wav",
+   "start": 11.2039,
+   "dur": 2.0617,
+   "hold": 0.1,
+   "span": 2.1617,
+   "cap": [
+    "그날까지 다들",
+    "{들떠서} 기다린다"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 13.4156,
+   "dur": 1.841,
+   "hold": 0.15,
+   "span": 1.991,
+   "cap": [
+    "그런데 전날 밤",
+    "밤 {11시}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 15.4567,
+   "dur": 1.9933,
+   "hold": 0.1,
+   "span": 2.0933,
+   "cap": [
+    "다들 잠들기 직전",
+    "얘가 [툭] 던진다"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 17.5999,
+   "dur": 2.1131,
+   "hold": 0.2,
+   "span": 2.3131,
+   "cap": [
+    "“아 맞다 나",
+    "{내일} 못 갈 것 같아”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 19.9631,
+   "dur": 2.182,
+   "hold": 0.1,
+   "span": 2.282,
+   "cap": [
+    "핑계는 간단하다",
+    "갑자기 {일이 생겼대}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 22.2951,
+   "dur": 2.397,
+   "hold": 0.1,
+   "span": 2.497,
+   "cap": [
+    "약속은 전날 밤",
+    "[증발]한다"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 24.842,
+   "dur": 2.3622,
+   "hold": 0.1,
+   "span": 2.4622,
+   "cap": [
+    "그런데 며칠 뒤",
+    "단톡방에 또 {나타난다}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 27.3542,
+   "dur": 2.1952,
+   "hold": 0.15,
+   "span": 2.3452,
+   "cap": [
+    "“다음엔 {꼭} 가자”",
+    "“다음엔 내가 [쏠게]ㅋㅋ”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.7494,
+   "dur": 2.1242,
+   "hold": 0.1,
+   "span": 2.2243,
+   "cap": [
+    "이게 ‘아 맞다 내일’ 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 32.0236,
+   "dur": 2.2395,
+   "hold": 0.05,
+   "span": 2.2895,
+   "cap": [
+    "약속 잡을 땐 {프로}",
+    "전날 밤엔 [{아 맞다}]"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 34.3631,
+   "dur": 2.2114,
+   "hold": 0.05,
+   "span": 2.2614,
+   "cap": [
+    "남의 주말을 비워놓고",
+    "전날 밤에 [혼자 빠진다]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 36.6744,
+   "dur": 2.005,
+   "hold": 0.05,
+   "span": 2.055,
+   "cap": [
+    "그래놓고 또 다음 약속을",
+    "제일 [신나게] 잡는다"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.7795,
+   "dur": 1.548,
+   "hold": 0.3,
+   "span": 1.848,
+   "cap": [
+    "[톡까 판결]",
+    "‘아 맞다 내일’ 빌런"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.6774,
+   "dur": 0.9429,
+   "hold": 0.0,
+   "span": 0.9429,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.4273,
+  "first2": 4.5161,
+  "first3": 6.4891,
+  "first4": 8.909,
+  "first5": 11.2039,
+  "mid1": 13.4156,
+  "mid2": 15.4567,
+  "mid3": 17.5999,
+  "endt1": 19.9631,
+  "endt2": 22.2951,
+  "endt3": 24.842,
+  "endt4": 27.3542,
+  "verdict1": 29.7494,
+  "verdict2": 32.0236,
+  "verdict3": 34.3631,
+  "verdict4": 36.6744,
+  "verdict5": 38.7795,
+  "end": 40.6774
+ }
+}
