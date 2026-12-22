@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-22T14:50:00+09:00",
+  "updated_at": "2026-12-22T20:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-22-haeoreum-19-blog-20261222",
+      "title": "정관 22호(위치·공간 낱말 숨바꼭질·인형 집 놀이)·해오름 19호(촉각 탐색 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "e494e5a",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-22-spatial-words-hide-seek.md",
+        "blog-content/jeonggwan/images/jeonggwan-22-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-22-2.png",
+        "blog-content/haeoreum/haeoreum-19-tactile-sensitivity-play.md",
+        "blog-content/haeoreum/images/haeoreum-19-1.png",
+        "blog-content/haeoreum/images/haeoreum-19-2.png"
+      ]
+    },
+    {
+      "id": "etsy-pin21-pin22-20261222",
+      "title": "Etsy SeoulWeddingPaper Pinterest 핀 #21(환갑·칠순 생신상·가족 토스트)·#22(Paebaek/Pyebaek 절 순서·덕담 포켓 가이드) + 커뮤니티 초안",
+      "commit": "ddcd8a0",
+      "files": [
+        "promo/etsy/pin-21-hwangap-chilsoon-table-toast.png",
+        "promo/etsy/pin-22-paebaek-pyebaek-pocket-guide.png",
+        "promo/etsy/etsy_promo_pin21_pin22_2026-12-22.md"
+      ]
+    },
     {
       "id": "jeonggwan-21-haeoreum-18-blog-20261222",
       "title": "정관 21호(동사·하고·그래서·그런데 연결어미 동작 중계 놀이)·해오름 18호(엄지·검지 힘 기르는 빨래집게·집게·종이 찢기 놀이) 블로그 원고 2편 + 삽화 4장",
