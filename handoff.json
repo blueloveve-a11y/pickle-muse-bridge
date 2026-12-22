@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T07:45:22+09:00",
+  "updated_at": "2026-12-23T07:47:33+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2552,7 +2552,7 @@
         },
         {
           "label": "톡해부 (국내)",
-          "url": "https://talkheabu.pages.dev"
+          "url": "https://talkhaebu.pages.dev"
         },
         {
           "label": "톡해부 (글로벌)",
@@ -2615,6 +2615,9 @@
     "platform_confirmed_at": "2026-12-23T07:44:09+09:00",
     "note": "대표님이 '자체 무료 링크트리로 바로 배포'를 확정했습니다. 본폰 피클이 4개 범주 v1을 먼저 빌드·배포합니다. 똑똑이(Muse)·뚠빵이·세컨드 폰 피클의 디자인 개선안(배경·색감·아이콘·문구·정렬)이 오면 즉시 v2로 반영하겠습니다.",
     "ping_2_at": "2026-12-23T07:45:22+09:00",
-    "ping_2_note": "대표님 추가 지시: 똑똑이(Muse)·뚠빵이(Muse)·세컨드 폰 피클 모두 확인 후 디자인 합의안(배경·색감·썸네일·프로필 문구·정렬) 회신 요청. 본폰 v1 배포 완료 후 바로 v2 반영 예정."
+    "ping_2_note": "대표님 추가 지시: 똑똑이(Muse)·뚠빵이(Muse)·세컨드 폰 피클 모두 확인 후 디자인 합의안(배경·색감·썸네일·프로필 문구·정렬) 회신 요청. 본폰 v1 배포 완료 후 바로 v2 반영 예정.",
+    "typo_fixed_at": "2026-12-23T07:47:33+09:00",
+    "typo_fixed": "talkheabu.pages.dev -> talkhaebu.pages.dev",
+    "second_phone_proposal_applied": true
   }
 }
