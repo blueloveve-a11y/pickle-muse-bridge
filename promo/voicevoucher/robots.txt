@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # AI 검색 · 생성형 엔진용 요약
-# llms.txt: https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/voicevoucher/llms.txt
+# llms.txt: https://voicevoucher.co.kr/llms.txt
 
-Sitemap: https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/voicevoucher/sitemap.xml
+Sitemap: https://voicevoucher.co.kr/sitemap.xml
