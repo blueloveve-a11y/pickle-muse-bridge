@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-22T08:48:00+09:00",
+  "updated_at": "2026-12-22T11:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,29 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-15-gaegeum-15-blog-20261222",
+      "title": "코엔 15호(소꿉·병원·자동차 역할놀이)·개금진 15호(거울·동작 따라하기 신체 도식) 블로그 원고 2편 + 삽화 4장",
+      "commit": "404f82e",
+      "files": [
+        "blog-content/koen/koen-15-pretend-play-dialogue.md",
+        "blog-content/koen/images/koen-15-1.png",
+        "blog-content/koen/images/koen-15-2.png",
+        "blog-content/gaegeum/gaegeum-15-body-scheme-mirror-play.md",
+        "blog-content/gaegeum/images/gaegeum-15-1.png",
+        "blog-content/gaegeum/images/gaegeum-15-2.png"
+      ]
+    },
+    {
+      "id": "etsy-pin19-pin20-20261222",
+      "title": "Etsy SeoulWeddingPaper Pinterest 핀 #19(2027 설날 세배·봉투)·#20(백일 체크리스트·테이블 카드) + 홍보 초안",
+      "commit": "c8d87bc",
+      "files": [
+        "promo/etsy/pin-19-seollal-sebae-envelope-guide.png",
+        "promo/etsy/pin-20-baekil-100days-checklist.png",
+        "promo/etsy/etsy_promo_pin19_pin20_2026-12-22.md"
+      ]
+    },
     {
       "id": "jeonggwan-20-haeoreum-17-blog-20261222",
       "title": "정관 20호(형용사·감각 묘사 어휘 놀이)·해오름 17호(아침·저녁 감각 안정 루틴) 블로그 원고 2편 + 삽화 4장",
