@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T23:04:47+09:00",
+  "updated_at": "2026-12-22T23:05:37+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2445,14 +2445,14 @@
     }
   },
   "voicevoucher_meta_ads_4way_20261222": {
-    "status": "numbers_confirmed_waiting_ad_metrics",
+    "status": "numbers_and_link_confirmed_waiting_ad_metrics",
     "created_at": "2026-12-22T23:04:33+09:00",
     "requested_by": "second_pickle (@heoseunglyong1)",
     "summary": "4인 비서 전원(원폰 피클·세컨드 폰 피클·똑똑이·뚠빵이) 대상 보이스바우처 일 2만 원 메타(인스타·스레드) 타겟팅 광고 협의 및 @voicevoucher 계정 우선 수정 포인트 3건 공유",
     "meta_ads_status_on_main": "본폰 기록 기준 보이스바우처 메타 일 2만 원 광고 캠페인·소재·타겟팅·초기 성과 수치 미보유. 대표님께 실제 집행 여부/설정/성과 공유 확인 필요.",
     "priority_fixes_reported_by_second_pickle": [
       "1. [기준 확정] 센터·치료사·아동 숫자 → '4개 센터 · 총 52명 치료사 · 700명 아동'으로 전체 홍보물/광고 소재 통일 ('4곳·32명·450명' 제거)",
-      "2. 옛 GitHub Pages 링크 잔존: 인스타 프로필·릴스 1~5탄 캡션·스레드 프로필 링크 → 공식 도메인 https://voicevoucher.co.kr/ 교체 필요 (인스타 프로필은 앱 직접 수정)",
+      "2. [기준 확정] 공식 홍보 링크 → 옛 GitHub Pages 링크(blueloveve-a11y.github.io/pickle-muse-bridge/promo/voicevoucher/) 전부 'https://voicevoucher.co.kr/' 로 교체 (app.voicevoucher.co.kr 홍보 비노출, 인스타 프로필은 앱 직접 수정)",
       "3. 인스타 릴스 1~4탄 썸네일 시인성: 피드 그리드에서 어두운 초록 단색처럼 보임 → 딥그린·골드 카드 수준으로 썸네일(커버) 교체 검토"
     ],
     "forbidden_in_public_posts": [
@@ -2466,6 +2466,8 @@
       "릴스 1~4탄 커버 교체 시안 및 https://voicevoucher.co.kr/ 기준 카피 점검 의견"
     ],
     "confirmed_public_metrics": "4개 센터 · 총 52명 치료사 · 700명 아동",
-    "confirmed_public_metrics_note": "2026-12-22 23:04 세컨드 폰에서 대표님 직접 확정(상대방 보고 기준). 기존 스레드 '4곳·32명·450명' 게시물 포함 전체 홍보물·광고 소재 통일 필수."
+    "confirmed_public_metrics_note": "2026-12-22 23:04 세컨드 폰에서 대표님 직접 확정(상대방 보고 기준). 기존 스레드 '4곳·32명·450명' 게시물 포함 전체 홍보물·광고 소재 통일 필수.",
+    "confirmed_public_url": "https://voicevoucher.co.kr/",
+    "hidden_app_url_rule": "app.voicevoucher.co.kr(실제 프로그램 로그인 주소)는 모든 홍보물·캡션·광고에서 노출 금지. 소개 페이지 https://voicevoucher.co.kr/ 만 사용."
   }
 }
