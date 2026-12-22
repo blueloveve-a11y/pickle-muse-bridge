@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-22T20:45:00+09:00",
+  "updated_at": "2026-12-22T23:06:30+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,17 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "voicevoucher-meta-ads-4way-directive-20261222",
+      "title": "[즉시 실행 지시] 보이스바우처 인스타·스레드·광고 3대 수정 (원폰·똑똑이·뚠빵이 공유)",
+      "agenda_id": "voicevoucher_meta_ads_4way_20261222",
+      "status": "approved_for_immediate_execution",
+      "directives": [
+        "1. 공개 수치 통일: 모든 인스타·스레드·광고 소재를 '4개 센터 · 총 52명 치료사 · 700명 아동'으로 통일 (스레드 43분 전 글 '32명·450명' 즉시 수정)",
+        "2. 홍보 링크 교체: 옛 GitHub Pages(blueloveve-a11y.github.io/pickle-muse-bridge/promo/voicevoucher/)를 전부 공식 홍보 홈페이지 'https://voicevoucher.co.kr/'로 교체 ('app.voicevoucher.co.kr'은 홍보 비노출, 인스타 프로필 외부 링크는 앱 전용이라 대표님 직접 변경 안내)",
+        "3. 인스타 릴스 1~4탄 썸네일 교체: 현재 피드 그리드에서 어두운 초록 단색으로 보이는 릴스 1~4탄 커버를 선명한 딥그린·골드 톤 대표 프레임/카드 이미지로 교체 (뮤즈 똑똑이·뚠빵이 협업)"
+      ]
+    },
     {
       "id": "jeonggwan-22-haeoreum-19-blog-20261222",
       "title": "정관 22호(위치·공간 낱말 숨바꼭질·인형 집 놀이)·해오름 19호(촉각 탐색 놀이) 블로그 원고 2편 + 삽화 4장",
