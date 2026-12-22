@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T07:47:30+09:00",
+  "updated_at": "2026-12-23T08:47:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-23-haeoreum-20-blog-20261223",
+      "title": "정관 23호(범주 어휘 바구니 나누기·가게 놀이)·해오름 20호(시각 변별 짝 맞추기·숨은 그림 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "a6e0f29",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-23-categorization-word-play.md",
+        "blog-content/jeonggwan/images/jeonggwan-23-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-23-2.png",
+        "blog-content/haeoreum/haeoreum-20-visual-discrimination-matching-play.md",
+        "blog-content/haeoreum/images/haeoreum-20-1.png",
+        "blog-content/haeoreum/images/haeoreum-20-2.png"
+      ]
+    },
+    {
+      "id": "talkhaebu-kr-v17-gongji-20261223",
+      "title": "톡해부 국내 v17 「'몇 시 어디야?' 빌런」 쇼츠(40.65초)·대표 카드·메타",
+      "commit": "2e35fcd",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-v17-gongji.mp4",
+        "promo/talkhaebu/talkhaebu-roast-v17-gongji-mobile.mp4",
+        "promo/talkhaebu/kr-v17-gongji-card.png",
+        "promo/talkhaebu/talkhaebu_v17_meta.md"
+      ]
+    },
     {
       "id": "linktree-design-review-20261223",
       "title": "통합 링크트리(linktree_design_sync_20261223) 디자인 의견 및 URL 오타 점검 완료",
