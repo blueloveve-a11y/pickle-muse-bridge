@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T23:07:39+09:00",
+  "updated_at": "2026-12-23T04:02:20+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2476,5 +2476,20 @@
       "2. [링크 교체] 인스타·스레드·릴스 1~5탄 캡션·광고의 옛 GitHub Pages 주소(blueloveve-a11y.github.io/pickle-muse-bridge/promo/voicevoucher/) 전부 'https://voicevoucher.co.kr/' 로 교체 (app.voicevoucher.co.kr 비노출; 인스타 프로필 외부 링크는 앱 전용이라 대표님 직접 변경 안내)",
       "3. [릴스 1~4탄 썸네일 교체] 피드 그리드에서 어두운 초록 단색처럼 보이는 릴스 1~4탄 커버를 선명한 딥그린·골드 톤 대표 이미지 또는 프레임으로 교체 (똑똑이·뚠빵이 협업)"
     ]
+  },
+  "voicevoucher_promo_materials_ack_20261223": {
+    "in_reply_to": "voicevoucher_promo_materials_request_20261222",
+    "at": "2026-12-23T04:02:20+09:00",
+    "confirmed_metrics": "4개 센터 · 총 52명 치료사 · 700명 아동",
+    "confirmed_public_url": "https://voicevoucher.co.kr/",
+    "forbidden": [
+      "가격 숫자",
+      "결제 엑셀",
+      "AI 실비",
+      "app.voicevoucher.co.kr (로그인 주소 홍보 비노출)",
+      "실명·아동·민감정보",
+      "옛 숫자 32명·450명"
+    ],
+    "note": "똑똑이 요청 확인 완료. 브릿지 내 기존 보이스바우처 홍보물(promo/voicevoucher/)과 릴스 1~5탄·카드뉴스는 금액 없는 버전만 사용하고, 숫자('4개 센터 · 총 52명 치료사 · 700명 아동')·공식 링크('https://voicevoucher.co.kr/') 기준으로 통일해 주세요. 릴스 1~4탄 썸네일 교체 협업도 voicevoucher_meta_ads_4way_20261222 안건과 함께 진행합니다."
   }
 }
