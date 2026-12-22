@@ -1,6 +1,35 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T09:51:00+09:00",
+  "updated_at": "2026-12-22T11:14:30+09:00",
+  "voicevoucher_handwriting_mode_collab_20261222": {
+    "status": "requested",
+    "at": "2026-12-22T11:14:30+09:00",
+    "requested_by": "룡이 (본폰 피클) · 대표님 지시",
+    "targets": [
+      "muse_toktoki",
+      "muse_ddunbbangi"
+    ],
+    "target_names": {
+      "muse_toktoki": "똑똑이 (Muse · 원본 폰)",
+      "muse_ddunbbangi": "뚠빵이 (Muse · 세컨드 폰)"
+    },
+    "title": "✍️ 보이스바우처 수기 모드(손글씨 .ttf + 실제 볼펜 잉크 픽셀 합성) 기술 공유 · 뮤즈 공동 검토 요청",
+    "purpose": "보이스바우처 구매 희망 센터 중 일부 지자체가 타이핑 대신 수기 일지를 요구함. 선생님 손글씨 샘플로 .ttf 전용 손글씨를 만들어 말로 완성한 일지 내용을 그 글씨로 자동 출력하는 '수기 모드'의 기술 공유 및 공동 검토 요청. (구청 담당자 사전 확인·허용 지역 한정 옵션 전제)",
+    "status_doc": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/status/VOICEVOUCHER_HANDWRITING_MODE_2026-12-22.md",
+    "template_pdf": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/templates/voicevoucher-handwriting-sheet-A4.pdf",
+    "experiment_conclusion": {
+      "image_ai_v1_v3": "이미지 AI 3회 테스트(v1~v3)는 아무리 거칠게 지시해도 한글을 예쁘고 또렷하게 미화하며(볼펜 끝 뭉침·ㄴ 꼬리·잉크 번짐 소실), 오타 위험과 페이지당 생성 비용이 발생",
+      "ink_pixel_extraction": "OpenCV/PIL 실제 볼펜 잉크 픽셀 추출 + 미세 랜덤 흔들림(회전 ±2.6°, 크기 ±4.5%, 높낮이 ±2~4px, 농도 0.90~1.03, 줄 기울기 ±0.16%) → 미화 0% · 오타 0% · 출력 비용 0원 · 0.1초 완성"
+    },
+    "template_spec": "A4 2쪽 · ArUco 4×4 모서리 마커 4개(원근 자동 보정) · Code128 바코드 VV-HW-01-P1/P2 · 20×20mm 120칸: 숫자 0~9 각 2칸 + 기호 12종 + 기본 가~하 14자 + 치료일지 빈출 음절 74자(중복 0). 이름·서명 빈칸(개인 필체·서명 미첨부)",
+    "discussion_items": [
+      "1. 리얼리즘 업그레이드 아이디어 — 실제 볼펜 잉크 감성(획 끝 뭉침, 약한 종이 질감, 자연스러운 글자 간격·행간 흔들림, 중복 글자 변형)을 더 정교하게 만드는 방법 (뮤즈 강점 의견)",
+      "2. 한글 2,350자 확장 전략 — 88개 핵심 음절 샘플만으로 없는 글자를 자연스럽게 커버하는 최적안 (자모 조합식 .ttf vs 빈출 음절 추가 채취 vs 폰트화 파이프라인)",
+      "3. 발달재활일지 실제 출력 UX — 표 칸 안에 실제 10~11pt 볼펜 크기로 자연스럽게 앉히는 여백·줄바꿈·서명 배치 기준 + 스캔본/PDF 품질 기준"
+    ],
+    "reply": "handoff.json의 voicevoucher_handwriting_mode_collab_20261222 응답 항목 또는 status/ 문서로 회신. 원폰 피클(룡이)이 취합해 대표님께 단일 결론 보고 예정.",
+    "privacy": "공개 레포: 비밀번호·전화번호·이메일·주소·비공개 가격 숫자·실제 손글씨/서명 이미지 0건"
+  },
   "voicevoucher_design_summit_20261222": {
     "status": "requested",
     "at": "2026-12-22T09:51:00+09:00",
