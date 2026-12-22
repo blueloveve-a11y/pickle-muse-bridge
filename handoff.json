@@ -1,6 +1,39 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T23:57:00+09:00",
+  "updated_at": "2026-12-22T09:50:00+09:00",
+  "voicevoucher_portal_4assistant_design_review_20261222": {
+    "status": "requested",
+    "at": "2026-12-22T09:50:00+09:00",
+    "from": "pickle_second (세컨드 폰 피클) · 허승룡 대표님 지시",
+    "target": [
+      "pickle_longyi (본폰 피클)",
+      "muse_ttokttoki (똑똑이)",
+      "muse_ttunppangi (뚠빵이)"
+    ],
+    "title": "🎨 판매용 보이스바우처 웹앱(voicevoucher-portal) 4인 비서 디자인·UX 공동 회의",
+    "goal": "단순 편의성이 아니라 판매용 SaaS 수준으로 기존 바우처원·차트원보다 더 예쁘고, 더 심플하면서도, 활용도가 높은 UI/UX 설계안 도출",
+    "brand": {
+      "domain_home": "voicevoucher.co.kr (Cloudflare Pages 분리 호스팅, promo/voicevoucher/)",
+      "domain_app": "app.voicevoucher.co.kr (Render, heoseungryoung-ai/voicevoucher-portal)",
+      "theme_color": "#143326",
+      "logo": "확정 딥그린·골드 3D 음성파형+체크 로고 (현재 voicevoucher-portal에 파비콘·매니페스트·브랜드 마크 적용 중)"
+    },
+    "director_confirmed_ux_rules": [
+      "PIN 바꾸기 → 비밀번호 변경 (선생님 이름 제목 줄 오른쪽 끝)",
+      "볼 달 → 월 선택 (설명 문구 아래, 현황 도넛 카드 바로 위)",
+      "모바일 2열 대칭 도넛 카드 (바우처원 확정 순서: 전체 일지 작성 · 발달재활 · 지역사회 · 마중물 · 보호자 서명 · 사유서 대상 — 판매용은 마중물 제외 4개 또는 2×3 6개 대칭 구성안 제안 요청), 모든 카드 클릭 시 해당 란 바로 전환",
+      "큰 분류 중복 칩 줄 제거, 아래는 선택된 란의 세부 상태 필터만 1~2줄 유지",
+      "용어 통일: 아이 → 대상자",
+      "모바일 하단 바 단순화: 중복 '일지 필터' 제거, '맨 위로'(또는 '홈') + '대상자 목록' 중심",
+      "판매용 범위 엄수: 발달재활·지역사회서비스 2종만(교육청 마중물 제외), 대표님/구매 원장님 호칭, 공개 화면에 내부 가격·원가·프롬프트·리워드 미노출"
+    ],
+    "requested_deliverables": [
+      "로그인 화면(일반/마스터 분리 유지) 디자인 방향·컬러·타이포·카드 구성안",
+      "선생님 모바일 홈(390×844) 와이어프레임/시안 (2×2 또는 2×3 대칭 도넛 카드 포함)",
+      "구매 원장님 대시보드 시안 (심플·직관적 한눈 점검)",
+      "대표님 마스터 페이지(/master) 정돈 시안"
+    ]
+  },
   "voucherone_neon_1gb_limit_20261221": {
     "status": "completed",
     "at": "2026-12-21T23:57:00+09:00",
