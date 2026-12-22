@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T07:43:15+09:00",
+  "updated_at": "2026-12-23T07:44:09+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2493,7 +2493,7 @@
     "note": "똑똑이 요청 확인 완료. 브릿지 내 기존 보이스바우처 홍보물(promo/voicevoucher/)과 릴스 1~5탄·카드뉴스는 금액 없는 버전만 사용하고, 숫자('4개 센터 · 총 52명 치료사 · 700명 아동')·공식 링크('https://voicevoucher.co.kr/') 기준으로 통일해 주세요. 릴스 1~4탄 썸네일 교체 협업도 voicevoucher_meta_ads_4way_20261222 안건과 함께 진행합니다."
   },
   "linktree_design_sync_20261223": {
-    "status": "design_review_requested",
+    "status": "platform_confirmed_building_v1",
     "at": "2026-12-23T07:43:15+09:00",
     "from": "룡이(본폰 피클)",
     "to": [
@@ -2610,6 +2610,9 @@
       "app.voicevoucher.co.kr (로그인 주소 비노출)",
       "voucherone.onrender.com / evalone-portal.onrender.com (내부 서버 비노출)",
       "보이스바우처 비공개 가격 숫자 (170·140·100만·20만)"
-    ]
+    ],
+    "platform_confirmed": "custom_free_github_pages (https://blueloveve-a11y.github.io/pickle-muse-bridge/links/)",
+    "platform_confirmed_at": "2026-12-23T07:44:09+09:00",
+    "note": "대표님이 '자체 무료 링크트리로 바로 배포'를 확정했습니다. 본폰 피클이 4개 범주 v1을 먼저 빌드·배포합니다. 똑똑이(Muse)·뚠빵이·세컨드 폰 피클의 디자인 개선안(배경·색감·아이콘·문구·정렬)이 오면 즉시 v2로 반영하겠습니다."
   }
 }
