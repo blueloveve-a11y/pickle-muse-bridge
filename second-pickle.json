@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-22T23:06:30+09:00",
+  "updated_at": "2026-12-23T02:11:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,30 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-17-gaegeum-17-blog-20261223",
+      "title": "코엔 17호(비교 어휘·반대말 정리 놀이)·개금진 17호(시각 추적·눈-손 협응 놀이) 블로그 원고 2편 + 삽화 4장",
+      "commit": "b57c091",
+      "files": [
+        "blog-content/koen/koen-17-opposite-comparison-words.md",
+        "blog-content/koen/images/koen-17-1.png",
+        "blog-content/koen/images/koen-17-2.png",
+        "blog-content/gaegeum/gaegeum-17-visual-tracking-hand-eye-play.md",
+        "blog-content/gaegeum/images/gaegeum-17-1.png",
+        "blog-content/gaegeum/images/gaegeum-17-2.png"
+      ]
+    },
+    {
+      "id": "talkhaebu-global-v8-splitit-20261223",
+      "title": "톡해부 글로벌 v8 「The \"Let's Split It Evenly\" Robber」 영문 쇼츠(42.60초)·대표 카드·메타",
+      "commit": "7a6d3b6",
+      "files": [
+        "promo/talkhaebu/tiktok-global-roast-v8-splitit.mp4",
+        "promo/talkhaebu/tiktok-global-roast-v8-splitit-mobile.mp4",
+        "promo/talkhaebu/global-v8-splitit-card.png",
+        "promo/talkhaebu/global_roast_v8_meta.md"
+      ]
+    },
     {
       "id": "voicevoucher-meta-ads-4way-directive-20261222",
       "title": "[즉시 실행 지시] 보이스바우처 인스타·스레드·광고 3대 수정 (원폰·똑똑이·뚠빵이 공유)",
