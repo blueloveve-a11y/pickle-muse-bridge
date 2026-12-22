@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v8-splitit",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.597,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.3119,
+   "hold": 0.05,
+   "span": 2.3619,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“LET'S SPLIT IT EVENLY”} ROBBER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.4119,
+   "dur": 2.1204,
+   "hold": 0.15,
+   "span": 2.2704,
+   "cap": [
+    "FRIDAY · 8:12 PM",
+    "YOU: {ONE WATER}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.7323,
+   "dur": 2.0027,
+   "hold": 0.2,
+   "span": 2.2027,
+   "cap": [
+    "AT THE SAME TABLE",
+    "CHRIS: {3 COCKTAILS · 2 SIDES}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 6.985,
+   "dur": 2.1091,
+   "hold": 0.25,
+   "span": 2.3591,
+   "cap": [
+    "FRIDAY · 10:40 PM",
+    "THE RECEIPT: {$214.50}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "receipt1",
+   "sec": "receipt",
+   "audio": "tts/receipt1.wav",
+   "start": 9.3941,
+   "dur": 1.6334,
+   "hold": 0.3,
+   "span": 1.9334,
+   "cap": [
+    "38 SECONDS LATER",
+    "“LET'S {SPLIT IT EVENLY}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "receipt2",
+   "sec": "receipt",
+   "audio": "tts/receipt2.wav",
+   "start": 11.3775,
+   "dur": 2.3105,
+   "hold": 0.1,
+   "span": 2.4105,
+   "cap": [
+    "HIS OPENING LINE:",
+    "“LET'S {SPLIT IT EVENLY}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "receipt3",
+   "sec": "receipt",
+   "audio": "tts/receipt3.wav",
+   "start": 13.838,
+   "dur": 1.9515,
+   "hold": 0.25,
+   "span": 2.2015,
+   "cap": [
+    "YOU: “I ONLY HAD WATER”",
+    "CHRIS: “{SO WE SPLIT IT EVENLY}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "math1",
+   "sec": "math",
+   "audio": "tts/math1.wav",
+   "start": 16.0895,
+   "dur": 1.8935,
+   "hold": 0.1,
+   "span": 1.9935,
+   "cap": [
+    "THE ITEMIZED RECEIPT",
+    "HIS: {$108} · YOURS: $6"
+   ],
+   "line": 7
+  },
+  {
+   "id": "math2",
+   "sec": "math",
+   "audio": "tts/math2.wav",
+   "start": 18.133,
+   "dur": 1.6766,
+   "hold": 0.2,
+   "span": 1.8766,
+   "cap": [
+    "THE EVEN SPLIT",
+    "YOUR SHARE: {42.90}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "math3",
+   "sec": "math",
+   "audio": "tts/math3.wav",
+   "start": 20.0596,
+   "dur": 2.1745,
+   "hold": 0.25,
+   "span": 2.4245,
+   "cap": [
+    "HIS DEFENSE:",
+    "“THE SIDES WERE {FOR THE TABLE}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "math4",
+   "sec": "math",
+   "audio": "tts/math4.wav",
+   "start": 22.5341,
+   "dur": 2.1091,
+   "hold": 0.3,
+   "span": 2.4091,
+   "cap": [
+    "YOU: “YOU HAD 3 COCKTAILS”",
+    "CHRIS: “{WE WERE CELEBRATING}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "math5",
+   "sec": "math",
+   "audio": "tts/math5.wav",
+   "start": 24.9933,
+   "dur": 2.1504,
+   "hold": 0.2,
+   "span": 2.3504,
+   "cap": [
+    "HIS SHARE vs HIS OFFER",
+    "HE OWES {$108} · HE OFFERS $42.90"
+   ],
+   "line": 11
+  },
+  {
+   "id": "math6",
+   "sec": "math",
+   "audio": "tts/math6.wav",
+   "start": 27.3936,
+   "dur": 2.2396,
+   "hold": 0.15,
+   "span": 2.3896,
+   "cap": [
+    "YOUR WATER · HIS COCKTAILS",
+    "{ONE SHARED BILL}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.8332,
+   "dur": 1.6033,
+   "hold": 0.35,
+   "span": 1.9533,
+   "cap": [
+    "THAT'S THE",
+    "{“LET'S SPLIT IT EVENLY”} ROBBER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.8365,
+   "dur": 1.4333,
+   "hold": 0.85,
+   "span": 2.2833,
+   "cap": [
+    "ZERO {SHARED BITES}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 34.1698,
+   "dur": 0.9349,
+   "hold": 0.85,
+   "span": 1.7849,
+   "cap": [
+    "100% [{SHARED BILL}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 36.0047,
+   "dur": 1.6289,
+   "hold": 0.3,
+   "span": 1.9289,
+   "cap": [
+    "SENT {FRI 10:41 PM}",
+    "YOUR SHARE [$6]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.9836,
+   "dur": 1.9264,
+   "hold": 0.4,
+   "span": 2.3264,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“LET'S SPLIT IT EVENLY”} ROBBER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.3601,
+   "dur": 0.4366,
+   "hold": 0.25,
+   "span": 0.6866,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.4119,
+  "open2": 4.7323,
+  "open3": 6.985,
+  "receipt1": 9.3941,
+  "receipt2": 11.3775,
+  "receipt3": 13.838,
+  "math1": 16.0895,
+  "math2": 18.133,
+  "math3": 20.0596,
+  "math4": 22.5341,
+  "math5": 24.9933,
+  "math6": 27.3936,
+  "verdict1": 29.8332,
+  "verdict2": 31.8365,
+  "verdict3": 34.1698,
+  "verdict4": 36.0047,
+  "verdict5": 37.9836,
+  "end": 40.3601
+ }
+}

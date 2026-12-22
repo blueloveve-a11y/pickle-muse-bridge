@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v8-splitit",
+    "concept": "The “Let's Split It Evenly” Robber — the Dinner Squad member who orders 3 cocktails, 2 sides and a steak while you order one water, then 38 seconds after the $214.50 receipt lands says “let's just split it evenly! 5 ways, $42.90 each” — even though your water was $6 and his items came to $108. One single villain dissected in 4 courses: The Order -> The Receipt -> The Math -> Talkhaebu verdict: ZERO SHARED BITES · 100% SHARED BILL · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% SHARED BILL)",
+      "no explanatory service introduction (end card URL line only)",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: DINNER SQUAD / CHRIS / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 39.8,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has one: the split-it-evenly robber.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“LET'S SPLIT IT EVENLY”} ROBBER"
+      ],
+      "hold": 0.05
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, 8:12 PM. You order water.",
+      "cap": [
+        "FRIDAY · 8:12 PM",
+        "YOU: {ONE WATER}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Chris orders three cocktails, two sides.",
+      "cap": [
+        "AT THE SAME TABLE",
+        "CHRIS: {3 COCKTAILS · 2 SIDES}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "10:40. The receipt: two hundred fourteen fifty.",
+      "cap": [
+        "FRIDAY · 10:40 PM",
+        "THE RECEIPT: {$214.50}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "receipt1",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "Thirty-eight seconds later: the proposal.",
+      "cap": [
+        "38 SECONDS LATER",
+        "“LET'S {SPLIT IT EVENLY}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "receipt2",
+      "sec": "receipt",
+      "voice": "judge",
+      "spoken": "Split it evenly! Five ways, forty-two ninety!",
+      "cap": [
+        "HIS OPENING LINE:",
+        "“LET'S {SPLIT IT EVENLY}”"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "receipt3",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "I only had water. Chris: so? Evenly.",
+      "cap": [
+        "YOU: “I ONLY HAD WATER”",
+        "CHRIS: “{SO WE SPLIT IT EVENLY}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math1",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Now, the itemized receipt. Line by line.",
+      "cap": [
+        "THE ITEMIZED RECEIPT",
+        "HIS: {$108} · YOURS: $6"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "math2",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Forty-two ninety for a six-dollar water?",
+      "cap": [
+        "THE EVEN SPLIT",
+        "YOUR SHARE: {42.90}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "math3",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "The sides were shared. Anyway: forty-two ninety!",
+      "cap": [
+        "HIS DEFENSE:",
+        "“THE SIDES WERE {FOR THE TABLE}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math4",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Three cocktails? Chris: celebrating!",
+      "cap": [
+        "YOU: “YOU HAD 3 COCKTAILS”",
+        "CHRIS: “{WE WERE CELEBRATING}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "math5",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "He owes a hundred eight. Forty-two ninety offered.",
+      "cap": [
+        "HIS SHARE vs HIS OFFER",
+        "HE OWES {$108} · HE OFFERS $42.90"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "math6",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Your water. His cocktails. One shared bill.",
+      "cap": [
+        "YOUR WATER · HIS COCKTAILS",
+        "{ONE SHARED BILL}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the split-it-evenly robber.",
+      "cap": [
+        "THAT'S THE",
+        "{“LET'S SPLIT IT EVENLY”} ROBBER"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero shared bites.",
+      "cap": [
+        "ZERO {SHARED BITES}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent shared bill.",
+      "cap": [
+        "100% [{SHARED BILL}]"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Sent Friday. Your share? Six dollars.",
+      "cap": [
+        "SENT {FRI 10:41 PM}",
+        "YOUR SHARE [$6]"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Split-it-evenly robber. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“LET'S SPLIT IT EVENLY”} ROBBER"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
