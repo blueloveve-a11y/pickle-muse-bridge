@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v7-justsawthis",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.903,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.3975,
+   "hold": 0.05,
+   "span": 2.4475,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“OMG I JUST SAW THIS”} GHOST"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.4975,
+   "dur": 2.1769,
+   "hold": 0.15,
+   "span": 2.3269,
+   "cap": [
+    "THURSDAY · 9:14 PM",
+    "CHRIS · {READ · 9:15 PM}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.8744,
+   "dur": 2.0849,
+   "hold": 0.25,
+   "span": 2.3349,
+   "cap": [
+    "FRIDAY · ONE DAY LATER",
+    "STILL {NO REPLY}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 7.2593,
+   "dur": 1.6723,
+   "hold": 0.2,
+   "span": 1.8723,
+   "cap": [
+    "SATURDAY · 9:00 PM",
+    "TABLE FOR 4 · {THREE PLATES}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "unravel1",
+   "sec": "unravel",
+   "audio": "tts/unravel1.wav",
+   "start": 9.1816,
+   "dur": 2.3641,
+   "hold": 0.05,
+   "span": 2.4141,
+   "cap": [
+    "SUNDAY · 11:47 AM",
+    "{3 DAYS} OF SILENCE"
+   ],
+   "line": 4
+  },
+  {
+   "id": "unravel2",
+   "sec": "unravel",
+   "audio": "tts/unravel2.wav",
+   "start": 11.6457,
+   "dur": 2.2111,
+   "hold": 0.15,
+   "span": 2.3611,
+   "cap": [
+    "“OMG I {JUST SAW THIS!!}”",
+    "“MY PHONE {DIDN'T NOTIFY ME}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "unravel3",
+   "sec": "unravel",
+   "audio": "tts/unravel3.wav",
+   "start": 14.0569,
+   "dur": 2.1663,
+   "hold": 0.25,
+   "span": 2.4163,
+   "cap": [
+    "MEANWHILE, HIS PHONE WAS",
+    "{WIDE AWAKE} ALL WEEKEND"
+   ],
+   "line": 6
+  },
+  {
+   "id": "unravel4",
+   "sec": "unravel",
+   "audio": "tts/unravel4.wav",
+   "start": 16.5231,
+   "dur": 2.0006,
+   "hold": 0.35,
+   "span": 2.3506,
+   "cap": [
+    "CAUGHT RED-HANDED",
+    "SO HE {VANISHES AGAIN}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "entrance1",
+   "sec": "entrance",
+   "audio": "tts/entrance1.wav",
+   "start": 18.9238,
+   "dur": 1.5523,
+   "hold": 0.3,
+   "span": 1.8523,
+   "cap": [
+    "YOU: “IT'S SUNDAY.”",
+    "CHRIS: “{WAIT, WHAT?}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "entrance2",
+   "sec": "entrance",
+   "audio": "tts/entrance2.wav",
+   "start": 20.8261,
+   "dur": 1.4265,
+   "hold": 0.5,
+   "span": 1.9265,
+   "cap": [
+    "HIS OPENING LINE:",
+    "“WAIT, THE DINNER WAS {SATURDAY?}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "entrance3",
+   "sec": "entrance",
+   "audio": "tts/entrance3.wav",
+   "start": 22.8026,
+   "dur": 1.8493,
+   "hold": 0.4,
+   "span": 2.2493,
+   "cap": [
+    "WE'RE NOT MAD.",
+    "WE'RE JUST {TIRED}."
+   ],
+   "line": 10
+  },
+  {
+   "id": "entrance4",
+   "sec": "entrance",
+   "audio": "tts/entrance4.wav",
+   "start": 25.1019,
+   "dur": 2.1457,
+   "hold": 0.3,
+   "span": 2.4457,
+   "cap": [
+    "THE SAME EXCUSE, WORD FOR WORD",
+    "IN {ANOTHER CHAT}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "entrance5",
+   "sec": "entrance",
+   "audio": "tts/entrance5.wav",
+   "start": 27.5976,
+   "dur": 1.5205,
+   "hold": 0.3,
+   "span": 1.8205,
+   "cap": [
+    "ONE WEEK LATER",
+    "CHRIS · {READ · 9:15 PM}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.4681,
+   "dur": 2.0341,
+   "hold": 0.35,
+   "span": 2.3841,
+   "cap": [
+    "THAT'S THE",
+    "{“OMG I JUST SAW THIS”} GHOST"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.9022,
+   "dur": 0.9999,
+   "hold": 0.85,
+   "span": 1.8499,
+   "cap": [
+    "ZERO {URGENCY}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.8021,
+   "dur": 1.8885,
+   "hold": 0.4,
+   "span": 2.2885,
+   "cap": [
+    "100% [{SELECTIVE NOTIFICATIONS}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 36.1407,
+   "dur": 1.7046,
+   "hold": 0.3,
+   "span": 2.0046,
+   "cap": [
+    "SEEN {THU 9:15 PM}",
+    "REPLIED [SUN 11:47 AM]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.1953,
+   "dur": 1.9876,
+   "hold": 0.4,
+   "span": 2.3876,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“OMG I JUST SAW THIS”} GHOST"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.6329,
+   "dur": 0.7201,
+   "hold": 0.0,
+   "span": 0.7201,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.4975,
+  "open2": 4.8744,
+  "open3": 7.2593,
+  "unravel1": 9.1816,
+  "unravel2": 11.6457,
+  "unravel3": 14.0569,
+  "unravel4": 16.5231,
+  "entrance1": 18.9238,
+  "entrance2": 20.8261,
+  "entrance3": 22.8026,
+  "entrance4": 25.1019,
+  "entrance5": 27.5976,
+  "verdict1": 29.4681,
+  "verdict2": 31.9022,
+  "verdict3": 33.8021,
+  "verdict4": 36.1407,
+  "verdict5": 38.1953,
+  "end": 40.6329
+ }
+}

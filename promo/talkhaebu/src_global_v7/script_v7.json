@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v7-justsawthis",
+    "concept": "The “OMG I Just Saw This” Ghost — the group chat member who reads your message in 60 seconds on Thursday 9:14 PM, goes silent for three days (the Saturday table for four becomes three plates), then resurfaces Sunday 11:47 AM with “OMG I just saw this!! My phone didn’t notify me!!” — while his phone was wide awake replying in every other chat. Caught red-handed, he vanishes again; one week later he leaves the next invite on read at 9:15 PM. One single villain dissected in 4 courses: The Silent Read -> The Resurrection -> The Excuse -> Talkhaebu verdict: ZERO URGENCY · 100% SELECTIVE NOTIFICATIONS · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% SELECTIVE NOTIFICATIONS)",
+      "no explanatory service introduction (end card URL line only)",
+      "no 'free' wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: WEEKEND SQUAD / CHRIS / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 39.8,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has one: the just-saw-this ghost.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“OMG I JUST SAW THIS”} GHOST"
+      ],
+      "hold": 0.05
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Thursday, 9:14 PM. Chris leaves it on read.",
+      "cap": [
+        "THURSDAY · 9:14 PM",
+        "CHRIS · {READ · 9:15 PM}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, 8:30 PM. Still nothing.",
+      "cap": [
+        "FRIDAY · ONE DAY LATER",
+        "STILL {NO REPLY}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Saturday, 9 PM. Three plates.",
+      "cap": [
+        "SATURDAY · 9:00 PM",
+        "TABLE FOR 4 · {THREE PLATES}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "unravel1",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "Sunday, 11:47 AM. Three days later.",
+      "cap": [
+        "SUNDAY · 11:47 AM",
+        "{3 DAYS} OF SILENCE"
+      ],
+      "hold": 0.05
+    },
+    {
+      "id": "unravel2",
+      "sec": "unravel",
+      "voice": "judge",
+      "spoken": "OMG, I just saw this! My phone didn't notify me!",
+      "cap": [
+        "“OMG I {JUST SAW THIS!!}”",
+        "“MY PHONE {DIDN'T NOTIFY ME}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "unravel3",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "Meanwhile, his phone was wide awake.",
+      "cap": [
+        "MEANWHILE, HIS PHONE WAS",
+        "{WIDE AWAKE} ALL WEEKEND"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "unravel4",
+      "sec": "unravel",
+      "voice": "main",
+      "spoken": "Caught red-handed. So he vanishes again.",
+      "cap": [
+        "CAUGHT RED-HANDED",
+        "SO HE {VANISHES AGAIN}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "entrance1",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "It's Sunday. The dinner was Saturday.",
+      "cap": [
+        "YOU: “IT'S SUNDAY.”",
+        "CHRIS: “{WAIT, WHAT?}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "entrance2",
+      "sec": "entrance",
+      "voice": "judge",
+      "spoken": "Wait, the dinner was Saturday?",
+      "cap": [
+        "HIS OPENING LINE:",
+        "“WAIT, THE DINNER WAS {SATURDAY?}”"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "entrance3",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "The group chat isn't even mad. Just tired.",
+      "cap": [
+        "WE'RE NOT MAD.",
+        "WE'RE JUST {TIRED}."
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "entrance4",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "Same excuse. Word for word. Other chat.",
+      "cap": [
+        "THE SAME EXCUSE, WORD FOR WORD",
+        "IN {ANOTHER CHAT}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "entrance5",
+      "sec": "entrance",
+      "voice": "main",
+      "spoken": "One week later. Read. Again.",
+      "cap": [
+        "ONE WEEK LATER",
+        "CHRIS · {READ · 9:15 PM}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the OMG, I just saw this ghost.",
+      "cap": [
+        "THAT'S THE",
+        "{“OMG I JUST SAW THIS”} GHOST"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero urgency.",
+      "cap": [
+        "ZERO {URGENCY}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent selective notifications.",
+      "cap": [
+        "100% [{SELECTIVE NOTIFICATIONS}]"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Read Thursday. Replied Sunday.",
+      "cap": [
+        "SEEN {THU 9:15 PM}",
+        "REPLIED [SUN 11:47 AM]"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Just saw this ghost. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“OMG I JUST SAW THIS”} GHOST"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.0
+    }
+  ]
+}
