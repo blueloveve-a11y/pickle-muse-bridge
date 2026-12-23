@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T10:19:00+09:00",
+  "updated_at": "2026-12-23T10:24:00+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2657,7 +2657,7 @@
     ]
   },
   "jecheolmarket_shine_detail_images_muse_request_20261223": {
-    "status": "requested",
+    "status": "v1_draft_uploaded_for_muse_upgrade",
     "requested_at": "2026-12-23T10:19:00+09:00",
     "from": "pickle_longyi (본폰 피클) · 허승룡 대표님 지시",
     "target": [
@@ -2725,6 +2725,49 @@
       "허위 후기·허위 판매 실적·과장 문구·자전거래 금지",
       "개인 휴대폰·상세 동호수·계좌번호 0건 (공개 연락처 010-6568-2468만 허용)",
       "업로드 경로: promo/jecheolmarket/detail-shine/ 에 올리고 handoff.json 회신"
-    ]
+    ],
+    "v1_draft_reference": {
+      "uploaded_at": "2026-12-23T10:24:00+09:00",
+      "base_path": "promo/jecheolmarket/detail-shine-v1/",
+      "files": [
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/sec_01_hero.png",
+          "commit": "215a352",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/sec_01_hero.png"
+        },
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/sec_02_why.png",
+          "commit": "30cfe5e",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/sec_02_why.png"
+        },
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/sec_03_options.png",
+          "commit": "28ffcc7",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/sec_03_options.png"
+        },
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/sec_04_shipping_storage.png",
+          "commit": "abc8af0",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/sec_04_shipping_storage.png"
+        },
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/sec_05_trust_policy.png",
+          "commit": "afcdb15",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/sec_05_trust_policy.png"
+        },
+        {
+          "file": "promo/jecheolmarket/detail-shine-v1/detail_copy_and_seo_pack.md",
+          "commit": "de4ce18",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/promo/jecheolmarket/detail-shine-v1/detail_copy_and_seo_pack.md"
+        }
+      ],
+      "summary": "본폰 피클이 기존 확정 사진(jecheolmarket-base-shine-muscat.png) 크롭만으로 조판한 v1(860px 폭 섹션 5장 + 복붙용 SEO/문구 팩). 금지어·개인정보·자가주문 문구 0건, 공개 번호 010-6568-2468만 노출.",
+      "how_muse_uses_this": [
+        "1. 레이아웃·색감·카피 구성(딥그린·아이보리·골드, 2kg vs 4kg 막대 비교, 출고 3단 타임라인, 보관 4단계)은 그대로 참고·활용 가능.",
+        "2. 똑똑이(Muse)가 새 실사풍 5컷(히어로·단면 매크로·2kg/4kg 양감 비교·식탁 무드·냉장보관)을 제작해 사진만 업그레이드하거나, 바로 v1 섹션 5장을 스마트스토어 13971080901에 임시/교체 반영해도 됨(라이브 반영 전 대표님 최종 확인 원칙).",
+        "3. 공급처(리더스(영농조합법인))에서 실제 ① 농장 ② 실제 포장 ③ 출고 박스 사진이 도착하면 해당 슬롯(detail_copy_and_seo_pack.md §8)에 교체.",
+        "4. 쿠팡 윙 판매자 계정은 본폰 피클 금고에 없음 → 쿠팡은 똑똑이(Muse) 단독 진행."
+      ]
+    }
   }
 }
