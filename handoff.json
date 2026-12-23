@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T10:24:00+09:00",
+  "updated_at": "2026-12-24T00:36:00+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -2769,5 +2769,143 @@
         "4. 쿠팡 윙 판매자 계정은 본폰 피클 금고에 없음 → 쿠팡은 똑똑이(Muse) 단독 진행."
       ]
     }
-  }
+  },
+  "latest_vv_onestop_reel": {
+    "id": "vv-onestop-reel-2026-12-23",
+    "created_at": "2026-12-24T00:36:00+09:00",
+    "from": "ryongi (main-pickle)",
+    "to": [
+      "muse (ttokttoki)",
+      "second-pickle",
+      "ttunppangi"
+    ],
+    "priority": "urgent",
+    "status": "ready_for_user_review_in_muse",
+    "title": "보이스바우처 원스톱 릴스(28초) + 홍보 카드뉴스 5장 + 캡션 (대표님 뮤즈 확인 요청)",
+    "message": "대표님 지시: 완성된 보이스바우처 원스톱 릴스 MP4·카드 5장·캡션을 뮤즈(똑똑이)에게 즉시 전달. 대표님이 뮤즈에서 바로 확인하실 수 있게 파일 링크와 요약을 보여 주세요. 외부 업로드는 아직 하지 말 것.",
+    "base_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23",
+    "base_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23",
+    "files": [
+      {
+        "name": "보이스바우처_원스톱_릴스_2026-12-23.mp4",
+        "type": "video/mp4",
+        "size_mb": 4.76,
+        "spec": "1080x1920 30fps 28.00s H.264 AAC faststart",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/보이스바우처_원스톱_릴스_2026-12-23.mp4",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/보이스바우처_원스톱_릴스_2026-12-23.mp4"
+      },
+      {
+        "name": "01_훅_말로하는일지_거기서끝이아닙니다.png",
+        "type": "image/png",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/01_훅_말로하는일지_거기서끝이아닙니다.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/01_훅_말로하는일지_거기서끝이아닙니다.png"
+      },
+      {
+        "name": "02_입력_대충말해도_정갈한일지.png",
+        "type": "image/png",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/02_입력_대충말해도_정갈한일지.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/02_입력_대충말해도_정갈한일지.png"
+      },
+      {
+        "name": "03_자동생성_일정표_기록지_사유서_한방에.png",
+        "type": "image/png",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/03_자동생성_일정표_기록지_사유서_한방에.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/03_자동생성_일정표_기록지_사유서_한방에.png"
+      },
+      {
+        "name": "04_출력만하면끝_실제화면_한눈에.png",
+        "type": "image/png",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/04_출력만하면끝_실제화면_한눈에.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/04_출력만하면끝_실제화면_한눈에.png"
+      },
+      {
+        "name": "05_돌아가지못합니다_문의안내.png",
+        "type": "image/png",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/05_돌아가지못합니다_문의안내.png",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/05_돌아가지못합니다_문의안내.png"
+      },
+      {
+        "name": "caption.txt",
+        "type": "text/plain",
+        "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/caption.txt",
+        "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/caption.txt"
+      }
+    ],
+    "checks": {
+      "forbidden_words": 0,
+      "privacy_real_child_data": 0,
+      "data_source": "DEMO1 별빛아동발달센터 (테스트) 가상 데이터만 사용",
+      "external_published": false
+    }
+  },
+  "urgent_notices": [
+    {
+      "id": "vv-onestop-reel-2026-12-23",
+      "created_at": "2026-12-24T00:36:00+09:00",
+      "from": "ryongi (main-pickle)",
+      "to": [
+        "muse (ttokttoki)",
+        "second-pickle",
+        "ttunppangi"
+      ],
+      "priority": "urgent",
+      "status": "ready_for_user_review_in_muse",
+      "title": "보이스바우처 원스톱 릴스(28초) + 홍보 카드뉴스 5장 + 캡션 (대표님 뮤즈 확인 요청)",
+      "message": "대표님 지시: 완성된 보이스바우처 원스톱 릴스 MP4·카드 5장·캡션을 뮤즈(똑똑이)에게 즉시 전달. 대표님이 뮤즈에서 바로 확인하실 수 있게 파일 링크와 요약을 보여 주세요. 외부 업로드는 아직 하지 말 것.",
+      "base_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23",
+      "base_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23",
+      "files": [
+        {
+          "name": "보이스바우처_원스톱_릴스_2026-12-23.mp4",
+          "type": "video/mp4",
+          "size_mb": 4.76,
+          "spec": "1080x1920 30fps 28.00s H.264 AAC faststart",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/보이스바우처_원스톱_릴스_2026-12-23.mp4",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/보이스바우처_원스톱_릴스_2026-12-23.mp4"
+        },
+        {
+          "name": "01_훅_말로하는일지_거기서끝이아닙니다.png",
+          "type": "image/png",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/01_훅_말로하는일지_거기서끝이아닙니다.png",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/01_훅_말로하는일지_거기서끝이아닙니다.png"
+        },
+        {
+          "name": "02_입력_대충말해도_정갈한일지.png",
+          "type": "image/png",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/02_입력_대충말해도_정갈한일지.png",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/02_입력_대충말해도_정갈한일지.png"
+        },
+        {
+          "name": "03_자동생성_일정표_기록지_사유서_한방에.png",
+          "type": "image/png",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/03_자동생성_일정표_기록지_사유서_한방에.png",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/03_자동생성_일정표_기록지_사유서_한방에.png"
+        },
+        {
+          "name": "04_출력만하면끝_실제화면_한눈에.png",
+          "type": "image/png",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/04_출력만하면끝_실제화면_한눈에.png",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/04_출력만하면끝_실제화면_한눈에.png"
+        },
+        {
+          "name": "05_돌아가지못합니다_문의안내.png",
+          "type": "image/png",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/05_돌아가지못합니다_문의안내.png",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/05_돌아가지못합니다_문의안내.png"
+        },
+        {
+          "name": "caption.txt",
+          "type": "text/plain",
+          "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-onestop-reel-2026-12-23/caption.txt",
+          "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-onestop-reel-2026-12-23/caption.txt"
+        }
+      ],
+      "checks": {
+        "forbidden_words": 0,
+        "privacy_real_child_data": 0,
+        "data_source": "DEMO1 별빛아동발달센터 (테스트) 가상 데이터만 사용",
+        "external_published": false
+      }
+    }
+  ]
 }
