@@ -1,0 +1,323 @@
+{
+ "name": "talkhaebu-roast-v19-chaldap",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.0,
+ "duration": 44.169,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.2399,
+   "hold": 0.05,
+   "span": 2.2899,
+   "cap": [
+    "이 방에선 {읽씹}",
+    "딴 방에선 {칼답} 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 2.3399,
+   "dur": 1.9133,
+   "hold": 0.1,
+   "span": 2.0133,
+   "cap": [
+    "주말 등산 모임방",
+    "나래가 {제안한다}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 4.4032,
+   "dur": 2.3636,
+   "hold": 0.05,
+   "span": 2.4136,
+   "cap": [
+    "일요일 오전 9시",
+    "신촌역 2번 출구"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.8668,
+   "dur": 1.9368,
+   "hold": 0.05,
+   "span": 1.9868,
+   "cap": [
+    "다들 좋다고 답한다",
+    "태건만 {빼고}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.9036,
+   "dur": 2.0576,
+   "hold": 0.1,
+   "span": 2.1576,
+   "cap": [
+    "읽음",
+    "답장 없는 {읽씹}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "first5",
+   "sec": "first",
+   "audio": "tts/first5.wav",
+   "start": 11.1112,
+   "dur": 1.671,
+   "hold": 0.1,
+   "span": 1.771,
+   "cap": [
+    "“태건아 확인 좀~”",
+    "여전히 {읽음}"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 12.9322,
+   "dur": 1.9733,
+   "hold": 0.1,
+   "span": 2.0733,
+   "cap": [
+    "그 사이",
+    "{딴 방}에서는"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 15.0555,
+   "dur": 2.0689,
+   "hold": 0.1,
+   "span": 2.1689,
+   "cap": [
+    "태건이 딴 방에서",
+    "{칼답}을 친다"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 17.2744,
+   "dur": 2.0185,
+   "hold": 0.1,
+   "span": 2.1185,
+   "cap": [
+    "이 방엔 {읽음}만",
+    "딴 방엔 {칼답}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 19.443,
+   "dur": 2.0639,
+   "hold": 0.1,
+   "span": 2.1639,
+   "cap": [
+    "“태건아 알림 꺼놨어?”",
+    "또 {읽음}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 21.6569,
+   "dur": 2.0155,
+   "hold": 0.2,
+   "span": 2.2155,
+   "cap": [
+    "“가요 가요!!”",
+    "딴 방은 {또 칼답}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 23.9224,
+   "dur": 1.744,
+   "hold": 0.1,
+   "span": 1.844,
+   "cap": [
+    "일요일 등산은",
+    "넷이서 {다녀왔다}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 25.8164,
+   "dur": 1.869,
+   "hold": 0.1,
+   "span": 1.969,
+   "cap": [
+    "그날 저녁",
+    "등산 사진이 {올라온다}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 27.8354,
+   "dur": 1.6827,
+   "hold": 0.1,
+   "span": 1.7827,
+   "cap": [
+    "그때, 태건이",
+    "{등장한다}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 29.6681,
+   "dur": 2.3632,
+   "hold": 0.04,
+   "span": 2.4032,
+   "cap": [
+    "“나도 가려고 했는데ㅠㅠ”",
+    "“다음엔 {꼭 불러줘!!}”"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 32.1214,
+   "dur": 2.0566,
+   "hold": 0.1,
+   "span": 2.1566,
+   "cap": [
+    "이게 ‘딴 방 칼답’ 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 34.328,
+   "dur": 1.7337,
+   "hold": 0.1,
+   "span": 1.8337,
+   "cap": [
+    "이 방에선 {읽음}",
+    "딴 방에선 {칼답}"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 36.2117,
+   "dur": 1.9103,
+   "hold": 0.05,
+   "span": 1.9603,
+   "cap": [
+    "안 읽은 게 아니다",
+    "딴 방을 {읽느라 바빴다}"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 38.222,
+   "dur": 1.8968,
+   "hold": 0.05,
+   "span": 1.9468,
+   "cap": [
+    "등산이 끝나고 나서야",
+    "제일 {빠른 답장}"
+   ],
+   "line": 18
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 40.2189,
+   "dur": 1.6844,
+   "hold": 0.3,
+   "span": 1.9844,
+   "cap": [
+    "[톡까 판결]",
+    "‘딴 방 칼답’ 빌런"
+   ],
+   "line": 19
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 42.2533,
+   "dur": 0.916,
+   "hold": 0.0,
+   "span": 0.916,
+   "cap": [],
+   "line": 20
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 2.3399,
+  "first2": 4.4032,
+  "first3": 6.8668,
+  "first4": 8.9036,
+  "first5": 11.1112,
+  "mid1": 12.9322,
+  "mid2": 15.0555,
+  "mid3": 17.2744,
+  "mid4": 19.443,
+  "mid5": 21.6569,
+  "endt1": 23.9224,
+  "endt2": 25.8164,
+  "endt3": 27.8354,
+  "endt4": 29.6681,
+  "verdict1": 32.1214,
+  "verdict2": 34.328,
+  "verdict3": 36.2117,
+  "verdict4": 38.222,
+  "verdict5": 40.2189,
+  "end": 42.2533
+ }
+}
