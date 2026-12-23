@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T20:41:00+09:00",
+  "updated_at": "2026-12-24T02:24:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2866,5 +2866,34 @@
     ],
     "meta": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/talkhaebu/talkhaebu_dopamine_v7_meta.md",
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
+  },
+  "latest_production_batch": {
+    "batch": "2026-12-24 02:07 정기 배치",
+    "tracks": [
+      {
+        "name": "코엔 20호·개금진 20호 블로그·삽화 4장",
+        "commit": "5f5cb5a",
+        "files": [
+          "blog-content/koen/koen-20-word-finding-naming-play.md",
+          "blog-content/koen/images/koen-20-1.png",
+          "blog-content/koen/images/koen-20-2.png",
+          "blog-content/gaegeum/gaegeum-20-visual-spatial-puzzle-block-play.md",
+          "blog-content/gaegeum/images/gaegeum-20-1.png",
+          "blog-content/gaegeum/images/gaegeum-20-2.png"
+        ],
+        "summary": "코엔 20호(낱말 꺼내기·이름 대기 놀이) · 개금진 20호(시각 지각·공간 구성 퍼즐·블록 놀이), 허승룡 센터장·금지어/별표 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
+      },
+      {
+        "name": "톡해부 글로벌 v10 쇼츠·대표 카드·메타",
+        "commit": "1526b39",
+        "files": [
+          "promo/talkhaebu/tiktok-global-roast-v10-nexttime.mp4",
+          "promo/talkhaebu/tiktok-global-roast-v10-nexttime-mobile.mp4",
+          "promo/talkhaebu/global-v10-nexttime-card.png",
+          "promo/talkhaebu/global_roast_v10_meta.md"
+        ],
+        "summary": "「The \"Next Time It's On Me\" Diner」 41.63초·19컷(-15.4 LUFS, 모바일 4.66MB), 시점/금액 일관성(148+164+172+180=$664, 몫 $166)·free(부분 문자열 포함)/무료/통계 0건·대표 카드 육안 검수 완료."
+      }
+    ]
   }
 }
