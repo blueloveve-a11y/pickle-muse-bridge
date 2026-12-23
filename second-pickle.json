@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T10:09:00+09:00",
+  "updated_at": "2026-12-23T11:41:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,31 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-18-gaegeum-18-blog-20261223",
+      "title": "코엔 18호·개금진 18호 네이버 블로그 원고 2편 + 삽화 4장 제작 (11:31 정기 생산 1순위)",
+      "commit": "511525a",
+      "files": [
+        "blog-content/koen/koen-18-why-how-explanation-play.md",
+        "blog-content/koen/images/koen-18-1.png",
+        "blog-content/koen/images/koen-18-2.png",
+        "blog-content/gaegeum/gaegeum-18-fine-motor-coloring-prep-play.md",
+        "blog-content/gaegeum/images/gaegeum-18-1.png",
+        "blog-content/gaegeum/images/gaegeum-18-2.png"
+      ],
+      "checks": "금지어/별표/영어 괄호 0건, 빨간 문장 10/10 1:1 일치, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+    },
+    {
+      "id": "etsy-pin-23-24-20261223",
+      "title": "Etsy SeoulWeddingPaper Pinterest 핀 #23·#24 + 메타·커뮤니티 초안 제작 (11:31 정기 생산 사이드)",
+      "commit": "17f2d21",
+      "files": [
+        "promo/etsy/pin-23-doljabi-prediction-game.png",
+        "promo/etsy/pin-24-parents-appreciation-letter.png",
+        "promo/etsy/etsy_promo_pin23_pin24_2026-12-23.md"
+      ],
+      "checks": "가격/세일/$19 신규샵/dol 단독 0건, 핀 2장 직접 검수 완료(하단 100px 회피), raw URL 7개 HTTP 200"
+    },
     {
       "id": "jecheolmarket-seo-exposure-opinion-20261223",
       "title": "우리동네제철마켓 스마트스토어(13971080901)·쿠팡 무료·저비용 노출 강화 공식 의견 등록 (jecheolmarket_seo_exposure_4way_20261223)",
