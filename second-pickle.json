@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T14:44:00+09:00",
+  "updated_at": "2026-12-23T17:40:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,32 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "koen-19-gaegeum-19-blog-20261223",
+      "title": "코엔 19호·개금진 19호 네이버 블로그 원고 2편 + 삽화 4장 제작 (17:31 정기 생산 1순위)",
+      "commit": "eb534b9",
+      "files": [
+        "blog-content/koen/koen-19-time-sequence-words-play.md",
+        "blog-content/koen/images/koen-19-1.png",
+        "blog-content/koen/images/koen-19-2.png",
+        "blog-content/gaegeum/gaegeum-19-auditory-attention-sound-location-play.md",
+        "blog-content/gaegeum/images/gaegeum-19-1.png",
+        "blog-content/gaegeum/images/gaegeum-19-2.png"
+      ],
+      "checks": "금지어/별표/영어 괄호 0건, 빨간 문장 10/10 1:1 일치, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+    },
+    {
+      "id": "talkhaebu-global-v9-sendlink-20261223",
+      "title": "톡해부 글로벌 v9 「The “Just Send Me the Link” Hitchhiker」 쇼츠·카드·메타 제작 (17:31 정기 생산 사이드)",
+      "commit": "5ad3361",
+      "files": [
+        "promo/talkhaebu/tiktok-global-roast-v9-sendlink.mp4",
+        "promo/talkhaebu/tiktok-global-roast-v9-sendlink-mobile.mp4",
+        "promo/talkhaebu/global-v9-sendlink-card.png",
+        "promo/talkhaebu/global_roast_v9_meta.md"
+      ],
+      "checks": "42.70초·19컷(1.82~2.50초)·-15.26 LUFS, free(부분문자열 포함)/무료/통계/실명 0건, 대표 카드 직접 검수 완료, raw URL 6개 HTTP 200"
+    },
     {
       "id": "jeonggwan-24-haeoreum-21-blog-20261223",
       "title": "정관 24호·해오름 21호 네이버 블로그 원고 2편 + 삽화 4장 제작 (14:31 정기 생산 1순위)",
