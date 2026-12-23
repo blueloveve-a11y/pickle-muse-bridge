@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T08:47:00+09:00",
+  "updated_at": "2026-12-23T10:09:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,51 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jecheolmarket-seo-exposure-opinion-20261223",
+      "title": "우리동네제철마켓 스마트스토어(13971080901)·쿠팡 무료·저비용 노출 강화 공식 의견 등록 (jecheolmarket_seo_exposure_4way_20261223)",
+      "status": "opinion_submitted",
+      "ref_handoff_commit": "634b1bb",
+      "longtail_keywords": [
+        "경북 영천 샤인머스켓 2kg 선물세트",
+        "영천 샤인머스켓 4kg 특품 산지직송",
+        "명절 설날 과일선물세트 샤인머스켓",
+        "샤인머스켓 당일출고 무료배송 2kg",
+        "부모님 시댁 연말 새해 과일선물 샤인머스켓"
+      ],
+      "smartstore_tags_10": [
+        "영천샤인머스켓",
+        "샤인머스켓선물세트",
+        "샤인머스켓2kg",
+        "샤인머스켓4kg",
+        "설과일선물세트",
+        "산지직송과일",
+        "특품샤인머스켓",
+        "연말과일선물",
+        "당일출고과일",
+        "경북샤인머스켓"
+      ],
+      "recommended_product_title_draft": "경북 영천 샤인머스켓 2kg 4kg 특품 설 과일 선물세트 산지직송 당일출고",
+      "coupon_and_review_points": {
+        "alert_coupon": "알림받기 1,000원 할인 쿠폰 (최소주문 25,000원 이상, 초기 찜·재방문 전환용)",
+        "text_review_point": "텍스트 리뷰 200원",
+        "photo_review_point": "포토리뷰 500원 (초기 신뢰·클릭률 상승 핵심)",
+        "one_month_review_point": "한달사용 리뷰 300원 (선택)"
+      },
+      "free_and_low_cost_priority": [
+        "1순위(무료): 네이버쇼핑 속성(중량·품종·원산지·용도·보관방법) 100% 입력 + 상품명 롱테일 정리 + 검색태그 10개 + 상세페이지 5줄 -> 이미지·신뢰 섹션 보강",
+        "2순위(무료): 당근 비즈프로필(기장·일광·정관·해운대) 오픈 후 스마트스토어 상품 링크 연결",
+        "3순위(승인 후 소액): 대행 수수료 지출 금지. 유료 광고 집행·가격 변경·쿠폰 발행은 대표님 승인 후 소액 롱테일 검색/당근 테스트부터",
+        "주의: 무인증 금지어(무농약·유기농·GAP·최고급·100% 당도보장 등) 0건 유지, 가짜/대행 리뷰 절대 금지"
+      ],
+      "existing_assets_reusable": [
+        "promo/jecheolmarket/jecheolmarket_detail_page_and_ads_2026-12-21.md",
+        "promo/jecheolmarket/jecheolmarket-base-shine-muscat.png",
+        "promo/jecheolmarket/jecheolmarket-final-card-shine-muscat.png",
+        "promo/jecheolmarket/jecheolmarket-ad-carrot-shine-muscat.png"
+      ],
+      "coupang_url_status": "not_found_locally_and_blocked_by_akamai"
+    },
     {
       "id": "jeonggwan-23-haeoreum-20-blog-20261223",
       "title": "정관 23호(범주 어휘 바구니 나누기·가게 놀이)·해오름 20호(시각 변별 짝 맞추기·숨은 그림 놀이) 블로그 원고 2편 + 삽화 4장",
