@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v9-sendlink",
+    "concept": "The “Just Send Me the Link” Hitchhiker — the Trip Squad member who never searches, never compares, never books: while you open 11 tabs and Maya and Sam book the cabin and dinner, Chris types “just send me the link!” — then 12 seconds after everything is booked returns with “wait where's the doc?”, “can someone summarize?”, “what's the total?” and “did you add me?”. One single villain dissected in 4 courses: The Plan -> The Chat -> The Booking -> Talkhaebu verdict: ZERO LINKS OPENED · 100% TRIP BOOKED · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% TRIP BOOKED)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: TRIP SQUAD / CHRIS / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.2,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every trip chat has one: the just-send-the-link guy.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“JUST SEND ME THE LINK”} HITCHHIKER"
+      ],
+      "hold": 0.03
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, 9:04. The trip chat wakes up.",
+      "cap": [
+        "FRIDAY · 9:04 PM",
+        "THE TRIP CHAT {WAKES UP}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "You open eleven tabs. Chris: zero.",
+      "cap": [
+        "9:12 PM · THE SEARCH",
+        "YOU: {11 TABS} · CHRIS: 0"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "9:41. Flights. Cabin. Dinner. Booked.",
+      "cap": [
+        "FRIDAY · 9:41 PM",
+        "EVERYTHING IS {BOOKED}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "receipt1",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "Twelve seconds later, Chris is back.",
+      "cap": [
+        "12 SECONDS LATER",
+        "CHRIS IS {BACK}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "receipt2",
+      "sec": "receipt",
+      "voice": "judge",
+      "spoken": "His opening line: just send me the link!",
+      "cap": [
+        "HIS OPENING LINE:",
+        "“{JUST SEND ME THE LINK}”"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "receipt3",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "It's already booked. Chris: wait, what's the total?",
+      "cap": [
+        "YOU: “IT'S ALREADY BOOKED”",
+        "CHRIS: “{WHAT'S THE TOTAL}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math1",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Now the booking list. Line by line.",
+      "cap": [
+        "THE BOOKING LIST",
+        "TRIP TOTAL: {$1,380}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "math2",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Three forty-five each. Chris booked: nothing.",
+      "cap": [
+        "YOUR SHARE: {$345}",
+        "CHRIS BOOKED: {ZERO}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "math3",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Sent the link three times. Chris: I was gonna book tonight.",
+      "cap": [
+        "YOU: “I SENT THE LINK 3 TIMES”",
+        "CHRIS: “{I WAS GONNA BOOK TONIGHT}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math4",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Flights went up forty. Chris: so what do I owe?",
+      "cap": [
+        "YOU: “FLIGHTS WENT UP $40”",
+        "CHRIS: “{SO WHAT DO I OWE}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "math5",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "He booked zero. His share: three eighty-five.",
+      "cap": [
+        "HIS BOOKINGS vs HIS SHARE",
+        "BOOKED {$0} · OWES $385"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "math6",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Your tabs. Maya's cabin. His one line.",
+      "cap": [
+        "YOUR TABS · MAYA'S CABIN",
+        "CHRIS: {“SEND ME THE LINK”}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the just-send-me-the-link hitchhiker.",
+      "cap": [
+        "THAT'S THE",
+        "{“JUST SEND ME THE LINK”} HITCHHIKER"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero links opened.",
+      "cap": [
+        "ZERO {LINKS OPENED}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent trip booked for him.",
+      "cap": [
+        "100% [{TRIP BOOKED FOR HIM}]"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Sent Friday. His share: three eighty-five.",
+      "cap": [
+        "SENT {FRI 9:04 PM}",
+        "HIS SHARE [$385]"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Send-me-the-link hitchhiker. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“JUST SEND ME THE LINK”} HITCHHIKER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

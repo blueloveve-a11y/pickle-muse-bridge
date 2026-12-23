@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v9-sendlink",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.698,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.397,
+   "hold": 0.03,
+   "span": 2.427,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“JUST SEND ME THE LINK”} HITCHHIKER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.477,
+   "dur": 1.9421,
+   "hold": 0.15,
+   "span": 2.0921,
+   "cap": [
+    "FRIDAY · 9:04 PM",
+    "THE TRIP CHAT {WAKES UP}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.6191,
+   "dur": 2.2977,
+   "hold": 0.15,
+   "span": 2.4477,
+   "cap": [
+    "9:12 PM · THE SEARCH",
+    "YOU: {11 TABS} · CHRIS: 0"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 7.1168,
+   "dur": 2.2739,
+   "hold": 0.15,
+   "span": 2.4239,
+   "cap": [
+    "FRIDAY · 9:41 PM",
+    "EVERYTHING IS {BOOKED}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "receipt1",
+   "sec": "receipt",
+   "audio": "tts/receipt1.wav",
+   "start": 9.5907,
+   "dur": 1.7003,
+   "hold": 0.3,
+   "span": 2.0003,
+   "cap": [
+    "12 SECONDS LATER",
+    "CHRIS IS {BACK}"
+   ],
+   "line": 4
+  },
+  {
+   "id": "receipt2",
+   "sec": "receipt",
+   "audio": "tts/receipt2.wav",
+   "start": 11.641,
+   "dur": 1.5452,
+   "hold": 0.22,
+   "span": 1.7652,
+   "cap": [
+    "HIS OPENING LINE:",
+    "“{JUST SEND ME THE LINK}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "receipt3",
+   "sec": "receipt",
+   "audio": "tts/receipt3.wav",
+   "start": 13.4562,
+   "dur": 2.1063,
+   "hold": 0.25,
+   "span": 2.3563,
+   "cap": [
+    "YOU: “IT'S ALREADY BOOKED”",
+    "CHRIS: “{WHAT'S THE TOTAL}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "math1",
+   "sec": "math",
+   "audio": "tts/math1.wav",
+   "start": 15.8625,
+   "dur": 2.3029,
+   "hold": 0.1,
+   "span": 2.4029,
+   "cap": [
+    "THE BOOKING LIST",
+    "TRIP TOTAL: {$1,380}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "math2",
+   "sec": "math",
+   "audio": "tts/math2.wav",
+   "start": 18.3153,
+   "dur": 1.8925,
+   "hold": 0.2,
+   "span": 2.0925,
+   "cap": [
+    "YOUR SHARE: {$345}",
+    "CHRIS BOOKED: {ZERO}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "math3",
+   "sec": "math",
+   "audio": "tts/math3.wav",
+   "start": 20.4578,
+   "dur": 2.1137,
+   "hold": 0.25,
+   "span": 2.3637,
+   "cap": [
+    "YOU: “I SENT THE LINK 3 TIMES”",
+    "CHRIS: “{I WAS GONNA BOOK TONIGHT}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "math4",
+   "sec": "math",
+   "audio": "tts/math4.wav",
+   "start": 22.8715,
+   "dur": 1.5236,
+   "hold": 0.3,
+   "span": 1.8236,
+   "cap": [
+    "YOU: “FLIGHTS WENT UP $40”",
+    "CHRIS: “{SO WHAT DO I OWE}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "math5",
+   "sec": "math",
+   "audio": "tts/math5.wav",
+   "start": 24.7451,
+   "dur": 2.2302,
+   "hold": 0.2,
+   "span": 2.4303,
+   "cap": [
+    "HIS BOOKINGS vs HIS SHARE",
+    "BOOKED {$0} · OWES $385"
+   ],
+   "line": 11
+  },
+  {
+   "id": "math6",
+   "sec": "math",
+   "audio": "tts/math6.wav",
+   "start": 27.2254,
+   "dur": 1.8389,
+   "hold": 0.15,
+   "span": 1.9889,
+   "cap": [
+    "YOUR TABS · MAYA'S CABIN",
+    "CHRIS: {“SEND ME THE LINK”}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.2643,
+   "dur": 1.9373,
+   "hold": 0.35,
+   "span": 2.2873,
+   "cap": [
+    "THAT'S THE",
+    "{“JUST SEND ME THE LINK”} HITCHHIKER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.6016,
+   "dur": 1.1885,
+   "hold": 0.85,
+   "span": 2.0385,
+   "cap": [
+    "ZERO {LINKS OPENED}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.6902,
+   "dur": 1.2559,
+   "hold": 0.85,
+   "span": 2.1059,
+   "cap": [
+    "100% [{TRIP BOOKED FOR HIM}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.8461,
+   "dur": 1.7657,
+   "hold": 0.3,
+   "span": 2.0657,
+   "cap": [
+    "SENT {FRI 9:04 PM}",
+    "HIS SHARE [$385]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.9618,
+   "dur": 2.1283,
+   "hold": 0.3,
+   "span": 2.4283,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“JUST SEND ME THE LINK”} HITCHHIKER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.4401,
+   "dur": 0.458,
+   "hold": 0.25,
+   "span": 0.708,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.477,
+  "open2": 4.6191,
+  "open3": 7.1168,
+  "receipt1": 9.5907,
+  "receipt2": 11.641,
+  "receipt3": 13.4562,
+  "math1": 15.8625,
+  "math2": 18.3153,
+  "math3": 20.4578,
+  "math4": 22.8715,
+  "math5": 24.7451,
+  "math6": 27.2254,
+  "verdict1": 29.2643,
+  "verdict2": 31.6016,
+  "verdict3": 33.6902,
+  "verdict4": 35.8461,
+  "verdict5": 37.9618,
+  "end": 40.4401
+ }
+}
