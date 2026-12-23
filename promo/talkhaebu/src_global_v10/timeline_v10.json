@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v10-nexttime",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 41.626,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.3085,
+   "hold": 0.03,
+   "span": 2.3385,
+   "cap": [
+    "EVERY DINNER GROUP HAS ONE",
+    "THE {“NEXT TIME IT'S ON ME”} DINER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.3885,
+   "dur": 2.2524,
+   "hold": 0.1,
+   "span": 2.3524,
+   "cap": [
+    "FRIDAY · 7:30 PM",
+    "DINNER CLUB {IS ON}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.7908,
+   "dur": 2.0962,
+   "hold": 0.08,
+   "span": 2.1762,
+   "cap": [
+    "DINNER 01 · THE BILL",
+    "4 PEOPLE · {$148}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 7.0171,
+   "dur": 1.7041,
+   "hold": 0.25,
+   "span": 1.9541,
+   "cap": [
+    "YOU PAY {$148}",
+    "CHRIS: “{NEXT TIME IT'S ON ME!!}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "receipt1",
+   "sec": "receipt",
+   "audio": "tts/receipt1.wav",
+   "start": 9.0212,
+   "dur": 1.7284,
+   "hold": 0.3,
+   "span": 2.0284,
+   "cap": [
+    "DINNER 02 · 2 WEEKS LATER",
+    "CHRIS: “{TONIGHT IS ON ME}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "receipt2",
+   "sec": "receipt",
+   "audio": "tts/receipt2.wav",
+   "start": 11.0995,
+   "dur": 1.5571,
+   "hold": 0.3,
+   "span": 1.8571,
+   "cap": [
+    "HIS LINE, NIGHT TWO:",
+    "“{TONIGHT IS ON ME}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "receipt3",
+   "sec": "receipt",
+   "audio": "tts/receipt3.wav",
+   "start": 13.0066,
+   "dur": 2.1432,
+   "hold": 0.25,
+   "span": 2.3932,
+   "cap": [
+    "CHRIS: “{MY CARD'S ACTING UP}”",
+    "“CAN YOU TAP YOURS?”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "promise3",
+   "sec": "math",
+   "audio": "tts/promise3.wav",
+   "start": 15.4499,
+   "dur": 1.6829,
+   "hold": 0.3,
+   "span": 1.9829,
+   "cap": [
+    "DINNER 03 · 3 WEEKS LATER",
+    "CHRIS: “{NEXT ONE'S MY TREAT}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "promise4",
+   "sec": "math",
+   "audio": "tts/promise4.wav",
+   "start": 17.4827,
+   "dur": 2.1322,
+   "hold": 0.25,
+   "span": 2.3822,
+   "cap": [
+    "DINNER 04 · LAST FRIDAY",
+    "CHRIS: “{I FORGOT MY WALLET}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "math1",
+   "sec": "math",
+   "audio": "tts/math1.wav",
+   "start": 19.9149,
+   "dur": 1.277,
+   "hold": 0.6,
+   "span": 1.877,
+   "cap": [
+    "THE TAB · 4 DINNERS",
+    "BILLS: {$664}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "math2",
+   "sec": "math",
+   "audio": "tts/math2.wav",
+   "start": 21.8419,
+   "dur": 1.1427,
+   "hold": 0.8,
+   "span": 1.9427,
+   "cap": [
+    "CHRIS'S SHARE · UNPAID",
+    "37 + 41 + 43 + 45 = {$166}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "math3",
+   "sec": "math",
+   "audio": "tts/math3.wav",
+   "start": 23.8346,
+   "dur": 2.1353,
+   "hold": 0.22,
+   "span": 2.3553,
+   "cap": [
+    "HE PAID $0",
+    "HE OWES {$166}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "math4",
+   "sec": "math",
+   "audio": "tts/math4.wav",
+   "start": 26.2399,
+   "dur": 2.2953,
+   "hold": 0.12,
+   "span": 2.4153,
+   "cap": [
+    "YOU: “YOU SAID THAT 4 TIMES”",
+    "CHRIS: “{THIS TIME I MEAN IT}”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.7052,
+   "dur": 1.7854,
+   "hold": 0.35,
+   "span": 2.1354,
+   "cap": [
+    "THAT'S THE",
+    "{“NEXT TIME IT'S ON ME”} DINER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.8906,
+   "dur": 1.1571,
+   "hold": 0.85,
+   "span": 2.0071,
+   "cap": [
+    "ZERO {DINNERS PAID}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.9477,
+   "dur": 1.0028,
+   "hold": 0.85,
+   "span": 1.8528,
+   "cap": [
+    "100% [{NEXT TIME}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.8506,
+   "dur": 1.5098,
+   "hold": 0.3,
+   "span": 1.8098,
+   "cap": [
+    "SAID {FRI 9:52 PM}",
+    "HIS TAB [$166]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 36.7104,
+   "dur": 2.1316,
+   "hold": 0.3,
+   "span": 2.4316,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“NEXT TIME IT'S ON ME”} DINER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.192,
+   "dur": 0.6336,
+   "hold": 0.25,
+   "span": 0.8836,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.3885,
+  "open2": 4.7908,
+  "open3": 7.0171,
+  "receipt1": 9.0212,
+  "receipt2": 11.0995,
+  "receipt3": 13.0066,
+  "promise3": 15.4499,
+  "promise4": 17.4827,
+  "math1": 19.9149,
+  "math2": 21.8419,
+  "math3": 23.8346,
+  "math4": 26.2399,
+  "verdict1": 28.7052,
+  "verdict2": 30.8906,
+  "verdict3": 32.9477,
+  "verdict4": 34.8506,
+  "verdict5": 36.7104,
+  "end": 39.192
+ }
+}

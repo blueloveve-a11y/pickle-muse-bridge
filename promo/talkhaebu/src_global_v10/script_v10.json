@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v10-nexttime",
+    "concept": "The “Next Time It's on Me” Diner — the Dinner Club member who says “next time it's on me!!” after every single bill and has never once paid. Dinner 01 ($148, $37 each): you pay, Chris: “next time it's on me!!” → Dinner 02: “tonight is ON ME, order the steak” → the card declines → “can you tap yours? next time, 100%, on me” → Dinner 03: “next one's my treat, I swear” → Dinner 04: “I forgot my wallet. next time, 100%, on me” → the tab: 4 dinners $664 in bills, Chris's unpaid share 37+41+43+45 = $166, paid by Chris $0 → “you said that four times” → “this time I mean it” → Talkhaebu verdict: ZERO DINNERS PAID · 100% NEXT TIME · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% NEXT TIME)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: DINNER CLUB / CHRIS / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.4,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every dinner group has a next-time guy.",
+      "cap": [
+        "EVERY DINNER GROUP HAS ONE",
+        "THE {“NEXT TIME IT'S ON ME”} DINER"
+      ],
+      "hold": 0.03
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, seven thirty. Dinner Club is on.",
+      "cap": [
+        "FRIDAY · 7:30 PM",
+        "DINNER CLUB {IS ON}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Dinner one: four people. A hundred and forty-eight dollars.",
+      "cap": [
+        "DINNER 01 · THE BILL",
+        "4 PEOPLE · {$148}"
+      ],
+      "hold": 0.08
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "You pay the bill. Chris: next time it's on me!",
+      "cap": [
+        "YOU PAY {$148}",
+        "CHRIS: “{NEXT TIME IT'S ON ME!!}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "receipt1",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "Two weeks later. Chris: tonight is on me!",
+      "cap": [
+        "DINNER 02 · 2 WEEKS LATER",
+        "CHRIS: “{TONIGHT IS ON ME}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "receipt2",
+      "sec": "receipt",
+      "voice": "judge",
+      "spoken": "His line, night two: tonight is on me.",
+      "cap": [
+        "HIS LINE, NIGHT TWO:",
+        "“{TONIGHT IS ON ME}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "receipt3",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "Card's acting up. Tap yours? Next time, on me.",
+      "cap": [
+        "CHRIS: “{MY CARD'S ACTING UP}”",
+        "“CAN YOU TAP YOURS?”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "promise3",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Night three: next one's my treat, I swear.",
+      "cap": [
+        "DINNER 03 · 3 WEEKS LATER",
+        "CHRIS: “{NEXT ONE'S MY TREAT}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "promise4",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Night four: forgot my wallet. Next time, on me.",
+      "cap": [
+        "DINNER 04 · LAST FRIDAY",
+        "CHRIS: “{I FORGOT MY WALLET}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math1",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Four dinners. Six sixty-four.",
+      "cap": [
+        "THE TAB · 4 DINNERS",
+        "BILLS: {$664}"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "math2",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "His share. Dinner by dinner.",
+      "cap": [
+        "CHRIS'S SHARE · UNPAID",
+        "37 + 41 + 43 + 45 = {$166}"
+      ],
+      "hold": 0.8
+    },
+    {
+      "id": "math3",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "He paid zero. He owes a hundred and sixty-six.",
+      "cap": [
+        "HE PAID $0",
+        "HE OWES {$166}"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "math4",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Four times. Chris: this time I mean it.",
+      "cap": [
+        "YOU: “YOU SAID THAT 4 TIMES”",
+        "CHRIS: “{THIS TIME I MEAN IT}”"
+      ],
+      "hold": 0.12
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the next-time-it's-on-me diner.",
+      "cap": [
+        "THAT'S THE",
+        "{“NEXT TIME IT'S ON ME”} DINER"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero dinners paid.",
+      "cap": [
+        "ZERO {DINNERS PAID}"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent next time.",
+      "cap": [
+        "100% [{NEXT TIME}]"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Said Friday. A hundred sixty-six.",
+      "cap": [
+        "SAID {FRI 9:52 PM}",
+        "HIS TAB [$166]"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Next-time diner. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“NEXT TIME IT'S ON ME”} DINER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
