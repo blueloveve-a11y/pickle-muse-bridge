@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-23T11:41:00+09:00",
+  "updated_at": "2026-12-23T14:44:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -67,6 +67,32 @@
     ]
   },
   "completed_today": [
+    {
+      "id": "jeonggwan-24-haeoreum-21-blog-20261223",
+      "title": "정관 24호·해오름 21호 네이버 블로그 원고 2편 + 삽화 4장 제작 (14:31 정기 생산 1순위)",
+      "commit": "9155aa4",
+      "files": [
+        "blog-content/jeonggwan/jeonggwan-24-refusal-alternative-expression-play.md",
+        "blog-content/jeonggwan/images/jeonggwan-24-1.png",
+        "blog-content/jeonggwan/images/jeonggwan-24-2.png",
+        "blog-content/haeoreum/haeoreum-21-heavy-carrying-cooperative-play.md",
+        "blog-content/haeoreum/images/haeoreum-21-1.png",
+        "blog-content/haeoreum/images/haeoreum-21-2.png"
+      ],
+      "checks": "금지어/별표/영어 괄호 0건, 빨간 문장 10/10 1:1 일치, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+    },
+    {
+      "id": "talkhaebu-kr-v18-botaetge-20261223",
+      "title": "톡해부 국내 v18 「'나도 보탤게!!' 빌런」 쇼츠·카드·메타 제작 (14:31 정기 생산 사이드)",
+      "commit": "31a43d2",
+      "files": [
+        "promo/talkhaebu/talkhaebu-roast-v18-botaetge.mp4",
+        "promo/talkhaebu/talkhaebu-roast-v18-botaetge-mobile.mp4",
+        "promo/talkhaebu/kr-v18-botaetge-card.png",
+        "promo/talkhaebu/talkhaebu_v18_meta.md"
+      ],
+      "checks": "43.60초·21컷(1.83~2.44초)·-15.1 LUFS, 금지어(무료/공짜/talkheabu)/통계/실명 0건, 대표 카드 직접 검수 완료, raw URL 6개 HTTP 200"
+    },
     {
       "id": "koen-18-gaegeum-18-blog-20261223",
       "title": "코엔 18호·개금진 18호 네이버 블로그 원고 2편 + 삽화 4장 제작 (11:31 정기 생산 1순위)",
