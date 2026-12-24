@@ -1,0 +1,323 @@
+{
+ "name": "talkhaebu-roast-v20-ggokboja",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.0,
+ "duration": 44.028,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.715,
+   "hold": 0.15,
+   "span": 1.865,
+   "cap": [
+    "나중에 {꼭 보자!!} 외치고",
+    "연락은 {안 하는} 빌런"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 1.915,
+   "dur": 1.9815,
+   "hold": 0.05,
+   "span": 2.0315,
+   "cap": [
+    "모임 끝난 날 밤",
+    "다들 {아쉬워한다}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 3.9965,
+   "dur": 2.0584,
+   "hold": 0.05,
+   "span": 2.1084,
+   "cap": [
+    "“이번 달 안에",
+    "{꼭 보자!!}”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 6.1549,
+   "dur": 2.2305,
+   "hold": 0.05,
+   "span": 2.2805,
+   "cap": [
+    "기한은 {이번 달 안}",
+    "연락은 {지호가 먼저}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 8.4854,
+   "dur": 2.1706,
+   "hold": 0.05,
+   "span": 2.2206,
+   "cap": [
+    "다들 {기대한다}",
+    "이번 달 안에 볼 줄 알고"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 10.756,
+   "dur": 1.9797,
+   "hold": 0.05,
+   "span": 2.0297,
+   "cap": [
+    "한 달 뒤",
+    "지호는 {일이 터졌단다}"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 12.8357,
+   "dur": 2.163,
+   "hold": 0.05,
+   "span": 2.213,
+   "cap": [
+    "석 달 · 넉 달 · 여섯 달",
+    "먼저 연락은 {없다}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 15.0987,
+   "dur": 1.8613,
+   "hold": 0.05,
+   "span": 1.9113,
+   "cap": [
+    "말은 “조만간 꼭!!”",
+    "한 일은 {없음}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 17.06,
+   "dur": 2.0461,
+   "hold": 0.05,
+   "span": 2.0961,
+   "cap": [
+    "여섯 달째에도",
+    "또 {이번 달 안에} 보자고"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 19.2061,
+   "dur": 1.9796,
+   "hold": 0.05,
+   "span": 2.0296,
+   "cap": [
+    "여섯 달이 지났는데도",
+    "약속은 그대로 {이번 달 안}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 21.2858,
+   "dur": 1.6171,
+   "hold": 0.2,
+   "span": 1.8171,
+   "cap": [
+    "결국 민규가",
+    "다음 주 토요일을 {잡았다}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 23.1529,
+   "dur": 2.1437,
+   "hold": 0.05,
+   "span": 2.1937,
+   "cap": [
+    "“아 그 주만 {안 돼 ㅠ}”",
+    "“담에 꼭!!”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 25.3966,
+   "dur": 2.0448,
+   "hold": 0.05,
+   "span": 2.0948,
+   "cap": [
+    "“그럼 그다음 주는?”",
+    "“아 그때도 {안 돼ㅠㅠ}”"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 27.5414,
+   "dur": 2.4084,
+   "hold": 0.05,
+   "span": 2.4584,
+   "cap": [
+    "다음 주도 그다음 주도",
+    "다다음 주도 {안 된다}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "endt5",
+   "sec": "endtaste",
+   "audio": "tts/endt5.wav",
+   "start": 30.0498,
+   "dur": 1.695,
+   "hold": 0.15,
+   "span": 1.845,
+   "cap": [
+    "가능한 건 오직",
+    "{‘담에’} 뿐"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 31.9448,
+   "dur": 1.4879,
+   "hold": 0.3,
+   "span": 1.7879,
+   "cap": [
+    "이게 ‘꼭 보자’ 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 33.7826,
+   "dur": 1.7512,
+   "hold": 0.1,
+   "span": 1.8512,
+   "cap": [
+    "“이번 달 안에 꼭 보자”",
+    "“내가 먼저 {연락할게}”"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 35.6839,
+   "dur": 1.613,
+   "hold": 0.2,
+   "span": 1.813,
+   "cap": [
+    "그 ‘이번 달’은",
+    "이미 {여섯 달 전}"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 37.5468,
+   "dur": 2.3072,
+   "hold": 0.05,
+   "span": 2.3572,
+   "cap": [
+    "먼저 오는 연락은 없고",
+    "날짜는 전부 {안 된다}"
+   ],
+   "line": 18
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 39.954,
+   "dur": 1.7034,
+   "hold": 0.3,
+   "span": 2.0034,
+   "cap": [
+    "[톡까 판결]",
+    "‘꼭 보자’ 빌런"
+   ],
+   "line": 19
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 42.0074,
+   "dur": 1.0201,
+   "hold": 0.0,
+   "span": 1.0201,
+   "cap": [],
+   "line": 20
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 1.915,
+  "first2": 3.9965,
+  "first3": 6.1549,
+  "first4": 8.4854,
+  "mid1": 10.756,
+  "mid2": 12.8357,
+  "mid3": 15.0987,
+  "mid4": 17.06,
+  "mid5": 19.2061,
+  "endt1": 21.2858,
+  "endt2": 23.1529,
+  "endt3": 25.3966,
+  "endt4": 27.5414,
+  "endt5": 30.0498,
+  "verdict1": 31.9448,
+  "verdict2": 33.7826,
+  "verdict3": 35.6839,
+  "verdict4": 37.5468,
+  "verdict5": 39.954,
+  "end": 42.0074
+ }
+}
