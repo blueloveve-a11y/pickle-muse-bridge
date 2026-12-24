@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-24T08:52:00+09:00",
+  "updated_at": "2026-12-24T11:48:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-24 08:37 정기 배치",
+    "batch": "2026-12-24 11:37 정기 배치",
     "tracks": [
       {
-        "name": "정관 26호·해오름 23호 블로그·삽화 4장",
-        "commit": "a275a6a",
+        "name": "코엔 21호·개금진 21호 블로그·삽화 4장",
+        "commit": "94de05a",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-26-hint-guessing-inference-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-26-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-26-2.png",
-          "blog-content/haeoreum/haeoreum-23-sitting-posture-core-play.md",
-          "blog-content/haeoreum/images/haeoreum-23-1.png",
-          "blog-content/haeoreum/images/haeoreum-23-2.png"
+          "blog-content/koen/koen-21-long-sentence-keyword-play.md",
+          "blog-content/koen/images/koen-21-1.png",
+          "blog-content/koen/images/koen-21-2.png",
+          "blog-content/gaegeum/gaegeum-21-body-stop-signal-speed-play.md",
+          "blog-content/gaegeum/images/gaegeum-21-1.png",
+          "blog-content/gaegeum/images/gaegeum-21-2.png"
         ],
-        "summary": "정관 26호(상황 추론·짐작 말놀이) · 해오름 23호(몸통 안정·앉는 자세 놀이), 허승룡 원장·금지어/별표 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
+        "summary": "코엔 21호(긴 문장 핵심어 잡기 놀이) · 개금진 21호(몸 멈춤 신호·속도 조절 자기조절 놀이), 허승룡 센터장·진료 연계/원장/별표 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v19 쇼츠·대표 카드·메타",
-        "commit": "401c1df",
+        "name": "Etsy 핀 #27·#28 홍보 초안",
+        "commit": "e090b53",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v19-chaldap.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v19-chaldap-mobile.mp4",
-          "promo/talkhaebu/kr-v19-chaldap-card.png",
-          "promo/talkhaebu/talkhaebu_v19_meta.md"
+          "promo/etsy/pin-27-bilingual-wedding-program-table-signs.png",
+          "promo/etsy/pin-28-korean-family-celebration-planning-timeline.png",
+          "promo/etsy/etsy_promo_pin27_pin28_2026-12-24.md"
         ],
-        "summary": "「‘딴 방 칼답’ 빌런」 44.17초·21컷(-14.8 LUFS, 모바일 4.81MB), 시점/용어 일관성 통과·무료/공짜/통계/talkheabu 0건·대표 카드 육안 검수 완료."
+        "summary": "핀 #27(한영 결혼식 식순지·테이블/웰컴 사인) · 핀 #28(백일·돌잔치·환갑·폐백 Paebaek/Pyebaek 준비 타임라인) + SEO 태그 13개·커뮤니티 초안 2종, 금지어 0건·하단 100px 회피·육안 검수 완료."
       }
     ]
   }
