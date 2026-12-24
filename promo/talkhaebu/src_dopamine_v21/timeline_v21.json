@@ -1,0 +1,323 @@
+{
+ "name": "talkhaebu-roast-v21-eodiya",
+ "tempo": 1.22,
+ "gap": 0.05,
+ "tail": 1.0,
+ "duration": 44.408,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "first",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.8318,
+   "hold": 0.1,
+   "span": 1.9318,
+   "cap": [
+    "다들 {어디야?} 물어놓고",
+    "정작 본인은 {아직 집}"
+   ],
+   "line": 0
+  },
+  {
+   "id": "first1",
+   "sec": "first",
+   "audio": "tts/first1.wav",
+   "start": 1.9818,
+   "dur": 1.8539,
+   "hold": 0.05,
+   "span": 1.9039,
+   "cap": [
+    "약속 30분 전",
+    "다들 {출발한다}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "first2",
+   "sec": "first",
+   "audio": "tts/first2.wav",
+   "start": 3.9357,
+   "dur": 1.7232,
+   "hold": 0.05,
+   "span": 1.7732,
+   "cap": [
+    "그때 준서가 묻는다",
+    "“다들 {어디야?}”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "first3",
+   "sec": "first",
+   "audio": "tts/first3.wav",
+   "start": 5.7589,
+   "dur": 2.1013,
+   "hold": 0.05,
+   "span": 2.1513,
+   "cap": [
+    "위치는 {아직 집}",
+    "상태는 {침대 위}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "first4",
+   "sec": "first",
+   "audio": "tts/first4.wav",
+   "start": 7.9602,
+   "dur": 2.1765,
+   "hold": 0.05,
+   "span": 2.2265,
+   "cap": [
+    "“나도 지금 {나가려고ㅋㅋ}”",
+    "“거의 다 {왔어!!}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mid1",
+   "sec": "mid",
+   "audio": "tts/mid1.wav",
+   "start": 10.2367,
+   "dur": 2.2886,
+   "hold": 0.05,
+   "span": 2.3386,
+   "cap": [
+    "약속 10분 전",
+    "또 “다들 {어디야?}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mid2",
+   "sec": "mid",
+   "audio": "tts/mid2.wav",
+   "start": 12.6253,
+   "dur": 1.755,
+   "hold": 0.05,
+   "span": 1.805,
+   "cap": [
+    "약속 10분 전에야",
+    "겨우 {일어났다}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mid3",
+   "sec": "mid",
+   "audio": "tts/mid3.wav",
+   "start": 14.4803,
+   "dur": 2.0467,
+   "hold": 0.05,
+   "span": 2.0967,
+   "cap": [
+    "말은 “거의 다 왔어!!”",
+    "한 일은 {이제 기상}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mid4",
+   "sec": "mid",
+   "audio": "tts/mid4.wav",
+   "start": 16.627,
+   "dur": 2.213,
+   "hold": 0.05,
+   "span": 2.263,
+   "cap": [
+    "약속 시간",
+    "여전히 “다들 {어디야?}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mid5",
+   "sec": "mid",
+   "audio": "tts/mid5.wav",
+   "start": 18.94,
+   "dur": 2.137,
+   "hold": 0.05,
+   "span": 2.187,
+   "cap": [
+    "셋은 {가게 안}",
+    "준서는 {아직 집}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "endt1",
+   "sec": "endtaste",
+   "audio": "tts/endt1.wav",
+   "start": 21.1769,
+   "dur": 2.2195,
+   "hold": 0.1,
+   "span": 2.3195,
+   "cap": [
+    "약속 30분 지남",
+    "또 “다들 {어디야?}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "endt2",
+   "sec": "endtaste",
+   "audio": "tts/endt2.wav",
+   "start": 23.5464,
+   "dur": 1.703,
+   "hold": 0.1,
+   "span": 1.803,
+   "cap": [
+    "“나 지금 {막 나왔어!!}”",
+    "다들은 그새 {2차}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "endt3",
+   "sec": "endtaste",
+   "audio": "tts/endt3.wav",
+   "start": 25.3994,
+   "dur": 2.171,
+   "hold": 0.05,
+   "span": 2.221,
+   "cap": [
+    "준서가 도착했더니",
+    "다들은 이미 {2차}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "endt4",
+   "sec": "endtaste",
+   "audio": "tts/endt4.wav",
+   "start": 27.6704,
+   "dur": 2.3074,
+   "hold": 0.05,
+   "span": 2.3574,
+   "cap": [
+    "다들은 {2차}",
+    "준서는 {1차}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "endt5",
+   "sec": "endtaste",
+   "audio": "tts/endt5.wav",
+   "start": 30.0778,
+   "dur": 1.849,
+   "hold": 0.15,
+   "span": 1.999,
+   "cap": [
+    "집 → 침대 → 샤워",
+    "그리고 {1차 도착}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 32.1268,
+   "dur": 2.0457,
+   "hold": 0.2,
+   "span": 2.2457,
+   "cap": [
+    "이게 ‘다들 어디야?’ 빌런의",
+    "{진짜 정체}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 34.4225,
+   "dur": 1.8037,
+   "hold": 0.1,
+   "span": 1.9038,
+   "cap": [
+    "“나도 지금 {나가려고ㅋㅋ}”",
+    "“거의 다 {왔어!!}”"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 36.3763,
+   "dur": 1.6258,
+   "hold": 0.15,
+   "span": 1.7758,
+   "cap": [
+    "그 ‘거의 다 왔어’는",
+    "이미 {집이었다}"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 38.2021,
+   "dur": 2.1063,
+   "hold": 0.05,
+   "span": 2.1563,
+   "cap": [
+    "묻는 건 “다들 {어디야?}”",
+    "정작 본인은 {아직 집}"
+   ],
+   "line": 18
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 40.4084,
+   "dur": 1.7274,
+   "hold": 0.25,
+   "span": 1.9774,
+   "cap": [
+    "[톡까 판결]",
+    "‘다들 어디야?’ 빌런"
+   ],
+   "line": 19
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 42.4359,
+   "dur": 0.972,
+   "hold": 0.0,
+   "span": 0.972,
+   "cap": [],
+   "line": 20
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "first1": 1.9818,
+  "first2": 3.9357,
+  "first3": 5.7589,
+  "first4": 7.9602,
+  "mid1": 10.2367,
+  "mid2": 12.6253,
+  "mid3": 14.4803,
+  "mid4": 16.627,
+  "mid5": 18.94,
+  "endt1": 21.1769,
+  "endt2": 23.5464,
+  "endt3": 25.3994,
+  "endt4": 27.6704,
+  "endt5": 30.0778,
+  "verdict1": 32.1268,
+  "verdict2": 34.4225,
+  "verdict3": 36.3763,
+  "verdict4": 38.2021,
+  "verdict5": 40.4084,
+  "end": 42.4359
+ }
+}
