@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v11-quickfavor",
+    "concept": "The “Quick Favor” Lurker — the Saturday Crew member who is silent for 4 months, comes back online at 8:47 PM with “HEY GUYS!! long time no see!!”, then asks a “quick favor”: vote for his cousin's photo contest once a day for 30 days, and share it with 5 friends. Everyone votes, Dave says thanks and vanishes for 4 more months. 4 months later Maya asks “can you help me move saturday?” → READ 9:12 PM · NO REPLY. 3 weeks later Dave is back: “HEY GUYS!! quick favor!!” → “NO.” → seen, no reply. Ledger: 8 months silent · 2 returns · 2 favors · 0 help. Talkhaebu verdict: SILENT 8 MONTHS · 100% FAVORS · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% FAVORS)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: SATURDAY CREW / DAVE / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.4,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has a quick-favor lurker.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“QUICK FAVOR”} LURKER"
+      ],
+      "hold": 0.03
+    },
+    {
+      "id": "open1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Saturday Crew. Dead silent for four months.",
+      "cap": [
+        "SATURDAY CREW · 5 FRIENDS",
+        "SILENT FOR {4 MONTHS}"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "open2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Then Dave comes back online.",
+      "cap": [
+        "TODAY · 8:47 PM",
+        "DAVE IS {BACK ONLINE}"
+      ],
+      "hold": 0.38
+    },
+    {
+      "id": "open3",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Hey guys! Long time no see!",
+      "cap": [
+        "“{HEY GUYS!!}”",
+        "“LONG TIME NO SEE!!”"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "favor1",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "Quick favor. My cousin's in a photo contest.",
+      "cap": [
+        "DAVE: “{QUICK FAVOR!!}”",
+        "“MY COUSIN'S IN A PHOTO CONTEST”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "favor2",
+      "sec": "receipt",
+      "voice": "judge",
+      "spoken": "It takes two seconds. For thirty days straight.",
+      "cap": [
+        "DAVE: “{IT TAKES 2 SECONDS}”",
+        "“FOR {30 DAYS} STRAIGHT”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "favor3",
+      "sec": "receipt",
+      "voice": "main",
+      "spoken": "And share it with five friends. He'll thank you after.",
+      "cap": [
+        "“AND SHARE IT WITH {5 FRIENDS}”",
+        "“{I'LL THANK YOU AFTER!!}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "favor4",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Thirty votes. Five friends. One minute.",
+      "cap": [
+        "THE {“QUICK”} FAVOR",
+        "30 VOTES · 5 SHARES · {60 SEC}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "math1",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "You vote. Dave says thanks — then vanishes.",
+      "cap": [
+        "THE NEXT MORNING · YOU VOTE",
+        "“{THANK YOU GUYS!!}” → {GONE}"
+      ],
+      "hold": 0.12
+    },
+    {
+      "id": "math2",
+      "sec": "math",
+      "voice": "main",
+      "spoken": "Four months later, Maya asks for help.",
+      "cap": [
+        "4 MONTHS LATER: “{CAN YOU HELP ME MOVE?}”",
+        "READ 9:12 PM · [{NO REPLY}]"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "math3",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Three weeks later: hey guys, quick favor.",
+      "cap": [
+        "3 WEEKS LATER",
+        "“{HEY GUYS!! QUICK FAVOR}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "math4",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "Eight months silent. Two favors. Zero help.",
+      "cap": [
+        "DAVE'S YEAR IN THE CHAT",
+        "8 MONTHS SILENT · 2 FAVORS · {0 HELP}"
+      ],
+      "hold": 0.08
+    },
+    {
+      "id": "math5",
+      "sec": "math",
+      "voice": "judge",
+      "spoken": "He asked twice. He gave zero help.",
+      "cap": [
+        "HE ASKED {2 FAVORS}",
+        "HE GAVE [{0 HELP}]"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the quick-favor lurker.",
+      "cap": [
+        "THAT'S THE",
+        "{“QUICK FAVOR”} LURKER"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Eight months of silence.",
+      "cap": [
+        "SILENT {8 MONTHS}"
+      ],
+      "hold": 0.8
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "A hundred percent favors.",
+      "cap": [
+        "100% [{FAVORS}]"
+      ],
+      "hold": 0.85
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Seen at nine twelve. Reply: never.",
+      "cap": [
+        "MAYA ASKED: {SEEN 9:12 PM}",
+        "REPLY: [{NEVER}]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Quick-favor lurker. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“QUICK FAVOR”} LURKER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

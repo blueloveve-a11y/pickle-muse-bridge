@@ -1,0 +1,291 @@
+{
+ "name": "tiktok-global-roast-v11-quickfavor",
+ "tempo": 1.2385,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 41.485,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.2422,
+   "hold": 0.03,
+   "span": 2.2722,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“QUICK FAVOR”} LURKER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "open1",
+   "sec": "open",
+   "audio": "tts/open1.wav",
+   "start": 2.3222,
+   "dur": 2.2686,
+   "hold": 0.1,
+   "span": 2.3686,
+   "cap": [
+    "SATURDAY CREW · 5 FRIENDS",
+    "SILENT FOR {4 MONTHS}"
+   ],
+   "line": 1
+  },
+  {
+   "id": "open2",
+   "sec": "open",
+   "audio": "tts/open2.wav",
+   "start": 4.7408,
+   "dur": 1.4367,
+   "hold": 0.38,
+   "span": 1.8167,
+   "cap": [
+    "TODAY · 8:47 PM",
+    "DAVE IS {BACK ONLINE}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "open3",
+   "sec": "open",
+   "audio": "tts/open3.wav",
+   "start": 6.6075,
+   "dur": 1.4401,
+   "hold": 0.4,
+   "span": 1.8401,
+   "cap": [
+    "“{HEY GUYS!!}”",
+    "“LONG TIME NO SEE!!”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "favor1",
+   "sec": "receipt",
+   "audio": "tts/favor1.wav",
+   "start": 8.4976,
+   "dur": 1.9589,
+   "hold": 0.3,
+   "span": 2.2589,
+   "cap": [
+    "DAVE: “{QUICK FAVOR!!}”",
+    "“MY COUSIN'S IN A PHOTO CONTEST”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "favor2",
+   "sec": "receipt",
+   "audio": "tts/favor2.wav",
+   "start": 10.8066,
+   "dur": 1.9478,
+   "hold": 0.3,
+   "span": 2.2478,
+   "cap": [
+    "DAVE: “{IT TAKES 2 SECONDS}”",
+    "“FOR {30 DAYS} STRAIGHT”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "favor3",
+   "sec": "receipt",
+   "audio": "tts/favor3.wav",
+   "start": 13.1044,
+   "dur": 1.9686,
+   "hold": 0.25,
+   "span": 2.2186,
+   "cap": [
+    "“AND SHARE IT WITH {5 FRIENDS}”",
+    "“{I'LL THANK YOU AFTER!!}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "favor4",
+   "sec": "math",
+   "audio": "tts/favor4.wav",
+   "start": 15.373,
+   "dur": 1.8368,
+   "hold": 0.3,
+   "span": 2.1368,
+   "cap": [
+    "THE {“QUICK”} FAVOR",
+    "30 VOTES · 5 SHARES · {60 SEC}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "math1",
+   "sec": "math",
+   "audio": "tts/math1.wav",
+   "start": 17.5598,
+   "dur": 2.2038,
+   "hold": 0.12,
+   "span": 2.3238,
+   "cap": [
+    "THE NEXT MORNING · YOU VOTE",
+    "“{THANK YOU GUYS!!}” → {GONE}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "math2",
+   "sec": "math",
+   "audio": "tts/math2.wav",
+   "start": 19.9336,
+   "dur": 1.79,
+   "hold": 0.45,
+   "span": 2.24,
+   "cap": [
+    "4 MONTHS LATER: “{CAN YOU HELP ME MOVE?}”",
+    "READ 9:12 PM · [{NO REPLY}]"
+   ],
+   "line": 9
+  },
+  {
+   "id": "math3",
+   "sec": "math",
+   "audio": "tts/math3.wav",
+   "start": 22.2236,
+   "dur": 1.6641,
+   "hold": 0.25,
+   "span": 1.9141,
+   "cap": [
+    "3 WEEKS LATER",
+    "“{HEY GUYS!! QUICK FAVOR}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "math4",
+   "sec": "math",
+   "audio": "tts/math4.wav",
+   "start": 24.1877,
+   "dur": 2.2288,
+   "hold": 0.08,
+   "span": 2.3088,
+   "cap": [
+    "DAVE'S YEAR IN THE CHAT",
+    "8 MONTHS SILENT · 2 FAVORS · {0 HELP}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "math5",
+   "sec": "math",
+   "audio": "tts/math5.wav",
+   "start": 26.5466,
+   "dur": 1.6728,
+   "hold": 0.2,
+   "span": 1.8728,
+   "cap": [
+    "HE ASKED {2 FAVORS}",
+    "HE GAVE [{0 HELP}]"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.4694,
+   "dur": 1.3844,
+   "hold": 0.4,
+   "span": 1.7844,
+   "cap": [
+    "THAT'S THE",
+    "{“QUICK FAVOR”} LURKER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.3038,
+   "dur": 1.4885,
+   "hold": 0.8,
+   "span": 2.2885,
+   "cap": [
+    "SILENT {8 MONTHS}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.6423,
+   "dur": 0.9417,
+   "hold": 0.85,
+   "span": 1.7917,
+   "cap": [
+    "100% [{FAVORS}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.484,
+   "dur": 2.1442,
+   "hold": 0.25,
+   "span": 2.3942,
+   "cap": [
+    "MAYA ASKED: {SEEN 9:12 PM}",
+    "REPLY: [{NEVER}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 36.9282,
+   "dur": 1.8972,
+   "hold": 0.3,
+   "span": 2.1972,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“QUICK FAVOR”} LURKER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.1754,
+   "dur": 0.51,
+   "hold": 0.25,
+   "span": 0.76,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "open1": 2.3222,
+  "open2": 4.7408,
+  "open3": 6.6075,
+  "favor1": 8.4976,
+  "favor2": 10.8066,
+  "favor3": 13.1044,
+  "favor4": 15.373,
+  "math1": 17.5598,
+  "math2": 19.9336,
+  "math3": 22.2236,
+  "math4": 24.1877,
+  "math5": 26.5466,
+  "verdict1": 28.4694,
+  "verdict2": 30.3038,
+  "verdict3": 32.6423,
+  "verdict4": 34.484,
+  "verdict5": 36.9282,
+  "end": 39.1754
+ }
+}
