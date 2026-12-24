@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v12-bringsomething",
+    "concept": "The “I'll Bring Something” Empty-Hander — in the fictional Game Night (6 friends) group chat, Jake declares every month at Friday 9:04 PM: “don't worry guys!! I'll bring something good!!” → “trust me — it's gourmet”. Saturday 7:02 PM the doorbell rings: he arrives with exactly one bag of ice from the corner store, and the good stuff was sold out. One month later, Friday 9:04 PM: word for word. Game nights 3–7: one bag of ice each. Night 8: “Jake. please. just bring yourself.” → “I got ice!!” — the host already has 7 bags of ice. Ledger: 8 game nights · 8 promises · 8 bags of ice · 0 snacks. Talkhaebu verdict: 8 GAME NIGHTS · 8 BAGS OF ICE · 0 SNACKS · 100% ICE · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% ICE)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: GAME NIGHT / JAKE / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 42.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has an empty-hander.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“I'LL BRING SOMETHING”} EMPTY-HANDER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "promise1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, nine oh four. Jake makes a promise.",
+      "cap": [
+        "FRIDAY · 9:04 PM",
+        "JAKE: “{I'LL BRING SOMETHING GOOD!!}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "promise2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Don't worry guys! I'll bring something good!",
+      "cap": [
+        "JAKE · FRIDAY · 9:04 PM",
+        "“{I'LL BRING SOMETHING GOOD!!}”"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "promise3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Trust me, he says. It's gourmet.",
+      "cap": [
+        "MAYA: “WHAT ARE YOU BRINGING?”",
+        "JAKE: “{TRUST ME — IT'S GOURMET}”"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "arrive1",
+      "sec": "arrive",
+      "voice": "main",
+      "spoken": "Saturday, seven oh two. The doorbell rings.",
+      "cap": [
+        "SATURDAY · 7:02 PM",
+        "THE DOORBELL RINGS"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "arrive2",
+      "sec": "arrive",
+      "voice": "judge",
+      "spoken": "One bag of ice. From the corner store.",
+      "cap": [
+        "SATURDAY · 7:02 PM",
+        "1 {BAG OF ICE} · {0 SNACKS}"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "arrive3",
+      "sec": "arrive",
+      "voice": "main",
+      "spoken": "The good stuff, he says, was sold out.",
+      "cap": [
+        "JAKE: “{I GOT ICE!!}”",
+        "“THE GOOD STUFF WAS {SOLD OUT}”"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "arrive4",
+      "sec": "arrive",
+      "voice": "judge",
+      "spoken": "Promised: something good. Delivered: ice.",
+      "cap": [
+        "PROMISED: {SOMETHING GOOD}",
+        "DELIVERED: [{1 BAG OF ICE}]"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "rerun1",
+      "sec": "rerun",
+      "voice": "main",
+      "spoken": "One month later. Friday, nine oh four.",
+      "cap": [
+        "1 MONTH LATER · FRIDAY 9:04 PM",
+        "JAKE: “{I'LL BRING SOMETHING GOOD!!}”"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "rerun3",
+      "sec": "rerun",
+      "voice": "main",
+      "spoken": "Bag number two. Still no snacks.",
+      "cap": [
+        "SATURDAY · 7:02 PM",
+        "JAKE: “{I GOT ICE!!}” · AGAIN"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "rerun4",
+      "sec": "rerun",
+      "voice": "main",
+      "spoken": "Nights three to seven. One bag of ice.",
+      "cap": [
+        "GAME NIGHTS 3–7",
+        "1 {BAG OF ICE} · EVERY. SINGLE. TIME."
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "rerun5",
+      "sec": "rerun",
+      "voice": "main",
+      "spoken": "Night eight. He says it again. Nobody blinks.",
+      "cap": [
+        "GAME NIGHT 8 · FRIDAY 9:04 PM",
+        "“{I'LL BRING SOMETHING GOOD!!}” — AGAIN"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "rerun6",
+      "sec": "rerun",
+      "voice": "judge",
+      "spoken": "Eight nights. Eight bags of ice.",
+      "cap": [
+        "JAKE'S POTLUCK LEDGER",
+        "8 BAGS OF ICE · {0 SNACKS}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the I'll-bring-something empty-hander.",
+      "cap": [
+        "THAT'S THE",
+        "{“I'LL BRING SOMETHING”} EMPTY-HANDER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Eight game nights. Eight bags of ice.",
+      "cap": [
+        "8 GAME NIGHTS",
+        "8 {BAGS OF ICE}"
+      ],
+      "hold": 0.44
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero snacks. One hundred percent ice.",
+      "cap": [
+        "0 [{SNACKS}]",
+        "100% {ICE}"
+      ],
+      "hold": 0.36
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Friday, something good. Saturday, ice.",
+      "cap": [
+        "FRI 9:04 PM: “{SOMETHING GOOD}”",
+        "SAT 7:02 PM: [{“I GOT ICE!!”}]"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Empty-hander. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“I'LL BRING SOMETHING”} EMPTY-HANDER"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

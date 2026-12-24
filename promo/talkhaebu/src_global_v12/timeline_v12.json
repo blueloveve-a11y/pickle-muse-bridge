@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v12-bringsomething",
+ "tempo": 1.2112,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.637,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.6753,
+   "hold": 0.3,
+   "span": 1.9753,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“I'LL BRING SOMETHING”} EMPTY-HANDER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "promise1",
+   "sec": "open",
+   "audio": "tts/promise1.wav",
+   "start": 2.0253,
+   "dur": 1.9501,
+   "hold": 0.15,
+   "span": 2.1001,
+   "cap": [
+    "FRIDAY · 9:04 PM",
+    "JAKE: “{I'LL BRING SOMETHING GOOD!!}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "promise2",
+   "sec": "open",
+   "audio": "tts/promise2.wav",
+   "start": 4.1754,
+   "dur": 1.2748,
+   "hold": 0.55,
+   "span": 1.8248,
+   "cap": [
+    "JAKE · FRIDAY · 9:04 PM",
+    "“{I'LL BRING SOMETHING GOOD!!}”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "promise3",
+   "sec": "open",
+   "audio": "tts/promise3.wav",
+   "start": 6.0502,
+   "dur": 1.7261,
+   "hold": 0.4,
+   "span": 2.1261,
+   "cap": [
+    "MAYA: “WHAT ARE YOU BRINGING?”",
+    "JAKE: “{TRUST ME — IT'S GOURMET}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "arrive1",
+   "sec": "arrive",
+   "audio": "tts/arrive1.wav",
+   "start": 8.2263,
+   "dur": 1.8238,
+   "hold": 0.2,
+   "span": 2.0238,
+   "cap": [
+    "SATURDAY · 7:02 PM",
+    "THE DOORBELL RINGS"
+   ],
+   "line": 4
+  },
+  {
+   "id": "arrive2",
+   "sec": "arrive",
+   "audio": "tts/arrive2.wav",
+   "start": 10.3001,
+   "dur": 1.8006,
+   "hold": 0.45,
+   "span": 2.2506,
+   "cap": [
+    "SATURDAY · 7:02 PM",
+    "1 {BAG OF ICE} · {0 SNACKS}"
+   ],
+   "line": 5
+  },
+  {
+   "id": "arrive3",
+   "sec": "arrive",
+   "audio": "tts/arrive3.wav",
+   "start": 12.6008,
+   "dur": 2.1902,
+   "hold": 0.22,
+   "span": 2.4102,
+   "cap": [
+    "JAKE: “{I GOT ICE!!}”",
+    "“THE GOOD STUFF WAS {SOLD OUT}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "arrive4",
+   "sec": "arrive",
+   "audio": "tts/arrive4.wav",
+   "start": 15.0609,
+   "dur": 1.9951,
+   "hold": 0.2,
+   "span": 2.1951,
+   "cap": [
+    "PROMISED: {SOMETHING GOOD}",
+    "DELIVERED: [{1 BAG OF ICE}]"
+   ],
+   "line": 7
+  },
+  {
+   "id": "rerun1",
+   "sec": "rerun",
+   "audio": "tts/rerun1.wav",
+   "start": 17.3061,
+   "dur": 1.7412,
+   "hold": 0.35,
+   "span": 2.0912,
+   "cap": [
+    "1 MONTH LATER · FRIDAY 9:04 PM",
+    "JAKE: “{I'LL BRING SOMETHING GOOD!!}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "rerun3",
+   "sec": "rerun",
+   "audio": "tts/rerun3.wav",
+   "start": 19.4473,
+   "dur": 2.1018,
+   "hold": 0.3,
+   "span": 2.4018,
+   "cap": [
+    "SATURDAY · 7:02 PM",
+    "JAKE: “{I GOT ICE!!}” · AGAIN"
+   ],
+   "line": 9
+  },
+  {
+   "id": "rerun4",
+   "sec": "rerun",
+   "audio": "tts/rerun4.wav",
+   "start": 21.8991,
+   "dur": 2.2259,
+   "hold": 0.2,
+   "span": 2.4259,
+   "cap": [
+    "GAME NIGHTS 3–7",
+    "1 {BAG OF ICE} · EVERY. SINGLE. TIME."
+   ],
+   "line": 10
+  },
+  {
+   "id": "rerun5",
+   "sec": "rerun",
+   "audio": "tts/rerun5.wav",
+   "start": 24.375,
+   "dur": 2.3004,
+   "hold": 0.1,
+   "span": 2.4004,
+   "cap": [
+    "GAME NIGHT 8 · FRIDAY 9:04 PM",
+    "“{I'LL BRING SOMETHING GOOD!!}” — AGAIN"
+   ],
+   "line": 11
+  },
+  {
+   "id": "rerun6",
+   "sec": "rerun",
+   "audio": "tts/rerun6.wav",
+   "start": 26.8253,
+   "dur": 1.3786,
+   "hold": 0.4,
+   "span": 1.7786,
+   "cap": [
+    "JAKE'S POTLUCK LEDGER",
+    "8 BAGS OF ICE · {0 SNACKS}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.6539,
+   "dur": 1.893,
+   "hold": 0.3,
+   "span": 2.193,
+   "cap": [
+    "THAT'S THE",
+    "{“I'LL BRING SOMETHING”} EMPTY-HANDER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.897,
+   "dur": 1.9717,
+   "hold": 0.44,
+   "span": 2.4117,
+   "cap": [
+    "8 GAME NIGHTS",
+    "8 {BAGS OF ICE}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.3587,
+   "dur": 2.0576,
+   "hold": 0.36,
+   "span": 2.4176,
+   "cap": [
+    "0 [{SNACKS}]",
+    "100% {ICE}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.8263,
+   "dur": 1.796,
+   "hold": 0.4,
+   "span": 2.196,
+   "cap": [
+    "FRI 9:04 PM: “{SOMETHING GOOD}”",
+    "SAT 7:02 PM: [{“I GOT ICE!!”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.0724,
+   "dur": 1.6684,
+   "hold": 0.4,
+   "span": 2.0684,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“I'LL BRING SOMETHING”} EMPTY-HANDER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.1907,
+   "dur": 0.6459,
+   "hold": 0.25,
+   "span": 0.8959,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "promise1": 2.0253,
+  "promise2": 4.1754,
+  "promise3": 6.0502,
+  "arrive1": 8.2263,
+  "arrive2": 10.3001,
+  "arrive3": 12.6008,
+  "arrive4": 15.0609,
+  "rerun1": 17.3061,
+  "rerun3": 19.4473,
+  "rerun4": 21.8991,
+  "rerun5": 24.375,
+  "rerun6": 26.8253,
+  "verdict1": 28.6539,
+  "verdict2": 30.897,
+  "verdict3": 33.3587,
+  "verdict4": 35.8263,
+  "verdict5": 38.0724,
+  "end": 40.1907
+ }
+}
