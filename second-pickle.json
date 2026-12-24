@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-24T20:45:00+09:00",
+  "updated_at": "2026-12-25T02:28:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,30 +2868,31 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-24 20:37 정기 배치",
+    "batch": "2026-12-25 02:08 정기 배치",
     "tracks": [
       {
-        "name": "정관 28호·해오름 25호 블로그·삽화 4장",
-        "commit": "42c0d76",
+        "name": "코엔 23호·개금진 23호 블로그·삽화 4장",
+        "commit": "4d1da95",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-28-repeated-questions-check-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-28-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-28-2.png",
-          "blog-content/haeoreum/haeoreum-25-pouring-scooping-wrist-play.md",
-          "blog-content/haeoreum/images/haeoreum-25-1.png",
-          "blog-content/haeoreum/images/haeoreum-25-2.png"
+          "blog-content/koen/koen-23-what-if-prediction-play.md",
+          "blog-content/koen/images/koen-23-1.png",
+          "blog-content/koen/images/koen-23-2.png",
+          "blog-content/gaegeum/gaegeum-23-tactile-discrimination-play.md",
+          "blog-content/gaegeum/images/gaegeum-23-1.png",
+          "blog-content/gaegeum/images/gaegeum-23-2.png"
         ],
-        "summary": "정관 28호(반복·확인 질문 그림 확인판·타이머 5분 놀이) · 해오름 25호(손목 회전·양손 보조 콩 옮기기·스펀지 짜기·물 붓기 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
+        "summary": "코엔 23호(만약 ~라면? 가정·예측 말놀이) · 개금진 23호(손끝 촉각 변별: 천 조각 짝 찾기·만져 보는 상자·알갱이 주머니·등 그림), 허승룡 센터장·진료 연계/원장/별표 0건·빨간 문장 10/10·GEO 3대·22호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "Etsy 핀 #29·#30 홍보 초안",
-        "commit": "6e455c1",
+        "name": "톡해부 글로벌 v12 쇼츠·카드·메타",
+        "commit": "c2a2f58",
         "files": [
-          "promo/etsy/pin-29-bilingual-seating-chart-escort-cards.png",
-          "promo/etsy/pin-30-bilingual-doljanchi-baekil-invitation.png",
-          "promo/etsy/etsy_promo_pin29_pin30_2026-12-24.md"
+          "promo/talkhaebu/tiktok-global-roast-v12-bringsomething.mp4",
+          "promo/talkhaebu/tiktok-global-roast-v12-bringsomething-mobile.mp4",
+          "promo/talkhaebu/global-v12-bringsomething-card.png",
+          "promo/talkhaebu/global_roast_v12_meta.md"
         ],
-        "summary": "핀 #29 한영 좌석 배치표·에스코트 카드, 핀 #30 돌잔치·백일 한영 초대장·감사 카드(1000×1500, No Canva 강조, $19/dol 단독/가격/세일/축의 0건, 하단 100px 오버레이 회피) + SEO 태그 13개·Reddit/Facebook 초안 2종·육안 검수 완료."
+        "summary": "The 'I'll Bring Something' Empty-Hander (42.64초, 19컷 1.83~2.48초, -15.3 LUFS, 모바일 4.77MB). 8 nights · 8 bags of ice · 0 snacks 단일 결, 금지어(free/무료/talkheabu/통계/실명) 0건·대표 카드·접견시트 육안 검수 완료."
       }
     ]
   }
