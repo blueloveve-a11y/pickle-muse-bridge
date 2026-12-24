@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-24T17:55:00+09:00",
+  "updated_at": "2026-12-24T20:45:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-24 17:37 정기 배치",
+    "batch": "2026-12-24 20:37 정기 배치",
     "tracks": [
       {
-        "name": "코엔 22호·개금진 22호 블로그·삽화 4장",
-        "commit": "6928812",
+        "name": "정관 28호·해오름 25호 블로그·삽화 4장",
+        "commit": "42c0d76",
         "files": [
-          "blog-content/koen/koen-22-spatial-position-words-play.md",
-          "blog-content/koen/images/koen-22-1.png",
-          "blog-content/koen/images/koen-22-2.png",
-          "blog-content/gaegeum/gaegeum-22-interoception-body-signal-play.md",
-          "blog-content/gaegeum/images/gaegeum-22-1.png",
-          "blog-content/gaegeum/images/gaegeum-22-2.png"
+          "blog-content/jeonggwan/jeonggwan-28-repeated-questions-check-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-28-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-28-2.png",
+          "blog-content/haeoreum/haeoreum-25-pouring-scooping-wrist-play.md",
+          "blog-content/haeoreum/images/haeoreum-25-1.png",
+          "blog-content/haeoreum/images/haeoreum-25-2.png"
         ],
-        "summary": "코엔 22호(위·아래·안·밖·옆 위치 낱말 공간 언어 놀이) · 개금진 22호(배고픔·목마름·화장실·온도·아픔 내수용 감각 놀이), 허승룡 센터장·진료 연계/원장/별표 0건·빨간 문장 10/10·GEO 3대·21호 패리티·삽화 4장 육안 검수 완료."
+        "summary": "정관 28호(반복·확인 질문 그림 확인판·타이머 5분 놀이) · 해오름 25호(손목 회전·양손 보조 콩 옮기기·스펀지 짜기·물 붓기 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v20 쇼츠·카드·메타",
-        "commit": "bc7e4c6",
+        "name": "Etsy 핀 #29·#30 홍보 초안",
+        "commit": "6e455c1",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v20-ggokboja.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v20-ggokboja-mobile.mp4",
-          "promo/talkhaebu/kr-v20-ggokboja-card.png",
-          "promo/talkhaebu/talkhaebu_v20_meta.md"
+          "promo/etsy/pin-29-bilingual-seating-chart-escort-cards.png",
+          "promo/etsy/pin-30-bilingual-doljanchi-baekil-invitation.png",
+          "promo/etsy/etsy_promo_pin29_pin30_2026-12-24.md"
         ],
-        "summary": "‘꼭 보자’ 빌런 (44.03초, 21컷 1.84~2.51초, -14.82 LUFS, 모바일 4.78MB). 여섯 달째 연락 0건·날짜 전부 거절 단일 결, 금지어(무료/공짜/free/talkheabu/통계/실명) 0건·대표 카드·접견시트 육안 검수 완료."
+        "summary": "핀 #29 한영 좌석 배치표·에스코트 카드, 핀 #30 돌잔치·백일 한영 초대장·감사 카드(1000×1500, No Canva 강조, $19/dol 단독/가격/세일/축의 0건, 하단 100px 오버레이 회피) + SEO 태그 13개·Reddit/Facebook 초안 2종·육안 검수 완료."
       }
     ]
   }
