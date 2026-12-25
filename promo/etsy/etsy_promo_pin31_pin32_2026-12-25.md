@@ -36,7 +36,7 @@
   - `03 Tie the Knot` / `매듭 묶기` / `Gather the corners and tie a silk ribbon knot.`
   - `04 Add a Tag` / `선물 태그` / `Tie on a bilingual tag with your names and date.`
 - 패널 B `세 가지 결혼 선물 · THREE WEDDING GIFTS` (3행)
-  - `01 예단 · YEDAN` — `신랑 측이 신부 측에 보내는 예물` / `Gifts from the groom's family to the bride's family, wrapped in bojagi.`
+  - `01 예단 · YEDAN` — `신부 측이 신랑 측에 보내는 예물` / `Gifts from the bride's family to the groom's family, wrapped in bojagi.`
   - `02 함 · HAM` — `신랑 측이 신부 댁에 보내는 함 상자` / `The wedding chest sent to the bride's home before the wedding.`
   - `03 답례품 · DAPRYEPUM` — `하객에게 드리는 감사 선물` / `Thank-you gifts for guests, tied with a bilingual tag.`
 - 메모 `Send your names, date and message — we typeset Korean and English gift tags and cards.`
@@ -93,7 +93,7 @@ Korean Wedding Bojagi & Gift Wrapping Guide, Bilingual Gift Tags for Yedan, Ham 
 
 **설명 (485자 / 500자 이내)**
 ```
-Bilingual Korean-English gift tags and a wrapping guide for Korean wedding gifts. The card shows four bojagi wrapping steps, then three gifts named at a Korean wedding — yedan (gifts to the bride's family), ham (the wedding chest) and dapryepum (thank-you favors). Send names in Hangul and English, a short message and your date; we typeset both on gift tags and a folded card. No Canva, no editing app. Print-ready PDF: 3x4 in tags and a 5x7 in card, 300 dpi. Two rounds of revisions.
+Bilingual Korean-English gift tags and a wrapping guide for Korean wedding gifts. The card shows four bojagi wrapping steps, then three gifts named at a Korean wedding — yedan (gifts to the groom's family), ham (the wedding chest) and dapryepum (thank-you favors). Send names in Hangul and English, a short message and your date; we typeset both on gift tags and a folded card. No Canva, no editing app. Print-ready PDF: 3x4 in tags and a 5x7 in card, 300 dpi. Two rounds of revisions.
 ```
 
 **보드**
@@ -121,7 +121,7 @@ Bilingual Korean-English gift tags and a wrapping guide for Korean wedding gifts
 
 **ALT 텍스트**
 ```
-Korean wedding bojagi and gift wrapping guide pin: watercolor still life on warm hanji — folded silk bojagi cloths in crimson, blush pink, sage and indigo with a jogakbo patchwork square, a dark lacquered ham chest tied with a crimson silk ribbon and a norigae tassel, a blank cream gift tag, a blank cream folded card, white camellias, pine sprigs and a brass dish of jujubes and chestnuts — under a cream guide panel titled 보자기 포장 4단계 · HOW TO WRAP with four steps: 01 Lay the Cloth 보자기 펴기 — Lay the square cloth flat, inside facing up.; 02 Place the Gift 선물 놓기 — Set the gift in the centre, then fold the corners over.; 03 Tie the Knot 매듭 묶기 — Gather the corners and tie a silk ribbon knot.; 04 Add a Tag 선물 태그 — Tie on a bilingual tag with your names and date. — then 세 가지 결혼 선물 · THREE WEDDING GIFTS: 01 예단 · YEDAN 신랑 측이 신부 측에 보내는 예물 — Gifts from the groom's family to the bride's family, wrapped in bojagi.; 02 함 · HAM 신랑 측이 신부 댁에 보내는 함 상자 — The wedding chest sent to the bride's home before the wedding.; 03 답례품 · DAPRYEPUM 하객에게 드리는 감사 선물 — Thank-you gifts for guests, tied with a bilingual tag. — a note Send your names, date and message — we typeset Korean and English gift tags and cards., headline Korean Wedding Bojagi & Gift Wrapping Guide, 혼례 보자기 · 예단 · 함 · 답례품 한영 포장 안내 카드, red badge NO CANVA · WE TYPESET IT FOR YOU, seoulweddingpaper.etsy.com
+Korean wedding bojagi and gift wrapping guide pin: watercolor still life on warm hanji — folded silk bojagi cloths in crimson, blush pink, sage and indigo with a jogakbo patchwork square, a dark lacquered ham chest tied with a crimson silk ribbon and a norigae tassel, a blank cream gift tag, a blank cream folded card, white camellias, pine sprigs and a brass dish of jujubes and chestnuts — under a cream guide panel titled 보자기 포장 4단계 · HOW TO WRAP with four steps: 01 Lay the Cloth 보자기 펴기 — Lay the square cloth flat, inside facing up.; 02 Place the Gift 선물 놓기 — Set the gift in the centre, then fold the corners over.; 03 Tie the Knot 매듭 묶기 — Gather the corners and tie a silk ribbon knot.; 04 Add a Tag 선물 태그 — Tie on a bilingual tag with your names and date. — then 세 가지 결혼 선물 · THREE WEDDING GIFTS: 01 예단 · YEDAN 신부 측이 신랑 측에 보내는 예물 — Gifts from the bride's family to the groom's family, wrapped in bojagi.; 02 함 · HAM 신랑 측이 신부 댁에 보내는 함 상자 — The wedding chest sent to the bride's home before the wedding.; 03 답례품 · DAPRYEPUM 하객에게 드리는 감사 선물 — Thank-you gifts for guests, tied with a bilingual tag. — a note Send your names, date and message — we typeset Korean and English gift tags and cards., headline Korean Wedding Bojagi & Gift Wrapping Guide, 혼례 보자기 · 예단 · 함 · 답례품 한영 포장 안내 카드, red badge NO CANVA · WE TYPESET IT FOR YOU, seoulweddingpaper.etsy.com
 ```
 
 **발행 메모**
@@ -228,14 +228,14 @@ Korean wedding gifts — bojagi, yedan and ham: how did you wrap yours?
 We keep seeing Korean wedding gifts come up in mixed families, so a quick breakdown of the names for anyone planning one:
 
 - Bojagi (보자기) — a square wrapping cloth, reused for every gift. Gift in the centre, corners folded over, tied with a silk ribbon or a norigae tassel. The patchwork version is called jogakbo.
-- Yedan (예단) — wedding gifts the groom's family sends to the bride's family: silk, jewellery, bedding. Traditionally wrapped in bojagi.
+- Yedan (예단) — wedding gifts the bride's family sends to the groom's family: silk, jewellery, bedding. Traditionally wrapped in bojagi.
 - Ham (함) — the wedding chest that carries the gifts to the bride's home before the wedding.
 - Dapryepum (답례품) — thank-you gifts for guests, usually tied with a tag.
 
 What helped in the bilingual setups we see:
 - A bilingual tag on every gift — Korean name, English spelling and the date. Older relatives read the Hangul; friends read the English.
 - One romanisation per name, kept the same on the tag, the invitation and any sign.
-- Deciding early who wraps what: yedan and ham come from the groom's side, and the bride's family may expect them delivered a certain way.
+- Deciding early who wraps what: yedan comes from the bride's side and ham from the groom's side, and each family may expect them delivered a certain way.
 
 For those who wrapped or received yedan and ham: did you use a traditional bojagi or a gift box, and what did you write on the tag?
 ```

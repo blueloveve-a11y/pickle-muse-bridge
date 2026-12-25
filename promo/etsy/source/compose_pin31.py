@@ -207,8 +207,8 @@ def main():
     f_te = font(SANS, 11)
 
     gifts = [
-        ("예단 · YEDAN", "신랑 측이 신부 측에 보내는 예물",
-         "Gifts from the groom's family to the bride's family, wrapped in bojagi."),
+        ("예단 · YEDAN", "신부 측이 신랑 측에 보내는 예물",
+         "Gifts from the bride's family to the groom's family, wrapped in bojagi."),
         ("함 · HAM", "신랑 측이 신부 댁에 보내는 함 상자",
          "The wedding chest sent to the bride's home before the wedding."),
         ("답례품 · DAPRYEPUM", "하객에게 드리는 감사 선물",
