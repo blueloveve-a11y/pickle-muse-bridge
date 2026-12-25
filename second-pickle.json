@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-25T17:53:00+09:00",
+  "updated_at": "2026-12-25T20:51:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-25 17:38 정기 배치",
+    "batch": "2026-12-25 20:38 정기 배치",
     "tracks": [
       {
-        "name": "코엔 25호·개금진 25호 블로그·삽화 4장",
-        "commit": "a441206",
+        "name": "정관 31호·해오름 28호 블로그·삽화 4장",
+        "commit": "d6e7cc5",
         "files": [
-          "blog-content/koen/koen-25-demonstrative-pronoun-play.md",
-          "blog-content/koen/images/koen-25-1.png",
-          "blog-content/koen/images/koen-25-2.png",
-          "blog-content/gaegeum/gaegeum-25-jumping-hopping-landing-play.md",
-          "blog-content/gaegeum/images/gaegeum-25-1.png",
-          "blog-content/gaegeum/images/gaegeum-25-2.png"
+          "blog-content/jeonggwan/jeonggwan-31-particle-words-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-31-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-31-2.png",
+          "blog-content/haeoreum/haeoreum-28-body-awareness-eyes-closed-play.md",
+          "blog-content/haeoreum/images/haeoreum-28-1.png",
+          "blog-content/haeoreum/images/haeoreum-28-2.png"
         ],
-        "summary": "코엔 25호(대명사·지시어 구분 말놀이) · 개금진 25호(두 발 모아 뛰기·한 발 뛰기·착지 균형 놀이), 허승룡 센터장·진료 연계/원장/우수상담센터/별표 0건·빨간 문장 10/10·GEO 3대·24호 패리티·삽화 4장 육안 검수 완료."
+        "summary": "정관 31호(조사 이·가·을·를·에·에서 붙여 말하기 놀이) · 해오름 28호(신체 도식·눈 감고 몸 부위 찾기 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v22 쇼츠·카드·메타",
-        "commit": "ab27de7",
+        "name": "Etsy SeoulWeddingPaper 핀 #33·#34 홍보 초안",
+        "commit": "01b5dd9",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v22-chongmu.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v22-chongmu-mobile.mp4",
-          "promo/talkhaebu/kr-v22-chongmu-card.png",
-          "promo/talkhaebu/talkhaebu_v22_meta.md"
+          "promo/etsy/pin-33-korean-wedding-reception-menu-food-labels.png",
+          "promo/etsy/pin-34-korean-sanggyeonrye-guide-place-cards.png",
+          "promo/etsy/etsy_promo_pin33_pin34_2026-12-25.md"
         ],
-        "summary": "‘내가 준비할게’ 빌런 (말만 총무, 44.16초, 22컷 1.85~2.36초, -14.2 LUFS, 모바일 4.68MB). 무료/공짜/free/talkheabu/실명/통계 나열 0건·대표 카드·접견시트 육안 검수 완료."
+        "summary": "핀 #33(예식 피로연 한영 메뉴판·음식 이름표) · 핀 #34(상견례 진행 4단계·양가 자리 카드), 금지어/가격/세일/dol 단독/축의/폐백 0건·하단 오버레이 회피·핀 2장 육안 검수 완료."
       }
     ]
   }
