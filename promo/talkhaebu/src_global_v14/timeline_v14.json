@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v14-voicenote",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 41.985,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.4659,
+   "hold": 0.3,
+   "span": 1.7659,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“QUICK VOICE NOTE”} NOVELIST"
+   ],
+   "line": 0
+  },
+  {
+   "id": "qn1",
+   "sec": "open",
+   "audio": "tts/qn1.wav",
+   "start": 1.8159,
+   "dur": 2.0854,
+   "hold": 0.15,
+   "span": 2.2354,
+   "cap": [
+    "SUNDAY · 1:12 PM",
+    "MAYA: “WHAT TIME IS {DINNER SATURDAY?}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "qn2",
+   "sec": "open",
+   "audio": "tts/qn2.wav",
+   "start": 4.1013,
+   "dur": 1.974,
+   "hold": 0.25,
+   "span": 2.224,
+   "cap": [
+    "THE ANSWER TO “WHAT TIME?”",
+    "VOICE NOTE · {4:52}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "qn3",
+   "sec": "open",
+   "audio": "tts/qn3.wav",
+   "start": 6.3753,
+   "dur": 1.9702,
+   "hold": 0.25,
+   "span": 2.2202,
+   "cap": [
+    "YOU: “{JUST TYPE IT}”",
+    "LEO: “{TYPING TAKES LONGER!!}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "vn1",
+   "sec": "late",
+   "audio": "tts/vn1.wav",
+   "start": 8.6455,
+   "dur": 1.9972,
+   "hold": 0.3,
+   "span": 2.2973,
+   "cap": [
+    "TUESDAY · 10:42 PM",
+    "LEO: “{QUICK VOICE NOTE!!}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "vn2",
+   "sec": "late",
+   "audio": "tts/vn2.wav",
+   "start": 10.9927,
+   "dur": 1.6501,
+   "hold": 0.55,
+   "span": 2.2001,
+   "cap": [
+    "LEO · TUESDAY · 10:42 PM",
+    "“QUICK ONE” [{7:14}]"
+   ],
+   "line": 5
+  },
+  {
+   "id": "vn3",
+   "sec": "late",
+   "audio": "tts/vn3.wav",
+   "start": 13.2428,
+   "dur": 1.9478,
+   "hold": 0.25,
+   "span": 2.1978,
+   "cap": [
+    "MAYA: “{WHAT'S THE ADDRESS?}”",
+    "LEO: 3:41 · ADDRESS AT {2:36}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "vn4",
+   "sec": "late",
+   "audio": "tts/vn4.wav",
+   "start": 15.4906,
+   "dur": 1.8469,
+   "hold": 0.4,
+   "span": 2.2469,
+   "cap": [
+    "4 VOICE NOTES · {22:01} OF AUDIO",
+    "0 {ANSWERS TYPED}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "rec1",
+   "sec": "archive",
+   "audio": "tts/rec1.wav",
+   "start": 17.7874,
+   "dur": 1.7141,
+   "hold": 0.2,
+   "span": 1.9141,
+   "cap": [
+    "THURSDAY · 8:20 PM",
+    "SAM: “SO WHAT'S THE PLAN?”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "rec2",
+   "sec": "archive",
+   "audio": "tts/rec2.wav",
+   "start": 19.7515,
+   "dur": 1.969,
+   "hold": 0.3,
+   "span": 2.269,
+   "cap": [
+    "FRIDAY · 7:15 PM",
+    "MAYA: “DID YOU BOOK THE TABLE?”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "rec3",
+   "sec": "archive",
+   "audio": "tts/rec3.wav",
+   "start": 22.0705,
+   "dur": 1.5343,
+   "hold": 0.3,
+   "span": 1.8343,
+   "cap": [
+    "SATURDAY · 11:40 AM",
+    "LEO: “{LAST ONE, PROMISE}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "rec4",
+   "sec": "archive",
+   "audio": "tts/rec4.wav",
+   "start": 23.9548,
+   "dur": 2.2253,
+   "hold": 0.15,
+   "span": 2.3753,
+   "cap": [
+    "SATURDAY · 5:47 PM",
+    "NOTE 9: 8:12 · ANSWER AT {7:58}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "rec5",
+   "sec": "archive",
+   "audio": "tts/rec5.wav",
+   "start": 26.3801,
+   "dur": 1.8926,
+   "hold": 0.25,
+   "span": 2.1426,
+   "cap": [
+    "LEO'S VOICE-NOTE LEDGER",
+    "9 NOTES · {0} ANSWERS TYPED"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.5727,
+   "dur": 1.3728,
+   "hold": 0.55,
+   "span": 1.9228,
+   "cap": [
+    "THAT'S THE",
+    "{“QUICK VOICE NOTE”} NOVELIST"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.5455,
+   "dur": 2.031,
+   "hold": 0.3,
+   "span": 2.331,
+   "cap": [
+    "9 VOICE NOTES",
+    "0 {ANSWERS TYPED}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.9265,
+   "dur": 2.0306,
+   "hold": 0.0,
+   "span": 2.0306,
+   "cap": [
+    "48 MINUTES OF AUDIO",
+    "FOR {4 WORDS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.007,
+   "dur": 2.0139,
+   "hold": 0.4,
+   "span": 2.4139,
+   "cap": [
+    "SUN 1:12 PM: {“WHAT TIME?”}",
+    "SAT 5:47 PM: [{“7 PM AT MARIO'S”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.4709,
+   "dur": 1.6625,
+   "hold": 0.4,
+   "span": 2.0625,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“QUICK VOICE NOTE”} NOVELIST"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.5834,
+   "dur": 0.6013,
+   "hold": 0.25,
+   "span": 0.8513,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "qn1": 1.8159,
+  "qn2": 4.1013,
+  "qn3": 6.3753,
+  "vn1": 8.6455,
+  "vn2": 10.9927,
+  "vn3": 13.2428,
+  "vn4": 15.4906,
+  "rec1": 17.7874,
+  "rec2": 19.7515,
+  "rec3": 22.0705,
+  "rec4": 23.9548,
+  "rec5": 26.3801,
+  "verdict1": 28.5727,
+  "verdict2": 30.5455,
+  "verdict3": 32.9265,
+  "verdict4": 35.007,
+  "verdict5": 37.4709,
+  "end": 39.5834
+ }
+}

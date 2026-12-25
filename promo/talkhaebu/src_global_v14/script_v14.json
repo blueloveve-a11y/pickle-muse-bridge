@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v14-voicenote",
+    "concept": "The “Quick Voice Note” Novelist — in the fictional Sunday Squad (5 friends) group chat, Sunday 1:12 PM Maya asks “what time is dinner saturday?” (5 words) and You asks “and where?”. Leo replies with a VOICE NOTE 4:52 — zero typed words. “can you just type it?” → “typing takes longer!!” → VOICE NOTE 6:14. Tuesday 10:42 PM Leo sends “quick voice note!!” → VOICE NOTE 7:14. Wednesday 9:05 AM “what's the address?” → VOICE NOTE 3:41, address buried at minute 2:36. LEO'S VOICE NOTE RECEIPT: QUESTION 5 WORDS · 4 VOICE NOTES · 0 ANSWERS TYPED · 22:01 TOTAL AUDIO · LONGEST 7:14 · ADDRESS 3:41. Thursday 8:20 PM “so what's the plan?” → 5:26, “was that a yes?” → 1:47. Friday 7:15 PM “did you book the table?” → 6:02 (“can't type, driving”). Saturday 11:40 AM “is it still 7?” → “last one, promise” → 4:38. Saturday 5:47 PM “we need the time. now.” → VOICE NOTE 8:12, the answer “7 pm at mario's” (4 words) buried at minute 7:58. LEO'S VOICE-NOTE LEDGER: 9 voice notes · 0 answers typed · 48:06 total audio · 4 words · 1 question. Verdict: 9 VOICE NOTES · 0 ANSWERS TYPED · 48 MINUTES OF AUDIO FOR 4 WORDS · THE THREAD: “what time is dinner saturday?” SUN 1:12 PM → “7 pm at mario's” SAT 5:47 PM (6 days 4 hours 35 minutes later) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only the verdict punchline counts: 9 voice notes · 0 answers typed · 48:06 audio · 4 words)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: SUNDAY SQUAD / LEO / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a novelist.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“QUICK VOICE NOTE”} NOVELIST"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "qn1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Sunday, one twelve. A simple question.",
+      "cap": [
+        "SUNDAY · 1:12 PM",
+        "MAYA: “WHAT TIME IS {DINNER SATURDAY?}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "qn2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "The answer: four minutes and fifty-two seconds.",
+      "cap": [
+        "THE ANSWER TO “WHAT TIME?”",
+        "VOICE NOTE · {4:52}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "qn3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Can you just type it? Typing takes longer.",
+      "cap": [
+        "YOU: “{JUST TYPE IT}”",
+        "LEO: “{TYPING TAKES LONGER!!}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "vn1",
+      "sec": "late",
+      "voice": "main",
+      "spoken": "Tuesday, ten forty-two. Quick voice note.",
+      "cap": [
+        "TUESDAY · 10:42 PM",
+        "LEO: “{QUICK VOICE NOTE!!}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "vn2",
+      "sec": "late",
+      "voice": "judge",
+      "spoken": "Quick! Seven minutes and fourteen seconds!",
+      "cap": [
+        "LEO · TUESDAY · 10:42 PM",
+        "“QUICK ONE” [{7:14}]"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "vn3",
+      "sec": "late",
+      "voice": "main",
+      "spoken": "What's the address? It's at minute two thirty-six.",
+      "cap": [
+        "MAYA: “{WHAT'S THE ADDRESS?}”",
+        "LEO: 3:41 · ADDRESS AT {2:36}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "vn4",
+      "sec": "late",
+      "voice": "judge",
+      "spoken": "Four voice notes. Zero answers typed.",
+      "cap": [
+        "4 VOICE NOTES · {22:01} OF AUDIO",
+        "0 {ANSWERS TYPED}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "rec1",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Thursday. What's the plan? Was that a yes?",
+      "cap": [
+        "THURSDAY · 8:20 PM",
+        "SAM: “SO WHAT'S THE PLAN?”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "rec2",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Friday. Did you book? Just type yes or no.",
+      "cap": [
+        "FRIDAY · 7:15 PM",
+        "MAYA: “DID YOU BOOK THE TABLE?”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "rec3",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Saturday morning. Last one, promise.",
+      "cap": [
+        "SATURDAY · 11:40 AM",
+        "LEO: “{LAST ONE, PROMISE}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "rec4",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Five forty-seven. Note nine: seven fifty-eight.",
+      "cap": [
+        "SATURDAY · 5:47 PM",
+        "NOTE 9: 8:12 · ANSWER AT {7:58}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "rec5",
+      "sec": "archive",
+      "voice": "judge",
+      "spoken": "Nine notes. Forty-eight minutes. Zero.",
+      "cap": [
+        "LEO'S VOICE-NOTE LEDGER",
+        "9 NOTES · {0} ANSWERS TYPED"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the quick voice note novelist.",
+      "cap": [
+        "THAT'S THE",
+        "{“QUICK VOICE NOTE”} NOVELIST"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Nine notes. Zero answers typed.",
+      "cap": [
+        "9 VOICE NOTES",
+        "0 {ANSWERS TYPED}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Forty-eight minutes. For four words.",
+      "cap": [
+        "48 MINUTES OF AUDIO",
+        "FOR {4 WORDS}"
+      ],
+      "hold": 0.0
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five words asked. Six days later, four.",
+      "cap": [
+        "SUN 1:12 PM: {“WHAT TIME?”}",
+        "SAT 5:47 PM: [{“7 PM AT MARIO'S”}]"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Novelist. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“QUICK VOICE NOTE”} NOVELIST"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
