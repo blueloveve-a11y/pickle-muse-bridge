@@ -141,9 +141,9 @@ Korean wedding bojagi and gift wrapping guide pin: watercolor still life on warm
 Chilsoon & Palsoon Invitation Set, Korean 70th & 80th Birthday Cards, Bilingual Korean English
 ```
 
-**설명 (479자 / 500자 이내)**
+**설명 (481자 / 500자 이내)**
 ```
-Korean-English paper set for a parent's 70th (Chilsoon) or 80th (Palsoon) birthday banquet: an invitation, an order-of-ceremony program card and a tribute letter. The invitation carries the honoree's name, date, time and venue; the program card lists the day's order; the tribute card holds your family message. Send the name, date and venue in Hangul or English; we typeset all three. No Canva, no editing app. Print-ready PDF at 5x7 in and A4, 300 dpi. Two rounds of revisions.
+Korean-English paper set for a parent's 70th (Chilsoon) or 80th (Palsoon) birthday banquet: an invitation, an order-of-ceremony program card and a tribute letter. The invitation carries the honoree's name, date, time and venue; the program card lists the day's order; the tribute card holds your family's message. Send the name, date and venue in Hangul or English; we typeset all three. No Canva, no editing app. Print-ready PDF at 5x7 in and A4, 300 dpi. Two rounds of revisions.
 ```
 
 **보드**
