@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-25T08:56:00+09:00",
+  "updated_at": "2026-12-25T11:47:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-25 08:38 정기 배치",
+    "batch": "2026-12-25 11:38 정기 배치",
     "tracks": [
       {
-        "name": "정관 29호·해오름 26호 블로그·삽화 4장",
-        "commit": "6bb5b09",
+        "name": "코엔 24호·개금진 24호 블로그·삽화 4장",
+        "commit": "65fa659",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-29-object-purpose-reason-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-29-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-29-2.png",
-          "blog-content/haeoreum/haeoreum-26-vestibular-movement-modulation-play.md",
-          "blog-content/haeoreum/images/haeoreum-26-1.png",
-          "blog-content/haeoreum/images/haeoreum-26-2.png"
+          "blog-content/koen/koen-24-listener-based-speech-play.md",
+          "blog-content/koen/images/koen-24-1.png",
+          "blog-content/koen/images/koen-24-2.png",
+          "blog-content/gaegeum/gaegeum-24-line-walking-space-boundary-play.md",
+          "blog-content/gaegeum/images/gaegeum-24-1.png",
+          "blog-content/gaegeum/images/gaegeum-24-2.png"
         ],
-        "summary": "정관 29호(사물의 쓰임·이유·대안 말하기 놀이) · 해오름 26호(전정감각·움직임 조절 쿠션 시소·회전 멈춤 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·삽화 4장 육안 검수 완료."
+        "summary": "코엔 24호(듣는 사람에 맞게 말투·설명 바꾸기 화용 말놀이) · 개금진 24호(공간 경계·거리감·줄 서기 놀이), 허승룡 센터장·진료 연계/원장/우수상담센터/별표 0건·빨간 문장 10/10·GEO 3대·23호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v21 쇼츠·카드·메타",
-        "commit": "09fc916",
+        "name": "Etsy 핀 #31·#32 + 홍보 초안",
+        "commit": "5944845",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v21-eodiya.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v21-eodiya-mobile.mp4",
-          "promo/talkhaebu/kr-v21-eodiya-card.png",
-          "promo/talkhaebu/talkhaebu_v21_meta.md"
+          "promo/etsy/pin-31-korean-wedding-bojagi-gift-wrapping.png",
+          "promo/etsy/pin-32-chilsoon-palsoon-birthday-set.png",
+          "promo/etsy/etsy_promo_pin31_pin32_2026-12-25.md"
         ],
-        "summary": "‘다들 어디야?’ 빌런 (44.40초, 21컷 1.82~2.41초, -14.50 LUFS, 모바일 4.78MB). 다들은 2차·준서는 1차·한 끼 차이 위치 이중성 단일 결, 금지어(무료/공짜/free/talkheabu/통계/실명) 0건·대표 카드·접견시트 육안 검수 완료."
+        "summary": "핀 #31(혼례 보자기·예단·함·답례품 포장 한영 안내) · 핀 #32(칠순·팔순 한영 초대장·식순지·감사장 3종 세트), 금지어($/가격/세일/dol 단독/축의) 0건·핀 2장 육안 검수 완료(하단 오버레이 회피 y≤1377)."
       }
     ]
   }
