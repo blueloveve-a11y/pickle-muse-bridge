@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v13-historian",
+    "concept": "The “WAIT—” Historian — in the fictional Book Club (5 friends) group chat, Monday 8:02 PM Maya starts a book vote, Dune is picked by 8:14 PM (12 minutes), and Nate read every message at 8:03 PM without typing a word. Tuesday and Wednesday pass in silence. Thursday 11:47 PM: “WAIT—” / “wait wait wait” / “are we SURE about Dune??” / “hear me out · a nine-part theory” → Maya “that was 3 days ago” · Sam “we already ordered it” · You “we voted. monday.” The receipt: TOPIC DUNE · CLOSED MON 8:14 PM · NATE READ MON 8:03 PM · NATE REPLIED THU 11:47 PM · 3 DAYS 3 HOURS. Week 2: The Martian picked Mon 7:52 PM → Thu 10:58 PM “WAIT—” again. Week 3: picked Mon 8:12 PM → Thu 11:41 PM “WAIT—”. Week 4: picked Tue 8:04 PM → Fri 9:20 PM one emoji. Ledger: 4 topics · 3 “WAIT—” replies · 1 emoji reply · 0 on time. Talkhaebu verdict: 4 TOPICS · 4 LATE REPLIES · 0 ON TIME · 100% AFTER THE FACT · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics (only the verdict punchline 100% AFTER THE FACT)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: BOOK CLUB / NATE / MAYA / SAM / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a historian.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“WAIT—”} HISTORIAN"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "vote1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday, eight oh two. Maya starts a vote.",
+      "cap": [
+        "MONDAY · 8:02 PM",
+        "MAYA: “{NEXT BOOK?}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "vote2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Decided in twelve minutes. Nate reads it.",
+      "cap": [
+        "DECIDED IN {12 MINUTES}",
+        "NATE READ IT AT {8:03 PM}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "vote3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Tuesday, Wednesday. Nate says nothing.",
+      "cap": [
+        "TUESDAY → WEDNESDAY",
+        "NATE: {NOTHING}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "late1",
+      "sec": "late",
+      "voice": "main",
+      "spoken": "Thursday, eleven forty-seven. Nate is back.",
+      "cap": [
+        "THURSDAY · 11:47 PM",
+        "NATE: “{WAIT—}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "late2",
+      "sec": "late",
+      "voice": "judge",
+      "spoken": "Wait! Wait, wait, wait! Wait wait wait wait! WAIT!",
+      "cap": [
+        "NATE · THURSDAY · 11:47 PM",
+        "“{WAIT—}”"
+      ],
+      "hold": 0.8
+    },
+    {
+      "id": "late3",
+      "sec": "late",
+      "voice": "main",
+      "spoken": "Are we sure about Dune? Hear me out.",
+      "cap": [
+        "NATE: “{ARE WE SURE ABOUT DUNE??}”",
+        "MAYA: “THAT WAS {3 DAYS AGO}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "late4",
+      "sec": "late",
+      "voice": "judge",
+      "spoken": "Read Monday. Replied Thursday.",
+      "cap": [
+        "READ: {MON 8:03 PM}",
+        "REPLIED: [{THU 11:47 PM}]"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "arch1",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Week two. New vote, new book, twenty-two minutes.",
+      "cap": [
+        "WEEK 2 · MONDAY · 7:30 PM",
+        "NEXT BOOK: {THE MARTIAN}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "arch2",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Thursday, ten fifty-eight. Wait. Again.",
+      "cap": [
+        "THURSDAY · 10:58 PM",
+        "NATE: “{WAIT—}” · AGAIN"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "arch3",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Week three. Decided Monday. He wakes up Thursday.",
+      "cap": [
+        "WEEK 3 · DECIDED MON 8:12 PM",
+        "NATE: “{WAIT—}” · THU 11:41 PM"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "arch4",
+      "sec": "archive",
+      "voice": "main",
+      "spoken": "Week four. Just one emoji.",
+      "cap": [
+        "WEEK 4 · FRIDAY · 9:20 PM",
+        "NATE: [{ONE EMOJI}]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "arch5",
+      "sec": "archive",
+      "voice": "judge",
+      "spoken": "Four topics. Zero on time.",
+      "cap": [
+        "NATE'S REPLY LEDGER",
+        "4 LATE REPLIES · {0 ON TIME}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the wait historian.",
+      "cap": [
+        "THAT'S THE",
+        "{“WAIT—”} HISTORIAN"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Four topics. Four late replies.",
+      "cap": [
+        "4 TOPICS",
+        "4 {LATE REPLIES}"
+      ],
+      "hold": 0.32
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Zero on time. One hundred percent after the fact.",
+      "cap": [
+        "0 [{ON TIME}]",
+        "100% {AFTER THE FACT}"
+      ],
+      "hold": 0.0
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Monday, topic closed. Thursday... wait.",
+      "cap": [
+        "MON 8:14 PM: {TOPIC CLOSED}",
+        "THU 11:47 PM: [{“WAIT—”}]"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Historian. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“WAIT—”} HISTORIAN"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

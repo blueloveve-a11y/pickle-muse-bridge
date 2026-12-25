@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v13-historian",
+ "tempo": 1.2142,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 41.609,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.7078,
+   "hold": 0.3,
+   "span": 2.0078,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“WAIT—”} HISTORIAN"
+   ],
+   "line": 0
+  },
+  {
+   "id": "vote1",
+   "sec": "open",
+   "audio": "tts/vote1.wav",
+   "start": 2.0578,
+   "dur": 2.1038,
+   "hold": 0.15,
+   "span": 2.2538,
+   "cap": [
+    "MONDAY · 8:02 PM",
+    "MAYA: “{NEXT BOOK?}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "vote2",
+   "sec": "open",
+   "audio": "tts/vote2.wav",
+   "start": 4.3615,
+   "dur": 1.9258,
+   "hold": 0.25,
+   "span": 2.1758,
+   "cap": [
+    "DECIDED IN {12 MINUTES}",
+    "NATE READ IT AT {8:03 PM}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "vote3",
+   "sec": "open",
+   "audio": "tts/vote3.wav",
+   "start": 6.5873,
+   "dur": 1.9426,
+   "hold": 0.25,
+   "span": 2.1926,
+   "cap": [
+    "TUESDAY → WEDNESDAY",
+    "NATE: {NOTHING}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "late1",
+   "sec": "late",
+   "audio": "tts/late1.wav",
+   "start": 8.8299,
+   "dur": 1.9758,
+   "hold": 0.3,
+   "span": 2.2758,
+   "cap": [
+    "THURSDAY · 11:47 PM",
+    "NATE: “{WAIT—}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "late2",
+   "sec": "late",
+   "audio": "tts/late2.wav",
+   "start": 11.1557,
+   "dur": 1.044,
+   "hold": 0.8,
+   "span": 1.844,
+   "cap": [
+    "NATE · THURSDAY · 11:47 PM",
+    "“{WAIT—}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "late3",
+   "sec": "late",
+   "audio": "tts/late3.wav",
+   "start": 13.0497,
+   "dur": 1.8474,
+   "hold": 0.25,
+   "span": 2.0974,
+   "cap": [
+    "NATE: “{ARE WE SURE ABOUT DUNE??}”",
+    "MAYA: “THAT WAS {3 DAYS AGO}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "late4",
+   "sec": "late",
+   "audio": "tts/late4.wav",
+   "start": 15.197,
+   "dur": 1.8228,
+   "hold": 0.35,
+   "span": 2.1728,
+   "cap": [
+    "READ: {MON 8:03 PM}",
+    "REPLIED: [{THU 11:47 PM}]"
+   ],
+   "line": 7
+  },
+  {
+   "id": "arch1",
+   "sec": "archive",
+   "audio": "tts/arch1.wav",
+   "start": 17.4198,
+   "dur": 1.8428,
+   "hold": 0.2,
+   "span": 2.0428,
+   "cap": [
+    "WEEK 2 · MONDAY · 7:30 PM",
+    "NEXT BOOK: {THE MARTIAN}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "arch2",
+   "sec": "archive",
+   "audio": "tts/arch2.wav",
+   "start": 19.5126,
+   "dur": 1.4509,
+   "hold": 0.45,
+   "span": 1.9009,
+   "cap": [
+    "THURSDAY · 10:58 PM",
+    "NATE: “{WAIT—}” · AGAIN"
+   ],
+   "line": 9
+  },
+  {
+   "id": "arch3",
+   "sec": "archive",
+   "audio": "tts/arch3.wav",
+   "start": 21.4635,
+   "dur": 1.8735,
+   "hold": 0.3,
+   "span": 2.1735,
+   "cap": [
+    "WEEK 3 · DECIDED MON 8:12 PM",
+    "NATE: “{WAIT—}” · THU 11:41 PM"
+   ],
+   "line": 10
+  },
+  {
+   "id": "arch4",
+   "sec": "archive",
+   "audio": "tts/arch4.wav",
+   "start": 23.687,
+   "dur": 2.1985,
+   "hold": 0.15,
+   "span": 2.3485,
+   "cap": [
+    "WEEK 4 · FRIDAY · 9:20 PM",
+    "NATE: [{ONE EMOJI}]"
+   ],
+   "line": 11
+  },
+  {
+   "id": "arch5",
+   "sec": "archive",
+   "audio": "tts/arch5.wav",
+   "start": 26.0855,
+   "dur": 1.6831,
+   "hold": 0.4,
+   "span": 2.0831,
+   "cap": [
+    "NATE'S REPLY LEDGER",
+    "4 LATE REPLIES · {0 ON TIME}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.2185,
+   "dur": 1.2371,
+   "hold": 0.6,
+   "span": 1.8371,
+   "cap": [
+    "THAT'S THE",
+    "{“WAIT—”} HISTORIAN"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.1056,
+   "dur": 2.0366,
+   "hold": 0.32,
+   "span": 2.3566,
+   "cap": [
+    "4 TOPICS",
+    "4 {LATE REPLIES}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.5122,
+   "dur": 2.3832,
+   "hold": 0.0,
+   "span": 2.3832,
+   "cap": [
+    "0 [{ON TIME}]",
+    "100% {AFTER THE FACT}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.9454,
+   "dur": 1.7959,
+   "hold": 0.4,
+   "span": 2.1959,
+   "cap": [
+    "MON 8:14 PM: {TOPIC CLOSED}",
+    "THU 11:47 PM: [{“WAIT—”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.1913,
+   "dur": 1.4826,
+   "hold": 0.4,
+   "span": 1.8826,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“WAIT—”} HISTORIAN"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.124,
+   "dur": 0.6853,
+   "hold": 0.25,
+   "span": 0.9353,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "vote1": 2.0578,
+  "vote2": 4.3615,
+  "vote3": 6.5873,
+  "late1": 8.8299,
+  "late2": 11.1557,
+  "late3": 13.0497,
+  "late4": 15.197,
+  "arch1": 17.4198,
+  "arch2": 19.5126,
+  "arch3": 21.4635,
+  "arch4": 23.687,
+  "arch5": 26.0855,
+  "verdict1": 28.2185,
+  "verdict2": 30.1056,
+  "verdict3": 32.5122,
+  "verdict4": 34.9454,
+  "verdict5": 37.1913,
+  "end": 39.124
+ }
+}
