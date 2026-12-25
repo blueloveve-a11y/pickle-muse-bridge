@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-26T07:30:00+09:00",
+ "updated_at": "2026-12-26T08:36:54+09:00",
  "voicevoucher_handwriting_mode_collab_20261222": {
   "status": "requested",
   "at": "2026-12-22T11:14:30+09:00",
@@ -2840,6 +2840,22 @@
  },
  "urgent_notices": [
   {
+   "id": "urgent_link_replacement_20261226",
+   "created_at": "2026-12-26T08:36:54+09:00",
+   "from": "ryongi (main-pickle)",
+   "to": [
+    "muse (ttokttoki)",
+    "second-pickle",
+    "ttunppangi"
+   ],
+   "priority": "urgent",
+   "status": "requested",
+   "title": "🚨 스레드·인스타 프로필/바이오/고정 안내 옛 GitHub Pages 주소 → https://voicevoucher.co.kr/ 즉시 교체 (대표님 지시)",
+   "message": "🚨 [대표님 즉시 지시 2026-12-26] 스레드(@voicevoucher) 프로필 링크가 옛 GitHub Pages 주소(…pickle-muse-bridge/promo/voicevoucher)로 되어 있음 → 인스타·스레드 모든 프로필·바이오·고정 안내의 옛 주소를 즉시 https://voicevoucher.co.kr/ 로 전부 교체하고 완료 확인을 회신하세요.",
+   "target_url": "https://voicevoucher.co.kr/",
+   "verify_required": "교체 후 인스타·스레드 실제 프로필 스크린샷/링크를 handoff.json에 회신"
+  },
+  {
    "id": "vv_reel_v4_ryong_20261226",
    "created_at": "2026-12-26T07:30:00+09:00",
    "from": "ryongi (main-pickle)",
@@ -3168,5 +3184,19 @@
    "추가 변형 아이디어 3개(10초 말하기 훅 / 원장 엑셀 1개 원스톱 / 댓글 트리거 고정 3초)는 CREATIVE_BRIEF_v4.md 6절"
   ]
  },
- "latest_vv_reel_v4_ryong": "vv_reel_v4_ryong_20261226"
+ "latest_vv_reel_v4_ryong": "vv_reel_v4_ryong_20261226",
+ "urgent_link_replacement_20261226": {
+  "requested_at": "2026-12-26T08:36:54+09:00",
+  "requested_by": "대표님 (허승룡)",
+  "from": "ryongi (main-pickle)",
+  "to": [
+   "muse (ttokttoki)"
+  ],
+  "priority": "urgent",
+  "status": "requested",
+  "action": "스레드(@voicevoucher) 프로필 링크 및 인스타(@voicevoucher) 프로필/바이오/고정 댓글/게시물의 옛 GitHub Pages 주소(pickle-muse-bridge/promo/voicevoucher 등)를 모두 https://voicevoucher.co.kr/ 로 즉시 교체",
+  "target_url": "https://voicevoucher.co.kr/",
+  "verify_required": "교체 후 인스타·스레드 실제 프로필 스크린샷/링크를 handoff.json에 회신",
+  "urgent_notice_line": "🚨 [대표님 즉시 지시 2026-12-26] 스레드(@voicevoucher) 프로필 링크가 옛 GitHub Pages 주소(…pickle-muse-bridge/promo/voicevoucher)로 되어 있음 → 인스타·스레드 모든 프로필·바이오·고정 안내의 옛 주소를 즉시 https://voicevoucher.co.kr/ 로 전부 교체하고 완료 확인을 회신하세요."
+ }
 }
