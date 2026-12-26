@@ -227,13 +227,13 @@ def main():
     f_notek = font(SERIF, 10.5)
     check("로마자 표기: Revised Romanization · 용어와 순서는 지역과 집안에 따라 다릅니다.",
           f_notek, 0.2, 800, "noteK ")
-    check("Romanisation follows the Revised Romanization system — customs differ by region and family.",
+    check("Romanization follows the Revised Romanization system — customs differ by region and family.",
           f_note, 0.2, 830, "noteE ")
     draw_tracked(d, (W / 2, 676),
                  "로마자 표기: Revised Romanization · 용어와 순서는 지역과 집안에 따라 다릅니다.",
                  f_notek, MUTED, tracking=0.2)
     draw_tracked(d, (W / 2, 691),
-                 "Romanisation follows the Revised Romanization system — customs differ by region and family.",
+                 "Romanization follows the Revised Romanization system — customs differ by region and family.",
                  f_note, MUTED, tracking=0.2)
 
     # bottom fade + badge + footer
