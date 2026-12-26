@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-26T02:31:00+09:00",
+  "updated_at": "2026-12-26T09:07:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,31 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-26 02:09 정기 배치",
+    "batch": "2026-12-26 08:39 정기 배치",
     "tracks": [
       {
-        "name": "코엔 26호·개금진 26호 블로그·삽화 4장",
-        "commit": "c998ad4",
+        "name": "정관 32호·해오름 29호 블로그·삽화 4장",
+        "commit": "42ceb51",
         "files": [
-          "blog-content/koen/koen-26-speech-sound-mouth-play.md",
-          "blog-content/koen/images/koen-26-1.png",
-          "blog-content/koen/images/koen-26-2.png",
-          "blog-content/gaegeum/gaegeum-26-throwing-target-play.md",
-          "blog-content/gaegeum/images/gaegeum-26-1.png",
-          "blog-content/gaegeum/images/gaegeum-26-2.png"
+          "blog-content/jeonggwan/jeonggwan-32-tense-words-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-32-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-32-2.png",
+          "blog-content/haeoreum/haeoreum-29-breathing-oral-play.md",
+          "blog-content/haeoreum/images/haeoreum-29-1.png",
+          "blog-content/haeoreum/images/haeoreum-29-2.png"
         ],
-        "summary": "코엔 26호(입술·혀 조음 기관·거울 입 모양·또박또박 낱말·입바람 놀이) · 개금진 26호(공 던지기·표적 맞히기 팔 힘·방향 조절 놀이), 허승룡 센터장·진료 연계/원장/우수상담센터/별표 0건·빨간 문장 10/10·GEO 3대·25호 패리티·삽화 4장 육안 검수 완료."
+        "summary": "정관 32호(과거·현재·미래 시제 말놀이) · 해오름 29호(빨대 바람·비눗방울·종이 축구 구강·호흡 조절 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 글로벌 v14 쇼츠·카드·메타",
-        "commit": "0d8b5ab",
+        "name": "톡해부 국내 v23 쇼츠·카드·메타",
+        "commit": "fff7d41",
         "files": [
-          "promo/talkhaebu/tiktok-global-roast-v14-voicenote.mp4",
-          "promo/talkhaebu/tiktok-global-roast-v14-voicenote-mobile.mp4",
-          "promo/talkhaebu/global-v14-voicenote-card.png",
-          "promo/talkhaebu/global_roast_v14_meta.md"
+          "promo/talkhaebu/talkhaebu-roast-v23-chansung.mp4",
+          "promo/talkhaebu/talkhaebu-roast-v23-chansung-mobile.mp4",
+          "promo/talkhaebu/kr-v23-chansung-card.png",
+          "promo/talkhaebu/talkhaebu_v23_meta.md"
         ],
-        "summary": "The “QUICK VOICE NOTE” NOVELIST (41.99초, 19컷 1.82~2.46초, -15.35 LUFS, 모바일 4.73MB). free/무료/talkheabu/실명/통계 나열 0건·시점/합계 전수 일치·대표 카드·접견시트 육안 검수 완료."
+        "summary": "‘다들 찬성하지?’ 빌런 (사후 승인·취소 수수료 잠금, 43.78초, 21컷 1.87~2.44초, -14.4 LUFS, 모바일 4.66MB). 무료/공짜/free/talkheabu/실명/통계 나열 0건·대표 카드·접견시트 육안 검수 완료."
       }
     ]
   }
