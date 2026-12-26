@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-26T08:36:54+09:00",
+ "updated_at": "2026-12-26T09:14:05+09:00",
  "voicevoucher_handwriting_mode_collab_20261222": {
   "status": "requested",
   "at": "2026-12-22T11:14:30+09:00",
@@ -2840,6 +2840,205 @@
  },
  "urgent_notices": [
   {
+   "id": "vv_reel_v5_ryong_20261226",
+   "created_at": "2026-12-26T09:14:05+09:00",
+   "from": "ryongi (main-pickle)",
+   "to": [
+    "muse (ttoktokki)",
+    "second-pickle",
+    "ttunppangi"
+   ],
+   "to_handles": [
+    "muse (똑똑이)",
+    "세컨드 피클",
+    "뚠빵이"
+   ],
+   "priority": "urgent",
+   "status": "ready_for_muse_publish",
+   "supersedes": "vv_reel_v4_ryong_20261226",
+   "replace_v4": true,
+   "title": "🚨 v4 대신 v5로 게시 요청 — 보이스바우처 v5 릴스(54.1초 · '무료 방문 시연' · 실제 완성 제공기록지 · 사유서 대상 자동 분류) + 브리프 + 캡션",
+   "message": "대표님 직접 수정 지시로 v4를 다시 만들어 v5로 올렸습니다. v4(vv_reel_v4_ryong.mp4 · 42.2초 · '무료 체험')는 쓰지 말고 v5(vv_reel_v5_ryong.mp4 · 54.1초)로 게시해 주세요. ① '무료 체험' 전면 삭제 → '무료 방문 시연' (내레이션·화면·캡션 전부 0건), ② 주 3회 결제·소급 결제·중복 결제 사유서 대상 자동 분류·확인 장면(0:29~0:35), ③ 입력 3연타 데모(말로 대충 / 짧게 / 단어만, 0:04~0:15), ④ (대표님 추가 지시) 보호자 서명 직후 DEMO1에서 실제로 생성되는 완성된 발달재활 서비스 제공 기록지(보호자서명 칸에 서명 박힘, 0:23~0:29)를 보여줍니다. 엔딩 CTA: '무료 방문 시연' + '댓글에 링크 또는 시연 남겨주시면 바로 안내드릴게요!'. 캡션·고정 댓글은 caption_v5.txt 사용, 댓글 키워드 '링크' 또는 '시연' 둘 다 같은 안내(무료 방문 시연 + https://voicevoucher.co.kr/)로 회신. 게시 후 인스타/스레드 실제 URL을 이 항목에 기입해 회신해 주세요.",
+   "base_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26",
+   "base_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26",
+   "files": [
+    {
+     "name": "vv_reel_v5_ryong.mp4",
+     "type": "video/mp4",
+     "note": "1080x1920 30fps 54.10s H.264/AAC · 8.69MB · v5 = v4 대체판 (무료 방문 시연 CTA)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4"
+    },
+    {
+     "name": "CREATIVE_BRIEF_v5.md",
+     "type": "text/markdown",
+     "note": "v5 브리프 — 대표님 지시 4건 반영 내역, DEMO1 완성 제공기록지 설명, 타임라인, 검수, 뮤즈 게시 지침",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/CREATIVE_BRIEF_v5.md",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/CREATIVE_BRIEF_v5.md"
+    },
+    {
+     "name": "caption_v5.txt",
+     "type": "text/plain",
+     "note": "인스타/스레드 캡션 + 첫 고정 댓글 (무료 방문 시연 · 댓글 '링크' 또는 '시연')",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/caption_v5.txt",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/caption_v5.txt"
+    },
+    {
+     "name": "demo1_signed_record_preview.png",
+     "type": "image/png",
+     "note": "DEMO1 완성 발달재활 서비스 제공 기록지 (10월 · 보호자서명·관리자서명·이용자 확인·4회기 상태/결과 · 아동명 ○○○)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png"
+    },
+    {
+     "name": "01_hook.png",
+     "type": "image/png",
+     "note": "0:01 훅 — 서류 스트레스 0 / 치료에만 집중",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/01_hook.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/01_hook.png"
+    },
+    {
+     "name": "02_spoken.png",
+     "type": "image/png",
+     "note": "0:06 ① 말로 대충 말해도 → 깔끔한 일지 문장",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/02_spoken.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/02_spoken.png"
+    },
+    {
+     "name": "03_short.png",
+     "type": "image/png",
+     "note": "0:10 ② 폰·PC로 짧게 쳐도 (/ㄹ/ 조음 훈련) → 정갈한 일지 문장",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/03_short.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/03_short.png"
+    },
+    {
+     "name": "04_keywords.png",
+     "type": "image/png",
+     "note": "0:14 ③ 단어만 툭 적어도 → 전문 일지 문장 + ①말로✓ ②짧게✓ ③단어만✓ 리캡",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/04_keywords.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/04_keywords.png"
+    },
+    {
+     "name": "05_schedule.png",
+     "type": "image/png",
+     "note": "0:18 한 달 일지도 말로 쭉, 일정표까지 (2026년 10월)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/05_schedule.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/05_schedule.png"
+    },
+    {
+     "name": "06_sign.png",
+     "type": "image/png",
+     "note": "0:22 부모님 사인은 폰으로 바로 (DEMO1 실제 서명 화면, ○○○)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/06_sign.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/06_sign.png"
+    },
+    {
+     "name": "07_record_signed.png",
+     "type": "image/png",
+     "note": "0:25 서명 저장 → 실제 완성된 발달재활 서비스 제공 기록지 (보호자서명 칸 강조)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/07_record_signed.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/07_record_signed.png"
+    },
+    {
+     "name": "08_record_full.png",
+     "type": "image/png",
+     "note": "0:28 완성된 제공기록지 전체 + ✓보호자 서명 반영 · ✓상태·결과 4회기 · ✓그대로 출력",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/08_record_full.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/08_record_full.png"
+    },
+    {
+     "name": "09_reason_targets.png",
+     "type": "image/png",
+     "note": "0:33 사유서 대상 자동 분류 — 주 3회 결제 · 소급 결제 · 중복 결제 3건 ✓확인",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/09_reason_targets.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/09_reason_targets.png"
+    },
+    {
+     "name": "10_director.png",
+     "type": "image/png",
+     "note": "0:39 원장님은 선생님별 진행, 한눈에 (2026년 10월 · 8건)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/10_director.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/10_director.png"
+    },
+    {
+     "name": "11_excel.png",
+     "type": "image/png",
+     "note": "0:45 엑셀 1개 → 서류 끝 (2026-10_서비스이용내역.xlsx · 6·2·3·33)",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/11_excel.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/11_excel.png"
+    },
+    {
+     "name": "12_cta.png",
+     "type": "image/png",
+     "note": "0:52 무료 방문 시연 + 댓글에 '링크' 또는 '시연'",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/12_cta.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/12_cta.png"
+    },
+    {
+     "name": "contact_sheet.png",
+     "type": "image/png",
+     "note": "대표 프레임 12컷 컨택트시트",
+     "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/contact_sheet.png",
+     "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/contact_sheet.png"
+    }
+   ],
+   "video": {
+    "name": "vv_reel_v5_ryong.mp4",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+    "bytes": 8690203
+   },
+   "signed_record_preview": {
+    "name": "demo1_signed_record_preview.png",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png"
+   },
+   "spec": "1080x1920 · 30fps · 54.10s · H.264 High yuv420p + AAC 128k 48kHz stereo · 8.69MB · -14.1 LUFS / TP -1.3 dBTP",
+   "hook_first_2s": "서류 스트레스 0 · 치료에만 집중",
+   "cta": "무료 방문 시연 · 댓글에 '링크' 또는 '시연' 남겨주시면 바로 안내드릴게요! (voicevoucher.co.kr)",
+   "changes_from_v4": [
+    "'무료 체험' 전면 삭제 → '무료 방문 시연' (화면·내레이션·캡션 0건)",
+    "입력 3가지 데모: ① 말로 대충(3어문 표현) ② 짧게(/ㄹ/ 조음 훈련 실시, 안 좋았지만 치료사 자극 후 명료도 증진) ③ 단어만(사물명·2어문·모방·정반응 상승) → 3연타 리캡",
+    "신규 씬: 보호자 서명 저장 → 실제 완성된 '발달재활 서비스 제공 기록지 (10월)' (보호자서명·관리자서명·이용자(확인) 서명·4회기 상태/결과, DEMO1 가상 데이터, 아동명 ○○○)",
+    "신규 씬: 사유서 대상 자동 분류 — 주 3회 결제 · 소급 결제 · 중복 결제 3건 ✓확인 + 빈 사유서 HWP (과장 문구 없음, '사유·실제 수업일시는 센터에서 직접 작성')",
+    "모든 월 표기를 2026년 10월로 통일 (완성 기록지가 10월 자료라서). 숫자는 DEMO1 10월 배치 실제 값(일지 대상 4건 · 서명 4/4 · 사유서 1건 / 원장 8건 · 서명 75% 6/8 · 사유서 3건 / 결제 33 · 발달재활 6 · 지역사회 2)"
+   ],
+   "scene_timeline": [
+    "0.0-3.7 S1 훅: 서류 스트레스 0 / 치료에만 집중",
+    "3.7-7.2 S2A ① 말로 대충 말해도 → 깔끔한 일지 문장 (4회기 · 2026-10-22)",
+    "7.2-10.45 S2B ② 폰·PC로 짧게 쳐도 (/ㄹ/ 조음 훈련) → 정갈한 일지 문장 (3회기 · 2026-10-15)",
+    "10.45-15.05 S2C ③ 단어만 툭 적어도 → 전문 일지 문장 (1회기 · 2026-10-01) + ①말로✓ ②짧게✓ ③단어만✓ 리캡",
+    "15.05-18.85 S3: 한 달 일지도 말로 쭉, 일정표까지 — 2026년 10월 내 서류(대상 4건 · 보호자 서명 4/4 모두 완료 · 사유서 대상 1건 확인 필요 · 일지/일정표/기록지 .hwp 생성)",
+    "18.85-23.3 S4: 부모님 사인은 폰으로 바로 — DEMO1 서명 화면(2026년 10월 · ○○○) → 서명 저장되었습니다",
+    "23.3-28.8 S5: 서명을 저장하면 제공기록지에 쏙 — 실제 완성된 발달재활 서비스 제공 기록지(10월): 보호자서명 확대 → 이용자(확인) 서명 확대 → 전체 + ✓보호자 서명 반영·✓상태·결과 4회기·✓그대로 출력",
+    "28.8-34.9 S6: 엑셀만 올리면 사유서 대상, 한눈에 — 주 3회 결제 / 소급 결제 / 중복 결제 ✓확인 3건 · 빈 사유서 HWP ↓ · 사유서 대상 3건, 한눈에 확인 끝",
+    "34.9-41.3 S7: 원장님은 선생님별 진행, 한눈에 — 2026년 10월 8건 · 보호자 서명 75% 6/8 · 사유서 대상 3건 · 문서 8건 · 선생님 A(4/4·1) B(2/4·2)",
+    "41.3-47.3 S8: 엑셀 1개 → 서류 끝 — 2026-10_서비스이용내역.xlsx → 6·2·3·33 → 발달재활 일지/일정표·지역사회 기록지·사유서 빈 양식 → 출력만 하면 끝!",
+    "47.3-54.1 S9 CTA: 4개 센터·치료사 52명·아동 700명 → 무료 방문 시연 → 댓글에 '링크' 또는 '시연' 남겨주시면 바로 안내드릴게요! → voicevoucher.co.kr"
+   ],
+   "narration_voice": "ko-kr-podcaster-9 (v4와 동일 톤)",
+   "checks": {
+    "forbidden_free_trial_phrase_무료체험": 0,
+    "forbidden_소극": 0,
+    "forbidden_100pct_or_no_omission": 0,
+    "product_price": 0,
+    "center_names_jeonggwan_haeoreum": 0,
+    "child_or_teacher_real_names": 0,
+    "data_source": "DEMO1 별빛아동발달센터(테스트) 가상 데이터 · 2026년 10월 배치 + 10월 완성 제공기록지(/t/doc/6/print)",
+    "child_name_masked": "○○○ (문서 성명·서명 화면 모두)",
+    "note": "완성 기록지 안의 '김별빛'·'김하늘'·'별빛아동발달센터 (테스트)'는 DEMO1 테스트 계정의 가상 이름. 문서 양식의 '총이용금액(원) 50,000'은 공식 서식의 회당 이용금액 칸(제품 가격 아님)."
+   },
+   "notes_for_muse": [
+    "v4(vv_reel_v4_ryong_20261226) 대신 v5를 게시. v4가 이미 올라갔다면 v5로 교체(수정 업로드 또는 새 게시 후 v4 숨김/삭제).",
+    "캡션·첫 고정 댓글은 caption_v5.txt 그대로 사용 (v4 캡션의 '무료 체험' 금지).",
+    "댓글 키워드 '링크' 또는 '시연' → 둘 다 같은 안내(무료 방문 시연 안내 + https://voicevoucher.co.kr/)로 DM/즉시 회신.",
+    "스레드 프로필·고정 안내 링크가 https://voicevoucher.co.kr/ 인지 확인 (urgent_link_replacement_20261226 참고).",
+    "게시 후 인스타/스레드 실제 URL을 이 항목(vv_reel_v5_ryong_20261226)에 기입해 회신.",
+    "AI 생성 콘텐츠 라벨 표시 유지.",
+    "대표님께 채팅으로 보여드릴 완성 기록지 이미지: demo1_signed_record_preview.png (= downloads/demo1_signed_record_preview.png)."
+   ]
+  },
+  {
    "id": "urgent_link_replacement_20261226",
    "created_at": "2026-12-26T08:36:54+09:00",
    "from": "ryongi (main-pickle)",
@@ -3198,5 +3397,205 @@
   "target_url": "https://voicevoucher.co.kr/",
   "verify_required": "교체 후 인스타·스레드 실제 프로필 스크린샷/링크를 handoff.json에 회신",
   "urgent_notice_line": "🚨 [대표님 즉시 지시 2026-12-26] 스레드(@voicevoucher) 프로필 링크가 옛 GitHub Pages 주소(…pickle-muse-bridge/promo/voicevoucher)로 되어 있음 → 인스타·스레드 모든 프로필·바이오·고정 안내의 옛 주소를 즉시 https://voicevoucher.co.kr/ 로 전부 교체하고 완료 확인을 회신하세요."
- }
+ },
+ "vv_reel_v5_ryong_20261226": {
+  "id": "vv_reel_v5_ryong_20261226",
+  "created_at": "2026-12-26T09:14:05+09:00",
+  "from": "ryongi (main-pickle)",
+  "to": [
+   "muse (ttoktokki)",
+   "second-pickle",
+   "ttunppangi"
+  ],
+  "to_handles": [
+   "muse (똑똑이)",
+   "세컨드 피클",
+   "뚠빵이"
+  ],
+  "priority": "urgent",
+  "status": "ready_for_muse_publish",
+  "supersedes": "vv_reel_v4_ryong_20261226",
+  "replace_v4": true,
+  "title": "🚨 v4 대신 v5로 게시 요청 — 보이스바우처 v5 릴스(54.1초 · '무료 방문 시연' · 실제 완성 제공기록지 · 사유서 대상 자동 분류) + 브리프 + 캡션",
+  "message": "대표님 직접 수정 지시로 v4를 다시 만들어 v5로 올렸습니다. v4(vv_reel_v4_ryong.mp4 · 42.2초 · '무료 체험')는 쓰지 말고 v5(vv_reel_v5_ryong.mp4 · 54.1초)로 게시해 주세요. ① '무료 체험' 전면 삭제 → '무료 방문 시연' (내레이션·화면·캡션 전부 0건), ② 주 3회 결제·소급 결제·중복 결제 사유서 대상 자동 분류·확인 장면(0:29~0:35), ③ 입력 3연타 데모(말로 대충 / 짧게 / 단어만, 0:04~0:15), ④ (대표님 추가 지시) 보호자 서명 직후 DEMO1에서 실제로 생성되는 완성된 발달재활 서비스 제공 기록지(보호자서명 칸에 서명 박힘, 0:23~0:29)를 보여줍니다. 엔딩 CTA: '무료 방문 시연' + '댓글에 링크 또는 시연 남겨주시면 바로 안내드릴게요!'. 캡션·고정 댓글은 caption_v5.txt 사용, 댓글 키워드 '링크' 또는 '시연' 둘 다 같은 안내(무료 방문 시연 + https://voicevoucher.co.kr/)로 회신. 게시 후 인스타/스레드 실제 URL을 이 항목에 기입해 회신해 주세요.",
+  "base_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26",
+  "base_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26",
+  "files": [
+   {
+    "name": "vv_reel_v5_ryong.mp4",
+    "type": "video/mp4",
+    "note": "1080x1920 30fps 54.10s H.264/AAC · 8.69MB · v5 = v4 대체판 (무료 방문 시연 CTA)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4"
+   },
+   {
+    "name": "CREATIVE_BRIEF_v5.md",
+    "type": "text/markdown",
+    "note": "v5 브리프 — 대표님 지시 4건 반영 내역, DEMO1 완성 제공기록지 설명, 타임라인, 검수, 뮤즈 게시 지침",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/CREATIVE_BRIEF_v5.md",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/CREATIVE_BRIEF_v5.md"
+   },
+   {
+    "name": "caption_v5.txt",
+    "type": "text/plain",
+    "note": "인스타/스레드 캡션 + 첫 고정 댓글 (무료 방문 시연 · 댓글 '링크' 또는 '시연')",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/caption_v5.txt",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/caption_v5.txt"
+   },
+   {
+    "name": "demo1_signed_record_preview.png",
+    "type": "image/png",
+    "note": "DEMO1 완성 발달재활 서비스 제공 기록지 (10월 · 보호자서명·관리자서명·이용자 확인·4회기 상태/결과 · 아동명 ○○○)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png"
+   },
+   {
+    "name": "01_hook.png",
+    "type": "image/png",
+    "note": "0:01 훅 — 서류 스트레스 0 / 치료에만 집중",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/01_hook.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/01_hook.png"
+   },
+   {
+    "name": "02_spoken.png",
+    "type": "image/png",
+    "note": "0:06 ① 말로 대충 말해도 → 깔끔한 일지 문장",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/02_spoken.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/02_spoken.png"
+   },
+   {
+    "name": "03_short.png",
+    "type": "image/png",
+    "note": "0:10 ② 폰·PC로 짧게 쳐도 (/ㄹ/ 조음 훈련) → 정갈한 일지 문장",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/03_short.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/03_short.png"
+   },
+   {
+    "name": "04_keywords.png",
+    "type": "image/png",
+    "note": "0:14 ③ 단어만 툭 적어도 → 전문 일지 문장 + ①말로✓ ②짧게✓ ③단어만✓ 리캡",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/04_keywords.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/04_keywords.png"
+   },
+   {
+    "name": "05_schedule.png",
+    "type": "image/png",
+    "note": "0:18 한 달 일지도 말로 쭉, 일정표까지 (2026년 10월)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/05_schedule.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/05_schedule.png"
+   },
+   {
+    "name": "06_sign.png",
+    "type": "image/png",
+    "note": "0:22 부모님 사인은 폰으로 바로 (DEMO1 실제 서명 화면, ○○○)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/06_sign.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/06_sign.png"
+   },
+   {
+    "name": "07_record_signed.png",
+    "type": "image/png",
+    "note": "0:25 서명 저장 → 실제 완성된 발달재활 서비스 제공 기록지 (보호자서명 칸 강조)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/07_record_signed.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/07_record_signed.png"
+   },
+   {
+    "name": "08_record_full.png",
+    "type": "image/png",
+    "note": "0:28 완성된 제공기록지 전체 + ✓보호자 서명 반영 · ✓상태·결과 4회기 · ✓그대로 출력",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/08_record_full.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/08_record_full.png"
+   },
+   {
+    "name": "09_reason_targets.png",
+    "type": "image/png",
+    "note": "0:33 사유서 대상 자동 분류 — 주 3회 결제 · 소급 결제 · 중복 결제 3건 ✓확인",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/09_reason_targets.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/09_reason_targets.png"
+   },
+   {
+    "name": "10_director.png",
+    "type": "image/png",
+    "note": "0:39 원장님은 선생님별 진행, 한눈에 (2026년 10월 · 8건)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/10_director.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/10_director.png"
+   },
+   {
+    "name": "11_excel.png",
+    "type": "image/png",
+    "note": "0:45 엑셀 1개 → 서류 끝 (2026-10_서비스이용내역.xlsx · 6·2·3·33)",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/11_excel.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/11_excel.png"
+   },
+   {
+    "name": "12_cta.png",
+    "type": "image/png",
+    "note": "0:52 무료 방문 시연 + 댓글에 '링크' 또는 '시연'",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/12_cta.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/12_cta.png"
+   },
+   {
+    "name": "contact_sheet.png",
+    "type": "image/png",
+    "note": "대표 프레임 12컷 컨택트시트",
+    "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/contact_sheet.png",
+    "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/contact_sheet.png"
+   }
+  ],
+  "video": {
+   "name": "vv_reel_v5_ryong.mp4",
+   "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+   "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/vv_reel_v5_ryong.mp4",
+   "bytes": 8690203
+  },
+  "signed_record_preview": {
+   "name": "demo1_signed_record_preview.png",
+   "url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png",
+   "raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/media/vv-reel-v5-2026-12-26/demo1_signed_record_preview.png"
+  },
+  "spec": "1080x1920 · 30fps · 54.10s · H.264 High yuv420p + AAC 128k 48kHz stereo · 8.69MB · -14.1 LUFS / TP -1.3 dBTP",
+  "hook_first_2s": "서류 스트레스 0 · 치료에만 집중",
+  "cta": "무료 방문 시연 · 댓글에 '링크' 또는 '시연' 남겨주시면 바로 안내드릴게요! (voicevoucher.co.kr)",
+  "changes_from_v4": [
+   "'무료 체험' 전면 삭제 → '무료 방문 시연' (화면·내레이션·캡션 0건)",
+   "입력 3가지 데모: ① 말로 대충(3어문 표현) ② 짧게(/ㄹ/ 조음 훈련 실시, 안 좋았지만 치료사 자극 후 명료도 증진) ③ 단어만(사물명·2어문·모방·정반응 상승) → 3연타 리캡",
+   "신규 씬: 보호자 서명 저장 → 실제 완성된 '발달재활 서비스 제공 기록지 (10월)' (보호자서명·관리자서명·이용자(확인) 서명·4회기 상태/결과, DEMO1 가상 데이터, 아동명 ○○○)",
+   "신규 씬: 사유서 대상 자동 분류 — 주 3회 결제 · 소급 결제 · 중복 결제 3건 ✓확인 + 빈 사유서 HWP (과장 문구 없음, '사유·실제 수업일시는 센터에서 직접 작성')",
+   "모든 월 표기를 2026년 10월로 통일 (완성 기록지가 10월 자료라서). 숫자는 DEMO1 10월 배치 실제 값(일지 대상 4건 · 서명 4/4 · 사유서 1건 / 원장 8건 · 서명 75% 6/8 · 사유서 3건 / 결제 33 · 발달재활 6 · 지역사회 2)"
+  ],
+  "scene_timeline": [
+   "0.0-3.7 S1 훅: 서류 스트레스 0 / 치료에만 집중",
+   "3.7-7.2 S2A ① 말로 대충 말해도 → 깔끔한 일지 문장 (4회기 · 2026-10-22)",
+   "7.2-10.45 S2B ② 폰·PC로 짧게 쳐도 (/ㄹ/ 조음 훈련) → 정갈한 일지 문장 (3회기 · 2026-10-15)",
+   "10.45-15.05 S2C ③ 단어만 툭 적어도 → 전문 일지 문장 (1회기 · 2026-10-01) + ①말로✓ ②짧게✓ ③단어만✓ 리캡",
+   "15.05-18.85 S3: 한 달 일지도 말로 쭉, 일정표까지 — 2026년 10월 내 서류(대상 4건 · 보호자 서명 4/4 모두 완료 · 사유서 대상 1건 확인 필요 · 일지/일정표/기록지 .hwp 생성)",
+   "18.85-23.3 S4: 부모님 사인은 폰으로 바로 — DEMO1 서명 화면(2026년 10월 · ○○○) → 서명 저장되었습니다",
+   "23.3-28.8 S5: 서명을 저장하면 제공기록지에 쏙 — 실제 완성된 발달재활 서비스 제공 기록지(10월): 보호자서명 확대 → 이용자(확인) 서명 확대 → 전체 + ✓보호자 서명 반영·✓상태·결과 4회기·✓그대로 출력",
+   "28.8-34.9 S6: 엑셀만 올리면 사유서 대상, 한눈에 — 주 3회 결제 / 소급 결제 / 중복 결제 ✓확인 3건 · 빈 사유서 HWP ↓ · 사유서 대상 3건, 한눈에 확인 끝",
+   "34.9-41.3 S7: 원장님은 선생님별 진행, 한눈에 — 2026년 10월 8건 · 보호자 서명 75% 6/8 · 사유서 대상 3건 · 문서 8건 · 선생님 A(4/4·1) B(2/4·2)",
+   "41.3-47.3 S8: 엑셀 1개 → 서류 끝 — 2026-10_서비스이용내역.xlsx → 6·2·3·33 → 발달재활 일지/일정표·지역사회 기록지·사유서 빈 양식 → 출력만 하면 끝!",
+   "47.3-54.1 S9 CTA: 4개 센터·치료사 52명·아동 700명 → 무료 방문 시연 → 댓글에 '링크' 또는 '시연' 남겨주시면 바로 안내드릴게요! → voicevoucher.co.kr"
+  ],
+  "narration_voice": "ko-kr-podcaster-9 (v4와 동일 톤)",
+  "checks": {
+   "forbidden_free_trial_phrase_무료체험": 0,
+   "forbidden_소극": 0,
+   "forbidden_100pct_or_no_omission": 0,
+   "product_price": 0,
+   "center_names_jeonggwan_haeoreum": 0,
+   "child_or_teacher_real_names": 0,
+   "data_source": "DEMO1 별빛아동발달센터(테스트) 가상 데이터 · 2026년 10월 배치 + 10월 완성 제공기록지(/t/doc/6/print)",
+   "child_name_masked": "○○○ (문서 성명·서명 화면 모두)",
+   "note": "완성 기록지 안의 '김별빛'·'김하늘'·'별빛아동발달센터 (테스트)'는 DEMO1 테스트 계정의 가상 이름. 문서 양식의 '총이용금액(원) 50,000'은 공식 서식의 회당 이용금액 칸(제품 가격 아님)."
+  },
+  "notes_for_muse": [
+   "v4(vv_reel_v4_ryong_20261226) 대신 v5를 게시. v4가 이미 올라갔다면 v5로 교체(수정 업로드 또는 새 게시 후 v4 숨김/삭제).",
+   "캡션·첫 고정 댓글은 caption_v5.txt 그대로 사용 (v4 캡션의 '무료 체험' 금지).",
+   "댓글 키워드 '링크' 또는 '시연' → 둘 다 같은 안내(무료 방문 시연 안내 + https://voicevoucher.co.kr/)로 DM/즉시 회신.",
+   "스레드 프로필·고정 안내 링크가 https://voicevoucher.co.kr/ 인지 확인 (urgent_link_replacement_20261226 참고).",
+   "게시 후 인스타/스레드 실제 URL을 이 항목(vv_reel_v5_ryong_20261226)에 기입해 회신.",
+   "AI 생성 콘텐츠 라벨 표시 유지.",
+   "대표님께 채팅으로 보여드릴 완성 기록지 이미지: demo1_signed_record_preview.png (= downloads/demo1_signed_record_preview.png)."
+  ]
+ },
+ "latest_vv_reel_v5_ryong": "vv_reel_v5_ryong_20261226"
 }
