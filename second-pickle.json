@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-26T09:07:00+09:00",
+  "updated_at": "2026-12-26T11:52:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-26 08:39 정기 배치",
+    "batch": "2026-12-26 11:39 정기 배치",
     "tracks": [
       {
-        "name": "정관 32호·해오름 29호 블로그·삽화 4장",
-        "commit": "42ceb51",
+        "name": "코엔 27호·개금진 27호 블로그·삽화 4장",
+        "commit": "9d50029",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-32-tense-words-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-32-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-32-2.png",
-          "blog-content/haeoreum/haeoreum-29-breathing-oral-play.md",
-          "blog-content/haeoreum/images/haeoreum-29-1.png",
-          "blog-content/haeoreum/images/haeoreum-29-2.png"
+          "blog-content/koen/koen-27-action-verb-words-play.md",
+          "blog-content/koen/images/koen-27-1.png",
+          "blog-content/koen/images/koen-27-2.png",
+          "blog-content/gaegeum/gaegeum-27-tiptoe-heel-walking-balance-play.md",
+          "blog-content/gaegeum/images/gaegeum-27-1.png",
+          "blog-content/gaegeum/images/gaegeum-27-2.png"
         ],
-        "summary": "정관 32호(과거·현재·미래 시제 말놀이) · 해오름 29호(빨대 바람·비눗방울·종이 축구 구강·호흡 조절 놀이), 허승룡 원장·정관/해오름 분리·별표/센터장/우수상담센터 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티·삽화 4장 육안 검수 완료."
+        "summary": "코엔 27호(동작 낱말 먹다·마시다·입다·신다 말놀이) · 개금진 27호(발끝·뒤꿈치 걷기·한 발 서기 균형 놀이), 허승룡 센터장·진료 연계/원장/우수상담센터/별표 0건·빨간 문장 10/10·GEO 3대·26호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v23 쇼츠·카드·메타",
-        "commit": "fff7d41",
+        "name": "Etsy SeoulWeddingPaper 핀 #35·#36 + 홍보 초안",
+        "commit": "edec705",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v23-chansung.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v23-chansung-mobile.mp4",
-          "promo/talkhaebu/kr-v23-chansung-card.png",
-          "promo/talkhaebu/talkhaebu_v23_meta.md"
+          "promo/etsy/pin-35-korean-wedding-toast-speech-cards.png",
+          "promo/etsy/pin-36-bilingual-korean-wedding-terms-glossary.png",
+          "promo/etsy/etsy_promo_pin35_pin36_2026-12-26.md"
         ],
-        "summary": "‘다들 찬성하지?’ 빌런 (사후 승인·취소 수수료 잠금, 43.78초, 21컷 1.87~2.44초, -14.4 LUFS, 모바일 4.66MB). 무료/공짜/free/talkheabu/실명/통계 나열 0건·대표 카드·접견시트 육안 검수 완료."
+        "summary": "핀 #35(혼주 인사말·축사 한영 카드) · 핀 #36(혼례 핵심 용어 8개 한영 미니 가이드), 금지어 0건·예단/함 방향 정확·하단 100px 오버레이 회피·핀 2장 육안 검수 완료."
       }
     ]
   }
