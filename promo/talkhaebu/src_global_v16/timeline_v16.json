@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v16-pollster",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.59,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.5677,
+   "hold": 0.3,
+   "span": 1.8678,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“LET'S JUST VOTE”} POLLSTER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 1.9178,
+   "dur": 1.9714,
+   "hold": 0.15,
+   "span": 2.1214,
+   "cap": [
+    "MONDAY · 8:02 PM",
+    "JORDAN: “{LET'S JUST VOTE ON IT}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.0891,
+   "dur": 2.1072,
+   "hold": 0.3,
+   "span": 2.4072,
+   "cap": [
+    "POLL 1: {PIZZA 2 · SUSHI 2 · BURGERS 1}",
+    "A TIE. SO: {ANOTHER POLL}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.5463,
+   "dur": 2.0436,
+   "hold": 0.2,
+   "span": 2.2436,
+   "cap": [
+    "TUESDAY · 9:14 AM · POLL 2",
+    "“CAN WE JUST PICK PIZZA?” · {“NOT A DEMOCRACY”}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.8399,
+   "dur": 2.0492,
+   "hold": 0.3,
+   "span": 2.3492,
+   "cap": [
+    "WEDNESDAY · 10:40 AM",
+    "POLL 2 {EXPIRED} → POLL 3 “JUST PICK PIZZA?”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 11.2392,
+   "dur": 1.5111,
+   "hold": 0.55,
+   "span": 2.0611,
+   "cap": [
+    "POLL 3: YES 4 · NO 1 → {CLEAR WINNER}",
+    "JORDAN: “THAT POLL WAS [RIGGED]”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 13.3503,
+   "dur": 1.4275,
+   "hold": 0.33,
+   "span": 1.7575,
+   "cap": [
+    "THURSDAY · 12:30 PM · POLL 4",
+    "“WHERE? (FRESH)” · “{IT'S A FRESH POLL}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.1579,
+   "dur": 1.9091,
+   "hold": 0.25,
+   "span": 2.1591,
+   "cap": [
+    "POLL 5: {6 PM 2 · 7 PM 2 · 8 PM 1}",
+    "ANOTHER TIE. SO: {POLL 6}"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 17.367,
+   "dur": 1.9473,
+   "hold": 0.2,
+   "span": 2.1473,
+   "cap": [
+    "FRIDAY · 8:30 AM · POLL 6 “FINAL”",
+    "PIZZA 2 · SUSHI 2 → {TIE} · “OKAY. ONE MORE.”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 19.5643,
+   "dur": 2.1639,
+   "hold": 0.2,
+   "span": 2.3639,
+   "cap": [
+    "SATURDAY · 5:12 PM · POLL 9",
+    "“LAST CHANCE: PIZZA OR SUSHI” → {2–2 TIE}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 21.9782,
+   "dur": 2.1789,
+   "hold": 0.15,
+   "span": 2.3289,
+   "cap": [
+    "THE POLL FEED · 10 POLLS",
+    "{7} TIES · {1} WINNER → RIGGED · {1} STILL OPEN"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 24.3571,
+   "dur": 2.3654,
+   "hold": 0.05,
+   "span": 2.4154,
+   "cap": [
+    "SATURDAY · 8:30 PM · POLL 10",
+    "“{DO WE STILL WANT DINNER?}”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 26.8225,
+   "dur": 2.2257,
+   "hold": 0.15,
+   "span": 2.3757,
+   "cap": [
+    "THE POLLSTER'S LEDGER",
+    "10 POLLS · {40} VOTES · {0} DINNERS"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.2481,
+   "dur": 1.5341,
+   "hold": 0.55,
+   "span": 2.0841,
+   "cap": [
+    "THAT'S THE",
+    "{“LET'S JUST VOTE”} POLLSTER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.3822,
+   "dur": 1.3179,
+   "hold": 0.65,
+   "span": 1.9679,
+   "cap": [
+    "10 POLLS",
+    "0 {DINNERS}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.4001,
+   "dur": 2.0163,
+   "hold": 0.35,
+   "span": 2.3663,
+   "cap": [
+    "5 DAYS",
+    "FOR [{“PIZZA OR SUSHI?”}]"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.8164,
+   "dur": 1.7122,
+   "hold": 0.5,
+   "span": 2.2122,
+   "cap": [
+    "MON 8:02 PM: {“WHERE SHOULD WE GO?”}",
+    "SAT 8:30 PM: [{“DO WE STILL WANT DINNER?”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.0786,
+   "dur": 1.4546,
+   "hold": 0.6,
+   "span": 2.0546,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“LET'S JUST VOTE”} POLLSTER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.1832,
+   "dur": 0.6064,
+   "hold": 0.25,
+   "span": 0.8564,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 1.9178,
+  "sp2": 4.0891,
+  "sp3": 6.5463,
+  "ch1": 8.8399,
+  "ch2": 11.2392,
+  "ch3": 13.3503,
+  "ch4": 15.1579,
+  "ch5": 17.367,
+  "sr1": 19.5643,
+  "sr2": 21.9782,
+  "sr3": 24.3571,
+  "sr4": 26.8225,
+  "verdict1": 29.2481,
+  "verdict2": 31.3822,
+  "verdict3": 33.4001,
+  "verdict4": 35.8164,
+  "verdict5": 38.0786,
+  "end": 40.1832
+ }
+}

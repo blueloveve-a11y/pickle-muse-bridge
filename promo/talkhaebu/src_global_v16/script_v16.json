@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v16-pollster",
+    "concept": "The “Let's Just Vote on It” Pollster — in the fictional The Regulars (5 friends) group chat, Monday 8:02 PM Maya asks “saturday dinner. where should we go?” and Jordan answers “let's just vote on it” → JORDAN CREATED POLL 1 “SATURDAY DINNER?” (Pizza 2 · Sushi 2 · Burgers 1 — a tie). Tuesday 9:14 AM: “the poll was a tie. new poll.” → POLL 2 “RUNOFF: PIZZA OR SUSHI?” (Pizza 1 · Sushi 1, 2 of 5 voted) → “can we just pick pizza?” “that's not a democracy”. Wednesday 10:40 AM: poll 2 expired → POLL 3 “JUST PICK PIZZA?” → YES 4 · NO 1 — a clear winner → “THAT POLL WAS RIGGED” → POLL 4. Thursday 12:30 PM: POLL 4 “WHERE? (FRESH)” (Pizza 2 · Sushi 2 · Tacos 1 — tie) → THU 9:15 PM POLL 5 “WHAT TIME?” (6 PM 2 · 7 PM 2 · 8 PM 1 — tie). Friday 8:30 AM: POLL 6 “FINAL: PIZZA OR SUSHI?” (2–2 — tie) “ok. one more.” Friday 1:12 PM POLL 7 “WHO'S ACTUALLY COMING?” (Going 3 · Maybe 1 · Out 1), FRI 7:44 PM POLL 8 “IS 3 ENOUGH?” (Yes 2 · No 2 · “poll it” 1 — tie). Saturday 5:12 PM: POLL 9 “LAST CHANCE: PIZZA OR SUSHI?” (2–2 — tie). THE POLL FEED: 10 polls — 7 ties · 1 winner (rigged) · 1 headcount · 1 open. Saturday 8:30 PM: “so did we eat?” “i ordered pizza alone” “pizza won??” “no. i just gave up” → “ok but we never voted on whether we still want dinner” → JORDAN CREATED POLL 10 “DO WE STILL WANT DINNER?”. THE POLLSTER'S LEDGER: polls created 10 · made by Jordan 10 of 10 · votes cast 40 · clear winners 1 (poll 3 · yes 4–no 1) · winners Jordan accepted 0 · dinners booked 0 · THE SCORE 10 polls · 40 votes → 0 dinners. Verdict: THAT'S THE “LET'S JUST VOTE” POLLSTER · 10 POLLS · 0 DINNERS · 5 DAYS FOR “PIZZA OR SUSHI?” · THE THREAD: “saturday dinner. where should we go?” MON 8:02 PM → “do we still want dinner?” SAT 8:30 PM (poll 10 · 5 days 28 minutes later) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only the verdict punchline counts: 10 polls · 40 votes · 1 winner · 0 accepted · 0 dinners · 5 days)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE REGULARS / JORDAN / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a pollster.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“LET'S JUST VOTE”} POLLSTER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday, eight oh two. Jordan: let's vote on it.",
+      "cap": [
+        "MONDAY · 8:02 PM",
+        "JORDAN: “{LET'S JUST VOTE ON IT}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Poll one: two pizza, two sushi, one burger.",
+      "cap": [
+        "POLL 1: {PIZZA 2 · SUSHI 2 · BURGERS 1}",
+        "A TIE. SO: {ANOTHER POLL}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Tuesday. Just pick pizza? That's not a democracy.",
+      "cap": [
+        "TUESDAY · 9:14 AM · POLL 2",
+        "“CAN WE JUST PICK PIZZA?” · {“NOT A DEMOCRACY”}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Poll two's dead. Poll three: just pick pizza?",
+      "cap": [
+        "WEDNESDAY · 10:40 AM",
+        "POLL 2 {EXPIRED} → POLL 3 “JUST PICK PIZZA?”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Four to one. Rigged. New poll.",
+      "cap": [
+        "POLL 3: YES 4 · NO 1 → {CLEAR WINNER}",
+        "JORDAN: “THAT POLL WAS [RIGGED]”"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Poll four: where are we eating?",
+      "cap": [
+        "THURSDAY · 12:30 PM · POLL 4",
+        "“WHERE? (FRESH)” · “{IT'S A FRESH POLL}”"
+      ],
+      "hold": 0.33
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Poll five: six, seven, eight. A tie.",
+      "cap": [
+        "POLL 5: {6 PM 2 · 7 PM 2 · 8 PM 1}",
+        "ANOTHER TIE. SO: {POLL 6}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday. Final poll! Two to two. A tie.",
+      "cap": [
+        "FRIDAY · 8:30 AM · POLL 6 “FINAL”",
+        "PIZZA 2 · SUSHI 2 → {TIE} · “OKAY. ONE MORE.”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Saturday. Poll nine: last chance. Two to two.",
+      "cap": [
+        "SATURDAY · 5:12 PM · POLL 9",
+        "“LAST CHANCE: PIZZA OR SUSHI” → {2–2 TIE}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Ten polls. Seven ties. One still open.",
+      "cap": [
+        "THE POLL FEED · 10 POLLS",
+        "{7} TIES · {1} WINNER → RIGGED · {1} STILL OPEN"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Eight thirty. Did we eat? I ordered pizza alone.",
+      "cap": [
+        "SATURDAY · 8:30 PM · POLL 10",
+        "“{DO WE STILL WANT DINNER?}”"
+      ],
+      "hold": 0.05
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Ten polls. Forty votes. Zero dinners.",
+      "cap": [
+        "THE POLLSTER'S LEDGER",
+        "10 POLLS · {40} VOTES · {0} DINNERS"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the let's just vote pollster.",
+      "cap": [
+        "THAT'S THE",
+        "{“LET'S JUST VOTE”} POLLSTER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Ten polls. Zero dinners.",
+      "cap": [
+        "10 POLLS",
+        "0 {DINNERS}"
+      ],
+      "hold": 0.65
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five days. For pizza or sushi?",
+      "cap": [
+        "5 DAYS",
+        "FOR [{“PIZZA OR SUSHI?”}]"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Asked Monday. Still voting Saturday night.",
+      "cap": [
+        "MON 8:02 PM: {“WHERE SHOULD WE GO?”}",
+        "SAT 8:30 PM: [{“DO WE STILL WANT DINNER?”}]"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Pollster. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“LET'S JUST VOTE”} POLLSTER"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
