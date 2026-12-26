@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v15-newchat",
+    "concept": "The “New Group Chat” Architect — in the fictional Sunday Squad (5 friends) group chat, Monday 9:14 AM Maya asks “saturday dinner? who's in?” and Theo answers by creating a brand-new chat: SAT DINNER (2 friends, Theo + You) — “so nothing gets lost”. Tuesday: a chat just for headcount. Tuesday 8:06 PM: “let's move this to chat 4” → SAT DINNER · PLACE (2 friends, Wed 6:40 PM: “mario's”, time goes to chat 5) → SAT DINNER · TIME (3 friends, Thu 12:30 PM: “7 pm?” — confirming in a smaller chat) → DINNER FINAL (2 friends, Fri 9:02 PM: “who's driving?” — one more chat) → DINNER FINAL (REAL) (2 friends, Sat 4:18 PM: “7 pm at mario's. don't tell the other chats.”). THE ROOM MAP: 7 chats, 1 dinner, the plan is in chat 7. Saturday 5:30 PM in Sunday Squad: “so what's the plan??” → “which chat??” → “found it. chat 7.” → “what's the address?” → “making one more chat for that” → chat 8. THE ARCHITECT'S LEDGER: 8 group chats for 1 dinner · 7 made by Theo · 2 of 5 friends in the final chat · 0 plan details in the original chat · the full plan in chat 7. Verdict: 8 GROUP CHATS · 1 SATURDAY DINNER · 5 DAYS FOR “7 PM AT MARIO'S” · THE THREAD: “saturday dinner? who's in?” MON 9:14 AM → “7 pm at mario's” SAT 4:18 PM (chat 7 · 5 days 7 hours 4 minutes later) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only the verdict punchline counts: 8 chats · 1 dinner · 7 created by Theo · 2 of 5 friends · chat 7 · 5 days)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: SUNDAY SQUAD / THEO / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has an architect.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“NEW GROUP CHAT”} ARCHITECT"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday, nine fourteen. Saturday dinner. Who's in?",
+      "cap": [
+        "MONDAY · 9:14 AM",
+        "MAYA: “SATURDAY DINNER? {WHO'S IN?}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Theo's answer: a brand new chat. Two friends.",
+      "cap": [
+        "THEO'S ANSWER: A {BRAND NEW CHAT}",
+        "2 FRIENDS IN IT"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Why just us two? So nothing gets lost.",
+      "cap": [
+        "YOU: “{WHY IS IT JUST US TWO?}”",
+        "THEO: “{SO NOTHING GETS LOST}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Tuesday. A chat just to count the people.",
+      "cap": [
+        "TUESDAY · 8:05 PM · CHAT 3",
+        "A CHAT JUST TO {COUNT THE PEOPLE}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Let's move this to chat four!",
+      "cap": [
+        "THEO · TUESDAY · 8:06 PM",
+        "“LET'S MOVE THIS” [{TO CHAT 4}]"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Mario's. Time goes to chat five.",
+      "cap": [
+        "WEDNESDAY · 6:40 PM · CHAT 4",
+        "THEO: “{MARIO'S}” · TIME GOES TO {CHAT 5}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Seven pm? Confirming in a smaller chat.",
+      "cap": [
+        "THURSDAY · 12:30 PM · CHAT 5",
+        "YOU: “SO {7 PM}?” · THEO: “{SMALLER CHAT}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday. Who's driving? One more chat.",
+      "cap": [
+        "FRIDAY · 9:02 PM · CHAT 6",
+        "THEO: “{WHO'S DRIVING?}” → ONE MORE CHAT"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Saturday. Seven pm at Mario's. Don't tell the others.",
+      "cap": [
+        "SATURDAY · 4:18 PM · CHAT 7",
+        "“{7 PM AT MARIO'S}” · “DON'T TELL THE OTHER CHATS”"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Seven chats. One dinner. The plan: chat seven.",
+      "cap": [
+        "7 CHATS · {1 DINNER}",
+        "THE PLAN IS IN {CHAT 7}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Which chat? Chat seven. Address? One more chat.",
+      "cap": [
+        "SATURDAY · 5:30 PM · SUNDAY SQUAD",
+        "“WHICH CHAT??” · “{ONE MORE CHAT}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Eight chats. One dinner. Zero in the original.",
+      "cap": [
+        "THE ARCHITECT'S LEDGER",
+        "8 CHATS · {0} PLAN DETAILS IN SUNDAY SQUAD"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the new group chat architect.",
+      "cap": [
+        "THAT'S THE",
+        "{“NEW GROUP CHAT”} ARCHITECT"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Eight group chats. One Saturday dinner.",
+      "cap": [
+        "8 GROUP CHATS",
+        "1 {SATURDAY DINNER}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five days. For seven pm at Mario's.",
+      "cap": [
+        "5 DAYS",
+        "FOR [{“7 PM AT MARIO'S”}]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Asked Monday. Answered Saturday. Chat seven.",
+      "cap": [
+        "MON 9:14 AM: {“SATURDAY DINNER?”}",
+        "SAT 4:18 PM: [{“7 PM AT MARIO'S”}]"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Architect. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“NEW GROUP CHAT”} ARCHITECT"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
