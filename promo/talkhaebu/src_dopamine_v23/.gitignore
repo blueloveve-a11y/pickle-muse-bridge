@@ -1,0 +1,10 @@
+tts/
+tts_test/
+build/
+qc/
+mix_v23.wav
+mix_v23_norm.wav
+mix_v23_final.wav
+__pycache__/
+*.pyc
+ffmpeg2pass-*
