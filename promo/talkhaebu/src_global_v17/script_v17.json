@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v17-volunteer",
+    "concept": "The “Who's Driving?” Volunteer — in the fictional The Crew (5 friends) group chat, Monday 6:45 PM Maya asks “friday night. mini golf?” and Leo answers “i'll drive!! i got everyone” → LEO VOLUNTEERED TO DRIVE · PICKUP FRI 6:30 PM. Friday 5:48 PM: “bad news. my car's in the shop” → “can someone pick me up on the way tho?” → MAYA IS NOW DRIVING · EXCUSE 01 (42 min). EXCUSE 02: Wednesday 8:10 PM “car's fixed!! saturday beach day. i'm driving” → Saturday 9:05 AM “i overslept” (25 min). EXCUSE 03: Sunday 10:10 AM “i'm literally in the car right now. on my way” → 10:28 AM “flat tire” (2 min). EXCUSE 04: Friday 8:30 PM “saturday hike. i'm driving. locked in” → Saturday 8:02 AM “my cousin borrowed my car” (28 min). EXCUSE 05: Friday 4:12 PM “karaoke tonight!! i'm driving. i got everyone” → Friday 6:45 PM “my engine light just came on” (45 min). THE EXCUSE LOG: 5 outings, 5 excuses, 0 rides, 142 min notice, 20 pickups cancelled. THE VOLUNTEER'S LEDGER: rides promised 5 · rides actually driven 0 · excuses used 5 · pickups cancelled 20 (4 friends × 5 outings) · minutes' notice 142 (42 · 25 · 2 · 28 · 45) · THE SCORE 5 rides promised · 0 driven → 0 rides. Verdict: THAT'S THE “WHO'S DRIVING?” VOLUNTEER · 5 RIDES · 0 GIVEN · 142 MINUTES OF NOTICE · THE THREAD: “i'll drive!! i got everyone” MON 6:45 PM → “my engine light just came on” FRI 6:45 PM (excuse 05 · 25 days later) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only the verdict punchline counts: 5 rides · 0 given · 5 excuses · 20 pickups cancelled · 142 minutes' notice · 25 days)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CREW / LEO / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a volunteer.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“WHO'S DRIVING?”} VOLUNTEER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday, six forty-five. Leo: I'll drive. I got everyone.",
+      "cap": [
+        "MONDAY · 6:45 PM",
+        "LEO: “{I'LL DRIVE!! I GOT EVERYONE}”"
+      ],
+      "hold": 0.12
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday, five forty-eight. My car's in the shop.",
+      "cap": [
+        "FRIDAY · 5:48 PM · PICKUP 6:30",
+        "“{MY CAR'S IN THE SHOP}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Forty-two minutes before pickup. Excuse number one.",
+      "cap": [
+        "EXCUSE 01 · {42 MIN} NOTICE",
+        "“MY CAR'S IN THE SHOP” → {NO RIDE}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. The car's fixed. I'm driving.",
+      "cap": [
+        "WEDNESDAY · 8:10 PM",
+        "“CAR'S FIXED!! {I'M DRIVING}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Saturday, nine oh five. I overslept.",
+      "cap": [
+        "SATURDAY · 9:05 AM · PICKUP 9:30",
+        "“{I OVERSLEPT}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Twenty-five minutes before pickup. Excuse number two.",
+      "cap": [
+        "EXCUSE 02 · {25 MIN} NOTICE",
+        "“I OVERSLEPT” → {NO RIDE}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Sunday: literally in the car. Then: flat tire.",
+      "cap": [
+        "SUNDAY 10:10 AM: “{LITERALLY IN THE CAR}”",
+        "10:28 AM: [{“FLAT TIRE”}]"
+      ],
+      "hold": 0.12
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Two minutes before pickup. Excuse number three.",
+      "cap": [
+        "EXCUSE 03 · {2 MIN} NOTICE",
+        "“FLAT TIRE” → {NO RIDE}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Saturday, eight oh two. My cousin borrowed my car.",
+      "cap": [
+        "SATURDAY · 8:02 AM · PICKUP 8:30",
+        "“{MY COUSIN BORROWED MY CAR}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Friday, six forty-five: my engine light's on.",
+      "cap": [
+        "FRIDAY · 6:45 PM · PICKUP 7:30",
+        "“{MY ENGINE LIGHT JUST CAME ON}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Five outings. Five excuses. No rides.",
+      "cap": [
+        "THE EXCUSE LOG · 5 OUTINGS",
+        "{5} EXCUSES · {0} RIDES · {142} MIN NOTICE"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Five promised. Zero driven. Twenty cancelled.",
+      "cap": [
+        "THE VOLUNTEER'S LEDGER",
+        "5 PROMISED · {0} DRIVEN · {20} CANCELLED"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the who's driving volunteer.",
+      "cap": [
+        "THAT'S THE",
+        "{“WHO'S DRIVING?”} VOLUNTEER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five rides. Zero given.",
+      "cap": [
+        "5 RIDES",
+        "0 {GIVEN}"
+      ],
+      "hold": 0.7
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "One hundred forty-two minutes of notice.",
+      "cap": [
+        "142 MINUTES",
+        "OF {NOTICE}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Volunteered Monday. Twenty-five days later, no ride.",
+      "cap": [
+        "MON 6:45 PM: {“I'LL DRIVE!! I GOT EVERYONE”}",
+        "FRI 6:45 PM: [{“MY ENGINE LIGHT JUST CAME ON”}]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Volunteer. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“WHO'S DRIVING?”} VOLUNTEER"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

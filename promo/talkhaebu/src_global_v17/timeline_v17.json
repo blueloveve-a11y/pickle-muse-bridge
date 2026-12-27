@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v17-volunteer",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 43.523,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.7149,
+   "hold": 0.3,
+   "span": 2.0149,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“WHO'S DRIVING?”} VOLUNTEER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.0649,
+   "dur": 2.0553,
+   "hold": 0.12,
+   "span": 2.1753,
+   "cap": [
+    "MONDAY · 6:45 PM",
+    "LEO: “{I'LL DRIVE!! I GOT EVERYONE}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.2902,
+   "dur": 1.8069,
+   "hold": 0.2,
+   "span": 2.0069,
+   "cap": [
+    "FRIDAY · 5:48 PM · PICKUP 6:30",
+    "“{MY CAR'S IN THE SHOP}”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.3471,
+   "dur": 1.8052,
+   "hold": 0.35,
+   "span": 2.1552,
+   "cap": [
+    "EXCUSE 01 · {42 MIN} NOTICE",
+    "“MY CAR'S IN THE SHOP” → {NO RIDE}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.5523,
+   "dur": 2.0006,
+   "hold": 0.2,
+   "span": 2.2006,
+   "cap": [
+    "WEDNESDAY · 8:10 PM",
+    "“CAR'S FIXED!! {I'M DRIVING}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.8029,
+   "dur": 1.7405,
+   "hold": 0.3,
+   "span": 2.0405,
+   "cap": [
+    "SATURDAY · 9:05 AM · PICKUP 9:30",
+    "“{I OVERSLEPT}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.8934,
+   "dur": 1.717,
+   "hold": 0.35,
+   "span": 2.067,
+   "cap": [
+    "EXCUSE 02 · {25 MIN} NOTICE",
+    "“I OVERSLEPT” → {NO RIDE}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.0104,
+   "dur": 2.3189,
+   "hold": 0.12,
+   "span": 2.4389,
+   "cap": [
+    "SUNDAY 10:10 AM: “{LITERALLY IN THE CAR}”",
+    "10:28 AM: [{“FLAT TIRE”}]"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 17.4993,
+   "dur": 1.7674,
+   "hold": 0.35,
+   "span": 2.1174,
+   "cap": [
+    "EXCUSE 03 · {2 MIN} NOTICE",
+    "“FLAT TIRE” → {NO RIDE}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 19.6666,
+   "dur": 2.0136,
+   "hold": 0.2,
+   "span": 2.2136,
+   "cap": [
+    "SATURDAY · 8:02 AM · PICKUP 8:30",
+    "“{MY COUSIN BORROWED MY CAR}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 21.9302,
+   "dur": 2.2399,
+   "hold": 0.2,
+   "span": 2.4399,
+   "cap": [
+    "FRIDAY · 6:45 PM · PICKUP 7:30",
+    "“{MY ENGINE LIGHT JUST CAME ON}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 24.4201,
+   "dur": 2.24,
+   "hold": 0.2,
+   "span": 2.44,
+   "cap": [
+    "THE EXCUSE LOG · 5 OUTINGS",
+    "{5} EXCUSES · {0} RIDES · {142} MIN NOTICE"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 26.9101,
+   "dur": 2.2289,
+   "hold": 0.15,
+   "span": 2.3789,
+   "cap": [
+    "THE VOLUNTEER'S LEDGER",
+    "5 PROMISED · {0} DRIVEN · {20} CANCELLED"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.339,
+   "dur": 1.6294,
+   "hold": 0.55,
+   "span": 2.1794,
+   "cap": [
+    "THAT'S THE",
+    "{“WHO'S DRIVING?”} VOLUNTEER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.5684,
+   "dur": 1.5948,
+   "hold": 0.7,
+   "span": 2.2948,
+   "cap": [
+    "5 RIDES",
+    "0 {GIVEN}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.9132,
+   "dur": 1.7352,
+   "hold": 0.4,
+   "span": 2.1352,
+   "cap": [
+    "142 MINUTES",
+    "OF {NOTICE}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 36.0984,
+   "dur": 2.1981,
+   "hold": 0.25,
+   "span": 2.4481,
+   "cap": [
+    "MON 6:45 PM: {“I'LL DRIVE!! I GOT EVERYONE”}",
+    "FRI 6:45 PM: [{“MY ENGINE LIGHT JUST CAME ON”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.5965,
+   "dur": 1.6728,
+   "hold": 0.6,
+   "span": 2.2728,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“WHO'S DRIVING?”} VOLUNTEER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.9193,
+   "dur": 0.804,
+   "hold": 0.25,
+   "span": 1.054,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.0649,
+  "sp2": 4.2902,
+  "sp3": 6.3471,
+  "ch1": 8.5523,
+  "ch2": 10.8029,
+  "ch3": 12.8934,
+  "ch4": 15.0104,
+  "ch5": 17.4993,
+  "sr1": 19.6666,
+  "sr2": 21.9302,
+  "sr3": 24.4201,
+  "sr4": 26.9101,
+  "verdict1": 29.339,
+  "verdict2": 31.5684,
+  "verdict3": 33.9132,
+  "verdict4": 36.0984,
+  "verdict5": 38.5965,
+  "end": 40.9193
+ }
+}
