@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-27T14:58:00+09:00",
+  "updated_at": "2026-12-27T18:11:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,31 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-27 14:40 정기 배치",
+    "batch": "2026-12-27 17:40 정기 배치",
     "tracks": [
       {
-        "name": "정관 36호·해오름 33호 블로그·삽화 4장",
-        "commit": "4a6e2bd",
+        "name": "코엔 31호·개금진 31호 블로그·삽화 4장",
+        "commit": "d9dfa3e",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-36-explain-how-to-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-36-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-36-2.png",
-          "blog-content/haeoreum/haeoreum-33-spatial-awareness-play.md",
-          "blog-content/haeoreum/images/haeoreum-33-1.png",
-          "blog-content/haeoreum/images/haeoreum-33-2.png"
+          "blog-content/koen/koen-31-idiom-figurative-language-play.md",
+          "blog-content/koen/images/koen-31-1.png",
+          "blog-content/koen/images/koen-31-2.png",
+          "blog-content/gaegeum/gaegeum-31-hand-dominance-one-hand-play.md",
+          "blog-content/gaegeum/images/gaegeum-31-1.png",
+          "blog-content/gaegeum/images/gaegeum-31-2.png"
         ],
-        "summary": "정관 36호(설명하기·방법 알려 주기 절차 설명) · 해오름 33호(공간 지각: 위·아래·앞뒤·옆 위치와 방향), 허승룡 원장·금지어 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티(140개 통과)·삽화 4장 육안 검수 완료."
+        "summary": "코엔 31호(관용 표현 속뜻 이해 놀이) · 개금진 31호(한 손 놀이·손 우세), 허승룡 센터장·금지어 0건·빨간 문장 10/10·GEO 3대·30호 패리티(207개 통과)·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 글로벌 v17 쇼츠·카드·메타",
-        "commit": "dda72bf",
+        "name": "톡해부 국내 v26 쇼츠·카드·메타",
+        "commit": "dddbbc9",
         "files": [
-          "promo/talkhaebu/tiktok-global-roast-v17-volunteer.mp4",
-          "promo/talkhaebu/tiktok-global-roast-v17-volunteer-mobile.mp4",
-          "promo/talkhaebu/global-v17-volunteer-card.png",
-          "promo/talkhaebu/global_roast_v17_meta.md"
+          "promo/talkhaebu/talkhaebu-roast-v26-seolmyeong.mp4",
+          "promo/talkhaebu/talkhaebu-roast-v26-seolmyeong-mobile.mp4",
+          "promo/talkhaebu/kr-v26-seolmyeong-card.png",
+          "promo/talkhaebu/talkhaebu_v26_meta.md"
         ],
-        "summary": "The 'WHO'S DRIVING?' VOLUNTEER (43.52초, 19컷, -15.17 LUFS, 12.26MB/모바일 4.56MB), 5 rides/0 driven/142 min notice 검산 일치, 금지어 0건·접견시트·대표 카드 육안 검수 완료."
+        "summary": "'설명 없는 사진' 빌런(열두 장 빌런, 43.37초, 21컷, -14.44 LUFS, 11.33MB/모바일 4.66MB), 사진 12장·질문 3개·3시간 잠수 검산 일치, 금지어 0건·접견시트·대표 카드 육안 검수 완료."
       }
     ]
   }
