@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-27T02:40:00+09:00",
+  "updated_at": "2026-12-27T09:02:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,31 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-27 02:10 정기 배치",
+    "batch": "2026-12-27 08:40 정기 배치",
     "tracks": [
       {
-        "name": "코엔 29호·개금진 29호 블로그·삽화 4장",
-        "commit": "4ee9da5",
+        "name": "정관 35호·해오름 32호 블로그·삽화 4장",
+        "commit": "122732f",
         "files": [
-          "blog-content/koen/koen-29-perspective-taking-play.md",
-          "blog-content/koen/images/koen-29-1.png",
-          "blog-content/koen/images/koen-29-2.png",
-          "blog-content/gaegeum/gaegeum-29-barefoot-sole-toe-play.md",
-          "blog-content/gaegeum/images/gaegeum-29-1.png",
-          "blog-content/gaegeum/images/gaegeum-29-2.png"
+          "blog-content/jeonggwan/jeonggwan-35-word-pair-association-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-35-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-35-2.png",
+          "blog-content/haeoreum/haeoreum-32-visual-memory-play.md",
+          "blog-content/haeoreum/images/haeoreum-32-1.png",
+          "blog-content/haeoreum/images/haeoreum-32-2.png"
         ],
-        "summary": "코엔 29호(표정·상황 단서로 친구 마음 헤아리기·말로 표현하기) · 개금진 29호(발바닥 감각 깨우기·발가락 힘 기르기 맨발 놀이), 허승룡 센터장·진료 연계/원장/우수상담센터/별표 0건·빨간 문장 10/10·GEO 3대·28호 패리티·삽화 4장 육안 검수 완료."
+        "summary": "정관 35호(짝꿍 낱말 놀이) · 해오름 32호(시각 기억 놀이), 허승룡 원장·금지어 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 글로벌 v16 쇼츠·카드·메타",
-        "commit": "a079dce",
+        "name": "톡해부 국내 v25 쇼츠·카드·메타",
+        "commit": "219df2c",
         "files": [
-          "promo/talkhaebu/tiktok-global-roast-v16-pollster.mp4",
-          "promo/talkhaebu/tiktok-global-roast-v16-pollster-mobile.mp4",
-          "promo/talkhaebu/global-v16-pollster-card.png",
-          "promo/talkhaebu/global_roast_v16_meta.md"
+          "promo/talkhaebu/talkhaebu-roast-v25-jjogae.mp4",
+          "promo/talkhaebu/talkhaebu-roast-v25-jjogae-mobile.mp4",
+          "promo/talkhaebu/kr-v25-jjogae-card.png",
+          "promo/talkhaebu/talkhaebu_v25_meta.md"
         ],
-        "summary": "The 'LET'S JUST VOTE' POLLSTER (42.59초, 19컷, -15.1 LUFS, 12.39MB/모바일 4.47MB), 10 polls · 40 votes · 0 dinners 전수 일치, 금지어 0건·대표 카드 육안 검수 완료."
+        "summary": "'한 마디 쪼개기' 빌런 (44.55초, 21컷, -14.35 LUFS, 11.43MB/모바일 4.80MB), 금지어 0건·접견시트·대표 카드 육안 검수 완료."
       }
     ]
   }
