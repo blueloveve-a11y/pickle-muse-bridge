@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v18-backseat",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.31,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.7868,
+   "hold": 0.3,
+   "span": 2.0867,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“NO SPOILERS”} BACKSEAT PLANNER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.1367,
+   "dur": 1.898,
+   "hold": 0.15,
+   "span": 2.048,
+   "cap": [
+    "FRIDAY · 7:12 PM",
+    "OWEN: “{CAN'T MAKE IT!!} …BUT—”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.2348,
+   "dur": 2.0739,
+   "hold": 0.12,
+   "span": 2.1939,
+   "cap": [
+    "“NOT 7. {BOOK 9:45.}”",
+    "“NOT SCREEN 4. {THE VIP SCREEN.}”"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.4786,
+   "dur": 1.7297,
+   "hold": 0.35,
+   "span": 2.0797,
+   "cap": [
+    "DECREE 01 · {43 MIN} BEFORE SHOWTIME",
+    "“BACK ROW. NOT THE MIDDLE.” → {NOT GOING}"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.6083,
+   "dur": 1.8268,
+   "hold": 0.2,
+   "span": 2.0268,
+   "cap": [
+    "SUNDAY · 10:12 AM",
+    "“{NO SPOILERS!!} SEEING IT TUESDAY”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.6851,
+   "dur": 1.9573,
+   "hold": 0.2,
+   "span": 2.1573,
+   "cap": [
+    "WEDNESDAY · 8:04 PM",
+    "“{8:00 IS TOO EARLY. MAKE IT 8:30}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.8925,
+   "dur": 1.6478,
+   "hold": 0.35,
+   "span": 1.9978,
+   "cap": [
+    "DECREE 02 · {15 MIN} BEFORE SHOWTIME",
+    "“NO POPCORN. GET THE NACHOS.” → {NOT GOING}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 14.9403,
+   "dur": 1.8124,
+   "hold": 0.25,
+   "span": 2.0624,
+   "cap": [
+    "SUNDAY · 1:20 PM",
+    "“{REFUND IT. DO THE 9:00}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 17.0527,
+   "dur": 1.8648,
+   "hold": 0.35,
+   "span": 2.2148,
+   "cap": [
+    "DECREE 03 · {4 MIN} BEFORE SHOWTIME",
+    "“SIT LEFT. THE RIGHT SIDE BUZZES.” → {NOT GOING}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 19.3175,
+   "dur": 1.9624,
+   "hold": 0.2,
+   "span": 2.1624,
+   "cap": [
+    "MONDAY · 12:40 PM",
+    "“{7:30 IS DINNER TIME. BOOK 8:45.}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 21.5298,
+   "dur": 2.0085,
+   "hold": 0.2,
+   "span": 2.2085,
+   "cap": [
+    "SATURDAY · 7:53 PM · 52 MIN BEFORE",
+    "“{GET THE CORNER SEATS}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 23.7883,
+   "dur": 2.178,
+   "hold": 0.2,
+   "span": 2.378,
+   "cap": [
+    "THE DECREE LOG · 5 NIGHTS",
+    "{5} DECREES · {0} ATTENDED · {120} MIN BEFORE"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 26.2163,
+   "dur": 1.9776,
+   "hold": 0.15,
+   "span": 2.1276,
+   "cap": [
+    "THE BACKSEAT LEDGER",
+    "5 PLANNED · {0} ATTENDED · {120} MIN BACKSEAT"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.3939,
+   "dur": 1.8412,
+   "hold": 0.55,
+   "span": 2.3912,
+   "cap": [
+    "THAT'S THE",
+    "{“NO SPOILERS”} BACKSEAT PLANNER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.8351,
+   "dur": 1.6774,
+   "hold": 0.7,
+   "span": 2.3774,
+   "cap": [
+    "5 NIGHTS",
+    "0 {ATTENDED}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.2626,
+   "dur": 1.61,
+   "hold": 0.4,
+   "span": 2.01,
+   "cap": [
+    "120 MINUTES",
+    "BEFORE {SHOWTIME}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.3225,
+   "dur": 1.8471,
+   "hold": 0.25,
+   "span": 2.0971,
+   "cap": [
+    "FRI 7:12 PM: {“CAN'T MAKE IT!! …BUT—”}",
+    "SUN 10:12 AM: [{“NO SPOILERS!!”}]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.4697,
+   "dur": 1.6683,
+   "hold": 0.6,
+   "span": 2.2683,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“NO SPOILERS”} BACKSEAT PLANNER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.788,
+   "dur": 0.7216,
+   "hold": 0.25,
+   "span": 0.9716,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.1367,
+  "sp2": 4.2348,
+  "sp3": 6.4786,
+  "ch1": 8.6083,
+  "ch2": 10.6851,
+  "ch3": 12.8925,
+  "ch4": 14.9403,
+  "ch5": 17.0527,
+  "sr1": 19.3175,
+  "sr2": 21.5298,
+  "sr3": 23.7883,
+  "sr4": 26.2163,
+  "verdict1": 28.3939,
+  "verdict2": 30.8351,
+  "verdict3": 33.2626,
+  "verdict4": 35.3225,
+  "verdict5": 37.4697,
+  "end": 39.788
+ }
+}

@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v18-backseat",
+    "concept": "The “NO SPOILERS” Backseat Planner — in the fictional The Circle (5 friends) group chat, Friday 7:12 PM Maya asks “saturday movie night? 7:00, screen 4” and Sam/You are in; Owen: “can't make it!! out of town. but—” → OWEN CAN'T COME · IS STILL PLANNING → Fri 7:13 PM Owen: “not 7. book 9:45. the 7 is all kids” · Maya “…9:45 then” · Owen “and not screen 4. the VIP screen.” · Maya “you're not even coming” · Owen “the plan still has to be right” → DECREE 01 (Sat 9:02 PM · 43 MIN before 9:45 showtime): “back row. not the middle. back row.” → Sun 10:12 AM: Owen “no spoilers!! seeing it tuesday” · June “we didn't even say anything” · Owen “no posters. no reviews. no emoji.” → DEMAND 01 → NIGHT 02 (Wed 8:04 PM): “saturday? 8:00, screen 2” → Owen “can't make it!! cousin's wedding. but—” · “8:00 is too early. make it 8:30” → DECREE 02 (Sat 8:15 PM · 15 MIN): “no popcorn. get the nachos.” → NIGHT 03 (Sun 1:20 PM): “friday. the 10:15, screen 6” · June “booked!” · Owen “can't. work trip. but 10:15 ends past midnight” · “refund it. do the 9:00” → TICKETS REFUNDED → DECREE 03 (Fri 8:56 PM · 4 MIN): “sit left. the right side buzzes.” → NIGHT 04 (Mon 12:40 PM): “saturday. 7:30, screen 1” · Owen “can't make it. but 7:30 is dinner time” · Sam “that's the point” · Owen “book 8:45. eat after.” → DECREE 04 (Sat 7:53 PM · 52 MIN): “get the corner seats. not behind the tall guy” · June “how do you know there's a tall guy” · Owen “there's always a tall guy” → NIGHT 05 (Sat 6:30 PM · screen 3 · DECREE 05 at 6:24 PM · 6 MIN): “take a hoodie. screen 3 is cold.” → THE DECREE LOG: 5 nights · 5 decrees (43 · 15 · 4 · 52 · 6 min) · 0 attended · 120 min before showtime. THE BACKSEAT LEDGER: nights planned 5 · nights attended 0 · day-of decrees 5 · “no spoilers!!” texts 5 · minutes before showtime 120 (43 · 15 · 4 · 52 · 6) → THE SCORE 0 SEATS. Verdict: THAT'S THE “NO SPOILERS” BACKSEAT PLANNER · 5 NIGHTS · 0 ATTENDED · 120 MINUTES BEFORE SHOWTIME · THE THREAD: “can't make it!! out of town. but—” FRI 7:12 PM → “NO SPOILERS!!” SUN 10:12 AM (39 HOURS LATER) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only the verdict punchline counts: 5 nights · 0 attended · 5 decrees · 5 “no spoilers!!” texts · 120 minutes before showtime · 39 hours)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring)",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CIRCLE / OWEN / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a backseat planner.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“NO SPOILERS”} BACKSEAT PLANNER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Friday. Owen can't make it. But.",
+      "cap": [
+        "FRIDAY · 7:12 PM",
+        "OWEN: “{CAN'T MAKE IT!!} …BUT—”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Not seven. Nine forty-five. The VIP screen.",
+      "cap": [
+        "“NOT 7. {BOOK 9:45.}”",
+        "“NOT SCREEN 4. {THE VIP SCREEN.}”"
+      ],
+      "hold": 0.12
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Forty-three minutes before showtime. Decree one.",
+      "cap": [
+        "DECREE 01 · {43 MIN} BEFORE SHOWTIME",
+        "“BACK ROW. NOT THE MIDDLE.” → {NOT GOING}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Sunday. No spoilers. Seeing it Tuesday.",
+      "cap": [
+        "SUNDAY · 10:12 AM",
+        "“{NO SPOILERS!!} SEEING IT TUESDAY”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Eight is too early. Make it eight thirty.",
+      "cap": [
+        "WEDNESDAY · 8:04 PM",
+        "“{8:00 IS TOO EARLY. MAKE IT 8:30}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Fifteen minutes before showtime. Decree two.",
+      "cap": [
+        "DECREE 02 · {15 MIN} BEFORE SHOWTIME",
+        "“NO POPCORN. GET THE NACHOS.” → {NOT GOING}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Sunday. Refund it. Do the nine o'clock.",
+      "cap": [
+        "SUNDAY · 1:20 PM",
+        "“{REFUND IT. DO THE 9:00}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Four minutes before showtime. Decree three.",
+      "cap": [
+        "DECREE 03 · {4 MIN} BEFORE SHOWTIME",
+        "“SIT LEFT. THE RIGHT SIDE BUZZES.” → {NOT GOING}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Seven thirty is dinner time. Book eight forty-five.",
+      "cap": [
+        "MONDAY · 12:40 PM",
+        "“{7:30 IS DINNER TIME. BOOK 8:45.}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Corner seats. There's always a tall guy.",
+      "cap": [
+        "SATURDAY · 7:53 PM · 52 MIN BEFORE",
+        "“{GET THE CORNER SEATS}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Five nights. Five decrees. Zero attended.",
+      "cap": [
+        "THE DECREE LOG · 5 NIGHTS",
+        "{5} DECREES · {0} ATTENDED · {120} MIN BEFORE"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Five planned. Zero attended. Zero seats.",
+      "cap": [
+        "THE BACKSEAT LEDGER",
+        "5 PLANNED · {0} ATTENDED · {120} MIN BACKSEAT"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the no spoilers backseat planner.",
+      "cap": [
+        "THAT'S THE",
+        "{“NO SPOILERS”} BACKSEAT PLANNER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five nights. Zero attended.",
+      "cap": [
+        "5 NIGHTS",
+        "0 {ATTENDED}"
+      ],
+      "hold": 0.7
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "One hundred twenty minutes before showtime.",
+      "cap": [
+        "120 MINUTES",
+        "BEFORE {SHOWTIME}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Can't make it Friday. No spoilers Sunday.",
+      "cap": [
+        "FRI 7:12 PM: {“CAN'T MAKE IT!! …BUT—”}",
+        "SUN 10:12 AM: [{“NO SPOILERS!!”}]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Backseat planner. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“NO SPOILERS”} BACKSEAT PLANNER"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
