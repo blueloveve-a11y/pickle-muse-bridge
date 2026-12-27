@@ -2,7 +2,7 @@
 
 대상: `SeoulWeddingPaper` (https://seoulweddingpaper.etsy.com · https://seoulweddingpaper.netlify.app)
 제작일: 2026-12-27 (세컨드 폰 20:40 정기 생산 사이드 트랙 — Etsy 트랙)
-원칙 준수: **신규 샵 개설 제안 0건**(기존 샵 유지) · **`dol` 단독 표기 0건**(이번 두 핀·본문 모두 사용 안 함) · **구체 가격·할인·세일 숫자 0건**(`$`·`%`·sale·discount·off 문구 없음) · **`축의`·`축의금` 표현 0건** · **폐백·예단 방향 정확**(함 = 신랑 측 → 신부 측, 예단 = 신부 측 → 신랑 측; 이번 두 핀·본문에 폐백 언급 없음) · **`NO CANVA · WE TYPESET IT FOR YOU` 가치 전면 배치** · 핵심 문구·배지·URL은 모두 **y≤1380**(Pinterest 하단 100px UI 오버레이 위, 최하단 URL 끝 y=1376) · 실제 Pinterest·Etsy·커뮤니티 게시 없음(초안·소재만 제작)
+원칙 준수: **신규 샵 개설 제안 0건**(기존 샵 유지) · **`dol` 단독 표기 0건**(이번 두 핀·본문 모두 사용 안 함) · **구체 가격·할인·세일 숫자 0건**(`$`·`%`·sale·discount·off 문구 없음) · **`축의`·`축의금` 표현 0건** · **폐백(PAEBAEK · PYEBAEK) 표기·예단 방향 정확**(함 = 신랑 측 → 신부 측, 예단 = 신부 측 → 신랑 측; 이번 두 핀·본문에는 폐백(PAEBAEK · PYEBAEK) 언급 없음) · **`NO CANVA · WE TYPESET IT FOR YOU` 가치 전면 배치** · 핵심 문구·배지·URL은 모두 **y≤1380**(Pinterest 하단 100px UI 오버레이 위, 최하단 URL 끝 y=1376) · 실제 Pinterest·Etsy·커뮤니티 게시 없음(초안·소재만 제작)
 리스팅 URL: 두 소재 모두 **아직 전용 리스팅이 등록 전** → **현재 링크는 샵 홈** `https://seoulweddingpaper.etsy.com`. 리스팅 등록 후 각 리스팅 URL로 교체한다.
 
 ---
@@ -75,7 +75,7 @@
 |---|---|---|
 | **추천 1** 한국 전통 결혼식 답례품(떡·차·약과 등) 한영 설명·감사 태그 카드 (Favor Tags & Treat Guide) | #31 `Korean Wedding Bojagi & Gift Wrapping Guide, Bilingual Gift Tags for Yedan, Ham & Favors`가 제목·SEO 태그에 `favors`·`favor tags`·`wedding gift tag`를 달고 **결혼 답례품 한영 태그**를 이미 다루며(세 가지 결혼 선물 `03 답례품 · DAPRYEPUM — 하객에게 드리는 감사 선물 — Thank-you gifts for guests, tied with a bilingual tag`), #26은 `Baek-il & Doljanchi Thank-You Favor Tags`(답례품 감사 태그)다. 앞선 #37 문서에서도 "결혼식 답례품 감사 태그·봉투 스티커" 추천안이 같은 이유(#31·#26)로 이미 제외됐다. '떡·차·약과 설명 카드'만 떼어도 #33 피로연 메뉴판·음식 이름표(음식 한영 이름·설명 카드)와 결이 겹친다. | 기존과 겹쳐 제외 |
 | **추천 2** 결혼식·돌·환갑 등 한영 행사 안내 표지판 / 포토테이블·드레스코드 안내 (Signage & Dress Code Guide) | '안내 표지판' 부분이 #27 `Bilingual Wedding Ceremony Program & Table Signs`(웰컴 사인·테이블 사인·식순지)과 정면으로 겹치고, #37 문서에서도 "돌잔치·백일 한영 안내판/포토테이블 사인"이 같은 이유(#27·#14 등)로 제외됐다. 돌·환갑은 #17·#20·#21·#32가 이미 돌상·테이블 카드·생신상·잔치 세트를 다룬다. '드레스코드' 부분도 바로 전날 만든 #40 `Korean Wedding Attire & Hanbok Guide`(복식·한복 가이드)와 `attire`·`hanbok`·`dress` 키워드가 겹친다. | 기존과 겹쳐 제외 |
-| **대체 확정 #41** 함 · 예단 한영 체크리스트 (Korean Wedding Ham & Yedan Checklist) | #1~#40에 **함·예단을 "누가 누구에게, 무엇을, 언제" 보내는지 체크리스트로 다룬 핀이 0건**이다. #31은 보자기 포장 4단계 + 선물 태그(세 가지 선물 정의 한 줄씩), #36은 용어집 정의 한 줄(예단·함), #34는 상견례 자리 카드, #37은 전통 혼례 절차, #22는 폐백 포켓 가이드다. `ham`·`yedan`·`gift directions`가 헤드라인·태그에 처음 등장한다. | **채택 (#41)** |
+| **대체 확정 #41** 함 · 예단 한영 체크리스트 (Korean Wedding Ham & Yedan Checklist) | #1~#40에 **함·예단을 "누가 누구에게, 무엇을, 언제" 보내는지 체크리스트로 다룬 핀이 0건**이다. #31은 보자기 포장 4단계 + 선물 태그(세 가지 선물 정의 한 줄씩), #36은 용어집 정의 한 줄(예단·함), #34는 상견례 자리 카드, #37은 전통 혼례 절차, #22는 폐백(PAEBAEK · PYEBAEK) 포켓 가이드다. `ham`·`yedan`·`gift directions`가 헤드라인·태그에 처음 등장한다. | **채택 (#41)** |
 | **대체 확정 #42** 결혼식 사회자 한영 진행 멘트 카드 (Korean Wedding MC Script & Cue Cards) | #1~#40에 **사회자가 실제로 읽는 한영 멘트(대본)** 를 다룬 핀이 0건이다. #27은 하객용 **인쇄 식순지**(순서 6단계와 담당자)와 테이블·웰컴 사인, #35는 **혼주 인사말·축사** 카드, #37은 전통 혼례 예법, #39는 청첩장·RSVP, #25는 혼인서약서다. `MC script`·`cue cards`·`emcee`가 처음으로 헤드라인에 등장한다. | **채택 (#42)** |
 | (검토 후 제외) 혼인서약 카드 · Vow Booklet | #25 `Bilingual Korean-English Wedding Vow Cards`가 신랑·신부가 읽는 한영 혼인서약서 카드를 이미 다룬다. | 기존과 겹쳐 제외 |
 
@@ -84,7 +84,7 @@
 | #31 보자기·예단·함·답례품 포장 가이드 | 보자기 포장 4단계 + 세 가지 선물 정의 한 줄 + 선물 태그 | **#41**은 포장법·태그가 아니라 **함·예단의 방향(신랑 측→신부 측 / 신부 측→신랑 측)과 체크리스트·보내는 시기** — 포장 단계·태그 없음 |
 | #36 한영 전통 혼례 용어집 | 용어 8개 정의 한 줄 | #41은 용어 정의가 아니라 **준비물 체크박스·방향·시기** — 용어 목록 없음 |
 | #34 상견례 가이드·양가 자리 카드 | 첫 만남 진행과 자리 카드 | #41은 예식 전 예물 전달 — 상견례·자리 없음 |
-| #37 전통 혼례 예법 / #16·#22·#9 폐백 핀 | 전안례·교배례·합근례·폐백 절차 | #41은 절차가 아니라 **예물의 방향·품목·시기** — 예법·폐백 절차 없음 |
+| #37 전통 혼례 예법 / #16·#22·#9 폐백(PAEBAEK · PYEBAEK) 핀 | 전안례·교배례·합근례·폐백(PAEBAEK · PYEBAEK) 절차 | #41은 절차가 아니라 **예물의 방향·품목·시기** — 예법 절차 없음 |
 | #27 한영 결혼식 식순지·테이블 사인 | 하객용 인쇄 식순지 6순서 + 웰컴·테이블 사인 | **#42**는 하객용 식순지가 아니라 **사회자가 읽는 멘트(인용문)** — 사인 없음, 담당자 표 없음 |
 | #35 혼주 인사말·축사 카드 | 혼주 인사말·축사·신랑신부 인사 원고 | #42는 인사말·축사가 아니라 **사회자의 진행 멘트**(착석 안내·개식·입장·서약·성혼 선언·피로연 안내) |
 | #37 전통 혼례 예법 / #39 청첩장·RSVP | 전통 예법 절차 / 초대·회신 문구 | #42는 현대식 예식 진행 멘트 — 전통 예법·청첩장 문구 없음 |
@@ -231,7 +231,7 @@ Korean wedding MC script and cue cards pin: watercolor still life on warm hanji 
 | 4/23(금) | #34 상견례 진행 안내·양가 자리 카드 | 샵 홈 | #33과 5일 간격. 봄·가을 웨딩 전 상견례 시즌 |
 | 4/28(수) | #35 혼주 인사말·축사 한영 카드 | 샵 홈 | #34와 5일 간격. 봄 웨딩 시즌 — 인사·축사 |
 | 5/3(월) | #36 한영 전통 혼례 용어 미니 가이드 | 샵 홈 | #35와 5일 간격. 봄 웨딩 시즌 — 용어 안내 |
-| 5/8(토) | #37 전통 혼례 식순 가이드 (전안례·교배례·합근례·폐백) | 샵 홈 | #36과 5일 간격. 봄 웨딩 시즌 — 전통 예법 |
+| 5/8(토) | #37 전통 혼례 식순 가이드 (전안례·교배례·합근례·폐백 PAEBAEK · PYEBAEK) | 샵 홈 | #36과 5일 간격. 봄 웨딩 시즌 — 전통 예법 |
 | 5/13(목) | #38 결혼식 방명록 사인·축하 메시지 카드 | 샵 홈 | #37과 5일 간격. 봄 웨딩 시즌 — 방명록 |
 | 5/18(화) | #39 한영 청첩장 문구·RSVP 회신 카드 가이드 | 샵 홈 | #38과 5일 간격. 봄 웨딩 시즌 막판·가을 웨딩 초대장 준비 |
 | 5/23(일) | #40 전통 혼례 복식·한복 가이드 (활옷·원삼·사모관대) | 샵 홈 | #39와 5일 간격. 봄 웨딩 시즌 마무리·가을 웨딩 준비 |
@@ -266,7 +266,7 @@ Curious because every family seems to have a slightly different order.
 - 페이스북 그룹은 판매·링크·홍보 글을 금지하는 경우가 많다. **게시 전 그룹 규칙·최근 관리자 공지를 확인**하고, 모르면 관리자에게 먼저 DM으로 문의한다.
 - 본문에 링크·가격·세일 코드를 넣지 않았다. 누가 물으면 댓글로 샵 이름만, 링크는 그룹 규칙이 허용할 때만 단다.
 - Disclosure는 댓글 요청이 왔을 때만: `(Disclosure: I typeset bilingual Korean and English celebration paper for a living — bilingual wedding ham and yedan checklists like this one are some of mine, at SeoulWeddingPaper.)`
-- 회원 개인의 실명·사례를 만들지 않았고, 함·예단 설명은 공개 자료(한국민족문화대백과사전·한국민속대백과사전 등)로 확인한 내용만 썼다. `dol` 단독 표기 없음. 폐백·`축의` 표현 없음. 함 = 신랑 측→신부 측, 예단 = 신부 측→신랑 측 방향을 본문 그대로 유지할 것.
+- 회원 개인의 실명·사례를 만들지 않았고, 함·예단 설명은 공개 자료(한국민족문화대백과사전·한국민속대백과사전 등)로 확인한 내용만 썼다. `dol` 단독 표기 없음. 폐백(PAEBAEK · PYEBAEK)·`축의` 표현 없음. 함 = 신랑 측→신부 측, 예단 = 신부 측→신랑 측 방향을 본문 그대로 유지할 것.
 - Reddit 글과 3~5일 간격으로 올린다.
 
 ### 글 2 — Reddit `r/weddingplanning` (대안: `r/AsianAmerican` · `r/korea` · `r/wedding`)
@@ -290,7 +290,7 @@ Curious what bilingual couples here actually did.
 ```
 **게시 메모·규정 준수**
 - `r/weddingplanning`은 벤더 자기홍보 규칙이 따로 있으니 **주간 벤더 스레드가 있으면 그쪽에 압축해 올리고**, 메인에는 질문 중심으로 올린다. `r/AsianAmerican`에 올릴 경우 제목을 `Bilingual Korean-English wedding — how did the emcee handle both languages?`로 바꿔 같은 본문을 쓴다. `r/korea`에 올릴 경우 제목을 `For bilingual couples: how did your Korean wedding emcee handle English?`로 바꾼다. 서브레딧 간 크로스포스트는 3~5일 간격.
-- 본문에 링크·가격·세일 문구를 넣지 않았다. `dol` 단독 표기 없음. 폐백·`축의` 언급 없음.
+- 본문에 링크·가격·세일 문구를 넣지 않았다. `dol` 단독 표기 없음. 폐백(PAEBAEK · PYEBAEK)·`축의` 언급 없음.
 - 아래 Disclosure는 이 글에 붙이지 말고, 댓글로 "어디서 만드냐"가 왔을 때 답으로 단다: `(Disclosure: I typeset bilingual Korean and English wedding paper for a living — wedding MC cue cards are some of mine, at SeoulWeddingPaper.)`
 - 자기 결혼 경험을 지어내지 않았다 — "I keep going back and forth", "Curious what bilingual couples here actually did" 같은 일반적 서술만 사용하고, 실제 손님 사례를 만들지 않았다.
 
