@@ -155,13 +155,13 @@ def main():
     f_cap = font(SANS, 13)
 
     print("[pin46] header width checks")
-    check("Korean Wedding", f_h, 0.5)
+    check("Korean", f_h, 0.5)
     check("Wedding Day Timeline", f_h, 0.5)
     check("결혼식 당일 시간표 한영 가이드 — 예식 몇 시간 전에 무엇을 하나", f_kr, 1.2)
     check("WEDDING DAY · HOUR BY HOUR · KOREAN + ENGLISH · PRINTABLE",
           f_cap, 1.2, 880)
 
-    draw_tracked(d, (W / 2, 84), "Korean Wedding", f_h, INK, tracking=0.5, stroke=1)
+    draw_tracked(d, (W / 2, 84), "Korean", f_h, INK, tracking=0.5, stroke=1)
     draw_tracked(d, (W / 2, 156), "Wedding Day Timeline", f_h, INK, tracking=0.5, stroke=1)
     draw_tracked(d, (W / 2, 252), "결혼식 당일 시간표 한영 가이드 — 예식 몇 시간 전에 무엇을 하나",
                  f_kr, INK, tracking=1.2)
