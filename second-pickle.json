@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-28T17:56:00+09:00",
+  "updated_at": "2026-12-28T18:36:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2895,5 +2895,28 @@
         "summary": "'삭제 후 재전송' 빌런(41.90초, 20컷, -14.5 LUFS, 10.75MB/모바일 4.60MB), 전송 16·삭제 16·못 가요 3·가요 계열 6·남은 0 검산 일치, 금지어 0건·컨택트시트·대표 카드 육안 검수 완료."
       }
     ]
+  },
+  "koen_bdh6376_unlocked_20261228": {
+    "updated_at": "2026-12-28T18:36:00+09:00",
+    "blog_url": "https://blog.naver.com/bdh6376",
+    "status": "unlocked_2026-12-28_17:07_KST",
+    "publishing_rule": "제한이 막 풀렸으므로 밀린 글을 한꺼번에 올리지 말고 하루 1편씩 안전하게 발행 (1호부터 순차 진행).",
+    "shared_with": [
+      "pickle-second",
+      "ddunbbang"
+    ],
+    "audit_summary": {
+      "total_koen_drafts": 34,
+      "total_koen_images": 68,
+      "latest_commit": "0de5253",
+      "latest_issue": "koen-34",
+      "forbidden_terms_check": "원장·기장군 우수상담센터·청력·청능·중이염·보청기·타 센터명·귀(단독/조사) 0건. 이비인후과는 공식 센터명/건물 위치/외래 번호 안내 외 진료 연계 서술 0건. '진료'는 koen-01~10 발행 전 확인 체크리스트 부정 문구에만 각 1건(본문 0건).",
+      "fixes_needed_before_publish": [
+        "koen-01-play-turn-taking.md: 하단 서명 줄 누락 및 293행 공식 블로그 자리표시자([코엔 부설 센터 블로그 주소 — 발행 시 기입]) 교체 필요.",
+        "koen-02-conversation-flow.md: 허승룡 센터장 서명 OK. 하단 공식 홈페이지 줄은 있으나 공식 블로그 줄 없음.",
+        "koen-03~koen-34: 허승룡 센터장 서명 OK. 하단 공식 블로그가 본원 이비인후과 주소(coenentclinic)로 기재돼 있어 bdh6376 주소 추가·교체 여부 확인 필요."
+      ]
+    },
+    "note": "실제 계정·비밀번호 변경 및 발행은 대표님·버드가 진행. 공개 브릿지에 민감정보·계정 정보 미기재."
   }
 }
