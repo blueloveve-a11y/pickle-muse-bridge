@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-28T20:55:00+09:00",
+  "updated_at": "2026-12-29T02:25:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2917,5 +2917,36 @@
       ]
     },
     "note": "실제 계정·비밀번호 변경 및 발행은 대표님·버드가 진행. 공개 브릿지에 민감정보·계정 정보 미기재."
+  },
+  "batch_2026_12_29_0202": {
+    "batch_at": "2026-12-29T02:02:11+09:00",
+    "completed_at": "2026-12-29T02:25:00+09:00",
+    "external_publish": false,
+    "tracks": [
+      {
+        "name": "코엔 35호 · 개금진 35호 블로그 원고·삽화 4장",
+        "commit": "d308b70",
+        "files": [
+          "blog-content/koen/koen-35-stuttering-fluency-slow-talk-play.md",
+          "blog-content/koen/images/koen-35-1.png",
+          "blog-content/koen/images/koen-35-2.png",
+          "blog-content/gaegeum/gaegeum-35-visual-discrimination-hidden-picture-play.md",
+          "blog-content/gaegeum/images/gaegeum-35-1.png",
+          "blog-content/gaegeum/images/gaegeum-35-2.png"
+        ],
+        "summary": "코엔 35호(말 흐름/유창성 — 한 박자 천천히 말하기·동요·기다려 주기 놀이, 하단 공식 블로그는 34호와 동일 coenentclinic 유지) · 개금진 35호(시각 변별 — 숨은 그림·같은 그림 짝 찾기 놀이). 허승룡 센터장·금지어 0건·빨간 문장 10/10·GEO 3대·34호 패리티(207 OK, FAIL 0)·삽화 4장 육안 검수 완료."
+      },
+      {
+        "name": "톡해부 글로벌 v20 쇼츠·카드·메타",
+        "commit": "acfc430",
+        "files": [
+          "promo/talkhaebu/tiktok-global-roast-v20-busythatday.mp4",
+          "promo/talkhaebu/tiktok-global-roast-v20-busythatday-mobile.mp4",
+          "promo/talkhaebu/global-v20-busythatday-card.png",
+          "promo/talkhaebu/global_roast_v20_meta.md"
+        ],
+        "summary": "「The “BUSY THAT DAY” PRE-DECLINER」(42.83초, 19컷, -15.50 LUFS, -mobile 4.71MB). 6 plans · 0 dates picked · 6 'busy that day' · 0 days checked · 0 plans held 검산 일치, 금지어 0건, 접견시트 19컷·대표 카드 육안 검수 완료."
+      }
+    ]
   }
 }
