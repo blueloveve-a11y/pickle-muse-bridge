@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-28T09:26:00+09:00",
+  "updated_at": "2026-12-28T11:56:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,31 +2868,30 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-28 08:40 정기 배치",
+    "batch": "2026-12-28 11:40 정기 배치",
     "tracks": [
       {
-        "name": "정관 38호·해오름 35호 블로그·삽화 4장",
-        "commit": "9ee73fb",
+        "name": "코엔 33호·개금진 33호 블로그·삽화 4장",
+        "commit": "45793d5",
         "files": [
-          "blog-content/jeonggwan/jeonggwan-38-self-introduction-play.md",
-          "blog-content/jeonggwan/images/jeonggwan-38-1.png",
-          "blog-content/jeonggwan/images/jeonggwan-38-2.png",
-          "blog-content/haeoreum/haeoreum-35-oral-sensory-toothbrushing-play.md",
-          "blog-content/haeoreum/images/haeoreum-35-1.png",
-          "blog-content/haeoreum/images/haeoreum-35-2.png"
+          "blog-content/koen/koen-33-homonym-multiple-meaning-words-play.md",
+          "blog-content/koen/images/koen-33-1.png",
+          "blog-content/koen/images/koen-33-2.png",
+          "blog-content/gaegeum/gaegeum-33-olfactory-smell-pouch-play.md",
+          "blog-content/gaegeum/images/gaegeum-33-1.png",
+          "blog-content/gaegeum/images/gaegeum-33-2.png"
         ],
-        "summary": "정관 38호(자기 소개 놀이: 거울·가족 사진·좋아하는 것 카드) · 해오름 35호(양치 감각 놀이: 거즈 손수건·볼 턱 마사지·거즈 양치), 허승룡 원장·금지어 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티(140개 통과)·삽화 4장 육안 검수 완료."
+        "summary": "코엔 33호(같은 소리 다른 뜻 낱말 놀이) · 개금진 33호(후각 감각 냄새 놀이), 허승룡 센터장·금지어 0건·빨간 문장 10/10·GEO 3대·32호 패리티(207개 통과)·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "톡해부 국내 v27 쇼츠·카드·메타",
-        "commit": "a938908",
+        "name": "Etsy Pinterest 핀 #43·#44 + 홍보 초안",
+        "commit": "889e948",
         "files": [
-          "promo/talkhaebu/talkhaebu-roast-v27-hangeulja.mp4",
-          "promo/talkhaebu/talkhaebu-roast-v27-hangeulja-mobile.mp4",
-          "promo/talkhaebu/kr-v27-hangeulja-card.png",
-          "promo/talkhaebu/talkhaebu_v27_meta.md"
+          "promo/etsy/pin-43-korean-wedding-candle-lighting-guide.png",
+          "promo/etsy/pin-44-korean-wedding-ring-exchange-guide.png",
+          "promo/etsy/etsy_promo_pin43_pin44_2026-12-28.md"
         ],
-        "summary": "‘한 글자’ 빌런(ㅇ·ㄴ·ㅋ 빌런, 43.62초, 21컷, -14.4 LUFS, 10.49MB/모바일 4.54MB), 답장 25개(ㅇ14·ㅋ7·ㄴ3·완전한 문장 1)·총 29글자 검산 일치, 금지어 0건·접견시트·대표 카드 육안 검수 완료."
+        "summary": "핀 #43(화촉 점화 한영 가이드, 6/7 월) · #44(결혼반지·예물 교환 한영 가이드, 6/12 토), 금지어 0건·한영 병기 대칭·하단 여백 검수 완료."
       }
     ]
   }
