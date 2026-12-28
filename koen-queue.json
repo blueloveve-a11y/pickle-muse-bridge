@@ -1,0 +1,2769 @@
+{
+  "schema": "koen-blog-queue/v1",
+  "generated_at": "2026-12-28T18:45:00+09:00",
+  "center": "코엔이비인후과 부설 아동발달센터",
+  "target_account": {
+    "blog_url": "https://blog.naver.com/bdh6376",
+    "note": "2026-12-28 네이버 고객센터 회신으로 bdh6376 글쓰기 제한 해제. 기존 이비인후과 블로그(https://blog.naver.com/coenentclinic)와 다른 코엔 부설 센터 전용 블로그."
+  },
+  "index": {
+    "single_index_md_pages": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.md",
+    "single_index_md_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen-queue.md",
+    "single_index_json_pages": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.json",
+    "single_index_json_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen-queue.json",
+    "koen_homepage": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/"
+  },
+  "summary": {
+    "total_posts": 34,
+    "series_range": "1~34호",
+    "image_files_expected": 68,
+    "images_ok_posts": 34,
+    "signature_present_posts": 33,
+    "signature_missing": [
+      "koen-01"
+    ],
+    "forbidden_words_ok_posts": 34,
+    "official_blog_line": {
+      "placeholder": [
+        "koen-01"
+      ],
+      "missing": [
+        "koen-02"
+      ],
+      "old_coenentclinic": [
+        "koen-03",
+        "koen-04",
+        "koen-05",
+        "koen-06",
+        "koen-07",
+        "koen-08",
+        "koen-09",
+        "koen-10",
+        "koen-11",
+        "koen-12",
+        "koen-13",
+        "koen-14",
+        "koen-15",
+        "koen-16",
+        "koen-17",
+        "koen-18",
+        "koen-19",
+        "koen-20",
+        "koen-21",
+        "koen-22",
+        "koen-23",
+        "koen-24",
+        "koen-25",
+        "koen-26",
+        "koen-27",
+        "koen-28",
+        "koen-29",
+        "koen-30",
+        "koen-31",
+        "koen-32",
+        "koen-33",
+        "koen-34"
+      ],
+      "new_bdh6376": []
+    }
+  },
+  "publish_rules": {
+    "cadence": "하루 1편씩 (도배·스팸 필터 재차단 방지). 오늘(2026-12-28)은 1호 1편만.",
+    "order": "1호 → 34호 순서대로.",
+    "next_no_as_of_2026_12_28": 1,
+    "source": "이 큐에 있는 코엔(koen) 원고 34편과 삽화 68장만 사용.",
+    "paste_scope": "원고 URL의 맨 위 --- 메타데이터 블록과 \"※ 여기부터는 에디터에 붙여넣지 않는 업로드 지침\" 아래는 붙여넣지 않음. \"안녕하세요~\"부터 \"태그 : ...\" 줄까지가 본문.",
+    "format": "원고 아래 업로드 지침(나눔바른히피 19px 전체 볼드, 빨간 문장 #ff0010, 하단 가운데 정렬, 태그, 이미지 삽입 위치)을 그대로 따름.",
+    "content": "순수 아동발달 내용만. 이비인후과 진료 연계·귀·청력·다른 센터(정관·해오름·개금진 등) 이름 언급 금지.",
+    "content_exception": "센터 공식 명칭 \"코엔이비인후과 부설 아동발달센터\", 하단 주소 안내의 \"(같은 건물 3층 코엔이비인후과 · 지하 2·3층 주차)\", \"병원 외래 051-728-1026\", 서명의 \"부산가톨릭대학교 언어청각치료학과 겸임교수\"는 공식 기관 정보이므로 원고대로 유지.",
+    "signature": "하단 서명은 \"허승룡 센터장 · 1급 언어재활사\". \"원장\", \"기장군 우수상담센터\" 표기 금지.",
+    "address_phone": "부산광역시 기장군 정관읍 정관로 395, 금양프라자 5층 / 센터 문의 051-728-1028 / 병원 외래 051-728-1026",
+    "homepage": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/",
+    "report": "1편 발행할 때마다 실제 발행된 URL을 원장님께 보고.",
+    "pre_publish_check": "매 편 발행 전 pre_publish_notes 확인 (1호: 서명·블로그 자리표시자 보완, 2호: 공식 블로그 줄 추가, 3~34호: 공식 블로그 주소 coenentclinic → bdh6376 교체/병기 확인).",
+    "no_external_publish_by_assistants": "외부 블로그 발행은 원장님이 버드에 전달해 진행. 비서가 임의로 대신 발행하지 않음."
+  },
+  "pre_publish_key_notes": [
+    {
+      "id": "koen-01",
+      "fix": [
+        "하단 서명 3줄 추가(허승룡 센터장 · 1급 언어재활사 / 부산가톨릭대학교 언어청각치료학과 겸임교수 / 센터장이 직접 대면하여 초기 상담을 진행합니다.)",
+        "공식 블로그 자리표시자(원문 293행 \"공식 블로그 [코엔 부설 센터 블로그 주소 — 발행 시 기입]\") → \"공식 블로그 https://blog.naver.com/bdh6376\" 교체",
+        "공식 홈페이지 줄 추가 권장",
+        "2호 형식의 바우처 안내 줄·[한눈에 정리] 박스·홈페이지 안내 문장 보완 권장"
+      ]
+    },
+    {
+      "id": "koen-02",
+      "fix": [
+        "공식 블로그 줄 없음 → 하단에 \"공식 블로그 https://blog.naver.com/bdh6376\" 한 줄 추가"
+      ]
+    },
+    {
+      "id": "koen-03~34",
+      "fix": [
+        "하단 공식 블로그 줄이 기존 https://blog.naver.com/coenentclinic → 새 센터 블로그 https://blog.naver.com/bdh6376 교체 또는 병기 확인 필요"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "no": 1,
+      "id": "koen-01",
+      "file": "koen-01-play-turn-taking.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"혼자 장난감에만 빠져 있어요\" 말을 걸면 대꾸가 없는 아이, 놀이 중 말 거는 타이밍과 주고받기 늘리는 집 안 대화법",
+      "title_main": "\"혼자 장난감에만 빠져 있어요\" 말을 걸면 대꾸가 없는 아이, 놀이 중 말 거는 타이밍과 주고받기 늘리는 집 안 대화법",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-01-play-turn-taking.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-01-play-turn-taking.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-01-play-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-01-play-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-01-play-1.png",
+          "exists": true,
+          "caption": "거실 바닥에서 아이가 나무 블록을 쌓고 있고, 엄마가 조금 떨어진 옆자리에 앉아 조용히 지켜보는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-01-play-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-01-play-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-01-play-2.png",
+          "exists": true,
+          "caption": "마주 앉아 엄마가 나무 자동차를 아이 쪽으로 밀어 보내고, 아이가 두 손을 뻗어 받으려는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#아동언어치료",
+        "#언어발달",
+        "#놀이상호작용",
+        "#차례주고받기",
+        "#언어자극",
+        "#또래상호작용",
+        "#기장육아",
+        "#부산육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-17 (순수 아동발달 주제로 전면 재작성)",
+        "thumbnail": "images/koen-01-play-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-01-play-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-01-play-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-01-play-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": false,
+        "signature_line": null,
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": false,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "[코엔 부설 센터 블로그 주소 — 발행 시 기입]",
+        "has_summary_box": false,
+        "has_voucher_line": false,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "서명 줄 없음: 하단에 `허승룡 센터장 · 1급 언어재활사` / `부산가톨릭대학교 언어청각치료학과 겸임교수` / `센터장이 직접 대면하여 초기 상담을 진행합니다.` 3줄 보완 필요 (2호 하단 서명 블록과 동일).",
+        "공식 블로그 자리표시자: 하단 `공식 블로그 [코엔 부설 센터 블로그 주소 — 발행 시 기입]` 줄을 `공식 블로그 https://blog.naver.com/bdh6376` 로 교체 필요.",
+        "`공식 홈페이지 https://blueloveve-a11y.github.io/pickle-muse-bridge/koen/` 줄 없음 → 하단 안내에 추가 권장.",
+        "`발달재활바우처 · 부산교육청 마중물 …` 안내 줄, `[한눈에 정리]` 요약 박스, `센터 소개와 상담 안내는 공식 홈페이지에서 확인하실 수 있습니다.` 문장이 없음(2호 이후에는 있음) → 2호 형식대로 보완 권장.",
+        "삽화는 2장 정상(koen-01-play-1.png 대표, koen-01-play-2.png 본문)."
+      ]
+    },
+    {
+      "no": 2,
+      "id": "koen-02",
+      "file": "koen-02-conversation-flow.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"단어는 많이 아는데 대화가 길게 이어지지 않아요\" 집에서 연습하는 화용·대화 차례·이야기 잇기",
+      "title_main": "\"단어는 많이 아는데 대화가 길게 이어지지 않아요\" 집에서 연습하는 화용·대화 차례·이야기 잇기",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-02-conversation-flow.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-02-conversation-flow.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-02-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-02-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-02-1.png",
+          "exists": true,
+          "caption": "거실 러그에 마주 앉아 아이가 두 손을 들어 엄마에게 이야기하고, 엄마가 고개를 끄덕이며 듣는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-02-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-02-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-02-2.png",
+          "exists": true,
+          "caption": "놀이방 매트에 놓인 그림카드 세 장을 두고 엄마가 다음 카드를 가리키며 기다리고, 아이가 손을 뻗어 다음 카드를 집는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#화용언어",
+        "#대화차례",
+        "#이야기잇기",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-18 (GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-02-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-02-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-02-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-02-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": false,
+        "official_blog_line_value": null,
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "공식 블로그 줄 자체가 없음: 하단 안내 끝(공식 홈페이지 줄 아래)에 `공식 블로그 https://blog.naver.com/bdh6376` 한 줄 추가 필요.",
+        "그 밖의 하단 서명·홈페이지·바우처 안내·요약 박스는 정상."
+      ]
+    },
+    {
+      "no": 3,
+      "id": "koen-03",
+      "file": "koen-03-visual-schedule-transition.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"이제 그만 놀자\" 하면 매번 울어요, 다음 활동으로 넘어가기 힘든 아이의 그림 전환 신호와 집 안 루틴",
+      "title_main": "\"이제 그만 놀자\" 하면 매번 울어요, 다음 활동으로 넘어가기 힘든 아이의 그림 전환 신호와 집 안 루틴",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-03-visual-schedule-transition.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-03-visual-schedule-transition.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-03-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-03-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-03-1.png",
+          "exists": true,
+          "caption": "거실 러그에 엎드려 누운 아이 곁에 엄마가 쪼그려 앉아 다음 활동 그림 카드(욕조)를 보여 주고 있는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-03-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-03-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-03-2.png",
+          "exists": true,
+          "caption": "벽에 나란히 붙은 하루 순서 그림 카드 네 장(해, 자동차, 욕조, 달) 앞에서 엄마가 아이 옆에 서서 다음 카드를 함께 짚어 보는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#전환행동",
+        "#시각적일과표",
+        "#집안루틴",
+        "#놀이전환",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-18 (3호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-03-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-03-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-03-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-03-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 4,
+      "id": "koen-04",
+      "file": "koen-04-reading-together-questions.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"그림책을 읽어 줘도 1분 만에 덮고 도망가요\" 글자 대신 그림으로 대화하는 3분 그림책 상호작용",
+      "title_main": "\"그림책을 읽어 줘도 1분 만에 덮고 도망가요\" 글자 대신 그림으로 대화하는 3분 그림책 상호작용",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-04-reading-together-questions.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-04-reading-together-questions.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-04-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-04-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-04-1.png",
+          "exists": true,
+          "caption": "거실 러그에 앉아 펼친 그림책의 곰 그림을 아이와 엄마가 함께 손가락으로 짚고 있는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-04-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-04-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-04-2.png",
+          "exists": true,
+          "caption": "낮은 책장 앞에서 아이가 곰·토끼·사과 그림책을 고르고, 엄마가 옆에 앉아 함께 보고 있는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#그림책상호작용",
+        "#공동주의",
+        "#그림책읽기",
+        "#책읽기놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-18 (4호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-04-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-04-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-04-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-04-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 5,
+      "id": "koen-05",
+      "file": "koen-05-ask-and-answer-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'네·아니오'로만 대답하고 이어서 묻지 못해요\" 인형·역할놀이로 질문-대답-꼬리 질문 3박자 늘리는 집 안 대화 놀이",
+      "title_main": "\"'네·아니오'로만 대답하고 이어서 묻지 못해요\" 인형·역할놀이로 질문-대답-꼬리 질문 3박자 늘리는 집 안 대화 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-05-ask-and-answer-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-05-ask-and-answer-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-05-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-05-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-05-1.png",
+          "exists": true,
+          "caption": "거실 러그에 마주 앉아 엄마가 곰 인형을 손에 끼우고, 아이가 토끼 인형을 들고 환하게 웃으며 엄마를 바라보는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-05-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-05-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-05-2.png",
+          "exists": true,
+          "caption": "거실 매트에 앉아 아이가 곰 인형을 엄마에게 내밀고, 엄마가 작은 찻잔을 들며 다정하게 대답해 주는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#역할놀이",
+        "#인형놀이",
+        "#질문하기",
+        "#꼬리질문",
+        "#대화주고받기",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-19 (5호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-05-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-05-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-05-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-05-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 6,
+      "id": "koen-06",
+      "file": "koen-06-social-conversation-turns.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"친구랑 놀 때 내 말만 하고 대화가 금방 끊겨요\" 친구 말에 한 조각 얹고 같은 주제를 이어 가는 집 안 사회적 대화 놀이",
+      "title_main": "\"친구랑 놀 때 내 말만 하고 대화가 금방 끊겨요\" 친구 말에 한 조각 얹고 같은 주제를 이어 가는 집 안 사회적 대화 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-06-social-conversation-turns.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-06-social-conversation-turns.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-06-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-06-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-06-1.png",
+          "exists": true,
+          "caption": "놀이방 러그에 친구와 나란히 앉아 분홍 스웨터 아이가 공룡 인형을 들고 손을 들며 신나게 말하고, 파란 스웨터 친구는 자동차를 들고 아이를 바라보는 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-06-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-06-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-06-2.png",
+          "exists": true,
+          "caption": "거실 러그에 마주 앉아 엄마가 공룡 그림 카드를 들고 웃으며 말하고, 아이가 작은 나무 막대를 배턴처럼 엄마에게 건네는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#또래놀이",
+        "#사회적의사소통",
+        "#대화차례",
+        "#주제이어가기",
+        "#친구관계",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-19 (6호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-06-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-06-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-06-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-06-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 7,
+      "id": "koen-07",
+      "file": "koen-07-functional-communication-echolalia.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"들은 말은 그대로 따라 하는데 내 생각은 말로 잘 못 해요\" 아이의 관심사와 행동에 짧은 의미를 붙여 주는 집 안 기능적 의사소통 놀이",
+      "title_main": "\"들은 말은 그대로 따라 하는데 내 생각은 말로 잘 못 해요\" 아이의 관심사와 행동에 짧은 의미를 붙여 주는 집 안 기능적 의사소통 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-07-functional-communication-echolalia.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-07-functional-communication-echolalia.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-07-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-07-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-07-1.png",
+          "exists": true,
+          "caption": "거실 러그에 앉아 장난감 버스를 들고 말하는 분홍 스웨터 아이와, 버스 그림 카드를 들고 다정하게 듣고 있는 초록 가디건 엄마의 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-07-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-07-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-07-2.png",
+          "exists": true,
+          "caption": "거실 러그에 마주 앉아 엄마가 비눗방울 병을 들고 잠시 멈춰 기다리고, 아이가 두 팔을 벌려 신이 나서 손을 뻗는 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#기능적의사소통",
+        "#따라말하기",
+        "#의사소통놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "stockpile_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-19 (7호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-07-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-07-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-07-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-07-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 8,
+      "id": "koen-08",
+      "file": "koen-08-selective-mutism-shy-talk.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"집에서는 수다쟁이인데 낯선 자리나 선생님 앞에서는 입이 꾹 닫혀요\" 낯가림과 긴장으로 말문이 닫히는 아이를 돕는 집 안 3단계 소통 놀이",
+      "title_main": "\"집에서는 수다쟁이인데 낯선 자리나 선생님 앞에서는 입이 꾹 닫혀요\" 낯가림과 긴장으로 말문이 닫히는 아이를 돕는 집 안 3단계 소통 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-08-selective-mutism-shy-talk.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-08-selective-mutism-shy-talk.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-08-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-08-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-08-1.png",
+          "exists": true,
+          "caption": "거실 러그에 앉아 빨간 장난감 자동차를 들고 신이 나서 한 손을 흔들며 이야기하는 분홍 스웨터 아이와, 미소 지으며 다정하게 듣고 있는 초록 가디건 엄마의 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-08-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-08-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-08-2.png",
+          "exists": true,
+          "caption": "낮은 나무 테이블에 마주 앉아 사과와 공 그림 카드 중 공 카드를 가리키며 말하는 분홍 스웨터 아이와, 두 카드를 들어 보이며 다정하게 기다리는 초록 가디건 엄마의 모습. 아이 옆에는 곰 인형이 앉아 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#낯가림",
+        "#말문열기",
+        "#선택지놀이",
+        "#역할놀이",
+        "#의사소통놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-20 (8호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-08-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-08-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-08-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-08-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 9,
+      "id": "koen-09",
+      "file": "koen-09-joint-attention-pointing.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"불러도 눈을 잘 안 맞추고 원하는 것은 엄마 손만 끌고 가요\" 함께 보고 가리키는 즐거움을 키우는 집 안 공동주의 놀이",
+      "title_main": "\"불러도 눈을 잘 안 맞추고 원하는 것은 엄마 손만 끌고 가요\" 함께 보고 가리키는 즐거움을 키우는 집 안 공동주의 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-09-joint-attention-pointing.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-09-joint-attention-pointing.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-09-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-09-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-09-1.png",
+          "exists": true,
+          "caption": "창턱 위 노란 비행기 장난감을 한 손가락으로 가리키며 환하게 웃는 분홍 스웨터 아이와, 아이의 시선을 따라 같은 곳을 바라보며 미소 짓는 초록 가디건 엄마의 모습"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-09-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-09-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-09-2.png",
+          "exists": true,
+          "caption": "낮은 나무 테이블 위 노란 병아리 장난감을 검지로 가리키며 웃는 초록 가디건 엄마와, 같은 병아리를 바라보며 손가락으로 함께 가리키는 분홍 스웨터 아이의 모습. 테이블 위에는 빨간 공이 놓여 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#공동주의",
+        "#눈맞춤",
+        "#가리키기",
+        "#함께보기",
+        "#의사소통놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-20 (9호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-09-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-09-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-09-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-09-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 10,
+      "id": "koen-10",
+      "file": "koen-10-wh-question-comprehension.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"내 말은 잘 따라 하는데 질문을 하면 엉뚱한 대답을 해요\" '누가·무엇을·어디서' 질문을 이해하는 힘을 키우는 집 안 그림책·역할 놀이",
+      "title_main": "\"내 말은 잘 따라 하는데 질문을 하면 엉뚱한 대답을 해요\" '누가·무엇을·어디서' 질문을 이해하는 힘을 키우는 집 안 그림책·역할 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-10-wh-question-comprehension.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-10-wh-question-comprehension.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-10-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-10-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-10-1.png",
+          "exists": true,
+          "caption": "낮은 나무 테이블에 펼친 그림책의 토끼 그림을 손가락으로 짚으며 웃는 초록 가디건 엄마와, 같은 토끼 그림을 바라보며 손가락으로 함께 가리키는 분홍 스웨터 아이의 모습. 창가에는 초록 화분과 따뜻한 햇살이 비친다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-10-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-10-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-10-2.png",
+          "exists": true,
+          "caption": "낮은 나무 테이블 위에 곰 인형과 작은 토끼 인형, 사과와 바나나가 담긴 나무 접시, 펼친 그림책을 앞에 두고, 곰 인형을 들어 올린 초록 가디건 엄마와 토끼 인형을 두 손으로 쥔 채 엄마를 바라보며 활짝 웃는 분홍 스웨터 아이의 모습"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#질문이해",
+        "#누가무엇을어디서",
+        "#그림책놀이",
+        "#역할놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-20 (10호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-10-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-10-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-10-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-10-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 11,
+      "id": "koen-11",
+      "file": "koen-11-refusal-to-expression-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"아이가 '싫어', '안 해'만 반복하고 고집을 부려요\" 감정과 요구를 말로 바꾸어 주는 집 안 5분 선택·표현 놀이",
+      "title_main": "\"아이가 '싫어', '안 해'만 반복하고 고집을 부려요\" 감정과 요구를 말로 바꾸어 주는 집 안 5분 선택·표현 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-11-refusal-to-expression-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-11-refusal-to-expression-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-11-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-11-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-11-1.png",
+          "exists": true,
+          "caption": "밝은 거실 바닥에 무릎을 꿇고 아이 눈높이에 맞춰 앉은 초록 가디건 엄마가 작은 나무 자동차와 알록달록한 공을 양손에 하나씩 들고 웃으며 건네고, 분홍 스웨터 아이는 깔개 위에 앉아 두 장난감을 바라보며 환하게 웃고 손을 뻗는 모습. 창가에는 초록 화분과 따뜻한 햇살이 비친다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-11-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-11-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-11-2.png",
+          "exists": true,
+          "caption": "거실 깔개 위에서 무릎을 꿇고 앉은 초록 가디건 엄마가 블록 그림 카드와 정리 상자 그림 카드를 양손에 하나씩 들어 보이며 즐겁게 웃고, 분홍 스웨터 아이는 엄마를 바라보며 한 손가락으로 카드 한 장을 가리키며 환하게 웃는 모습. 바닥에는 색깔 블록과 나무 정리 상자가 놓여 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#아동언어치료",
+        "#싫어안해",
+        "#고집부리기",
+        "#감정표현",
+        "#선택놀이",
+        "#표현놀이",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-21 (11호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-11-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-11-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-11-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-11-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 12,
+      "id": "koen-12",
+      "file": "koen-12-peer-request-and-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"같이 놀고 싶은데 친구에게 말을 못 걸어요\" 밀치거나 물러서는 아이를 위한 집 안 5분 또래 요청 역할놀이",
+      "title_main": "\"같이 놀고 싶은데 친구에게 말을 못 걸어요\" 밀치거나 물러서는 아이를 위한 집 안 5분 또래 요청 역할놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-12-peer-request-and-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-12-peer-request-and-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-12-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-12-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-12-1.png",
+          "exists": true,
+          "caption": "밝은 거실 바닥에 곰 인형을 마주 보며 무릎을 꿇고 앉은 초록 가디건 엄마가 곰 인형의 손을 잡아 흔들며 웃고, 분홍 스웨터 아이는 깔개 위에 앉아 곰 인형에게 양손을 흔들어 인사하며 환하게 웃는 모습. 창가에는 초록 화분과 따뜻한 햇살이 비친다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-12-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-12-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-12-2.png",
+          "exists": true,
+          "caption": "거실 깔개 위에 곰 인형을 소파 대신 쿠션에 앉혀 두고, 초록 가디건 엄마가 곰 인형 옆에 무릎을 꿇고 앉아 인형의 손을 흔들며 웃고, 분홍 스웨터 아이는 나무 블록 두 개를 양손에 들고 곰 인형에게 내밀며 환하게 웃는 모습. 깔개 곁에는 작은 나무 자동차와 모래시계가 놓여 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#또래놀이",
+        "#같이놀아도돼",
+        "#다쓰면빌려줘",
+        "#차례기다리기",
+        "#역할놀이",
+        "#아동언어치료",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-21 (12호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-12-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-12-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-12-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-12-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 13,
+      "id": "koen-13",
+      "file": "koen-13-following-multi-step-directions.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"두 가지 말을 하면 뒤엣것만 하고 앞부분은 잊어버려요\" 두세 가지 이어진 지시를 순서대로 해내는 집 안 심부름·보물찾기 놀이",
+      "title_main": "\"두 가지 말을 하면 뒤엣것만 하고 앞부분은 잊어버려요\" 두세 가지 이어진 지시를 순서대로 해내는 집 안 심부름·보물찾기 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-13-following-multi-step-directions.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-13-following-multi-step-directions.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-13-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-13-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-13-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 무릎을 꿇고 앉은 초록 가디건 엄마가 아이를 보며 손가락 두 개를 들어 보이며 웃고, 분홍 스웨터 아이는 한 손에 작은 빨간 나무 블록을 들고 다른 손에는 바구니를 든 채 엄마를 바라보며 환하게 웃는 모습. 뒤편 창가에는 초록 화분과 책장, 바닥에는 쿠션과 곰 인형이 놓여 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-13-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-13-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-13-2.png",
+          "exists": true,
+          "caption": "밝은 거실 깔개 위에 초록 가디건 엄마가 다리를 뻗고 앉아 바닥에 놓인 세 장의 그림 카드 중 첫 번째 곰 인형 카드를 손가락으로 가리키며 웃고, 분홍 스웨터 아이는 무릎을 꿇고 앉아 바구니에 곰 인형을 넣으며 웃는 모습. 카드 옆에는 나무 블록 상자와 공이 놓여 있고 창가에는 초록 화분이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#작업기억",
+        "#지시따르기",
+        "#두단계지시",
+        "#보물찾기놀이",
+        "#심부름놀이",
+        "#청각적이해",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-21 (13호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-13-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-13-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-13-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-13-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 14,
+      "id": "koen-14",
+      "file": "koen-14-cause-effect-storytelling.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"그날 있었던 일을 물어보면 앞뒤가 자꾸 섞여요\" 원인과 결과, 시간 순서를 잇는 5분 이야기 그림카드·일과 복기 놀이",
+      "title_main": "\"그날 있었던 일을 물어보면 앞뒤가 자꾸 섞여요\" 원인과 결과, 시간 순서를 잇는 5분 이야기 그림카드·일과 복기 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-14-cause-effect-storytelling.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-14-cause-effect-storytelling.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-14-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-14-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-14-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 무릎을 꿇고 앉은 초록 가디건 엄마가 바닥에 놓인 세 장의 그림 카드 가운데를 손가락으로 가리키며 웃고, 분홍 스웨터 아이는 마지막 책 그림 카드를 손가락으로 가리키며 환하게 웃는 모습. 카드에는 욕조, 파자마, 펼쳐진 책 그림이 그려져 있고 뒤편 창가에는 초록 화분과 책장, 소파와 곰 인형이 놓여 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-14-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-14-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-14-2.png",
+          "exists": true,
+          "caption": "밝은 거실 깔개 위에 다리를 뻗고 앉은 초록 가디건 엄마가 박수를 치며 웃고, 분홍 스웨터 아이는 무릎을 꿇고 앉아 욕조·파자마·책 그림 카드 세 장을 왼쪽부터 차례로 놓으며 웃는 모습. 옆에는 물컵과 접어 둔 수건이 있고 창가에는 초록 화분과 소파 위 곰 인형이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#이야기말하기",
+        "#시간순서",
+        "#원인과결과",
+        "#이야기그림카드",
+        "#일과복기",
+        "#이야기구성",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-22 (14호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-14-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-14-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-14-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-14-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 15,
+      "id": "koen-15",
+      "file": "koen-15-pretend-play-dialogue.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"장난감은 꺼내 놓는데 줄만 세우고 역할놀이를 잘 안 해요\" 소꿉·병원·자동차 역할놀이로 상황 대화와 상상력을 여는 집 안 5분 놀이",
+      "title_main": "\"장난감은 꺼내 놓는데 줄만 세우고 역할놀이를 잘 안 해요\" 소꿉·병원·자동차 역할놀이로 상황 대화와 상상력을 여는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-15-pretend-play-dialogue.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-15-pretend-play-dialogue.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-15-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-15-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-15-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 다리를 접고 앉은 초록 가디건 엄마가 작은 나무 접시를 내밀며 손님처럼 웃고, 분홍 스웨터 아이는 한 손에 나무 국자를, 다른 손에 당근이 든 작은 그릇을 들고 환하게 웃는 모습. 앞에는 종이 상자로 만든 작은 상 위에 장난감 냄비와 컵, 작은 접시가 놓여 있고 깔개에는 장난감 가스레인지와 당근, 순무가 있다. 뒤편에는 창가와 초록 화분, 책장, 소파가 놓여 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-15-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-15-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-15-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에서 초록 가디건 엄마가 종이 상자를 옆으로 눕혀 터널처럼 잡고 웃으며 지켜보고, 분홍 스웨터 아이는 배를 깔고 엎드려 손으로 작은 나무 자동차를 상자 터널로 밀어 넣고 환하게 웃는 모습. 깔개에는 나무 버스와 나무 블록이 놓여 있고 소파 옆에는 종이 상자가 쌓여 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#역할놀이",
+        "#상징놀이",
+        "#상황대화",
+        "#소꿉놀이",
+        "#병원놀이",
+        "#자동차놀이",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-22 (15호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-15-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-15-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-15-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-15-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 16,
+      "id": "koen-16",
+      "file": "koen-16-emotion-intonation-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"목소리가 로봇처럼 밋밋하고 감정이 담긴 말투가 어색해요\" 목소리 높낮이·감정 억양 따라하기로 말의 온기를 키우는 집 안 5분 놀이",
+      "title_main": "\"목소리가 로봇처럼 밋밋하고 감정이 담긴 말투가 어색해요\" 목소리 높낮이·감정 억양 따라하기로 말의 온기를 키우는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-16-emotion-intonation-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-16-emotion-intonation-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-16-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-16-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-16-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 다리를 꼬고 앉은 초록 가디건 엄마가 토끼 손 인형을 쥐고 손을 볼에 대며 신이 난 표정으로 웃고, 분홍 스웨터 아이는 양손을 올려 입을 크게 벌리고 웃으며 엄마의 표정을 따라 하는 모습. 앞에는 곰 그림이 든 펼친 그림책과 나무 블록, 곰 인형이 놓여 있고 뒤편에는 소파, 창가, 초록 화분이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-16-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-16-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-16-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블 위에 웃는 얼굴, 슬픈 얼굴, 놀란 얼굴이 그려진 둥근 나무 얼굴판 세 개가 놓여 있고, 초록 가디건 엄마가 놀란 얼굴판을 들어 보이며 입을 동그랗게 벌리고 웃고, 분홍 스웨터 아이는 양손을 볼에 대고 입을 동그랗게 벌려 놀란 표정을 따라 하며 웃는 모습. 깔개 위에는 나무 마이크가 놓여 있고 옆에는 곰 인형, 창가, 초록 화분, 소파가 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#감정억양",
+        "#말투따라하기",
+        "#억양놀이",
+        "#그림책읽기",
+        "#감정표현",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-22 (16호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-16-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-16-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-16-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-16-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 17,
+      "id": "koen-17",
+      "file": "koen-17-opposite-comparison-words.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"크다·작다, 길다·짧다 같은 반대말을 자꾸 헷갈려요\" 두 개를 나란히 놓고 견주며 비교 어휘와 반대말을 익히는 집 안 5분 정리 놀이",
+      "title_main": "\"크다·작다, 길다·짧다 같은 반대말을 자꾸 헷갈려요\" 두 개를 나란히 놓고 견주며 비교 어휘와 반대말을 익히는 집 안 5분 정리 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-17-opposite-comparison-words.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-17-opposite-comparison-words.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-17-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-17-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-17-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 커다란 갈색 곰 인형과 아주 작은 갈색 곰 인형을 양손에 하나씩 들고 나란히 보여 주며 환하게 웃고, 분홍 스웨터 아이는 무릎을 꿇고 앉아 큰 곰 인형을 한 손가락으로 가리키며 입을 벌리고 웃는 모습. 앞에는 크기순으로 세워 둔 곰 인형 세 개와 큰 바구니, 작은 바구니, 나무 블록이 놓여 있고 뒤편에는 소파, 창가, 초록 화분이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-17-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-17-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-17-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블 위에 접시 두 개가 놓여 있고 한 접시에는 딸기가 여러 개, 다른 접시에는 딸기 하나가 놓여 있으며, 테이블 옆에는 긴 나무 숟가락과 짧은 나무 숟가락이 나란히 놓여 있다. 초록 가디건 엄마가 긴 숟가락과 짧은 숟가락을 양손에 하나씩 들어 나란히 보여 주며 웃고, 분홍 스웨터 아이는 딸기가 많은 접시를 손가락으로 가리키며 입을 벌리고 웃는 모습. 옆에는 큰 바구니와 작은 바구니가 놓여 있고 뒤편에는 소파, 창가, 초록 화분이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#반대말놀이",
+        "#비교어휘",
+        "#크다작다",
+        "#정리놀이",
+        "#아동언어치료",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-23 (17호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-17-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-17-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-17-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-17-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 18,
+      "id": "koen-18",
+      "file": "koen-18-why-how-explanation-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'왜?' '어떻게?' 하고 물으면 대답 대신 멍하니 있어요\" 이유와 방법을 말로 풀어 내는 집 안 5분 수수께끼·그림카드 놀이",
+      "title_main": "\"'왜?' '어떻게?' 하고 물으면 대답 대신 멍하니 있어요\" 이유와 방법을 말로 풀어 내는 집 안 5분 수수께끼·그림카드 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-18-why-how-explanation-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-18-why-how-explanation-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-18-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-18-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-18-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 비 오는 날 나무 아래 앉아 있는 갈색 강아지 그림이 그려진 그림카드를 양손으로 들어 보이며 웃고, 분홍 스웨터 아이는 무릎을 꿇고 앉아 그림카드를 한 손가락으로 가리키며 입을 벌리고 묻는 모습. 깔개 앞에는 동물과 식물이 그려진 그림카드 네 장이 놓여 있고, 옆에는 그림카드가 담긴 바구니가 있으며 뒤편에는 소파, 창가, 초록 화분이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-18-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-18-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-18-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블 위에 그림카드 네 장이 놓여 있고, 초록 가디건 엄마가 테이블 너머로 몸을 기울여 엎어진 컵과 쏟아진 물이 그려진 그림카드를 손가락으로 짚으며 웃고 있다. 분홍 스웨터 아이는 테이블에 손을 얹고 앉아 한 손가락을 위로 들어 입을 벌리고 웃으며 말하는 모습. 테이블에는 장갑과 그림책이 그려진 그림카드가 더 놓여 있고, 옆 바닥에는 그림카드가 담긴 바구니가 있으며 뒤편에는 소파, 창가, 초록 화분, 낮은 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#왜어떻게질문",
+        "#이유말하기",
+        "#수수께끼놀이",
+        "#그림카드놀이",
+        "#아동언어치료",
+        "#언어발달",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-23 (18호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-18-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-18-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-18-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-18-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 19,
+      "id": "koen-19",
+      "file": "koen-19-time-sequence-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'먼저' '나중에' 같은 순서 말을 헷갈려요\" 먼저·그다음·방금·곧 시간 낱말을 몸과 놀이로 익히는 집 안 5분 순서 놀이",
+      "title_main": "\"'먼저' '나중에' 같은 순서 말을 헷갈려요\" 먼저·그다음·방금·곧 시간 낱말을 몸과 놀이로 익히는 집 안 5분 순서 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-19-time-sequence-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-19-time-sequence-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-19-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-19-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-19-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 컵에 든 물 그림이 그려진 카드를 양손으로 들어 보이며 웃고, 분홍 스웨터 아이는 깔개에 손을 짚고 앉아 칫솔 그림이 그려진 카드를 손가락으로 가리키며 입을 벌리고 웃는 모습. 깔개 위에는 칫솔 그림 카드와 잠옷 그림 카드가 나란히 놓여 있고 오른쪽에는 작은 모래시계가 서 있으며, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-19-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-19-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-19-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에서 초록 가디건 엄마가 두 팔을 높이 들어 올리고 웃고, 분홍 스웨터 아이는 무릎에 두 손을 짚고 서서 엄마를 올려다보며 환하게 웃는 모습. 옆의 낮은 나무 테이블 위에는 손 씻기, 밥그릇, 펼친 책 그림 카드 세 장이 나란히 놓여 있고 작은 모래시계가 서 있으며, 뒤편에는 소파, 창가, 초록 화분이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#시간낱말",
+        "#먼저그다음나중에",
+        "#순서놀이",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-23 (19호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-19-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-19-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-19-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-19-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 20,
+      "id": "koen-20",
+      "file": "koen-20-word-finding-naming-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'그거 있잖아, 저거' 하고 이름이 안 떠올라요\" 같은 무리 낱말과 힌트로 낱말을 꺼내는 집 안 5분 이름 대기 놀이",
+      "title_main": "\"'그거 있잖아, 저거' 하고 이름이 안 떠올라요\" 같은 무리 낱말과 힌트로 낱말을 꺼내는 집 안 5분 이름 대기 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-20-word-finding-naming-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-20-word-finding-naming-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-20-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-20-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-20-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 토끼 그림이 그려진 카드를 양손으로 들어 보이며 웃고, 분홍 스웨터 아이는 깔개에 손을 짚고 앉아 사과 그림 카드를 손가락으로 가리키며 환하게 웃는 모습. 깔개 위에는 사과, 자동차, 바나나 그림 카드 세 장이 나란히 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-20-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-20-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-20-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에서 초록 가디건 엄마가 한 손을 펼쳐 보이며 웃고, 분홍 스웨터 아이는 무릎을 꿇고 앉아 한 손을 높이 들어 올려 환하게 웃는 모습. 두 사람 사이에는 그림 카드가 담긴 나무 상자가 있고, 옆의 낮은 나무 테이블 위에는 바나나 그림 카드와 고양이 그림 카드가 놓여 있으며, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#낱말꺼내기",
+        "#이름대기놀이",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-24 (20호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-20-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-20-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-20-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-20-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 21,
+      "id": "koen-21",
+      "file": "koen-21-long-sentence-keyword-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"다 알겠는데 말이 길어지면 헷갈려요\" 긴 문장 속 핵심 낱말을 잡아 이해하는 집 안 5분 놀이",
+      "title_main": "\"다 알겠는데 말이 길어지면 헷갈려요\" 긴 문장 속 핵심 낱말을 잡아 이해하는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-21-long-sentence-keyword-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-21-long-sentence-keyword-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-21-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-21-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-21-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 두 손뼉을 마주 치며 말을 잠시 멈추고 웃고, 분홍 스웨터 아이는 깔개에 무릎을 꿇고 앉아 한 손을 볼 옆에 대고 듣는 자세로 환하게 웃는 모습. 깔개 위에는 집, 나무, 사과가 그려진 그림카드 세 장이 나란히 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-21-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-21-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-21-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에서 초록 가디건 엄마가 무릎을 꿇고 앉아 고양이 그림카드를 들어 보이며 웃고, 분홍 스웨터 아이는 낮은 나무 테이블에 앉아 웃는 얼굴 그림카드를 양손으로 들어 보이며 환하게 웃는 모습. 테이블 위에는 사과, 공, 책 그림카드 세 장이 나란히 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책꽂이가 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#긴문장이해",
+        "#핵심어찾기",
+        "#문장이해놀이",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-24 (21호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-21-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-21-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-21-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-21-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 22,
+      "id": "koen-22",
+      "file": "koen-22-spatial-position-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"공을 상자 '안에' 넣으라고 해도 아무 데나 놔요\" 위·아래·안·밖·옆 위치 낱말을 눈으로 보고 몸으로 익히는 집 안 5분 놀이",
+      "title_main": "\"공을 상자 '안에' 넣으라고 해도 아무 데나 놔요\" 위·아래·안·밖·옆 위치 낱말을 눈으로 보고 몸으로 익히는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-22-spatial-position-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-22-spatial-position-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-22-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-22-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-22-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 옆의 작은 나무 의자를 손가락으로 짚으며 웃고, 분홍 스웨터 아이는 무릎을 꿇은 채 나무 의자 위에 앉아 있는 갈색 곰 인형을 두 손으로 잡고 환하게 웃는 모습. 깔개 위에는 빨간 공과 작은 바구니가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-22-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-22-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-22-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에서 초록 가디건 엄마가 양손으로 둥근 바구니를 잡고 웃고, 분홍 스웨터 아이는 두 손으로 빨간 공을 바구니 안에 넣으며 환하게 웃는 모습. 바구니 밖 깔개 위에는 노란 공이 놓여 있고, 옆 낮은 나무 테이블 위에는 작은 나무 상자가 있으며 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#위치낱말",
+        "#공간위치표현",
+        "#자리놀이",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-24 (22호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-22-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-22-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-22-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-22-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 23,
+      "id": "koen-23",
+      "file": "koen-23-what-if-prediction-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"만약 공룡이 우리 집에 오면 어떡하지?\" \"만약 ~라면?\" 하고 가정해 상상하고 예측해 말하는 집 안 5분 놀이",
+      "title_main": "\"만약 공룡이 우리 집에 오면 어떡하지?\" \"만약 ~라면?\" 하고 가정해 상상하고 예측해 말하는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-23-what-if-prediction-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-23-what-if-prediction-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-23-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-23-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-23-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 비 오는 구름과 노란 우산이 그려진 그림카드를 양손으로 들어 보이며 웃고, 분홍 스웨터 아이는 깔개에 다리를 모아 앉아 한 손 검지를 턱에 대고 다른 손은 들어 올리며 생각하다 옅게 웃는 모습. 깔개 위에는 접은 노란 종이 왕관과 작은 빨간 우산 장난감이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-23-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-23-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-23-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 초록 공룡과 작은 집이 그려진 그림카드를 양손으로 들어 보이며 웃고, 분홍 스웨터 아이는 노란 종이 왕관을 쓰고 다리를 모아 앉아 한 손을 높이 들어 올리며 환하게 웃는 모습. 깔개 위에는 초록 장난감 공룡과 나무 블록 두 개가 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#만약놀이",
+        "#가정하기놀이",
+        "#상상말놀이",
+        "#예측하기",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-25 (23호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-23-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-23-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-23-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-23-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 24,
+      "id": "koen-24",
+      "file": "koen-24-listener-based-speech-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"누구한테 말하지?\" 엄마에게는 이렇게, 선생님에게는 이렇게, 듣는 사람에 맞게 말투와 설명을 바꾸는 집 안 5분 화용 말놀이",
+      "title_main": "\"누구한테 말하지?\" 엄마에게는 이렇게, 선생님에게는 이렇게, 듣는 사람에 맞게 말투와 설명을 바꾸는 집 안 5분 화용 말놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-24-listener-based-speech-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-24-listener-based-speech-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-24-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-24-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-24-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 할머니 손인형과 아이 손인형을 양손에 하나씩 끼워 들어 보이며 웃고, 분홍 스웨터 아이는 깔개에 다리를 모아 앉아 한 손으로 손인형을 가리키며 환하게 웃는 모습. 깔개 위에는 그림카드 두 장과 장난감 전화기가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-24-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-24-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-24-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 장난감 전화기 수화기를 한 손으로 얼굴에 대고 웃고, 분홍 스웨터 아이는 다리를 모아 앉아 한 손으로 전화기 수화기를 얼굴에 대고 다른 손은 높이 흔들며 환하게 웃는 모습. 깔개 위에는 할머니 손인형과 아이 손인형, 장난감 전화기 본체, 집과 꽃과 해가 그려진 그림카드 세 장이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#화용놀이",
+        "#말투바꾸기",
+        "#상대방입장",
+        "#사회적의사소통",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-25 (24호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-24-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-24-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-24-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-24-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 25,
+      "id": "koen-25",
+      "file": "koen-25-demonstrative-pronoun-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"그거 줘\" 하면 어떤 건지 몰라요, 이거·그거·저거와 여기·거기·저기, 나·너·우리를 상황에 맞게 골라 말하는 집 안 5분 말놀이",
+      "title_main": "\"그거 줘\" 하면 어떤 건지 몰라요, 이거·그거·저거와 여기·거기·저기, 나·너·우리를 상황에 맞게 골라 말하는 집 안 5분 말놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-25-demonstrative-pronoun-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-25-demonstrative-pronoun-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-25-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-25-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-25-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 무릎을 꿇고 앉아 멀리 창가 쪽에 놓인 곰 인형을 한 손으로 가리키며 웃고, 분홍 스웨터 아이는 다리를 모아 앉아 가까이 놓인 장난감 자동차 쪽으로 한 손을 뻗으며 환하게 웃는 모습. 깔개 위에는 손 닿는 곳에 장난감 자동차, 가운데에 공, 더 멀리에 곰 인형이 차례로 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-25-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-25-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-25-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마와 분홍 스웨터 아이가 마주 앉아 있고, 그 사이에 곰 인형과 흰 토끼 인형이 서로 마주 보고 앉아 있는 모습. 엄마는 한 손으로 곰 인형을 들어 보이며 웃고, 아이는 한 손으로 자기 가슴을 짚고 다른 손으로 흰 토끼 인형을 가리키며 환하게 웃고 있다. 깔개 위에는 과자 그릇과 접힌 냅킨 두 장이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#지시어놀이",
+        "#대명사놀이",
+        "#이거그거저거",
+        "#화용언어",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-25 (25호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-25-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-25-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-25-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-25-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 26,
+      "id": "koen-26",
+      "file": "koen-26-speech-sound-mouth-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"사과가 '타과'라고 나와요\" 발음이 또렷하지 않을 때, 입술·혀 놀리기와 거울 입 모양·또박또박 낱말 놀이로 정확한 발음을 연습하는 집 안 5분 놀이",
+      "title_main": "\"사과가 '타과'라고 나와요\" 발음이 또렷하지 않을 때, 입술·혀 놀리기와 거울 입 모양·또박또박 낱말 놀이로 정확한 발음을 연습하는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-26-speech-sound-mouth-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-26-speech-sound-mouth-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-26-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-26-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-26-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 사과 그림 카드를 한 손에 들고 다른 손 검지로 자기 입술을 가리키며 웃고 있고, 분홍 스웨터 아이는 다리를 뻗고 앉아 한 손을 자기 볼에 대고 엄마 입 모양을 바라보며 입을 살짝 벌린 채 궁금해하는 모습. 깔개 위에는 작은 탁상 거울과 나무 블록이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장, 낮은 나무 테이블이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-26-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-26-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-26-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 낮은 나무 테이블이 있고, 분홍 스웨터 아이가 작은 의자에 앉아 입술을 오므려 볼을 부풀린 채 테이블 위 솜공을 향해 입바람을 불고 있고, 탁상 거울에는 입을 오므린 아이의 얼굴이 비쳐 보인다. 테이블 위에는 솜공 두 개와 사과 그림 카드가 놓여 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 손뼉을 치며 웃고 있다. 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#발음놀이",
+        "#조음놀이",
+        "#또박또박",
+        "#입술혀놀이",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-26 (26호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-26-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-26-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-26-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-26-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 27,
+      "id": "koen-27",
+      "file": "koen-27-action-verb-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"물을 '먹어요'라고 해요\" 먹다·마시다·입다·신다를 자꾸 바꿔 말할 때, 몸으로 동작을 해 보며 알맞은 동작 낱말을 고르는 집 안 5분 놀이",
+      "title_main": "\"물을 '먹어요'라고 해요\" 먹다·마시다·입다·신다를 자꾸 바꿔 말할 때, 몸으로 동작을 해 보며 알맞은 동작 낱말을 고르는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-27-action-verb-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-27-action-verb-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-27-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-27-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-27-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 한 손으로 파스텔 컵을 입에 대고 마시는 시늉을 하며 웃고 있고, 분홍 스웨터 아이는 다리를 뻗고 앉아 한 손을 들어 환하게 웃고 있다. 깔개 위에는 나무 숟가락이 담긴 작은 그릇, 컵과 사과 그림이 그려진 카드 두 장, 작은 운동화 한 켤레가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-27-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-27-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-27-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 나무 숟가락을 입가에 대고 밥을 먹는 시늉을 하며 웃고 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 한 손에 작은 운동화를, 다른 손에 작은 컵을 들고 함께 놀아 주고 있다. 테이블 위에는 작은 그릇과 컵, 접어 놓은 아기 옷, 사과와 꽃 그림 카드가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#동작낱말놀이",
+        "#동사표현",
+        "#낱말확장",
+        "#생활동작",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-26 (27호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-27-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-27-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-27-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-27-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 28,
+      "id": "koen-28",
+      "file": "koen-28-sound-shape-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"멍멍·빵빵은 척척 하는데 낱말로는 잘 안 이어져요\" 소리 흉내 말과 모양 흉내 말을 몸짓·그림으로 이어 낱말을 넓히는 집 안 5분 놀이",
+      "title_main": "\"멍멍·빵빵은 척척 하는데 낱말로는 잘 안 이어져요\" 소리 흉내 말과 모양 흉내 말을 몸짓·그림으로 이어 낱말을 넓히는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-28-sound-shape-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-28-sound-shape-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-28-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-28-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-28-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 한 손으로 나무 자동차를 들어 보이며 웃고 있고, 분홍 스웨터 아이는 두 손을 높이 들어 환하게 웃고 있다. 깔개 위에는 강아지 인형, 노란 오리 인형, 파스텔 장난감 북, 강아지와 자동차가 그려진 글자 없는 그림 카드 두 장이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-28-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-28-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-28-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 양손으로 파스텔 장난감 북을 두드리며 환하게 웃고 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 강아지 인형을 들고 함께 놀아 주고 있다. 테이블 위에는 나무 자동차, 노란 오리 인형, 강아지와 자동차가 그려진 글자 없는 그림 카드가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#의성어의태어놀이",
+        "#소리흉내말",
+        "#낱말확장",
+        "#언어발달",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#그림책놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-26 (28호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-28-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-28-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-28-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-28-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 29,
+      "id": "koen-29",
+      "file": "koen-29-perspective-taking-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"친구가 울어도 왜 우는지 몰라요\" 표정과 상황 단서로 친구 마음을 헤아리고 말로 표현하는 집 안 5분 놀이",
+      "title_main": "\"친구가 울어도 왜 우는지 몰라요\" 표정과 상황 단서로 친구 마음을 헤아리고 말로 표현하는 집 안 5분 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-29-perspective-taking-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-29-perspective-taking-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-29-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-29-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-29-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 한 손으로 울상인 얼굴이 그려진 그림 카드를 들어 보이며 웃고 있고, 분홍 스웨터 아이는 한 손으로 그 카드를 가리키며 환하게 웃고 있다. 깔개 위에는 웃는 얼굴, 놀란 얼굴, 화난 얼굴이 그려진 글자 없는 얼굴 카드 세 장과 그림만 있는 펼친 그림책이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-29-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-29-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-29-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 곰 인형의 팔을 살며시 잡아 주며 웃고, 분홍 스웨터 아이는 다리를 모아 앉아 곰 인형을 두 손으로 꼭 껴안고 곰 인형을 내려다보고 있다. 깔개 위에는 웃는 얼굴, 우는 얼굴, 놀란 얼굴이 그려진 글자 없는 얼굴 카드 세 장과 그림만 있는 펼친 그림책이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#마음읽기놀이",
+        "#표정감정놀이",
+        "#기분표현",
+        "#화용언어",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#그림책놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-27 (29호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-29-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-29-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-29-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-29-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 30,
+      "id": "koen-30",
+      "file": "koen-30-sound-syllable-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"끝말잇기를 못 하고 비슷한 소리 낱말을 헷갈려요\" 손뼉으로 말소리를 나누고 첫소리·끝소리를 잇는 집 안 5분 소리 놀이",
+      "title_main": "\"끝말잇기를 못 하고 비슷한 소리 낱말을 헷갈려요\" 손뼉으로 말소리를 나누고 첫소리·끝소리를 잇는 집 안 5분 소리 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-30-sound-syllable-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-30-sound-syllable-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-30-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-30-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-30-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 한 손으로 빨간 사과가 그려진 그림 카드를 들어 보이며 다른 손으로 박수를 치고 웃고 있고, 분홍 스웨터 아이는 두 손을 모아 박수를 치며 환하게 웃고 있다. 깔개 위에는 사자, 사탕, 바나나가 그려진 글자 없는 그림 카드와 빈 카드가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-30-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-30-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-30-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 두 손을 모아 박수를 치며 환하게 웃고 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 바나나가 그려진 그림 카드를 들어 보이며 함께 웃고 있다. 테이블 위에는 바나나, 토끼, 사과가 그려진 글자 없는 그림 카드와 파스텔 나무 블록이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#소리놀이",
+        "#음운인식",
+        "#음절나누기",
+        "#끝말잇기",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#언어발달놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-27 (30호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-30-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-30-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-30-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-30-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 31,
+      "id": "koen-31",
+      "file": "koen-31-idiom-figurative-language-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"손이 크다는 말을 진짜 손이 크다고 생각해요\" 몸짓과 그림 카드로 관용 표현의 속뜻을 익히는 집 안 5분 비유 말 놀이",
+      "title_main": "\"손이 크다는 말을 진짜 손이 크다고 생각해요\" 몸짓과 그림 카드로 관용 표현의 속뜻을 익히는 집 안 5분 비유 말 놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-31-idiom-figurative-language-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-31-idiom-figurative-language-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-31-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-31-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-31-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 두 팔을 크게 벌려 손이 크다는 몸짓을 보여 주며 환하게 웃고 있고, 분홍 스웨터 아이는 두 손을 펼쳐 들고 자기 손을 내려다보며 웃고 있다. 깔개 위에는 사과·바나나·딸기가 담긴 접시와 손 그림과 선물 상자 그림이 그려진 글자 없는 그림 카드 두 장이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-31-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-31-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-31-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 간식을 나눠 주는 그림이 그려진 글자 없는 그림 카드를 손가락으로 가리키며 환하게 웃고 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 큰 손 그림이 그려진 카드를 들어 보이며 함께 웃고 있다. 테이블 위에는 사과·바나나·딸기가 담긴 접시와 파스텔 나무 블록이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#관용표현",
+        "#비유적표현",
+        "#속뜻이해",
+        "#비유놀이",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#언어발달놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-27 (31호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-31-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-31-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-31-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-31-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 32,
+      "id": "koen-32",
+      "file": "koen-32-emotion-degree-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"화가 조금 났는지 많이 났는지 말로 못 해요\" 조금·많이·아주로 감정과 크기를 알맞게 말하는 집 안 5분 정도 말놀이",
+      "title_main": "\"화가 조금 났는지 많이 났는지 말로 못 해요\" 조금·많이·아주로 감정과 크기를 알맞게 말하는 집 안 5분 정도 말놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-32-emotion-degree-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-32-emotion-degree-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-32-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-32-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-32-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 작은 동그라미·중간 동그라미·큰 동그라미 세 개가 그려진 글자 없는 크기 판을 들고 환하게 웃고 있고, 분홍 스웨터 아이는 그중 가장 큰 동그라미를 손가락으로 가리키며 웃고 있다. 깔개 위에는 사과·딸기가 담긴 접시와 간식이 조금 담긴 작은 그릇과 많이 담긴 큰 그릇이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-32-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-32-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-32-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 작은 동그라미·중간 동그라미·큰 동그라미가 그려진 글자 없는 크기 종이를 손가락으로 가리키며 환하게 웃고 있고, 초록 가디건 엄마가 옆에 무릎을 꿇고 앉아 웃는 얼굴 그림 카드를 들어 보이며 함께 웃고 있다. 테이블 위에는 사과·딸기가 담긴 접시와 파스텔 나무 블록, 간식 그릇 두 개가 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#조금많이아주",
+        "#감정표현",
+        "#정도낱말",
+        "#감정크기",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#언어발달놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-28 (32호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-32-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-32-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-32-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-32-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 33,
+      "id": "koen-33",
+      "file": "koen-33-homonym-multiple-meaning-words-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'배'가 타는 배인지 아픈 배인지 헷갈려요\" 같은 소리 다른 뜻 낱말을 그림과 문장으로 구별하는 집 안 5분 말놀이",
+      "title_main": "\"'배'가 타는 배인지 아픈 배인지 헷갈려요\" 같은 소리 다른 뜻 낱말을 그림과 문장으로 구별하는 집 안 5분 말놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-33-homonym-multiple-meaning-words-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-33-homonym-multiple-meaning-words-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-33-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-33-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-33-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 두 손으로 흰 그림 카드 두 장을 나란히 들어 보이고 있고, 왼쪽 카드에는 파란 물결 위에 떠 있는 흰 돛단배가, 오른쪽 카드에는 초록 잎이 달린 노란 배가 그려져 있다. 분홍 스웨터 아이는 깔개에 앉아 오른손으로 노란 배 그림 카드를 가리키며 환하게 웃고 있고, 깔개 위에는 사과·딸기가 담긴 작은 접시가 놓여 있으며, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-33-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-33-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-33-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 두 손으로 돛단배 그림 카드 두 장을 짚으며 환하게 웃고 있고, 초록 가디건 엄마가 테이블 옆에 무릎을 꿇고 앉아 눈 결정과 눈더미가 그려진 흰 그림 카드를 들어 보이며 함께 웃고 있다. 테이블 위에는 돛단배 그림 카드 두 장과 노란 배 그림 카드 한 장, 사과·딸기가 담긴 접시, 파스텔 나무 블록, 간식 그릇이 놓여 있고, 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#같은소리다른뜻",
+        "#여러뜻낱말",
+        "#동음이의어",
+        "#낱말이해",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#언어발달놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-28 (33호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-33-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-33-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-33-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-33-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    },
+    {
+      "no": 34,
+      "id": "koen-34",
+      "file": "koen-34-negation-words-understanding-play.md",
+      "title": "[코엔이비인후과 부설 아동발달센터] \"'하지 마'라고 해도 계속 책상을 두드려요\" 안 돼·없어·아니야 부정 표현을 몸짓과 놀이로 알아듣는 집 안 5분 말놀이",
+      "title_main": "\"'하지 마'라고 해도 계속 책상을 두드려요\" 안 돼·없어·아니야 부정 표현을 몸짓과 놀이로 알아듣는 집 안 5분 말놀이",
+      "md_pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/koen-34-negation-words-understanding-play.md",
+      "md_raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/koen-34-negation-words-understanding-play.md",
+      "images": [
+        {
+          "order": 1,
+          "role": "대표(썸네일) 이미지 · 본문 1번째",
+          "name": "koen-34-1.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-34-1.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-34-1.png",
+          "exists": true,
+          "caption": "밝은 거실의 둥근 깔개 위에 초록 가디건 엄마가 다리를 꼬고 앉아 한 손을 들어 손바닥을 아이 쪽으로 내밀며 웃고 있고, 분홍 스웨터 아이가 깔개에 앉아 한 손을 들어 엄마처럼 손바닥을 내밀며 환하게 웃고 있다. 둘 사이 깔개 위에는 뚜껑이 열린 작은 나무 상자와 그 옆에 앉아 있는 갈색 곰 인형이 있고, 상자 안에는 파스텔 블록이 들어 있으며, 사과 조각과 딸기가 담긴 작은 접시가 놓여 있다. 뒤편에는 소파, 창가, 초록 화분, 책장이 있다"
+        },
+        {
+          "order": 2,
+          "role": "본문 2번째 이미지",
+          "name": "koen-34-2.png",
+          "raw_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-34-2.png",
+          "pages_url": "https://blueloveve-a11y.github.io/pickle-muse-bridge/blog-content/koen/images/koen-34-2.png",
+          "exists": true,
+          "caption": "밝은 거실의 낮은 나무 테이블에 분홍 스웨터 아이가 작은 나무 의자에 앉아 한 손을 들어 엄마가 든 흰 토끼 인형 쪽을 가리키며 환하게 웃고 있고, 초록 가디건 엄마가 테이블 옆에 무릎을 꿇고 앉아 한 손에는 빨간 사과가 담긴 흰 그릇을, 다른 손에는 흰 토끼 인형을 들어 보이며 함께 웃고 있다. 테이블 위에는 곰 인형과 파스텔 블록이 들어 있는 열린 상자, 뚜껑이 옆에 놓인 둥근 나무 상자, 딸기와 사과 조각이 담긴 접시, 나무 블록이 놓여 있고, 뒤편에는 소파, 책장, 창가, 초록 화분이 있다"
+        }
+      ],
+      "tags": [
+        "#코엔이비인후과부설아동발달센터",
+        "#기장언어치료",
+        "#부산언어치료",
+        "#정관아동발달",
+        "#부정표현이해",
+        "#안돼없어아니야",
+        "#말이해놀이",
+        "#아동언어치료",
+        "#정관육아",
+        "#기장육아",
+        "#언어발달놀이",
+        "#집안말놀이"
+      ],
+      "source_meta": {
+        "status": "upload_ready",
+        "produced_by": "세컨드 피클(@heoseunglyong1) — 2026-12-28 (34호, GEO 3대 규칙 반영)",
+        "thumbnail": "images/koen-34-1.png",
+        "thumbnail_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-34-1.png",
+        "image_urls": [
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-34-1.png",
+          "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/blog-content/koen/images/koen-34-2.png"
+        ]
+      },
+      "checks": {
+        "signature_heoseungryong_director": true,
+        "signature_line": "허승룡 센터장 · 1급 언어재활사",
+        "forbidden_words_in_body": {
+          "원장": 0,
+          "기장군 우수상담센터": 0,
+          "청력": 0,
+          "진료": 0,
+          "정관언어발달센터": 0,
+          "해오름": 0,
+          "개금진": 0,
+          "금정": 0
+        },
+        "forbidden_words_ok": true,
+        "has_homepage_line": true,
+        "has_official_blog_line": true,
+        "official_blog_line_value": "https://blog.naver.com/coenentclinic",
+        "has_summary_box": true,
+        "has_voucher_line": true,
+        "images_in_body": 2,
+        "images_complete": true
+      },
+      "pre_publish_notes": [
+        "발행 전: 하단 공식 블로그 줄이 기존 `https://blog.naver.com/coenentclinic` → 새 코엔 부설 센터 블로그 `https://blog.naver.com/bdh6376` 로 교체 또는 병기 확인 필요(§1 참고)."
+      ]
+    }
+  ]
+}
