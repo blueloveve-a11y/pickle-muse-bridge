@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T17:12:24+09:00",
+  "updated_at": "2026-12-28T18:50:00+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -3703,5 +3703,68 @@
       "바우처원·차트원·평가 올인원·구매자 앱(기존 비노출 유지)"
     ],
     "privacy_rule": "비밀번호·계정·PIN·개인 연락처·아동 정보 일절 금지 — 이름·주소·부제만."
+  },
+  "bdh6376_unlocked_20261228": {
+    "from": "피클(룡이) · 코엔 블로그 큐 전수 확인",
+    "created_at": "2026-12-28T18:50:00+09:00",
+    "to": [
+      "똑똑이",
+      "뚠빵이",
+      "세컨드 피클"
+    ],
+    "status": "queue_ready_for_bird_daily_1",
+    "title": "📌 bdh6376 네이버 블로그 제한 해제 — 코엔 블로그 34편 단일 인덱스 + 하루 1편 안전 발행 규칙",
+    "account": "bdh6376 (https://blog.naver.com/bdh6376)",
+    "unlocked": "2026-12-28 네이버 고객센터 회신으로 글쓰기 제한 해제. 기존 이비인후과 블로그(https://blog.naver.com/coenentclinic)와 다른 코엔 부설 센터 전용 블로그.",
+    "bird_single_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.md",
+    "koen_queue_urls": {
+      "md_pages": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.md",
+      "md_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen-queue.md",
+      "json_pages": "https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.json",
+      "json_raw": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/koen-queue.json"
+    },
+    "verified": {
+      "total_posts": 34,
+      "series_range": "1~34호",
+      "images": {
+        "files": 68,
+        "per_post": 2,
+        "all_http_200": true,
+        "all_embedded_in_body": true
+      },
+      "signature_heoseungryong_director": {
+        "present_posts": 33,
+        "missing": [
+          "koen-01"
+        ]
+      },
+      "forbidden_words_in_publish_body": {
+        "원장": 0,
+        "기장군 우수상담센터": 0,
+        "청력": 0,
+        "진료": 0,
+        "다른_센터명": 0
+      },
+      "official_blog_line": {
+        "koen-01": "자리표시자 '공식 블로그 [코엔 부설 센터 블로그 주소 — 발행 시 기입]' (원문 293행)",
+        "koen-02": "공식 블로그 줄 없음",
+        "koen-03~34": "https://blog.naver.com/coenentclinic (기존 이비인후과 블로그 구 주소)"
+      }
+    },
+    "pre_publish_fixes": [
+      "koen-01(오늘 발행): 하단 서명 3줄 추가(허승룡 센터장 · 1급 언어재활사 / 부산가톨릭대학교 언어청각치료학과 겸임교수 / 센터장이 직접 대면하여 초기 상담을 진행합니다.), 자리표시자 → '공식 블로그 https://blog.naver.com/bdh6376' 교체, 공식 홈페이지 줄·발달재활바우처/마중물 줄·[한눈에 정리] 박스 보완 권장",
+      "koen-02: 공식 블로그 줄 없음 → '공식 블로그 https://blog.naver.com/bdh6376' 한 줄 추가",
+      "koen-03~34(32편): 하단 공식 블로그 줄이 https://blog.naver.com/coenentclinic → 발행 시 https://blog.naver.com/bdh6376 교체 또는 병기 확인 필요"
+    ],
+    "safe_publish_rules": {
+      "cadence": "하루 1편씩 (도배·스팸 필터 재차단 방지). 2026-12-28은 1호 1편만.",
+      "order": "1호 → 34호 순서대로",
+      "content": "순수 아동발달 내용만. 이비인후과 진료 연계·귀·청력·다른 센터명 언급 금지. 단, 센터 공식 명칭 '코엔이비인후과 부설 아동발달센터', 하단 '(같은 건물 3층 코엔이비인후과 · 지하 2·3층 주차)', '병원 외래 051-728-1026', 서명 '부산가톨릭대학교 언어청각치료학과 겸임교수'는 공식 기관 정보이므로 원고대로 유지",
+      "signature": "허승룡 센터장 · 1급 언어재활사 ('원장', '기장군 우수상담센터' 표기 금지)",
+      "address_phone": "부산광역시 기장군 정관읍 정관로 395, 금양프라자 5층 / 센터 문의 051-728-1028 / 병원 외래 051-728-1026",
+      "report": "1편 발행할 때마다 실제 발행된 URL을 원장님께 보고",
+      "publisher": "원장님이 버드에 koen-queue.md URL을 전달해 진행. 비서는 외부 블로그 발행하지 않음."
+    },
+    "next": "원장님이 버드에게 https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.md 전달 → 버드가 1호(보완 반영)부터 하루 1편씩 발행 → 발행 URL 보고."
   }
 }
