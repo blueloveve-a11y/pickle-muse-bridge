@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v19-knowaguy",
+    "concept": "The “I KNOW A GUY” Fixer — in the fictional The Circle (5 friends) group chat, every time anyone mentions a problem, Leo answers “I know a guy. he's the best.” and never sends a name or a number: Mon 12:05 PM You: “need a haircut. someone good?” → Leo: “I know a guy. he's the best.” → You: “name?” → Leo: “he doesn't take new clients. but mention me.” → GUY 01 · THE BARBER · NAME PENDING → Tue 6:03 PM Sam: “best taco place near work?” → Leo: “I know a guy. he's the best.” → Sam: “is it a place or a guy?” → Leo: “a guy who knows a place.” → GUY 02 · THE TACO GUY · NUMBER PENDING → Tue 6:40 PM Sam: “plumber?? kitchen sink is flooding” → Leo: “I know a guy. he's the best.” → Sam: “number?” → Leo: “it's on my other phone. sending tonight.” → GUY 03 · THE PLUMBER · NUMBER PENDING → Fri 9:14 AM Maya: “anyone know a good dentist? tooth hurts so bad” → Leo: “I know a guy. he's the best.” · “best dentist in the city. just say you know me.” → Maya: “name and number?” → Leo: “let me find it. one sec.” → GUY 04 · THE DENTIST · NUMBER PENDING → Wed 9:14 AM (5 days later) Maya: “my car is making a weird noise” → Leo: “I know a guy. he's the best.” → Maya: “name?” → Leo: “I'll send it later.” → GUY 05 · THE MECHANIC · NUMBER PENDING → Wed 8:02 PM June: “anyone got a mover? moving saturday” → Leo: “I know a guy!! he's the best.” → June: “ok what's his name” → Leo: “he's the best. that's all you need.” → GUY 06 · THE MOVER · NAME PENDING → Sun 1:15 PM Maya: “found an emergency dentist. 4 hour wait.” · Sam: “on bucket number three.” · June: “found my own mover. moved saturday.” · You: “still need a haircut.” → 0 GUYS CONNECTED · 0 NUMBERS SENT → 5 DAYS AFTER “ONE SEC.” · STILL NO NUMBER (FRI 9:14 AM → WED 9:14 AM · 120 HOURS) → THE GUY LIST (6 problems: barber, taco guy, plumber, dentist, mechanic, mover — all PENDING) → THE VOUCH LEDGER: problems mentioned 6 · “I know a guy” replies 6 · “he's the best” 6 · names given 0 · numbers sent 0 → THE SCORE 0 CONNECTED. Verdict: THAT'S THE “I KNOW A GUY” FIXER · 6 PROBLEMS · 0 CONNECTED · 5 DAYS LATER STILL “ONE SEC.” · THE THREAD: “I KNOW A GUY.” FRI 9:14 AM → “I'LL SEND IT LATER.” WED 9:14 AM (5 DAYS LATER) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 6 problems · 6 guys · 6 “he's the best” · 0 names · 0 numbers · 0 connected · 5 days / 120 hours)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring)",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CIRCLE / LEO / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a know-a-guy fixer.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“I KNOW A GUY”} FIXER"
+      ],
+      "hold": 0.28
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. A haircut. Leo knows a guy.",
+      "cap": [
+        "MONDAY · 12:05 PM",
+        "LEO: “{I KNOW A GUY.} HE'S THE BEST.”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Guy one. The barber. Still no name.",
+      "cap": [
+        "GUY 01 · {THE BARBER}",
+        "“MENTION ME” · {0 NAMES} · {0 NUMBERS}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Tuesday. Tacos. Leo knows a guy.",
+      "cap": [
+        "TUESDAY · 6:03 PM",
+        "“{A GUY WHO KNOWS A PLACE.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Tuesday night. Flooding sink. Leo knows a guy.",
+      "cap": [
+        "TUESDAY · 6:40 PM",
+        "“{IT'S ON MY OTHER PHONE.} SENDING TONIGHT.”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday. Maya's tooth hurts. Leo knows a guy.",
+      "cap": [
+        "FRIDAY · 9:14 AM",
+        "“{JUST SAY YOU KNOW ME.}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Guy four. The dentist. Still no number.",
+      "cap": [
+        "GUY 04 · {THE DENTIST}",
+        "{0 NAMES} · {0 NUMBERS} · “ONE SEC.”"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Five days later. Her car makes a weird noise.",
+      "cap": [
+        "WEDNESDAY · 9:14 AM · 5 DAYS LATER",
+        "“{I'LL SEND IT LATER.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday night. June is moving. Leo knows a guy.",
+      "cap": [
+        "WEDNESDAY · 8:02 PM",
+        "LEO: “{HE'S THE BEST.} THAT'S ALL YOU NEED.”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Sunday. Everyone gave up. Nobody got a number.",
+      "cap": [
+        "SUNDAY · 1:15 PM",
+        "{0 GUYS CONNECTED} · {0 NUMBERS SENT}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Five days after one sec. Still no number.",
+      "cap": [
+        "5 DAYS AFTER “ONE SEC.”",
+        "{STILL NO NUMBER}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six problems. Six guys. Zero numbers.",
+      "cap": [
+        "THE GUY LIST · 6 PROBLEMS",
+        "{6} GUYS · {0} NAMES · {0} NUMBERS"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "He's the best. Six times. Nobody met him.",
+      "cap": [
+        "THE VOUCH LEDGER",
+        "6 PROBLEMS · {0} NAMES · {0} NUMBERS · {0} CONNECTED"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the know-a-guy fixer.",
+      "cap": [
+        "THAT'S THE",
+        "{“I KNOW A GUY”} FIXER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six problems. Zero connected.",
+      "cap": [
+        "6 PROBLEMS",
+        "0 {CONNECTED}"
+      ],
+      "hold": 0.7
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Five days later. Still one sec.",
+      "cap": [
+        "5 DAYS LATER",
+        "STILL {“ONE SEC.”}"
+      ],
+      "hold": 0.4
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Know a guy Friday. Send it later Wednesday.",
+      "cap": [
+        "FRI 9:14 AM: {“I KNOW A GUY.”}",
+        "WED 9:14 AM: [“I'LL SEND IT LATER.”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Know-a-guy fixer. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“I KNOW A GUY”} FIXER"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

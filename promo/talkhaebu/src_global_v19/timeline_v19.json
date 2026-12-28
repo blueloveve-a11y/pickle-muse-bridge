@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v19-knowaguy",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.426,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.9139,
+   "hold": 0.28,
+   "span": 2.1939,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“I KNOW A GUY”} FIXER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.2439,
+   "dur": 1.7389,
+   "hold": 0.15,
+   "span": 1.8889,
+   "cap": [
+    "MONDAY · 12:05 PM",
+    "LEO: “{I KNOW A GUY.} HE'S THE BEST.”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.1828,
+   "dur": 1.5221,
+   "hold": 0.35,
+   "span": 1.8721,
+   "cap": [
+    "GUY 01 · {THE BARBER}",
+    "“MENTION ME” · {0 NAMES} · {0 NUMBERS}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.1049,
+   "dur": 2.197,
+   "hold": 0.15,
+   "span": 2.347,
+   "cap": [
+    "TUESDAY · 6:03 PM",
+    "“{A GUY WHO KNOWS A PLACE.}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.502,
+   "dur": 1.8778,
+   "hold": 0.15,
+   "span": 2.0278,
+   "cap": [
+    "TUESDAY · 6:40 PM",
+    "“{IT'S ON MY OTHER PHONE.} SENDING TONIGHT.”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.5798,
+   "dur": 2.0139,
+   "hold": 0.2,
+   "span": 2.2139,
+   "cap": [
+    "FRIDAY · 9:14 AM",
+    "“{JUST SAY YOU KNOW ME.}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.8437,
+   "dur": 1.836,
+   "hold": 0.35,
+   "span": 2.186,
+   "cap": [
+    "GUY 04 · {THE DENTIST}",
+    "{0 NAMES} · {0 NUMBERS} · “ONE SEC.”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.0797,
+   "dur": 2.1696,
+   "hold": 0.15,
+   "span": 2.3196,
+   "cap": [
+    "WEDNESDAY · 9:14 AM · 5 DAYS LATER",
+    "“{I'LL SEND IT LATER.}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 17.4493,
+   "dur": 1.8676,
+   "hold": 0.25,
+   "span": 2.1176,
+   "cap": [
+    "WEDNESDAY · 8:02 PM",
+    "LEO: “{HE'S THE BEST.} THAT'S ALL YOU NEED.”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 19.6168,
+   "dur": 1.9833,
+   "hold": 0.2,
+   "span": 2.1833,
+   "cap": [
+    "SUNDAY · 1:15 PM",
+    "{0 GUYS CONNECTED} · {0 NUMBERS SENT}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 21.8501,
+   "dur": 2.0133,
+   "hold": 0.2,
+   "span": 2.2133,
+   "cap": [
+    "5 DAYS AFTER “ONE SEC.”",
+    "{STILL NO NUMBER}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 24.1134,
+   "dur": 2.1541,
+   "hold": 0.2,
+   "span": 2.3541,
+   "cap": [
+    "THE GUY LIST · 6 PROBLEMS",
+    "{6} GUYS · {0} NAMES · {0} NUMBERS"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 26.5175,
+   "dur": 1.8485,
+   "hold": 0.15,
+   "span": 1.9985,
+   "cap": [
+    "THE VOUCH LEDGER",
+    "6 PROBLEMS · {0} NAMES · {0} NUMBERS · {0} CONNECTED"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.5661,
+   "dur": 1.5201,
+   "hold": 0.55,
+   "span": 2.0701,
+   "cap": [
+    "THAT'S THE",
+    "{“I KNOW A GUY”} FIXER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.6861,
+   "dur": 1.577,
+   "hold": 0.7,
+   "span": 2.277,
+   "cap": [
+    "6 PROBLEMS",
+    "0 {CONNECTED}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.0131,
+   "dur": 1.933,
+   "hold": 0.4,
+   "span": 2.333,
+   "cap": [
+    "5 DAYS LATER",
+    "STILL {“ONE SEC.”}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.3961,
+   "dur": 1.9081,
+   "hold": 0.25,
+   "span": 2.1581,
+   "cap": [
+    "FRI 9:14 AM: {“I KNOW A GUY.”}",
+    "WED 9:14 AM: [“I'LL SEND IT LATER.”]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.6043,
+   "dur": 1.5773,
+   "hold": 0.6,
+   "span": 2.1773,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“I KNOW A GUY”} FIXER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.8316,
+   "dur": 0.7941,
+   "hold": 0.25,
+   "span": 1.0441,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.2439,
+  "sp2": 4.1828,
+  "sp3": 6.1049,
+  "ch1": 8.502,
+  "ch2": 10.5798,
+  "ch3": 12.8437,
+  "ch4": 15.0797,
+  "ch5": 17.4493,
+  "sr1": 19.6168,
+  "sr2": 21.8501,
+  "sr3": 24.1134,
+  "sr4": 26.5175,
+  "verdict1": 28.5661,
+  "verdict2": 30.6861,
+  "verdict3": 33.0131,
+  "verdict4": 35.3961,
+  "verdict5": 37.6043,
+  "end": 39.8316
+ }
+}
