@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v20-busythatday",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.828,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.1259,
+   "hold": 0.2,
+   "span": 2.3259,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“BUSY THAT DAY”} PRE-DECLINER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.3759,
+   "dur": 1.8948,
+   "hold": 0.15,
+   "span": 2.0448,
+   "cap": [
+    "MONDAY · 9:02 AM",
+    "ELI: “{CAN'T. BUSY THAT DAY.}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.4707,
+   "dur": 1.8548,
+   "hold": 0.35,
+   "span": 2.2048,
+   "cap": [
+    "BUSY 01 · {BRUNCH}",
+    "“THE DAY YOU PICK.” · {0 DATES}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.7255,
+   "dur": 1.9366,
+   "hold": 0.15,
+   "span": 2.0866,
+   "cap": [
+    "TUESDAY · 6:40 PM",
+    "“{THEN I'M BUSY ALL WEEK.}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.8621,
+   "dur": 2.0273,
+   "hold": 0.15,
+   "span": 2.1773,
+   "cap": [
+    "WEDNESDAY · 12:10 PM",
+    "“{I'M BUSY EVERY DAY THAT MONTH.}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 11.0894,
+   "dur": 2.1715,
+   "hold": 0.2,
+   "span": 2.3715,
+   "cap": [
+    "THURSDAY · 7:15 PM",
+    "“{TBD IS STILL A DAY.}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 13.5109,
+   "dur": 1.8391,
+   "hold": 0.35,
+   "span": 2.1891,
+   "cap": [
+    "BUSY 04 · {DINNER}",
+    "“TBD IS STILL A DAY.” · {0 DATES}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.75,
+   "dur": 2.1305,
+   "hold": 0.15,
+   "span": 2.2805,
+   "cap": [
+    "FRIDAY · 8:30 AM",
+    "“{SOMEDAY COUNTS.}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 18.0804,
+   "dur": 1.996,
+   "hold": 0.25,
+   "span": 2.246,
+   "cap": [
+    "FRIDAY · 9:40 PM",
+    "“{SECRET DAYS ARE STILL DAYS.}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 20.3765,
+   "dur": 2.0263,
+   "hold": 0.2,
+   "span": 2.2263,
+   "cap": [
+    "SUNDAY · 1:15 PM",
+    "{0 DATES PICKED} · {0 DAYS CHECKED}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 22.6528,
+   "dur": 2.1418,
+   "hold": 0.2,
+   "span": 2.3418,
+   "cap": [
+    "6 PLANS · {0 DATES PICKED}",
+    "“BUSY THAT DAY.” · 6 FOR 6"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 25.0446,
+   "dur": 1.9198,
+   "hold": 0.2,
+   "span": 2.1198,
+   "cap": [
+    "THE BUSY LIST · 6 PLANS",
+    "6 {“BUSY THAT DAY”} · {0} DATES"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 27.2144,
+   "dur": 1.9586,
+   "hold": 0.15,
+   "span": 2.1086,
+   "cap": [
+    "THE EXCUSE LEDGER",
+    "6 PLANS · {0} DATES · {0} PLANS HELD"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.373,
+   "dur": 1.539,
+   "hold": 0.55,
+   "span": 2.089,
+   "cap": [
+    "THAT'S THE",
+    "{“BUSY THAT DAY”} PRE-DECLINER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.512,
+   "dur": 1.5805,
+   "hold": 0.7,
+   "span": 2.2805,
+   "cap": [
+    "6 PLANS",
+    "0 {DATES}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.8425,
+   "dur": 1.661,
+   "hold": 0.3,
+   "span": 1.961,
+   "cap": [
+    "6 FOR 6",
+    "{“BUSY THAT DAY.”}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.8535,
+   "dur": 1.6498,
+   "hold": 0.25,
+   "span": 1.8998,
+   "cap": [
+    "MON 9:02 AM: {“NO DATE YET LOL”}",
+    "SAME MINUTE: [“CAN'T. BUSY THAT DAY.”]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.8033,
+   "dur": 2.1294,
+   "hold": 0.3,
+   "span": 2.4294,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“BUSY THAT DAY”} PRE-DECLINER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.2827,
+   "dur": 0.7457,
+   "hold": 0.25,
+   "span": 0.9957,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.3759,
+  "sp2": 4.4707,
+  "sp3": 6.7255,
+  "ch1": 8.8621,
+  "ch2": 11.0894,
+  "ch3": 13.5109,
+  "ch4": 15.75,
+  "ch5": 18.0804,
+  "sr1": 20.3765,
+  "sr2": 22.6528,
+  "sr3": 25.0446,
+  "sr4": 27.2144,
+  "verdict1": 29.373,
+  "verdict2": 31.512,
+  "verdict3": 33.8425,
+  "verdict4": 35.8535,
+  "verdict5": 37.8033,
+  "end": 40.2827
+ }
+}

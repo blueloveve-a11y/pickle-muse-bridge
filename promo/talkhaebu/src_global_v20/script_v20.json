@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v20-busythatday",
+    "concept": "The “BUSY THAT DAY” PRE-DECLINER — in the fictional The Round Table (5 friends) group chat, a new plan is floated every day, none of them has a date yet, and Eli instantly answers “can't. busy that day.” anyway: Mon 9:02 AM You: “brunch this weekend? no date yet lol” → Eli: “can't. busy that day.” → You: “i didn't even say a day” → Eli: “the day you pick.” → BUSY 01 · BRUNCH · DATE: NONE → Tue 6:40 PM Sam: “movie night? i was thinking next week” → Eli: “can't. busy that day.” → Sam: “i said next week, not a day” → Eli: “then i'm busy all week.” → BUSY 02 · MOVIE NIGHT · DATE: NONE → Wed 12:10 PM Maya: “maybe a spring trip? just a maybe” → Eli: “can't. busy that day.” → Maya: “we haven't picked a month” → Eli: “i'm busy every day that month.” → BUSY 03 · SPRING TRIP · DATE: NONE → Thu 7:15 PM June: “ok dinner. day tbd.” → Eli: “can't. busy that day.” → June: “tbd means no day yet” → Eli: “tbd is still a day.” → BUSY 04 · DINNER · DATE: TBD → Fri 8:30 AM Sam: “quick one: anyone want to do something someday?” → Eli: “can't. busy that day.” → Sam: “there's no day in that question” → Eli: “someday counts.” → BUSY 05 · SOMEDAY · DATE: NONE → Fri 9:40 PM June: “we're planning a surprise for sam. date: secret.” → Eli: “can't. busy that day.” → June: “you don't even know the day” → Eli: “secret days are still days.” → BUSY 06 · SURPRISE · DATE: SECRET → Sun 1:15 PM Maya: “so... did we ever pick a day?” · Sam: “no.” · June: “eli was busy.” · You: “on days we never picked.” → 0 DATES PICKED · 0 DAYS CHECKED → 0 DATES PICKED IN 6 PLANS · “BUSY THAT DAY.” · 6 FOR 6 → THE BUSY LIST (6 plans: brunch, movie night, spring trip, dinner, someday, surprise — all PRE-DECLINED) → THE EXCUSE LEDGER: plans proposed 6 · “busy that day” replies 6 · dates picked 0 · days eli checked 0 · plans that happened 0 → THE SCORE 0 DATES PICKED. Verdict: THAT'S THE “BUSY THAT DAY” PRE-DECLINER · 6 PLANS · 0 DATES · 6 FOR 6 · THE THREAD: “BRUNCH THIS WEEKEND? NO DATE YET LOL” MON 9:02 AM YOU → “CAN'T. BUSY THAT DAY.” MON 9:02 AM ELI (SAME MINUTE · NO DATE PICKED) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 6 plans · 6 “busy that day” · 0 dates picked · 0 days checked · 0 plans held)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE ROUND TABLE / ELI / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every group chat has a busy-that-day decliner.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“BUSY THAT DAY”} PRE-DECLINER"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. Brunch. No date yet. Eli's busy.",
+      "cap": [
+        "MONDAY · 9:02 AM",
+        "ELI: “{CAN'T. BUSY THAT DAY.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Busy one. Brunch. The date doesn't even exist.",
+      "cap": [
+        "BUSY 01 · {BRUNCH}",
+        "“THE DAY YOU PICK.” · {0 DATES}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Tuesday. Movie night. Eli's busy all week.",
+      "cap": [
+        "TUESDAY · 6:40 PM",
+        "“{THEN I'M BUSY ALL WEEK.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. A maybe trip. Eli's busy that month.",
+      "cap": [
+        "WEDNESDAY · 12:10 PM",
+        "“{I'M BUSY EVERY DAY THAT MONTH.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Dinner, day to be decided. Eli's busy.",
+      "cap": [
+        "THURSDAY · 7:15 PM",
+        "“{TBD IS STILL A DAY.}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Busy four. Dinner. T B D is a day.",
+      "cap": [
+        "BUSY 04 · {DINNER}",
+        "“TBD IS STILL A DAY.” · {0 DATES}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday. Sam says someday. Eli's busy on someday.",
+      "cap": [
+        "FRIDAY · 8:30 AM",
+        "“{SOMEDAY COUNTS.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday night. A surprise party. Eli's busy that day.",
+      "cap": [
+        "FRIDAY · 9:40 PM",
+        "“{SECRET DAYS ARE STILL DAYS.}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Sunday. Still no day. Nobody picked a date.",
+      "cap": [
+        "SUNDAY · 1:15 PM",
+        "{0 DATES PICKED} · {0 DAYS CHECKED}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Zero dates in six plans. Busy six times.",
+      "cap": [
+        "6 PLANS · {0 DATES PICKED}",
+        "“BUSY THAT DAY.” · 6 FOR 6"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six busy-that-days. Zero dates.",
+      "cap": [
+        "THE BUSY LIST · 6 PLANS",
+        "6 {“BUSY THAT DAY”} · {0} DATES"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six busy days. Zero dates picked.",
+      "cap": [
+        "THE EXCUSE LEDGER",
+        "6 PLANS · {0} DATES · {0} PLANS HELD"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the busy-that-day pre-decliner.",
+      "cap": [
+        "THAT'S THE",
+        "{“BUSY THAT DAY”} PRE-DECLINER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six plans. Zero dates.",
+      "cap": [
+        "6 PLANS",
+        "0 {DATES}"
+      ],
+      "hold": 0.7
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six for six. Busy that day.",
+      "cap": [
+        "6 FOR 6",
+        "{“BUSY THAT DAY.”}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "No date yet. Same minute: can't, busy that day.",
+      "cap": [
+        "MON 9:02 AM: {“NO DATE YET LOL”}",
+        "SAME MINUTE: [“CAN'T. BUSY THAT DAY.”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Busy-that-day pre-decliner. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“BUSY THAT DAY”} PRE-DECLINER"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
