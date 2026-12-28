@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-28T11:56:00+09:00",
+  "updated_at": "2026-12-28T14:58:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -2868,30 +2868,31 @@
     "notes": "약속 잡기 단톡방 빌런 3종(29.87초, 37컷, -14.3 LUFS, TTS 1.288배속). 메타 릴스 8만 원(1차 3만 A/B → 2차 5만) 세팅 메모 포함. 실제 결제는 원장님 최종 승인 후."
   },
   "latest_production_batch": {
-    "batch": "2026-12-28 11:40 정기 배치",
+    "batch": "2026-12-28 14:40 정기 배치",
     "tracks": [
       {
-        "name": "코엔 33호·개금진 33호 블로그·삽화 4장",
-        "commit": "45793d5",
+        "name": "정관 39호·해오름 36호 블로그·삽화 4장",
+        "commit": "f0fd4e9",
         "files": [
-          "blog-content/koen/koen-33-homonym-multiple-meaning-words-play.md",
-          "blog-content/koen/images/koen-33-1.png",
-          "blog-content/koen/images/koen-33-2.png",
-          "blog-content/gaegeum/gaegeum-33-olfactory-smell-pouch-play.md",
-          "blog-content/gaegeum/images/gaegeum-33-1.png",
-          "blog-content/gaegeum/images/gaegeum-33-2.png"
+          "blog-content/jeonggwan/jeonggwan-39-seasons-weather-words-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-39-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-39-2.png",
+          "blog-content/haeoreum/haeoreum-36-temperature-tactile-play.md",
+          "blog-content/haeoreum/images/haeoreum-36-1.png",
+          "blog-content/haeoreum/images/haeoreum-36-2.png"
         ],
-        "summary": "코엔 33호(같은 소리 다른 뜻 낱말 놀이) · 개금진 33호(후각 감각 냄새 놀이), 허승룡 센터장·금지어 0건·빨간 문장 10/10·GEO 3대·32호 패리티(207개 통과)·삽화 4장 육안 검수 완료."
+        "summary": "정관 39호(계절·날씨 말놀이) · 해오름 36호(온도 촉감 놀이), 허승룡 원장·금지어 0건·빨간 문장 10/10·GEO 3대·직전 호 패리티(140개 통과)·삽화 4장 육안 검수 완료."
       },
       {
-        "name": "Etsy Pinterest 핀 #43·#44 + 홍보 초안",
-        "commit": "889e948",
+        "name": "톡해부 글로벌 v19 쇼츠·카드·메타",
+        "commit": "9e4e53a",
         "files": [
-          "promo/etsy/pin-43-korean-wedding-candle-lighting-guide.png",
-          "promo/etsy/pin-44-korean-wedding-ring-exchange-guide.png",
-          "promo/etsy/etsy_promo_pin43_pin44_2026-12-28.md"
+          "promo/talkhaebu/tiktok-global-roast-v19-knowaguy.mp4",
+          "promo/talkhaebu/tiktok-global-roast-v19-knowaguy-mobile.mp4",
+          "promo/talkhaebu/global-v19-knowaguy-card.png",
+          "promo/talkhaebu/global_roast_v19_meta.md"
         ],
-        "summary": "핀 #43(화촉 점화 한영 가이드, 6/7 월) · #44(결혼반지·예물 교환 한영 가이드, 6/12 토), 금지어 0건·한영 병기 대칭·하단 여백 검수 완료."
+        "summary": "The 'I KNOW A GUY' FIXER(42.43초, 19컷, -15.2 LUFS, 13.21MB/모바일 4.66MB), 6 problems·6 guys·0 names·0 numbers·5일(120시간) 검산 일치, 금지어 0건·접견시트·대표 카드 육안 검수 완료."
       }
     ]
   }
