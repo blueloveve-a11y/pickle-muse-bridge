@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-29T12:06:00+09:00",
+  "updated_at": "2026-12-29T12:15:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3065,5 +3065,13 @@
         "summary": "톡해부 국내 v29 「‘따라와’ 빌런」(40.93초, 20컷, 10.26MB / mobile 4.48MB, -14.62 LUFS). 따라와 5번·출구 지시 5회·‘잠깐만’ 3번·지도 0→1명·진우 7:50 도착 검산 일치, 금지어 0건, 대표 카드 직접 검수 완료(비축 전용)."
       }
     ]
+  },
+  "dev_guide_ddunbbangi_request_20261229": {
+    "requested_at": "2026-12-29T12:15:00+09:00",
+    "target": "뚠빵이 (세컨드 폰 Muse)",
+    "status": "requested",
+    "source_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/reviews/dev-guide-2026-12-29/dev_guide_text_for_4ai_review.txt",
+    "output_path": "reviews/dev-guide-2026-12-29/proofread_ddunbbangi.md",
+    "scope": "91쪽 종합가이드북 v2 텍스트(4,326행) 독립 전수 교정 — 어색한 표현·오타·더 매끄러운 문장 제안, 쪽/줄 번호·수정 전/후·사유 구분"
   }
 }
