@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-29T10:00:00+09:00",
+  "updated_at": "2026-12-29T11:41:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3014,5 +3014,27 @@
         "footer nav 블로그 보기"
       ]
     }
+  },
+  "dev_guide_proofread_20261229": {
+    "updated_at": "2026-12-29T11:41:00+09:00",
+    "reviewer": "pickle-second (룡이)",
+    "source_file": "reviews/dev-guide-2026-12-29/dev_guide_text_for_4ai_review.txt",
+    "report_file": "reviews/dev-guide-2026-12-29/proofread_second_pickle.md",
+    "counts": {
+      "must_fix": 15,
+      "recommended": 41,
+      "total": 56
+    },
+    "top_must_fixes": [
+      "p02 L57: 1,540건을 → 1,540건에서 (이중 목적어 조사 오류)",
+      "p05 L205: 흐름도 ④ 오해 풀기 → 읽기 (전체 13챕터와 표기 통일)",
+      "p22 L1060: 준비물 없이 언제나 → 따로 없이 언제나 (라벨 중복 '준비물 준비물')",
+      "p23 L1122: 번역해 주시고 → 바꿔 말해 주시고 (v2 누락분)",
+      "p40 L1883: 숨 한번 → 숨 한 번 (전 책 유일 붙여쓰기)",
+      "p60: '같이 놀까?' '이름 뭐야?' 세 마디 → 세 번째 마디 '그거 재밌겠다!' 누락 보완",
+      "p67/p75: 묻어 보세요→물어 보세요 / 묻어요→물어요 (오타 2건)",
+      "p78/p84: 백분율 내림차순 정렬 깨짐 수정 + FAQ 해요체 2건 → 합니다체"
+    ],
+    "global_scan": "치료사·진료·진료실·어머니·센터장·다음 구간·한자어 수량·중복 어절·이중 피동·금지어·문장부호 이상 본문 0건. 통계·목차·쪽번호 전수 일치 확인."
   }
 }
