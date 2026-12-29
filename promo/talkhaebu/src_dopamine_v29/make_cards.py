@@ -3,7 +3,7 @@
 """톡해부 v29 — ‘따라와’ 빌런 단일 결 대표 카드 (1080x1080).
 
 Pillow + Noto Sans CJK KR / Noto Serif CJK KR 직접 조판.
-출력: promo/talkhaebu/kr-v28-sakje-card.png
+출력: promo/talkhaebu/kr-v29-ddarawa-card.png
 """
 import os
 
