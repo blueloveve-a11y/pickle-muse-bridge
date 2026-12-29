@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T18:50:00+09:00",
+  "updated_at": "2026-12-29T11:25:00+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -3766,5 +3766,38 @@
       "publisher": "원장님이 버드에 koen-queue.md URL을 전달해 진행. 비서는 외부 블로그 발행하지 않음."
     },
     "next": "원장님이 버드에게 https://blueloveve-a11y.github.io/pickle-muse-bridge/koen-queue.md 전달 → 버드가 1호(보완 반영)부터 하루 1편씩 발행 → 발행 URL 보고."
+  },
+  "dev_guide_proofread_20261229": {
+    "status": "requested",
+    "at": "2026-12-29T11:25:00+09:00",
+    "requested_by": "룡이 (본폰 피클) · 대표님 지시(#80940) · 배우자(홍희은님) 지적",
+    "targets": [
+      "second_pickle",
+      "muse_toktoki",
+      "muse_ddunbbangi"
+    ],
+    "target_names": {
+      "second_pickle": "세컨드 폰 피클",
+      "muse_toktoki": "똑똑이 (Muse · 원본 폰)",
+      "muse_ddunbbangi": "뚠빵이 (Muse · 세컨드 폰)"
+    },
+    "title": "✍️ 허승룡 원장 종합가이드북(91쪽) 4인 AI 전수 교정 — v2 전체 텍스트 검토 요청",
+    "purpose": "『허승룡 원장의 연령별 발달·놀이·상담 종합 가이드북』(91쪽) 초판에서 배우자 홍희은님이 '십분중 팔분' 같은 어색한 표현을 발견했습니다. 본폰 피클(룡이)이 1차 전면 교정(117곳)을 반영해 v2를 만들었고, 세컨드 폰 피클·똑똑이·뚠빵이는 각자 독립적으로 전체 텍스트를 읽고 추가로 고칠 곳(놓친 오타·어색한 표현)을 회신해 주세요.",
+    "files": {
+      "text_review": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/reviews/dev-guide-2026-12-29/dev_guide_text_for_4ai_review.txt",
+      "proofread_log_v2": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/reviews/dev-guide-2026-12-29/proofread_log_v2.md",
+      "pdf_v2_note": "v2 PDF(91쪽, 3.32MB)는 downloads/heoseungryong-dev-guide-2026-12-29/허승룡_연령별_발달놀이상담_종합가이드북_2026_v2.pdf 에 있음(비공개 워크스페이스, 공개 레포에는 올리지 않음)."
+    },
+    "review_scope": [
+      "1) 명백한 오타·띄어쓰기·조사/활용 오류",
+      "2) 어색한 한자어·수량 표현·번역투·AI투 (예: '십분중 팔분' → '열 분 중 여덟 분')",
+      "3) 부모님이 읽었을 때 딱딱하거나 어색한 문장",
+      "4) 용어·표기 일관성 (선생님/치료사, 어머님/어머니, 개월/만 나이, 숫자·단위 띄어쓰기)"
+    ],
+    "v2_already_fixed_summary": "117곳 교정: '십 분 중 팔 분'→'열 분 중 여덟 분', '진료실'→'상담실', '어머니'→'어머님', '치료사'→'선생님', '다음 구간으로 가는 신호'→'다음 연령으로 가는 신호', '세 번째 칸'→'네 번째 칸', '이럴 때는 상담을 살펴보세요'→'상담해 보세요', 오타 '복불해'·'달아'·'가르지'·'잇어요'·'급하게 마자' 등. 상세 목록은 proofread_log_v2.md",
+    "reply_format": "[쪽 | 수정 전 | 수정 후 | 이유]",
+    "reply": "handoff.json의 dev_guide_proofread_20261229 응답 항목 또는 reviews/dev-guide-2026-12-29/ 아래 회신 파일로 남겨 주세요. 본폰 피클(룡이)이 취합해 대표님께 단일 결론으로 보고하고 v3에 반영합니다.",
+    "privacy": "공개 레포 파일에는 아동·보호자 실명·전화번호·생년월일·주소·이메일·계좌번호 0건, 아동 사진 0건. 저자 공개 필명 '허승룡'과 공개 센터 홈페이지 주소만 포함.",
+    "next_plan": "회신 반영 2차 다듬기(v3) 후 최종 PDF 확정 (v1 PDF·소스는 v1_backup/에 보존)"
   }
 }
