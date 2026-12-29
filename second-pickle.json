@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-29T17:46:00+09:00",
+  "updated_at": "2026-12-29T20:54:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3128,6 +3128,35 @@
           "promo/talkhaebu/global_roast_v21_meta.md"
         ],
         "summary": "톡해부 글로벌 v21 「The “ANYWHERE IS FINE” NAYSAYER」 42.05초(-15.4 LUFS, 모바일 4.61MB), 금지어 0건, 수치 검산 일치, 대표 카드 직접 검수 완료(비축 전용)."
+      }
+    ]
+  },
+  "batch_2026_12_29_2032": {
+    "updated_at": "2026-12-29T20:54:00+09:00",
+    "items": [
+      {
+        "track": "jeonggwan_43_haeoreum_40",
+        "commit": "c1cf8ae",
+        "files": [
+          "blog-content/jeonggwan/jeonggwan-43-counting-quantity-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-43-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-43-2.png",
+          "blog-content/haeoreum/haeoreum-40-quiet-outside-talk-opening-play.md",
+          "blog-content/haeoreum/images/haeoreum-40-1.png",
+          "blog-content/haeoreum/images/haeoreum-40-2.png"
+        ],
+        "summary": "정관 43호(수 세기·수량 놀이) · 해오름 40호(낯선 곳 말문 열기 놀이, 월령별 4구간 포함). 금지어 0건, ERRORS 0, 08:33 실측 표준 서식표 반영, 삽화 4장 직접 검수 완료."
+      },
+      {
+        "track": "talkhaebu_kr_v30",
+        "commit": "225cb08",
+        "files": [
+          "promo/talkhaebu/talkhaebu-roast-v30-gayadoe.mp4",
+          "promo/talkhaebu/talkhaebu-roast-v30-gayadoe-mobile.mp4",
+          "promo/talkhaebu/kr-v30-gayadoe-card.png",
+          "promo/talkhaebu/talkhaebu_v30_meta.md"
+        ],
+        "summary": "톡해부 국내 v30 「‘이제 가야 돼’ 빌런」 41.47초(-14.66 LUFS, 모바일 4.70MB), 금지어 0건, 수치 검산 일치, 대표 카드 직접 검수 완료(비축 전용)."
       }
     ]
   }
