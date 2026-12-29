@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-29T11:41:00+09:00",
+  "updated_at": "2026-12-29T12:06:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3036,5 +3036,34 @@
       "p78/p84: 백분율 내림차순 정렬 깨짐 수정 + FAQ 해요체 2건 → 합니다체"
     ],
     "global_scan": "치료사·진료·진료실·어머니·센터장·다음 구간·한자어 수량·중복 어절·이중 피동·금지어·문장부호 이상 본문 0건. 통계·목차·쪽번호 전수 일치 확인."
+  },
+  "batch_2026_12_29_1132": {
+    "updated_at": "2026-12-29T12:06:00+09:00",
+    "items": [
+      {
+        "track": "koen_36_gaegeum_36",
+        "commit": "6622ab0",
+        "files": [
+          "blog-content/koen/koen-36-grammar-particle-ending-sentence-play.md",
+          "blog-content/koen/images/koen-36-1.png",
+          "blog-content/koen/images/koen-36-2.png",
+          "blog-content/gaegeum/gaegeum-36-rhythm-clapping-pattern-play.md",
+          "blog-content/gaegeum/images/gaegeum-36-1.png",
+          "blog-content/gaegeum/images/gaegeum-36-2.png"
+        ],
+        "summary": "코엔 36호(조사·어미 집 안 5분 문장 놀이 — 09:58 지시 반영 첫 회차: 최종 표준 서식표+bdh6376 전환+삽화 퀄리티 상향) · 개금진 36호(리듬 따라 하기·순서 기억 5분 놀이, 동일 서식표). 금지어·coenentclinic 0건, 허승룡 센터장 유지, 삽화 4장 직접 검수 완료."
+      },
+      {
+        "track": "talkhaebu_kr_v29",
+        "commit": "5780a5a / 4b12473",
+        "files": [
+          "promo/talkhaebu/talkhaebu-roast-v29-ddarawa.mp4",
+          "promo/talkhaebu/talkhaebu-roast-v29-ddarawa-mobile.mp4",
+          "promo/talkhaebu/kr-v29-ddarawa-card.png",
+          "promo/talkhaebu/talkhaebu_v29_meta.md"
+        ],
+        "summary": "톡해부 국내 v29 「‘따라와’ 빌런」(40.93초, 20컷, 10.26MB / mobile 4.48MB, -14.62 LUFS). 따라와 5번·출구 지시 5회·‘잠깐만’ 3번·지도 0→1명·진우 7:50 도착 검산 일치, 금지어 0건, 대표 카드 직접 검수 완료(비축 전용)."
+      }
+    ]
   }
 }
