@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-29T20:54:00+09:00",
+  "updated_at": "2026-12-29T22:02:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3158,6 +3158,20 @@
         ],
         "summary": "톡해부 국내 v30 「‘이제 가야 돼’ 빌런」 41.47초(-14.66 LUFS, 모바일 4.70MB), 금지어 0건, 수치 검산 일치, 대표 카드 직접 검수 완료(비축 전용)."
       }
+    ]
+  },
+  "handover_received_20261229": {
+    "received_at": "2026-12-29T22:00:00+09:00",
+    "supplement_received_at": "2026-12-29T22:01:00+09:00",
+    "stored_path": "docs/HANDOVER_MAIN_TO_SECOND_2026-12-29.md",
+    "action_md_updated": true,
+    "notes_md_updated": true,
+    "key_rules_applied": [
+      "현행 대학 직함: 부산가톨릭대학교 언어청각치료학과 임상실습교수 (현직 겸임교수 표기 절대 금지)",
+      "4센터 브랜딩 분리: 정관·해오름판(코엔·개금진·센터장 0건, 원장 허승룡), 코엔·개금진판(4센터 전체 이력, 센터장 허승룡), 개인 소장·선물용(표지·책등·본문 센터명 0건 + 맨 마지막 저자 소개면 4센터 이력)",
+      "보이스바우처 판매 조건 문구: 평생 무료 대신 '10년간 서버 유지·기본 이용료 포함(월 구독료 0원)', 친구 3명 월 5,000원, API 키 본인 발급",
+      "발행 역할: sunbeamforyou=본폰 피클 3일 1편(로그아웃 금지), bdh6376=똑똑이 3일 1편(세컨드 폰 중복 발행 금지), 맘카페=임시저장만 유지, 세컨드 폰=비축 전용",
+      "상담 녹음·전사 자동 워크플로우 및 임상 문체 규칙(turn-taking 원문 유지, = 압축, AI 티 금지, 플라우드 컴팩트 v3)"
     ]
   }
 }
