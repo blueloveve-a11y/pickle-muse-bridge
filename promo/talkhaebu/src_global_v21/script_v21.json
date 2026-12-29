@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v21-anywhere",
+    "concept": "The “ANYWHERE IS FINE” NAYSAYER — in the fictional The Round Table (5 friends) group chat, the group tries to pick one dinner spot on Monday evening and Nina answers “anywhere is fine :)” then vetoes every single option without ever naming a place: Mon 6:02 PM Maya: “dinner this friday? where should we go” → Nina: “anywhere is fine :)” → Maya: “ok... pizza on 5th?” → Nina: “not pizza.” → VETO 01 · PIZZA · ALTERNATIVE: NONE → Mon 6:08 PM Sam: “ok sushi then? the new place” → Nina: “hmm. not sushi.” → Sam: “you said anywhere” → Nina: “anywhere but sushi.” → VETO 02 · SUSHI · ALTERNATIVE: NONE → Mon 6:14 PM June: “burgers? the smash place” → Nina: “not feeling burgers.” → June: “you pick then” → Nina: “anywhere is fine :)” → VETO 03 · BURGERS · ALTERNATIVE: NONE → Mon 6:21 PM You: “thai?” → Nina: “thai's too heavy.” → You: “you haven't even been” → Nina: “i know what it tastes like.” → VETO 04 · THAI · ALTERNATIVE: NONE → VETO CARD 04 → Mon 6:29 PM Maya: “tacos? cute little spot” → Nina: “tacos? no.” → Maya: “why not” → Nina: “just no.” → VETO 05 · TACOS · ALTERNATIVE: NONE → Mon 6:36 PM Sam: “ok ramen. warm, cheap, open late.” → Nina: “i don't do ramen.” → Sam: “you've never said that” → Nina: “anywhere is fine though” → VETO 06 · RAMEN · ALTERNATIVE: NONE → Mon 6:45 PM Maya: “ok so where are we eating?” · Sam: “nowhere.” · June: “nina vetoed six places” · You: “and suggested zero.” → 0 PLACES PICKED · 0 SUGGESTIONS → 0 PLACES PICKED IN 6 OPTIONS · “ANYWHERE IS FINE.” · 6 FOR 6 → THE VETO LIST (6 options: pizza, sushi, burgers, thai, tacos, ramen — all VETOED, 0 ALTERNATIVES) → THE VETO LEDGER: options proposed 6 · options vetoed 6 · alternatives offered 0 · “anywhere is fine” said 3 · places picked 0 → THE SCORE 0 PLACES PICKED. Verdict: THAT'S THE “ANYWHERE IS FINE” NAYSAYER · 6 OPTIONS · 0 PLACES · 6 FOR 6 VETOED · THE THREAD: “DINNER THIS FRIDAY? WHERE SHOULD WE GO” MON 6:02 PM MAYA → “ANYWHERE IS FINE :)” MON 6:02 PM NINA (SAME MINUTE · ZERO PLACES NAMED) · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 6 options · 6 vetoes · 0 alternatives · 0 places picked · 3 “anywhere is fine”)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE ROUND TABLE / NINA / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has an anywhere-is-fine naysayer.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“ANYWHERE IS FINE”} NAYSAYER"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. Anywhere is fine. Then: not pizza.",
+      "cap": [
+        "MONDAY · 6:02 PM",
+        "NINA: “{ANYWHERE IS FINE :)}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Veto one. Pizza. She suggested nothing.",
+      "cap": [
+        "VETO 01 · {PIZZA}",
+        "“NOT PIZZA.” · {0 SUGGESTIONS}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Not sushi. Anywhere but sushi.",
+      "cap": [
+        "MONDAY · 6:08 PM",
+        "“{ANYWHERE BUT SUSHI.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Not feeling burgers. Anywhere is fine.",
+      "cap": [
+        "MONDAY · 6:14 PM",
+        "“{NOT FEELING BURGERS.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thai. Too heavy. She knows what it tastes like.",
+      "cap": [
+        "MONDAY · 6:21 PM",
+        "“{THAI'S TOO HEAVY.}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Veto four. Thai. Still no suggestion.",
+      "cap": [
+        "VETO 04 · {THAI}",
+        "“THAI'S TOO HEAVY.” · {0 SUGGESTIONS}"
+      ],
+      "hold": 0.35
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Tacos. No. Just no. That's the reason.",
+      "cap": [
+        "MONDAY · 6:29 PM",
+        "“{JUST NO.}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Ramen. She doesn't do ramen. But anywhere is fine.",
+      "cap": [
+        "MONDAY · 6:36 PM",
+        "“{I DON'T DO RAMEN.}”"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Monday night. Still nowhere. Zero places picked.",
+      "cap": [
+        "MONDAY · 6:45 PM",
+        "{0 PLACES PICKED} · {0 SUGGESTIONS}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Zero places in six options. Anywhere's fine.",
+      "cap": [
+        "6 OPTIONS · {0 PLACES PICKED}",
+        "“ANYWHERE IS FINE.” · 6 FOR 6"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six vetoes. Zero suggestions.",
+      "cap": [
+        "THE VETO LIST · 6 OPTIONS",
+        "6 VETOED · {0} SUGGESTIONS"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six vetoes. Zero places picked.",
+      "cap": [
+        "THE VETO LEDGER",
+        "6 OPTIONS · {0} PLACES · {0} SUGGESTIONS"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the anywhere-is-fine naysayer.",
+      "cap": [
+        "THAT'S THE",
+        "{“ANYWHERE IS FINE”} NAYSAYER"
+      ],
+      "hold": 0.55
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six options. Zero places.",
+      "cap": [
+        "6 OPTIONS",
+        "0 {PLACES}"
+      ],
+      "hold": 0.7
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six for six. Every option vetoed.",
+      "cap": [
+        "6 FOR 6",
+        "{VETOED.}"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Anywhere is fine. Six vetoes later: nowhere.",
+      "cap": [
+        "MAYA: {“WHERE SHOULD WE GO?”}",
+        "SAME MINUTE: [“ANYWHERE IS FINE :)”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Anywhere-is-fine naysayer. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“ANYWHERE IS FINE”} NAYSAYER"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}

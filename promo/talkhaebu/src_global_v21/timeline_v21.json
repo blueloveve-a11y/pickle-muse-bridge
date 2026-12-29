@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v21-anywhere",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.053,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.1378,
+   "hold": 0.2,
+   "span": 2.3378,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“ANYWHERE IS FINE”} NAYSAYER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.3878,
+   "dur": 1.851,
+   "hold": 0.15,
+   "span": 2.001,
+   "cap": [
+    "MONDAY · 6:02 PM",
+    "NINA: “{ANYWHERE IS FINE :)}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.4388,
+   "dur": 1.9091,
+   "hold": 0.3,
+   "span": 2.2091,
+   "cap": [
+    "VETO 01 · {PIZZA}",
+    "“NOT PIZZA.” · {0 SUGGESTIONS}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.6979,
+   "dur": 1.8278,
+   "hold": 0.15,
+   "span": 1.9778,
+   "cap": [
+    "MONDAY · 6:08 PM",
+    "“{ANYWHERE BUT SUSHI.}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.7257,
+   "dur": 1.8634,
+   "hold": 0.15,
+   "span": 2.0134,
+   "cap": [
+    "MONDAY · 6:14 PM",
+    "“{NOT FEELING BURGERS.}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.789,
+   "dur": 1.8246,
+   "hold": 0.2,
+   "span": 2.0246,
+   "cap": [
+    "MONDAY · 6:21 PM",
+    "“{THAI'S TOO HEAVY.}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.8636,
+   "dur": 1.9226,
+   "hold": 0.35,
+   "span": 2.2726,
+   "cap": [
+    "VETO 04 · {THAI}",
+    "“THAI'S TOO HEAVY.” · {0 SUGGESTIONS}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.1862,
+   "dur": 1.6686,
+   "hold": 0.15,
+   "span": 1.8186,
+   "cap": [
+    "MONDAY · 6:29 PM",
+    "“{JUST NO.}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 17.0549,
+   "dur": 1.7022,
+   "hold": 0.25,
+   "span": 1.9522,
+   "cap": [
+    "MONDAY · 6:36 PM",
+    "“{I DON'T DO RAMEN.}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 19.057,
+   "dur": 2.1286,
+   "hold": 0.2,
+   "span": 2.3286,
+   "cap": [
+    "MONDAY · 6:45 PM",
+    "{0 PLACES PICKED} · {0 SUGGESTIONS}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 21.4356,
+   "dur": 2.1685,
+   "hold": 0.2,
+   "span": 2.3685,
+   "cap": [
+    "6 OPTIONS · {0 PLACES PICKED}",
+    "“ANYWHERE IS FINE.” · 6 FOR 6"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 23.8541,
+   "dur": 1.8474,
+   "hold": 0.2,
+   "span": 2.0474,
+   "cap": [
+    "THE VETO LIST · 6 OPTIONS",
+    "6 VETOED · {0} SUGGESTIONS"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 25.9514,
+   "dur": 1.852,
+   "hold": 0.15,
+   "span": 2.002,
+   "cap": [
+    "THE VETO LEDGER",
+    "6 OPTIONS · {0} PLACES · {0} SUGGESTIONS"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.0035,
+   "dur": 1.7662,
+   "hold": 0.55,
+   "span": 2.3162,
+   "cap": [
+    "THAT'S THE",
+    "{“ANYWHERE IS FINE”} NAYSAYER"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.3696,
+   "dur": 1.5932,
+   "hold": 0.7,
+   "span": 2.2932,
+   "cap": [
+    "6 OPTIONS",
+    "0 {PLACES}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.7128,
+   "dur": 1.7427,
+   "hold": 0.3,
+   "span": 2.0427,
+   "cap": [
+    "6 FOR 6",
+    "{VETOED.}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.8055,
+   "dur": 2.1896,
+   "hold": 0.25,
+   "span": 2.4396,
+   "cap": [
+    "MAYA: {“WHERE SHOULD WE GO?”}",
+    "SAME MINUTE: [“ANYWHERE IS FINE :)”]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.2951,
+   "dur": 1.9833,
+   "hold": 0.22,
+   "span": 2.2033,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“ANYWHERE IS FINE”} NAYSAYER"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.5484,
+   "dur": 0.7042,
+   "hold": 0.25,
+   "span": 0.9542,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.3878,
+  "sp2": 4.4388,
+  "sp3": 6.6979,
+  "ch1": 8.7257,
+  "ch2": 10.789,
+  "ch3": 12.8636,
+  "ch4": 15.1862,
+  "ch5": 17.0549,
+  "sr1": 19.057,
+  "sr2": 21.4356,
+  "sr3": 23.8541,
+  "sr4": 25.9514,
+  "verdict1": 28.0035,
+  "verdict2": 30.3696,
+  "verdict3": 32.7128,
+  "verdict4": 34.8055,
+  "verdict5": 37.2951,
+  "end": 39.5484
+ }
+}
