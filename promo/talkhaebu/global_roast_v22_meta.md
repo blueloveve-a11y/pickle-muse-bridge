@@ -157,7 +157,7 @@ $9.90 once per report
 ## 9. 업로드 설정 권장
 
 - 비율 9:16 / 30fps, 자동 자막 **OFF**(영상 자체 자막 사용), 워터마크 OFF.
-- 첫 프레임(0.0초)이 “EVERY GROUP CHAT HAS ONE”이라 자동 썸네일 그대로 사용 가능. 대표 프레임 후보: 1.5초(타이틀) · 3.8초(월 8:02 PM `SEEN BY THEO · NO REPLY`) · 6.2초(READ CARD 01) · 8.5초(화 12:40 PM) · 10.6초(수 9:15 AM) · 12.6초(목 6:30 PM) · 14.9초(READ CARD 04) · 17.2초(금 11:02 AM) · 19.5초(금 6:58 PM) · 21.9초(토 11:14 AM “wait you guys met up??”) · 24.3초(`0 REPLIES / TO 6 INVITES · 6 SEEN`) · 26.4초(THE GHOST LOG) · 28.4초(THE GHOST LEDGER) · 30.5초(`THAT'S THE “NOBODY TOLD ME” GHOST`) · 32.7초(`6 INVITES / 0 REPLIES`) · 34.9초(`6 FOR 6 / SEEN.`) · 37.1초(THE THREAD) · 39.4초(`ROAST CERTIFIED` 도장) · 41.8초(엔드카드).
+- 오프닝 0.5초 프레임이 “EVERY GROUP CHAT HAS ONE / THE “NOBODY TOLD ME” GHOST” 타이틀(0.0초는 배경·코스 칩만) — 커버는 0.5~1.5초 타이틀 프레임 권장. 대표 프레임 후보: 1.5초(타이틀) · 3.8초(월 8:02 PM `SEEN BY THEO · NO REPLY`) · 6.2초(READ CARD 01) · 8.5초(화 12:40 PM) · 10.6초(수 9:15 AM) · 12.6초(목 6:30 PM) · 14.9초(READ CARD 04) · 17.2초(금 11:02 AM) · 19.5초(금 6:58 PM) · 21.9초(토 11:14 AM “wait you guys met up??”) · 24.3초(`0 REPLIES / TO 6 INVITES · 6 SEEN`) · 26.4초(THE GHOST LOG) · 28.4초(THE GHOST LEDGER) · 30.5초(`THAT'S THE “NOBODY TOLD ME” GHOST`) · 32.7초(`6 INVITES / 0 REPLIES`) · 34.9초(`6 FOR 6 / SEEN.`) · 37.1초(THE THREAD) · 39.4초(`ROAST CERTIFIED` 도장) · 41.8초(엔드카드).
 - 세이프존(상 250px·하 340px·우측 아이콘 열) 침범 없음 — 자막은 980px 폭 안, 하단 자막 중심 y≈1425, 큰 수치·카드 모두 y≤1240.
 - 게시 시간 권장: 릴스 19:00~21:00 / 쇼츠 목·금 20:30 / 틱톡 21:00~23:00.
 - 고정댓글에 `talkhaebu-global.pages.dev` 노출. 경량본은 메신저·카톡 전달용(4.52MB).
