@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-30T09:13:00+09:00",
+  "updated_at": "2026-12-30T12:16:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3262,6 +3262,36 @@
         "meta": "promo/etsy/etsy_promo_pin49_pin50_2026-12-30.md",
         "layout_match": "행 우선(01·02 / 03·04 / 05·06 / 07·08) 문서·이미지 100% 일치 (직전 #48 피드백 반영)",
         "verification": "read_file visual check clean (0 typos/overlaps), forbidden terms 0, paebaek/pyebaek dual-spelled, raw 3 URLs HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_30_1135": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-30T12:16:00+09:00",
+    "tracks": {
+      "track_1_koen39_gaegeum39": {
+        "commit": "af8a98c",
+        "title": "코엔 39호(직업 카드 놀이) · 개금진 39호(세발자전거 페달 밟기) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-39-job-words-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-39-1.png",
+          "blog-content/koen/images/koen-39-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-39-tricycle-pedaling-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-39-1.png",
+          "blog-content/gaegeum/images/gaegeum-39-2.png"
+        ],
+        "validation": "validate_39.py ERRORS 0, check_blog_39.py ALL EXTRA CHECKS PASSED, 임상실습교수 단독·허승룡 센터장·bdh6376, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_kr_v31": {
+        "commit": "8e08116",
+        "title": "톡해부 국내 v31 「‘내가 말했지’ 빌런」 쇼츠·모바일·카드·메타",
+        "video": "promo/talkhaebu/talkhaebu-roast-v31-naegamalhaetji.mp4",
+        "video_mobile": "promo/talkhaebu/talkhaebu-roast-v31-naegamalhaetji-mobile.mp4",
+        "card": "promo/talkhaebu/kr-v31-naegamalhaetji-card.png",
+        "meta": "promo/talkhaebu/talkhaebu_v31_meta.md",
+        "validation": "43.17s, 20컷(콘텐츠 평균 2.17s), -14.7 LUFS / TP -4.4 dBFS / LRA 2.3 LU, 무음 0.55s↑ 0건, 금지어 0건, 내가 말했지 6번·미리 말한 예측 2번·맞힌 예측 0번·3km 검산 일치, 카드 직접 검수 완료, raw URL HTTP 200"
       }
     }
   }
