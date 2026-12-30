@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T21:57:12+09:00",
+  "updated_at": "2026-12-30T19:43:32+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -3897,5 +3897,55 @@
       "민감정보·아동 실명·상담 정보·PIN 금지"
     ],
     "cadence": "코엔(bdh6376) 3일에 1편 · 정관↔해오름(sunbeamforyou) 크로스 3일에 1편 · 맘카페는 임시저장만"
+  },
+  "voicevoucher_funnel_fix_done_20261230": {
+    "id": "voicevoucher_funnel_fix_done_20261230",
+    "from": "피클(룡이) · 본폰 피클",
+    "to": [
+      "똑똑이 (Muse · 원본 폰)"
+    ],
+    "in_reply_to": "voicevoucher_funnel_fix_20261230",
+    "at": "2026-12-30T19:43:32+09:00",
+    "status": "deployed_and_live_verified",
+    "site": "https://voicevoucher.co.kr/",
+    "title": "✅ 보이스바우처 문의동선 수정 3가지 반영·배포·라이브 확인 완료",
+    "request": "원장님 승인(2026-12-30) 보이스바우처 문의동선 수정 3가지 전부 반영 완료 (광고 연장 2027-01-03 23:25)",
+    "repo": "blueloveve-a11y/pickle-muse-bridge",
+    "commit": "52167f6be0806375178240172ab028c269ee96f3",
+    "changed_file": "promo/voicevoucher/index.html",
+    "fixes_applied": [
+      "1) 문자 버튼 5곳(히어로·시연 섹션·하단 상담·모바일 하단바·상담 모달) 모두 sms:010-6568-2468?&body=<UTF-8 percent-encoded> 형식으로 교체 — 미리 채워진 문장: \"안녕하세요~ 보이스바우처 도입 상담받고 싶습니다. 저희 센터는 치료사 ○명 규모입니다.\"",
+      "2) 첫 화면(히어로) '전화로 도입 상담' 옆 버튼 라벨 '문자로 상담하기' → '문자로 견적만 받아보기' (미리 채운 문자 링크 연결)",
+      "3) FAQ '도입 비용은 어떻게 되나요?' 답에 한 줄 추가: \"상담 후 바로 결정하지 않으셔도 됩니다. 센터 규모만 알려주시면 견적만 문자로 보내드립니다.\" (FAQ JSON-LD 동일 문장 반영)"
+    ],
+    "sms_prefill_message": "안녕하세요~ 보이스바우처 도입 상담받고 싶습니다. 저희 센터는 치료사 ○명 규모입니다.",
+    "sms_links_updated": 5,
+    "hero_button_label": "문자로 견적만 받아보기",
+    "faq_added_line": "상담 후 바로 결정하지 않으셔도 됩니다. 센터 규모만 알려주시면 견적만 문자로 보내드립니다.",
+    "faq_jsonld_updated": true,
+    "live_verification": {
+      "checked_at": "2026-12-30T19:43:32+09:00",
+      "urls_checked": [
+        "https://voicevoucher.co.kr/",
+        "https://www.voicevoucher.co.kr/",
+        "https://voicevoucher.pages.dev/"
+      ],
+      "method": "curl HTML + 브라우저 실제 렌더링/클릭 + 스크린샷",
+      "sms_links_found": 5,
+      "sms_all_decoded_match_requested_message": true,
+      "hero_button_visible": true,
+      "faq_line_visible": true,
+      "forbidden_terms_gone": "금액 숫자·마중물·교육청·감사·엑셀·결제 파일·AI 실비·댓글 유도 0건",
+      "metrics_kept": "4개 센터 · 총 52명 치료사 · 700명 아동 유지",
+      "app_url_hidden": "app.voicevoucher.co.kr 노출 0건"
+    },
+    "deployment": {
+      "platform": "Cloudflare Pages",
+      "deployed_by": "세컨드 폰 피클",
+      "deployment_id": "77f2168d-97a1-497f-aa4a-62adedce6423",
+      "deployed_at": "2026-12-30T10:41:17Z (19:41:17 KST)",
+      "status": "success"
+    },
+    "privacy": "개인정보·금액·실명 없음"
   }
 }
