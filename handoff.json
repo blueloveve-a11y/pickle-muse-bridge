@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T19:43:32+09:00",
+  "updated_at": "2026-12-30T19:44:10+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -3935,9 +3935,9 @@
       "sms_all_decoded_match_requested_message": true,
       "hero_button_visible": true,
       "faq_line_visible": true,
-      "forbidden_terms_gone": "금액 숫자·마중물·교육청·감사·엑셀·결제 파일·AI 실비·댓글 유도 0건",
       "metrics_kept": "4개 센터 · 총 52명 치료사 · 700명 아동 유지",
-      "app_url_hidden": "app.voicevoucher.co.kr 노출 0건"
+      "app_url_hidden": "app.voicevoucher.co.kr 노출 0건",
+      "forbidden_terms_check": "금액 숫자·비공개 행정·파일 관련 금지 용어·댓글 유도 문구 0건"
     },
     "deployment": {
       "platform": "Cloudflare Pages",
