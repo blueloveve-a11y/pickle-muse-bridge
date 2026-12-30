@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-30T17:52:00+09:00",
+  "updated_at": "2026-12-30T21:03:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3352,6 +3352,36 @@
         "pin_52": "promo/etsy/pin-52-korean-wedding-six-rites-guide.png",
         "meta": "promo/etsy/etsy_promo_pin51_pin52_2026-12-30.md",
         "validation": "1000x1500 RGB PNG 2장 직접 검수 완료, 행 우선 배열 설명 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_30_2035": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-30T21:03:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan46_haeoreum43": {
+        "commit": "cd82f26",
+        "title": "정관 46호(예·아니요 대답 놀이) · 해오름 43호(형제 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-46-yes-no-answer-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-46-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-46-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-43-sibling-arrival-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-43-1.png",
+          "blog-content/haeoreum/images/haeoreum-43-2.png"
+        ],
+        "validation": "check_blog_46_43.py ERRORS 0, 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_kr_v32": {
+        "commit": "a07c2f8",
+        "title": "톡해부 국내 v32 「‘나만 알고 있을게’ 빌런」 쇼츠·카드·메타",
+        "mp4": "promo/talkhaebu/talkhaebu-roast-v32-namanalgo.mp4",
+        "mp4_mobile": "promo/talkhaebu/talkhaebu-roast-v32-namanalgo-mobile.mp4",
+        "card": "promo/talkhaebu/kr-v32-namanalgo-card.png",
+        "meta": "promo/talkhaebu/talkhaebu_v32_meta.md",
+        "validation": "44.57s, 20컷(콘텐츠 평균 2.24s), -14.71 LUFS / TP -4.37 dBFS / LRA 2.90 LU, 무음 0.55s↑ 0건, 금지어 0건, 카드 직접 검수 완료, raw URL 15개 HTTP 200"
       }
     }
   }
