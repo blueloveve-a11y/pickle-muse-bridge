@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T02:18:00+09:00",
+  "updated_at": "2026-12-31T08:49:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3412,6 +3412,36 @@
         "md_06": "momcafe/brain-wake-06-gaegeum-momcafe.md",
         "img_06": "momcafe/images/brain-wake-06-gaegeum.png",
         "validation": "validate_brain_wake_56.py 125 PASS / ERROR 0, 월령 4구간 16활동씩, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 2장 직접 검수 완료, raw URL 4개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_31_0832": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-31T08:49:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan47_haeoreum44": {
+        "commit": "4ed78c9",
+        "title": "정관 47호(동요 놀이) · 해오름 44호(매달리기·기어오르기 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-47-nursery-rhyme-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-47-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-47-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-44-climbing-hanging-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-44-1.png",
+          "blog-content/haeoreum/images/haeoreum-44-2.png"
+        ],
+        "validation": "check_blog_47_44.py ERRORS 0, 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_etsy_pin53_54": {
+        "commit": "00eca42",
+        "title": "Etsy SeoulWeddingPaper Pinterest 핀 #53(환갑~백수 나이 이름) · #54(중매와 맞선)",
+        "pin_53": "promo/etsy/pin-53-korean-milestone-birthday-names-guide.png",
+        "pin_54": "promo/etsy/pin-54-korean-wedding-matchmaking-matseon-guide.png",
+        "meta_md": "promo/etsy/etsy_promo_pin53_pin54_2026-12-31.md",
+        "schedule": "pin53 2027-07-27 / pin54 2027-08-01",
+        "validation": "1000x1500 RGB PNG 2장 직접 검수 완료(오탈자·겹침·잘림 0건), 행 우선 배치 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
       }
     }
   }
