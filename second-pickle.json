@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-30T09:05:00+09:00",
+  "updated_at": "2026-12-30T09:13:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3240,8 +3240,9 @@
           ]
         },
         "title_compliance": "부산가톨릭대학교 언어청각치료학과 임상실습교수 단독 표기 (겸임교수·고신·금정·코엔·개금진·센터장·아동달센터·정관·해오름 0건)",
-        "main_confirm_needed": "기장군 우수상담센터 문구(정관 10호·해오름 7호 이후 미포함 관행 유지) 재포함 여부 확인 필요",
-        "verification": "check_blog_44_41.py ALL CHECKS PASSED (ERRORS 0), raw 6 URLs HTTP 200, images visually inspected"
+        "main_confirm_needed": "RESOLVED_2026-12-30: 대표님 확정 지시에 따라 정관·해오름 하단 소개에 '기장군 우수상담센터' 다시 포함(44·41호 반영 완료, 코엔·개금진 제외)",
+        "verification": "check_blog_44_41.py ALL CHECKS PASSED (ERRORS 0), raw 6 URLs HTTP 200, images visually inspected",
+        "gijang_excellent_center_status": "included_in_jeonggwan44_haeoreum41_and_future_guidelines"
       },
       "track_2_etsy_pin49_pin50": {
         "commit": "668415f",
