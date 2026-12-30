@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-30T12:16:00+09:00",
+  "updated_at": "2026-12-30T14:55:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3292,6 +3292,37 @@
         "card": "promo/talkhaebu/kr-v31-naegamalhaetji-card.png",
         "meta": "promo/talkhaebu/talkhaebu_v31_meta.md",
         "validation": "43.17s, 20컷(콘텐츠 평균 2.17s), -14.7 LUFS / TP -4.4 dBFS / LRA 2.3 LU, 무음 0.55s↑ 0건, 금지어 0건, 내가 말했지 6번·미리 말한 예측 2번·맞힌 예측 0번·3km 검산 일치, 카드 직접 검수 완료, raw URL HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_30_1435": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-30T14:55:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan45_haeoreum42": {
+        "commit": "06caba0",
+        "title": "정관 45호(색·모양 낱말 놀이) · 해오름 42호(스스로 옷 입기 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-45-color-shape-words-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-45-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-45-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-42-dressing-independence-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-42-1.png",
+          "blog-content/haeoreum/images/haeoreum-42-2.png"
+        ],
+        "validation": "check_blog_45_42.py ALL CHECKS PASSED (ERRORS 0), 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_global_v22": {
+        "commit": "bee1b35",
+        "docs_fix_commit": "c0d3997",
+        "title": "톡해부 글로벌 v22 「The “NOBODY TOLD ME” GHOST」 쇼츠·모바일·카드·메타",
+        "video": "promo/talkhaebu/tiktok-global-roast-v22-nobodytoldme.mp4",
+        "video_mobile": "promo/talkhaebu/tiktok-global-roast-v22-nobodytoldme-mobile.mp4",
+        "card": "promo/talkhaebu/global-v22-nobodytoldme-card.png",
+        "meta": "promo/talkhaebu/global_roast_v22_meta.md",
+        "validation": "42.79s, 19컷(1.98~2.49s), -15.30 LUFS / TP -4.06 dBFS / LRA 2.20 LU, 무음 0.55s↑ 0건, 금지어 0건, 6 invites·6 seen·0 replies·1 nobody told me·0 apologies 일치, 카드 직접 검수 완료, raw URL HTTP 200"
       }
     }
   }
