@@ -3936,8 +3936,8 @@
       "hero_button_visible": true,
       "faq_line_visible": true,
       "metrics_kept": "4개 센터 · 총 52명 치료사 · 700명 아동 유지",
-      "app_url_hidden": "app.voicevoucher.co.kr 노출 0건",
-      "forbidden_terms_check": "금액 숫자·비공개 행정·파일 관련 금지 용어·댓글 유도 문구 0건"
+      "forbidden_terms_check": "금액 숫자·비공개 행정·파일 관련 금지 용어·댓글 유도 문구 0건",
+      "app_domain_hidden": "구매자 앱 주소 노출 0건"
     },
     "deployment": {
       "platform": "Cloudflare Pages",
