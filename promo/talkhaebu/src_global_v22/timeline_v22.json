@@ -1,0 +1,293 @@
+{
+ "name": "tiktok-global-roast-v22-nobodytoldme",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.787,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 2.1016,
+   "hold": 0.2,
+   "span": 2.3016,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“NOBODY TOLD ME”} GHOST"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.3516,
+   "dur": 2.1808,
+   "hold": 0.15,
+   "span": 2.3308,
+   "cap": [
+    "MONDAY · 8:02 PM",
+    "THEO: {SEEN} · [NO REPLY]"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.7325,
+   "dur": 2.1055,
+   "hold": 0.25,
+   "span": 2.3555,
+   "cap": [
+    "INVITE 01 · {FRIDAY DINNER?}",
+    "THEO: SEEN · {0 REPLIES}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 7.1379,
+   "dur": 1.9923,
+   "hold": 0.15,
+   "span": 2.1423,
+   "cap": [
+    "TUESDAY · 12:40 PM",
+    "“{PASTA PLACE ON 5TH?}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 9.3302,
+   "dur": 1.8163,
+   "hold": 0.15,
+   "span": 1.9663,
+   "cap": [
+    "WEDNESDAY · 9:15 AM",
+    "FINAL COUNT? · {SEEN} · [NO REPLY]"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 11.3465,
+   "dur": 1.8644,
+   "hold": 0.15,
+   "span": 2.0144,
+   "cap": [
+    "THURSDAY · 6:30 PM",
+    "“{@THEO YOU COMING??}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 13.4108,
+   "dur": 2.1746,
+   "hold": 0.15,
+   "span": 2.3246,
+   "cap": [
+    "INVITE 04 · {@THEO YOU COMING??}",
+    "THEO: SEEN · {0 REPLIES}"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 15.7854,
+   "dur": 2.0244,
+   "hold": 0.15,
+   "span": 2.1744,
+   "cap": [
+    "FRIDAY · 11:02 AM",
+    "“{LAST CALL @THEO!!}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 18.0098,
+   "dur": 2.1591,
+   "hold": 0.2,
+   "span": 2.3591,
+   "cap": [
+    "FRIDAY · 6:58 PM",
+    "“{HEADING OVER NOW — @THEO??}”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 20.419,
+   "dur": 2.3005,
+   "hold": 0.1,
+   "span": 2.4005,
+   "cap": [
+    "SATURDAY · 11:14 AM",
+    "“{WAIT, YOU GUYS MET UP??}”"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 22.8694,
+   "dur": 2.0646,
+   "hold": 0.2,
+   "span": 2.2646,
+   "cap": [
+    "6 INVITES · {0 REPLIES}",
+    "6 SEEN · {“NOBODY TOLD ME”}"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 25.184,
+   "dur": 1.7581,
+   "hold": 0.2,
+   "span": 1.9581,
+   "cap": [
+    "THE GHOST LOG · 6 INVITES",
+    "6 SEEN · {0} REPLIES"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 27.1921,
+   "dur": 1.7847,
+   "hold": 0.15,
+   "span": 1.9347,
+   "cap": [
+    "THE GHOST LEDGER",
+    "6 INVITES · {0} REPLIES · {1} ACCUSATION"
+   ],
+   "line": 12
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.1769,
+   "dur": 1.6527,
+   "hold": 0.45,
+   "span": 2.1027,
+   "cap": [
+    "THAT'S THE",
+    "{“NOBODY TOLD ME”} GHOST"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.3296,
+   "dur": 1.567,
+   "hold": 0.6,
+   "span": 2.167,
+   "cap": [
+    "6 INVITES",
+    "0 {REPLIES}"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.5466,
+   "dur": 1.8456,
+   "hold": 0.25,
+   "span": 2.0956,
+   "cap": [
+    "6 FOR 6",
+    "{SEEN.}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.6922,
+   "dur": 1.9172,
+   "hold": 0.25,
+   "span": 2.1672,
+   "cap": [
+    "MAYA: {“FRIDAY DINNER? WHO'S IN?”}",
+    "SAT: [“WELL NOBODY TOLD ME.”]"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.9094,
+   "dur": 2.1194,
+   "hold": 0.22,
+   "span": 2.3394,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“NOBODY TOLD ME”} GHOST"
+   ],
+   "line": 17
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.2989,
+   "dur": 0.6884,
+   "hold": 0.25,
+   "span": 0.9384,
+   "cap": [],
+   "line": 18
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.3516,
+  "sp2": 4.7325,
+  "sp3": 7.1379,
+  "ch1": 9.3302,
+  "ch2": 11.3465,
+  "ch3": 13.4108,
+  "ch4": 15.7854,
+  "ch5": 18.0098,
+  "sr1": 20.419,
+  "sr2": 22.8694,
+  "sr3": 25.184,
+  "sr4": 27.1921,
+  "verdict1": 29.1769,
+  "verdict2": 31.3296,
+  "verdict3": 33.5466,
+  "verdict4": 35.6922,
+  "verdict5": 37.9094,
+  "end": 40.2989
+ }
+}

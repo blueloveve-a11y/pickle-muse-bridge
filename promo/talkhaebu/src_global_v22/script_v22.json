@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v22-nobodytoldme",
+    "concept": "The “NOBODY TOLD ME” GHOST — in the fictional The Round Table (5 friends) group chat, the group plans a Friday dinner through the week and Theo sees every single message, answers none, then shows up the next morning with “wait you guys met up?? why didn't anyone tell me” — Mon 8:02 PM Maya: “friday dinner? who's in?” → Sam: “i'm in” · June: “in!!” · You: “count me in” → SEEN BY THEO · 8:02 PM · NO REPLY → READ CARD 01 (THE MESSAGE “FRIDAY DINNER? WHO'S IN?” · SENT BY MAYA · THEO'S REPLY NONE · SEEN BY THEO 8:02 PM · SEEN · 1 INVITE · 1 SEEN · 0 REPLIES) → Tue 12:40 PM Maya: “friday 7pm. pasta place on 5th?” → Sam: “works for me” · June: “perfect” · You: “yes!!” → SEEN BY THEO · 12:41 PM · NO REPLY → Wed 9:15 AM Sam: “booking the table tonight. final count?” → Maya: “4!!” · June: “me!” · You: “me” → SEEN BY THEO · 9:16 AM · NO REPLY → Thu 6:30 PM Maya: “@theo you coming??” → SEEN BY THEO · 6:30 PM · NO REPLY → READ CARD 04 (THE MESSAGE “@THEO YOU COMING??” · SENT BY MAYA · THEO'S REPLY NONE · SEEN BY THEO 6:30 PM · SEEN · 4 INVITES · 4 SEEN · 0 REPLIES) → Fri 11:02 AM June: “last call @theo!!” → SEEN BY THEO · 11:02 AM · NO REPLY → Fri 6:58 PM You: “heading over now — @theo??” → SEEN BY THEO · 6:58 PM · NO REPLY → Fri 9:41 PM Maya: “[photo] table for 4” → SEEN BY THEO · 9:43 PM → Sat 11:14 AM Theo: “wait you guys met up??” · “why didn't anyone tell me” · Maya: “we asked six times.” · Sam: “you saw all six.” · Theo: “well nobody TOLD me.” → 6 INVITES · 6 SEEN · 0 REPLIES · 1 ACCUSATION → 0 REPLIES TO 6 INVITES · “NOBODY TOLD ME.” · 6 FOR 6 SEEN → THE GHOST LOG (6 invites: all SEEN, NO REPLY) → THE GHOST LEDGER: invites & checks 6 · seen by Theo 6 · replies from Theo 0 · dinner photo read in 2 min · “nobody told me” 1 · apologies 0 → THE SCORE 1 ACCUSATION. Verdict: THAT'S THE “NOBODY TOLD ME” GHOST · 6 INVITES · 0 REPLIES · 6 FOR 6 SEEN · THE THREAD: “FRIDAY DINNER? WHO'S IN?” MON 8:02 PM MAYA → “WELL NOBODY TOLD ME.” SAT 11:14 AM THEO · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 6 invites · 6 seen · 0 replies · 2 min photo read · 1 “nobody told me” · 0 apologies)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE ROUND TABLE / THEO / MAYA / SAM / JUNE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.5,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has a nobody-told-me ghost.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“NOBODY TOLD ME”} GHOST"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. Friday dinner? Who's in? Seen. No reply.",
+      "cap": [
+        "MONDAY · 8:02 PM",
+        "THEO: {SEEN} · [NO REPLY]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Invite one. Seen right away. Zero replies.",
+      "cap": [
+        "INVITE 01 · {FRIDAY DINNER?}",
+        "THEO: SEEN · {0 REPLIES}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Tuesday. Pasta place on fifth. Seen. Silence.",
+      "cap": [
+        "TUESDAY · 12:40 PM",
+        "“{PASTA PLACE ON 5TH?}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Final count? Seen. No reply.",
+      "cap": [
+        "WEDNESDAY · 9:15 AM",
+        "FINAL COUNT? · {SEEN} · [NO REPLY]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Theo, you coming? Seen. Still nothing.",
+      "cap": [
+        "THURSDAY · 6:30 PM",
+        "“{@THEO YOU COMING??}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "judge",
+      "spoken": "Invite four. Seen immediately. Zero replies.",
+      "cap": [
+        "INVITE 04 · {@THEO YOU COMING??}",
+        "THEO: SEEN · {0 REPLIES}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday, eleven a.m. Last call, Theo. Seen.",
+      "cap": [
+        "FRIDAY · 11:02 AM",
+        "“{LAST CALL @THEO!!}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Friday, six fifty-eight. Seen. No reply.",
+      "cap": [
+        "FRIDAY · 6:58 PM",
+        "“{HEADING OVER NOW — @THEO??}”"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Friday: table for four. Saturday: you guys met up?",
+      "cap": [
+        "SATURDAY · 11:14 AM",
+        "“{WAIT, YOU GUYS MET UP??}”"
+      ],
+      "hold": 0.1
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Zero replies. Then: nobody told me.",
+      "cap": [
+        "6 INVITES · {0 REPLIES}",
+        "6 SEEN · {“NOBODY TOLD ME”}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six seen. Zero replies.",
+      "cap": [
+        "THE GHOST LOG · 6 INVITES",
+        "6 SEEN · {0} REPLIES"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Six invites. One accusation.",
+      "cap": [
+        "THE GHOST LEDGER",
+        "6 INVITES · {0} REPLIES · {1} ACCUSATION"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the nobody-told-me ghost.",
+      "cap": [
+        "THAT'S THE",
+        "{“NOBODY TOLD ME”} GHOST"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six invites. Zero replies.",
+      "cap": [
+        "6 INVITES",
+        "0 {REPLIES}"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Six for six seen. Zero answered.",
+      "cap": [
+        "6 FOR 6",
+        "{SEEN.}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Friday dinner. Saturday: well, nobody told me.",
+      "cap": [
+        "MAYA: {“FRIDAY DINNER? WHO'S IN?”}",
+        "SAT: [“WELL NOBODY TOLD ME.”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Nobody-told-me ghost. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“NOBODY TOLD ME”} GHOST"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
