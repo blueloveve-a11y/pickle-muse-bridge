@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-30T14:55:00+09:00",
+  "updated_at": "2026-12-30T17:52:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3323,6 +3323,35 @@
         "card": "promo/talkhaebu/global-v22-nobodytoldme-card.png",
         "meta": "promo/talkhaebu/global_roast_v22_meta.md",
         "validation": "42.79s, 19컷(1.98~2.49s), -15.30 LUFS / TP -4.06 dBFS / LRA 2.20 LU, 무음 0.55s↑ 0건, 금지어 0건, 6 invites·6 seen·0 replies·1 nobody told me·0 apologies 일치, 카드 직접 검수 완료, raw URL HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_30_1735": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-30T17:52:00+09:00",
+    "tracks": {
+      "track_1_koen40_gaegeum40": {
+        "commit": "8d0a5ba",
+        "title": "코엔 40호(인사·감사·미안 예절 말놀이) · 개금진 40호(종이접기 놀이) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-40-greeting-manners-words-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-40-1.png",
+          "blog-content/koen/images/koen-40-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-40-origami-folding-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-40-1.png",
+          "blog-content/gaegeum/images/gaegeum-40-2.png"
+        ],
+        "validation": "check_blog_40.py ERRORS 0, 임상실습교수 단독 + 허승룡 센터장 + bdh6376, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_etsy_pins_51_52": {
+        "commit": "68f0559",
+        "title": "Etsy SeoulWeddingPaper Pinterest 핀 #51(청첩장 겉봉) · #52(전통 혼례 육례)",
+        "pin_51": "promo/etsy/pin-51-korean-wedding-invitation-envelope-guide.png",
+        "pin_52": "promo/etsy/pin-52-korean-wedding-six-rites-guide.png",
+        "meta": "promo/etsy/etsy_promo_pin51_pin52_2026-12-30.md",
+        "validation": "1000x1500 RGB PNG 2장 직접 검수 완료, 행 우선 배열 설명 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
       }
     }
   }
