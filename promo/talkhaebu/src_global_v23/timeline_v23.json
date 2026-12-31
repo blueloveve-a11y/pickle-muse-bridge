@@ -1,0 +1,308 @@
+{
+ "name": "tiktok-global-roast-v23-maybehostage",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.55,
+ "duration": 42.587,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.9261,
+   "hold": 0.2,
+   "span": 2.1261,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“MAYBE”} HOSTAGE"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.1761,
+   "dur": 1.7697,
+   "hold": 0.15,
+   "span": 1.9197,
+   "cap": [
+    "MONDAY · 8:10 AM",
+    "DYLAN: “{MAYBE!!}” [LET ME CHECK]"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.1458,
+   "dur": 1.7928,
+   "hold": 0.25,
+   "span": 2.0428,
+   "cap": [
+    "MAYBE #1 · {CABIN WEEKEND?}",
+    "DYLAN: {0 YES} · {0 NO}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.2386,
+   "dur": 1.7997,
+   "hold": 0.15,
+   "span": 1.9497,
+   "cap": [
+    "MONDAY · 8:12 AM",
+    "“{I'LL LET YOU KNOW TONIGHT!!}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.2384,
+   "dur": 1.9972,
+   "hold": 0.15,
+   "span": 2.1472,
+   "cap": [
+    "TUESDAY · 9:30 AM",
+    "“{STILL CHECKING!!}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.4356,
+   "dur": 1.7311,
+   "hold": 0.15,
+   "span": 1.8811,
+   "cap": [
+    "WEDNESDAY · 1:15 PM",
+    "“{LEANING YES!!}”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.3667,
+   "dur": 2.0234,
+   "hold": 0.15,
+   "span": 2.1734,
+   "cap": [
+    "WEDNESDAY · 9:48 PM",
+    "“{GIVE ME 10 MIN}”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 14.5901,
+   "dur": 1.7793,
+   "hold": 0.15,
+   "span": 1.9293,
+   "cap": [
+    "THURSDAY · 11:52 AM",
+    "“{MAYBE}” — [DON'T WANT TO HOLD YOU BACK]"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "search",
+   "audio": "tts/ch5.wav",
+   "start": 16.5694,
+   "dur": 1.8497,
+   "hold": 0.25,
+   "span": 2.0997,
+   "cap": [
+    "MAYBE #6 · {BOOKING AT NOON}",
+    "DYLAN: {0 YES} · {0 NO}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 18.7191,
+   "dur": 1.9608,
+   "hold": 0.15,
+   "span": 2.1108,
+   "cap": [
+    "THURSDAY · 12:10 PM",
+    "BOOKED: {SMALL CABIN · 4 GUESTS}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 20.8798,
+   "dur": 1.7495,
+   "hold": 0.15,
+   "span": 1.8995,
+   "cap": [
+    "SATURDAY · 8:55 AM",
+    "“{FINAL ANSWER: MAYBE}”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 22.8293,
+   "dur": 1.8835,
+   "hold": 0.2,
+   "span": 2.0835,
+   "cap": [
+    "7 MAYBES · {0 YES} · {0 NO}",
+    "76 HOURS · {HELD HOSTAGE}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 24.9629,
+   "dur": 1.8633,
+   "hold": 0.2,
+   "span": 2.0633,
+   "cap": [
+    "THE MAYBE LOG · 7 REPLIES",
+    "7 MAYBES · {0} ANSWERS"
+   ],
+   "line": 12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "audio": "tts/sr5.wav",
+   "start": 27.0761,
+   "dur": 2.1977,
+   "hold": 0.15,
+   "span": 2.3477,
+   "cap": [
+    "THE MAYBE LEDGER",
+    "7 MAYBES · {0} ANSWERS · {76} HOURS"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 29.4738,
+   "dur": 1.529,
+   "hold": 0.45,
+   "span": 1.979,
+   "cap": [
+    "THAT'S THE",
+    "{“MAYBE”} HOSTAGE"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 31.5028,
+   "dur": 1.7381,
+   "hold": 0.6,
+   "span": 2.3381,
+   "cap": [
+    "7 MAYBES",
+    "0 {ANSWERS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.8909,
+   "dur": 1.8643,
+   "hold": 0.25,
+   "span": 2.1143,
+   "cap": [
+    "76 HOURS",
+    "{HELD HOSTAGE}"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 36.0553,
+   "dur": 1.7297,
+   "hold": 0.25,
+   "span": 1.9797,
+   "cap": [
+    "MIA: {“CABIN WEEKEND — WHO'S IN??”}",
+    "SAT: [“FINAL ANSWER: MAYBE.”]"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 38.085,
+   "dur": 1.7889,
+   "hold": 0.22,
+   "span": 2.0089,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“MAYBE”} HOSTAGE"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 40.1439,
+   "dur": 0.6428,
+   "hold": 0.25,
+   "span": 0.8928,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.1761,
+  "sp2": 4.1458,
+  "sp3": 6.2386,
+  "ch1": 8.2384,
+  "ch2": 10.4356,
+  "ch3": 12.3667,
+  "ch4": 14.5901,
+  "ch5": 16.5694,
+  "sr1": 18.7191,
+  "sr2": 20.8798,
+  "sr3": 22.8293,
+  "sr4": 24.9629,
+  "sr5": 27.0761,
+  "verdict1": 29.4738,
+  "verdict2": 31.5028,
+  "verdict3": 33.8909,
+  "verdict4": 36.0553,
+  "verdict5": 38.085,
+  "end": 40.1439
+ }
+}

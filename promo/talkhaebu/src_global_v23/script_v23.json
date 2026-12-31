@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v23-maybehostage",
+    "concept": "The “MAYBE” HOSTAGE — in the fictional The Cabin Crew (5 friends) group chat, Mia, Ben, Zoe and You plan a weekend cabin trip. Dylan answers every single ask with a maybe and never gives a yes or a no: Mon 8:10 AM Mia: “cabin weekend — sat to sun. who's in??” → Ben: “IN” · Zoe: “count me in!!” · You: “i'm in” → Dylan: “ooh maybe!! let me check my calendar” (MAYBE #1) → MAYBE CARD 01 (THE QUESTION “CABIN WEEKEND — WHO'S IN??” · ASKED BY MIA · DYLAN'S ANSWER “MAYBE!!” · STILL NO YES OR NO) → Mon 8:12 AM Mia: “it's a yes or no” → Dylan: “i'll let you know tonight!!” (MAYBE #2) → Zoe: “that's a maybe.” → Tue 9:30 AM Ben: “any update @dylan?? need a number by thursday noon” → Dylan: “still checking!!” (MAYBE #3) → Zoe: “big cabin sleeps 5. small one sleeps 4” → Wed 1:15 PM Zoe: “@dylan just say yes or no” → Dylan: “leaning yes!!” (MAYBE #4) → Ben: “that's not a number” → Wed 9:48 PM Mia: “booking the big cabin tonight if you're in. in or out?” → Dylan: “ok checking right now — give me 10 min” (MAYBE #5) → Wed 10:14 PM Mia: “dylan??” → Thu 11:52 AM Ben: “booking at noon. IN or OUT?” → Dylan: “MAYBE — don't want to hold you guys back!!” (MAYBE #6) → Zoe: “that IS holding us back” → MAYBE CARD 02 (THE QUESTION “BOOKING AT NOON. IN OR OUT?” · ASKED BY BEN · DYLAN'S ANSWER “MAYBE” · STILL NO YES OR NO · 6 MAYBES · 0 YES · 0 NO) → Thu 12:10 PM Mia: “ok. booked the small cabin for 4.” · SMALL CABIN · BOOKED FOR 4 → Ben: “4 it is.” · You: “so that's a no, then” → Sat 8:55 AM Dylan: “morning!! final answer: maybe” (MAYBE #7) → Mia: “we booked the small cabin on thursday.” → Dylan: “so... there's room??” → Ben: “no.” → 7 MAYBES · 0 YES · 0 NO · 76 HOURS HELD HOSTAGE (MON 8:10 AM → THU 12:10 PM) · 1 SMALL CABIN · 4 GUESTS → THE MAYBE LOG (7 replies: all MAYBE, NO ANSWER) → THE MAYBE LEDGER: the ask 1 · maybe replies from Dylan 7 · yes or no from Dylan 0 · time held hostage 76 H · cabin booked 4 guests · final answer maybe 1 → THE SCORE 0 ANSWERS. Verdict: THAT'S THE “MAYBE” HOSTAGE · 7 MAYBES · 0 ANSWERS · 76 HOURS HELD HOSTAGE · THE THREAD: “CABIN WEEKEND — WHO'S IN??” MON 8:10 AM MIA → “FINAL ANSWER: MAYBE.” SAT 8:55 AM DYLAN · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 7 maybes · 0 yes · 0 no · 76 hours · 1 small cabin · 4 guests)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CABIN CREW / DYLAN / MIA / BEN / ZOE / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.0,
+    "gap": 0.05,
+    "tail": 1.55,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has a maybe hostage.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“MAYBE”} HOSTAGE"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. Cabin weekend? Who's in? Maybe.",
+      "cap": [
+        "MONDAY · 8:10 AM",
+        "DYLAN: “{MAYBE!!}” [LET ME CHECK]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "One ask. Zero yes or no.",
+      "cap": [
+        "MAYBE #1 · {CABIN WEEKEND?}",
+        "DYLAN: {0 YES} · {0 NO}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "A yes or no? Tonight, for sure.",
+      "cap": [
+        "MONDAY · 8:12 AM",
+        "“{I'LL LET YOU KNOW TONIGHT!!}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Tuesday. Still checking. Four or five?",
+      "cap": [
+        "TUESDAY · 9:30 AM",
+        "“{STILL CHECKING!!}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Leaning yes. That's not a number.",
+      "cap": [
+        "WEDNESDAY · 1:15 PM",
+        "“{LEANING YES!!}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Give me ten minutes. Twenty-six later: nothing.",
+      "cap": [
+        "WEDNESDAY · 9:48 PM",
+        "“{GIVE ME 10 MIN}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Booking at noon. In or out? Maybe.",
+      "cap": [
+        "THURSDAY · 11:52 AM",
+        "“{MAYBE}” — [DON'T WANT TO HOLD YOU BACK]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Deadline at noon. Still no yes or no.",
+      "cap": [
+        "MAYBE #6 · {BOOKING AT NOON}",
+        "DYLAN: {0 YES} · {0 NO}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Noon. Small cabin, booked for four.",
+      "cap": [
+        "THURSDAY · 12:10 PM",
+        "BOOKED: {SMALL CABIN · 4 GUESTS}"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Saturday. Final answer: maybe. Room? No.",
+      "cap": [
+        "SATURDAY · 8:55 AM",
+        "“{FINAL ANSWER: MAYBE}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Zero yes or no. Seventy-six hours.",
+      "cap": [
+        "7 MAYBES · {0 YES} · {0 NO}",
+        "76 HOURS · {HELD HOSTAGE}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Seven replies. Zero answers.",
+      "cap": [
+        "THE MAYBE LOG · 7 REPLIES",
+        "7 MAYBES · {0} ANSWERS"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr5",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "The score: seven maybes, zero answers.",
+      "cap": [
+        "THE MAYBE LEDGER",
+        "7 MAYBES · {0} ANSWERS · {76} HOURS"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the maybe hostage.",
+      "cap": [
+        "THAT'S THE",
+        "{“MAYBE”} HOSTAGE"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Seven maybes. Zero answers.",
+      "cap": [
+        "7 MAYBES",
+        "0 {ANSWERS}"
+      ],
+      "hold": 0.6
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Seventy-six hours held hostage.",
+      "cap": [
+        "76 HOURS",
+        "{HELD HOSTAGE}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Monday: who's in? Saturday: maybe.",
+      "cap": [
+        "MIA: {“CABIN WEEKEND — WHO'S IN??”}",
+        "SAT: [“FINAL ANSWER: MAYBE.”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Maybe hostage. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“MAYBE”} HOSTAGE"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
