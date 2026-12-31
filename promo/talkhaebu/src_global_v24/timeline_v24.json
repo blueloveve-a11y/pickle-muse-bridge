@@ -1,0 +1,323 @@
+{
+ "name": "tiktok-global-roast-v24-quickcall",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.4,
+ "duration": 43.869,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.7441,
+   "hold": 0.2,
+   "span": 1.9441,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“QUICK CALL”} KIDNAPPER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 1.9941,
+   "dur": 1.5705,
+   "hold": 0.3,
+   "span": 1.8705,
+   "cap": [
+    "MONDAY · 7:02 PM",
+    "HUGO: “{QUICK CALL??}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 3.9146,
+   "dur": 1.8675,
+   "hold": 0.25,
+   "span": 2.1175,
+   "cap": [
+    "CALL #1 · {34 MINUTES}",
+    "HUGO: {0 DECISIONS}"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.0821,
+   "dur": 1.83,
+   "hold": 0.15,
+   "span": 1.98,
+   "cap": [
+    "MONDAY · 7:38 PM",
+    "“{SO WHAT DID WE DECIDE?}”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.1121,
+   "dur": 1.9126,
+   "hold": 0.15,
+   "span": 2.0626,
+   "cap": [
+    "TUESDAY · 12:40 PM",
+    "HUGO: “{QUICK CALL??}”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.2248,
+   "dur": 1.9294,
+   "hold": 0.15,
+   "span": 2.0794,
+   "cap": [
+    "TUESDAY · 1:02 PM",
+    "“{WE'RE AGREED!!}” — ON WHAT?"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 12.3541,
+   "dur": 1.755,
+   "hold": 0.15,
+   "span": 1.905,
+   "cap": [
+    "TUESDAY · 10:05 PM",
+    "“{QUICK CALL??} FASTER”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 14.3091,
+   "dur": 1.8788,
+   "hold": 0.15,
+   "span": 2.0288,
+   "cap": [
+    "WEDNESDAY · 1:30 PM",
+    "“{DON'T BOOK YET — QUICK CALL}”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 16.3879,
+   "dur": 1.9851,
+   "hold": 0.15,
+   "span": 2.1351,
+   "cap": [
+    "THURSDAY · 9:47 PM",
+    "“{QUICK CALL??}” — [52 MINUTES LATER]"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 18.5731,
+   "dur": 1.7433,
+   "hold": 0.25,
+   "span": 1.9933,
+   "cap": [
+    "CALL #5 · {52 MINUTES}",
+    "HUGO: {0 DECISIONS}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 20.6164,
+   "dur": 1.9533,
+   "hold": 0.15,
+   "span": 2.1033,
+   "cap": [
+    "FRIDAY · 6:00 PM",
+    "“{QUICK CALL??}” — [NO TABLE. NO PLACE.]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 22.7696,
+   "dur": 1.8455,
+   "hold": 0.15,
+   "span": 1.9955,
+   "cap": [
+    "SATURDAY · 5:30 PM",
+    "“{WHERE ARE WE MEETING AT 7??}”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 24.8151,
+   "dur": 1.9834,
+   "hold": 0.2,
+   "span": 2.1834,
+   "cap": [
+    "7 CALLS · {206 MINUTES}",
+    "0 {DECISIONS} · 0 {TABLES}"
+   ],
+   "line": 12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "audio": "tts/sr5.wav",
+   "start": 27.0485,
+   "dur": 1.8315,
+   "hold": 0.2,
+   "span": 2.0315,
+   "cap": [
+    "THE CALL LOG · 7 QUICK CALLS",
+    "7 CALLS · {0} DECISIONS"
+   ],
+   "line": 13
+  },
+  {
+   "id": "sr6",
+   "sec": "search",
+   "audio": "tts/sr6.wav",
+   "start": 29.1301,
+   "dur": 1.5065,
+   "hold": 0.28,
+   "span": 1.7865,
+   "cap": [
+    "THE CALL LEDGER",
+    "7 CALLS · {206} MIN · {0} TABLES"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 30.9666,
+   "dur": 1.4221,
+   "hold": 0.45,
+   "span": 1.8721,
+   "cap": [
+    "THAT'S THE",
+    "{“QUICK CALL”} KIDNAPPER"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 32.8886,
+   "dur": 1.6196,
+   "hold": 0.5,
+   "span": 2.1196,
+   "cap": [
+    "7 CALLS",
+    "0 {DECISIONS}"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 35.0583,
+   "dur": 1.8139,
+   "hold": 0.25,
+   "span": 2.0639,
+   "cap": [
+    "206 MINUTES",
+    "{STILL NO TABLE}"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 37.1722,
+   "dur": 1.7776,
+   "hold": 0.25,
+   "span": 2.0276,
+   "cap": [
+    "NORA: {“CORNER TABLE, SAT 7 PM”}",
+    "SAT: [“WHERE ARE WE MEETING AT 7??”]"
+   ],
+   "line": 18
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 39.2497,
+   "dur": 1.9327,
+   "hold": 0.22,
+   "span": 2.1527,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“QUICK CALL”} KIDNAPPER"
+   ],
+   "line": 19
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 41.4524,
+   "dur": 0.767,
+   "hold": 0.25,
+   "span": 1.017,
+   "cap": [],
+   "line": 20
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 1.9941,
+  "sp2": 3.9146,
+  "sp3": 6.0821,
+  "ch1": 8.1121,
+  "ch2": 10.2248,
+  "ch3": 12.3541,
+  "ch4": 14.3091,
+  "ch5": 16.3879,
+  "sr1": 18.5731,
+  "sr2": 20.6164,
+  "sr3": 22.7696,
+  "sr4": 24.8151,
+  "sr5": 27.0485,
+  "sr6": 29.1301,
+  "verdict1": 30.9666,
+  "verdict2": 32.8886,
+  "verdict3": 35.0583,
+  "verdict4": 37.1722,
+  "verdict5": 39.2497,
+  "end": 41.4524
+ }
+}

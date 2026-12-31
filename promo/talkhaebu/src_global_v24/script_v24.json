@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "name": "tiktok-global-roast-v24-quickcall",
+    "concept": "The “QUICK CALL” KIDNAPPER — in the fictional The Potluck Club (5 friends) group chat, Nora, Cole, Tessa and You plan a Saturday 7 PM dinner for Tessa's new job at the corner table. Every time the chat is one typed line away from a decision, Hugo answers with “quick call??” and drags everyone onto a phone call that decides nothing: Mon 7:02 PM Nora: “tessa got the job!! dinner sat 7 pm. corner table?” → Cole: “i'm in” · You: “in!!” · Tessa: “you guys 😭 i'm in” → Hugo: “guys i can't type all this — quick call??” (CALL #1) → CALL CARD 01 (THE TOPIC “TESSA'S NEW JOB — DINNER SAT 7 PM” · STARTED BY HUGO · DURATION 34 MIN · DECISIONS MADE 0 · 1 CALL · 34 MIN · 0 DECISIONS) → Mon 7:38 PM Hugo: “great call!! so what did we decide?” → Nora: “nothing.” · Cole: “we didn't decide anything.” → Tue 12:40 PM Cole: “ok let's just type it. sat 7 pm. corner table. yes or no?” → Hugo: “too many threads — quick call??” (CALL #2) → Tue 1:02 PM Hugo: “ok so we're agreed!!” → Tessa: “agreed on what??” → Tue 10:05 PM Nora: “table for 5 or 6? need a number tonight” → Hugo: “quick call?? faster” (CALL #3) → Tue 10:46 PM You: “we literally only needed a number.” → Wed 1:30 PM Nora: “ok. i'm booking the corner table at 7. anyone object?” → Hugo: “wait — quick call first, don't book yet” (CALL #4) → Wed 1:48 PM Nora: “the corner table is gone.” · Cole: “someone took the 7 pm slot” → Thu 9:47 PM Cole: “plan b. the patio place. 7 pm. yes or no. one word.” → Hugo: “quick call??” (CALL #5) → Thu 10:39 PM Tessa: “the patio place closes at 8.” · You: “we were on that call for 52 minutes.” → CALL CARD 02 (THE TOPIC “PLAN B — THE PATIO PLACE, 7 PM” · STARTED BY HUGO · DURATION 52 MIN · DECISIONS MADE 0 · 5 CALLS · 167 MIN · 0 DECISIONS) → Fri 6:00 PM Nora: “so sat 7 is... nowhere??” → Hugo: “quick call??” (CALL #6) → Fri 6:27 PM Cole: “no table. no place. and a 27-minute call.” → Hugo: “i'll set up a call tomorrow to decide” → Sat 5:30 PM Hugo: “quick call to confirm??” (CALL #7) → Sat 5:42 PM Hugo: “ok final question — where are we meeting at 7??” → Nora: “we never booked anything.” · Cole: “there is no table.” → 7 CALLS · 206 MINUTES · 0 DECISIONS · 0 TABLES BOOKED → THE CALL LOG (7 calls: 34/22/41/18/52/27/12 MIN, all 0 DECISIONS, NO DECISION) → THE CALL LEDGER: the plan 1 · quick calls from Hugo 7 · total time on calls 206 MIN · decisions made 0 · tables booked 0 · sat 5:42 PM “where are we meeting at 7??” 1 → THE SCORE 0 DECISIONS. Verdict: THAT'S THE “QUICK CALL” KIDNAPPER · 7 CALLS · 0 DECISIONS · 206 MINUTES STILL NO TABLE · THE THREAD: “CORNER TABLE, SAT 7 PM” MON 7:02 PM NORA → “WHERE ARE WE MEETING AT 7??” SAT 5:42 PM HUGO · ROAST CERTIFIED (35-45s single-villain roast short, global 20-42)",
+    "rules": [
+      "no percentage or message-count statistics lists (only verdict punchline counts: 7 calls · 206 minutes · 0 decisions · 0 tables booked · 1 dinner)",
+      "no explanatory service introduction (end card URL line only)",
+      "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+      "price only as $9.90 once per report",
+      "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE POTLUCK CLUB / HUGO / NORA / COLE / TESSA / You)",
+      "no 3-type list — one single villain from start to finish",
+      "virtual reconstruction of one report archetype; all chats fictional"
+    ],
+    "tempo_min": 1.18,
+    "tempo_max": 1.24,
+    "target_sec": 41.0,
+    "gap": 0.05,
+    "tail": 1.4,
+    "voice_main": "Puck",
+    "voice_judge": "Charon"
+  },
+  "lines": [
+    {
+      "id": "hook1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Every chat has a quick-call kidnapper.",
+      "cap": [
+        "EVERY GROUP CHAT HAS ONE",
+        "THE {“QUICK CALL”} KIDNAPPER"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sp1",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Monday. Dinner Saturday? Quick call.",
+      "cap": [
+        "MONDAY · 7:02 PM",
+        "HUGO: “{QUICK CALL??}”"
+      ],
+      "hold": 0.3
+    },
+    {
+      "id": "sp2",
+      "sec": "open",
+      "voice": "judge",
+      "spoken": "Thirty-four minutes. Zero decisions.",
+      "cap": [
+        "CALL #1 · {34 MINUTES}",
+        "HUGO: {0 DECISIONS}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sp3",
+      "sec": "open",
+      "voice": "main",
+      "spoken": "Great call. So what did we decide? Nothing.",
+      "cap": [
+        "MONDAY · 7:38 PM",
+        "“{SO WHAT DID WE DECIDE?}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch1",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Tuesday. Yes or no? Too many threads. Quick call.",
+      "cap": [
+        "TUESDAY · 12:40 PM",
+        "HUGO: “{QUICK CALL??}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch2",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Twenty-two minutes later: we're agreed. On what?",
+      "cap": [
+        "TUESDAY · 1:02 PM",
+        "“{WE'RE AGREED!!}” — ON WHAT?"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch3",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Five or six? Quick call. We only needed a number.",
+      "cap": [
+        "TUESDAY · 10:05 PM",
+        "“{QUICK CALL??} FASTER”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch4",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Wednesday. Don't book yet. Quick call. Table's gone.",
+      "cap": [
+        "WEDNESDAY · 1:30 PM",
+        "“{DON'T BOOK YET — QUICK CALL}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "ch5",
+      "sec": "chain",
+      "voice": "main",
+      "spoken": "Thursday. Plan B. Fifty-two minutes on a quick call.",
+      "cap": [
+        "THURSDAY · 9:47 PM",
+        "“{QUICK CALL??}” — [52 MINUTES LATER]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr1",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Fifty-two minutes. Zero decisions.",
+      "cap": [
+        "CALL #5 · {52 MINUTES}",
+        "HUGO: {0 DECISIONS}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "sr2",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Friday. Quick call? No table. No place.",
+      "cap": [
+        "FRIDAY · 6:00 PM",
+        "“{QUICK CALL??}” — [NO TABLE. NO PLACE.]"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr3",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Saturday. Where are we meeting? We never booked.",
+      "cap": [
+        "SATURDAY · 5:30 PM",
+        "“{WHERE ARE WE MEETING AT 7??}”"
+      ],
+      "hold": 0.15
+    },
+    {
+      "id": "sr4",
+      "sec": "search",
+      "voice": "main",
+      "spoken": "Two-oh-six minutes. Zero decisions.",
+      "cap": [
+        "7 CALLS · {206 MINUTES}",
+        "0 {DECISIONS} · 0 {TABLES}"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr5",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "Seven calls. Zero decisions.",
+      "cap": [
+        "THE CALL LOG · 7 QUICK CALLS",
+        "7 CALLS · {0} DECISIONS"
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "sr6",
+      "sec": "search",
+      "voice": "judge",
+      "spoken": "The score: zero decisions.",
+      "cap": [
+        "THE CALL LEDGER",
+        "7 CALLS · {206} MIN · {0} TABLES"
+      ],
+      "hold": 0.28
+    },
+    {
+      "id": "verdict1",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "That's the quick call kidnapper.",
+      "cap": [
+        "THAT'S THE",
+        "{“QUICK CALL”} KIDNAPPER"
+      ],
+      "hold": 0.45
+    },
+    {
+      "id": "verdict2",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Seven calls. Zero decisions.",
+      "cap": [
+        "7 CALLS",
+        "0 {DECISIONS}"
+      ],
+      "hold": 0.5
+    },
+    {
+      "id": "verdict3",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Two hundred six minutes. Still no table.",
+      "cap": [
+        "206 MINUTES",
+        "{STILL NO TABLE}"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict4",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Monday: corner table. Saturday: where are we meeting?",
+      "cap": [
+        "NORA: {“CORNER TABLE, SAT 7 PM”}",
+        "SAT: [“WHERE ARE WE MEETING AT 7??”]"
+      ],
+      "hold": 0.25
+    },
+    {
+      "id": "verdict5",
+      "sec": "verdict",
+      "voice": "judge",
+      "spoken": "Quick call kidnapper. Roast certified.",
+      "cap": [
+        "TALKHAEBU VERDICT",
+        "THE {“QUICK CALL”} KIDNAPPER"
+      ],
+      "hold": 0.22
+    },
+    {
+      "id": "end",
+      "sec": "end",
+      "voice": "judge",
+      "spoken": "Talkhaebu.",
+      "cap": [],
+      "hold": 0.25
+    }
+  ]
+}
