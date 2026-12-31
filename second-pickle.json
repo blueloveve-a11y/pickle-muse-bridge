@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T08:49:00+09:00",
+  "updated_at": "2026-12-31T11:46:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3442,6 +3442,36 @@
         "meta_md": "promo/etsy/etsy_promo_pin53_pin54_2026-12-31.md",
         "schedule": "pin53 2027-07-27 / pin54 2027-08-01",
         "validation": "1000x1500 RGB PNG 2장 직접 검수 완료(오탈자·겹침·잘림 0건), 행 우선 배치 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_31_1132": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-31T11:46:00+09:00",
+    "tracks": {
+      "track_1_koen42_gaegeum42": {
+        "commit": "498db41",
+        "title": "코엔 42호(가족 호칭 놀이) · 개금진 42호(엘리베이터 감각 놀이) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-42-family-kinship-words-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-42-1.png",
+          "blog-content/koen/images/koen-42-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-42-elevator-sensory-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-42-1.png",
+          "blog-content/gaegeum/images/gaegeum-42-2.png"
+        ],
+        "validation": "check_blog_42.py ALL EXTRA CHECKS PASSED (ERRORS 0), bdh6376 전환, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_global_v23": {
+        "commit": "8c71a21",
+        "title": "톡해부 글로벌 v23 「The “MAYBE” HOSTAGE」 쇼츠·카드·메타",
+        "video_main": "promo/talkhaebu/tiktok-global-roast-v23-maybehostage.mp4",
+        "video_mobile": "promo/talkhaebu/tiktok-global-roast-v23-maybehostage-mobile.mp4",
+        "card_png": "promo/talkhaebu/global-v23-maybehostage-card.png",
+        "meta_md": "promo/talkhaebu/global_roast_v23_meta.md",
+        "validation": "42.59s 20cuts(1.93~2.44s), -15.21 LUFS / mobile -15.30 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 3종 포함, raw URL 16개 HTTP 200"
       }
     }
   }
