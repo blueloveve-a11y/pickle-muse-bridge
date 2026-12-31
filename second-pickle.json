@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T17:48:00+09:00",
+  "updated_at": "2026-12-31T20:51:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3535,6 +3535,36 @@
           "pin_56": "2027-08-11"
         },
         "validation": "1000x1500 RGB PNG 2장 직접 검수 완료, 미국식 철자 통일(영국식 0건), 행 우선 배치 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_31_2032": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-31T20:51:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan49_haeoreum46": {
+        "commit": "6673f2e",
+        "title": "정관 49호(두 언어 놀이) · 해오름 46호(씹기 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-49-bilingual-two-language-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-49-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-49-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-46-chewing-bite-size-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-46-1.png",
+          "blog-content/haeoreum/images/haeoreum-46-2.png"
+        ],
+        "validation": "check_blog_49_46.py ALL CHECKS PASSED (ERRORS 0), 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_global_v24": {
+        "commit": "073f7cb",
+        "title": "톡해부 글로벌 v24 「The \"QUICK CALL\" KIDNAPPER」 쇼츠·카드·메타",
+        "video_main": "promo/talkhaebu/tiktok-global-roast-v24-quickcall.mp4",
+        "video_mobile": "promo/talkhaebu/tiktok-global-roast-v24-quickcall-mobile.mp4",
+        "card_png": "promo/talkhaebu/global-v24-quickcall-card.png",
+        "meta_md": "promo/talkhaebu/global_roast_v24_meta.md",
+        "validation": "43.87s 21cuts(1.84~2.42s), -15.35 LUFS / mobile -15.42 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 3종 포함, raw URL 16개 HTTP 200"
       }
     }
   }
