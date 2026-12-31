@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T20:51:00+09:00",
+  "updated_at": "2027-01-01T02:20:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3565,6 +3565,36 @@
         "card_png": "promo/talkhaebu/global-v24-quickcall-card.png",
         "meta_md": "promo/talkhaebu/global_roast_v24_meta.md",
         "validation": "43.87s 21cuts(1.84~2.42s), -15.35 LUFS / mobile -15.42 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 3종 포함, raw URL 16개 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_0204": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T02:20:00+09:00",
+    "tracks": {
+      "track_1_koen44_gaegeum44": {
+        "commit": "afadb5d",
+        "title": "코엔 44호(엉뚱한 말 찾기 놀이) · 개금진 44호(약 먹기 적응 놀이) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-44-silly-word-detection-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-44-1.png",
+          "blog-content/koen/images/koen-44-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-44-medicine-taking-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-44-1.png",
+          "blog-content/gaegeum/images/gaegeum-44-2.png"
+        ],
+        "validation": "check_blog_44.py ERRORS 0 ALL EXTRA CHECKS PASSED, 임상실습교수 단독 + 허승룡 센터장, bdh6376 전환, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_gaegeum_momcafe_78": {
+        "commit": "9c97a62",
+        "title": "개금진(부경맘) 맘카페 「뇌를 깨우는」 시리즈 7·8편 (바깥·자연 놀이 / 도와주기·심부름 놀이)",
+        "ep7_md": "momcafe/brain-wake-07-gaegeum-momcafe.md",
+        "ep7_img": "momcafe/images/brain-wake-07-gaegeum.png",
+        "ep8_md": "momcafe/brain-wake-08-gaegeum-momcafe.md",
+        "ep8_img": "momcafe/images/brain-wake-08-gaegeum.png",
+        "validation": "validate_brain_wake_78.py 122 PASS / ERROR 0, 월령 4구간 16활동씩, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 2장 직접 검수 완료, raw URL 4개 HTTP 200"
       }
     }
   }
