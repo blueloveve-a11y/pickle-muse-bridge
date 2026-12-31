@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T11:46:00+09:00",
+  "updated_at": "2026-12-31T15:10:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3472,6 +3472,36 @@
         "card_png": "promo/talkhaebu/global-v23-maybehostage-card.png",
         "meta_md": "promo/talkhaebu/global_roast_v23_meta.md",
         "validation": "42.59s 20cuts(1.93~2.44s), -15.21 LUFS / mobile -15.30 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 3종 포함, raw URL 16개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_31_1432": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-31T15:10:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan48_haeoreum45": {
+        "commit": "fd2fecc",
+        "title": "정관 48호(영상 멈춤 말놀이) · 해오름 45호(어둠 적응 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-48-screen-pause-talk-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-48-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-48-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-45-darkness-shadow-adapt-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-45-1.png",
+          "blog-content/haeoreum/images/haeoreum-45-2.png"
+        ],
+        "validation": "check_blog_48_45.py ALL CHECKS PASSED (ERRORS 0), 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_kr_v33": {
+        "commit": "95770d9",
+        "title": "톡해부 국내 v33 「‘아 그거보다 나는’ 빌런」 쇼츠·카드·메타",
+        "video_main": "promo/talkhaebu/talkhaebu-roast-v33-geugeoboda.mp4",
+        "video_mobile": "promo/talkhaebu/talkhaebu-roast-v33-geugeoboda-mobile.mp4",
+        "card_png": "promo/talkhaebu/kr-v33-geugeoboda-card.png",
+        "meta_md": "promo/talkhaebu/talkhaebu_v33_meta.md",
+        "validation": "43.84s 20cuts(1.80~2.49s), -15.01 LUFS / mobile -15.05 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 2종 포함, raw URL 15개 HTTP 200"
       }
     }
   }
