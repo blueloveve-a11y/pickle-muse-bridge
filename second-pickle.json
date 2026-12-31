@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2026-12-31T15:10:00+09:00",
+  "updated_at": "2026-12-31T17:48:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3502,6 +3502,39 @@
         "card_png": "promo/talkhaebu/kr-v33-geugeoboda-card.png",
         "meta_md": "promo/talkhaebu/talkhaebu_v33_meta.md",
         "validation": "43.84s 20cuts(1.80~2.49s), -15.01 LUFS / mobile -15.05 LUFS, 무음 0건, 금지어 0건, 대표 카드 직접 검수 완료, 필수 표기 2종 포함, raw URL 15개 HTTP 200"
+      }
+    }
+  },
+  "batch_2026_12_31_1732": {
+    "status": "completed_stocked_only",
+    "generated_at": "2026-12-31T17:48:00+09:00",
+    "tracks": {
+      "track_1_koen43_gaegeum43": {
+        "commit": "f033158",
+        "title": "코엔 43호(맛 낱말 놀이) · 개금진 43호(카시트 벨트 적응 놀이) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-43-taste-words-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-43-1.png",
+          "blog-content/koen/images/koen-43-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-43-car-seat-belt-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-43-1.png",
+          "blog-content/gaegeum/images/gaegeum-43-2.png"
+        ],
+        "validation": "check_blog_43.py ALL EXTRA CHECKS PASSED (ERRORS 0), 임상실습교수 단독, 허승룡 센터장, bdh6376 전환, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_etsy_pins_55_56": {
+        "commit": "788bf0a",
+        "title": "Etsy SeoulWeddingPaper Pinterest 핀 #55(관례·계례) · #56(전통 매듭)",
+        "pin_55": "promo/etsy/pin-55-korean-coming-of-age-gwallye-gyerye-guide.png",
+        "pin_56": "promo/etsy/pin-56-korean-traditional-knots-maedeup-guide.png",
+        "meta_md": "promo/etsy/etsy_promo_pin55_pin56_2026-12-31.md",
+        "schedule": {
+          "pin_55": "2027-08-06",
+          "pin_56": "2027-08-11"
+        },
+        "validation": "1000x1500 RGB PNG 2장 직접 검수 완료, 미국식 철자 통일(영국식 0건), 행 우선 배치 100% 일치, 금지어 0건, raw URL 3개 HTTP 200"
       }
     }
   }
