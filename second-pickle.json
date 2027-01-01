@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T11:51:00+09:00",
+  "updated_at": "2027-01-01T14:51:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3654,6 +3654,36 @@
         "card_png": "promo/talkhaebu/kr-v34-byeollo-card.png",
         "meta_md": "promo/talkhaebu/talkhaebu_v34_meta.md",
         "validation": "43.03초 20컷 평균 2.16초, -14.90 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 2종, raw URL HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_1434": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T14:51:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan51_haeoreum48": {
+        "commit": "18a11a2",
+        "title": "정관 51호(애기 말→어른 말 놀이) · 해오름 48호(하원 후 감정 회복 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-51-baby-talk-adult-words-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-51-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-51-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-48-after-daycare-recovery-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-48-1.png",
+          "blog-content/haeoreum/images/haeoreum-48-2.png"
+        ],
+        "validation": "check_blog_51_48.py ERRORS 0 ALL CHECKS PASSED, 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수·alt 1:1 일치 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_global_v25": {
+        "commit": "e5f4c79",
+        "title": "톡해부 글로벌 v25 「The ONE DRINK Never-Leaver」 쇼츠 43.93초 + 대표 카드 + 메타",
+        "mp4": "promo/talkhaebu/tiktok-global-roast-v25-onedrink.mp4",
+        "mobile_mp4": "promo/talkhaebu/tiktok-global-roast-v25-onedrink-mobile.mp4",
+        "card_png": "promo/talkhaebu/global-v25-onedrink-card.png",
+        "meta_md": "promo/talkhaebu/global_roast_v25_meta.md",
+        "validation": "43.93초 22컷 1.82~2.33초, -14.9 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 3종, raw URL 7종 HTTP 200"
       }
     }
   }
