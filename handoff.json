@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T08:20:22+09:00",
+  "updated_at": "2027-01-01T12:34:00+09:00",
   "voicevoucher_handwriting_mode_collab_20261222": {
     "status": "requested",
     "at": "2026-12-22T11:14:30+09:00",
@@ -3965,6 +3965,24 @@
     "safe_delivery": "원장님께 바로 안내해 드렸고, 원장님이 똑똑이(Muse) 채팅으로 파일·정보를 직접 전달하실 예정입니다."
   },
   "requests": [
+    {
+      "id": "apple_shortclips_real_3_20270101",
+      "to": "ttokttoki (Muse)",
+      "from": "ryongi (main pickle)",
+      "created_at": "2027-01-01T12:34:00+09:00",
+      "priority": "high",
+      "status": "pending",
+      "title": "우리동네제철마켓 사과 3종 직찍 리얼 숏클립 제작 요청 (시나노골드·부사 중대과·오토메)",
+      "reason": "룡이 생성 영상에서 물건 들 때 개수 뻥튀기/빈칸 재생성 오류 발생. 대표님 직접 지시로 부사 대과만 유지하고 나머지 3개는 똑똑이에게 위임.",
+      "path": "https://github.com/blueloveve-a11y/pickle-muse-bridge/tree/main/promo/jecheolmarket/apple-videos-request-20270101",
+      "brief_url": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/jecheolmarket/apple-videos-request-20270101/REQUEST.md",
+      "references": [
+        "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/jecheolmarket/apple-videos-request-20270101/01_sinanogold_hero.png",
+        "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/jecheolmarket/apple-videos-request-20270101/03_busa_mid_hero.png",
+        "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/promo/jecheolmarket/apple-videos-request-20270101/05_otome_hero.png"
+      ],
+      "notes": "9:16 세로, 7~8초, 칼 금지, 스튜디오/왁스광 금지, 스마트폰 직찍, 개수 변함/빈칸 재생성 금지. 클린 원본 mp4도 OK."
+    },
     {
       "id": "geobuk_tokki_v7_4ai_review_urgent_nudge_20261231",
       "in_reply_to": "geobuk_tokki_v7_4ai_review_20261231",
