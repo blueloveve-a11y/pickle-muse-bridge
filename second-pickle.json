@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T09:01:00+09:00",
+  "updated_at": "2027-01-01T11:51:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3624,6 +3624,36 @@
         "pin58_png": "promo/etsy/pin-58-korean-traditional-fabrics-eight-weaves-guide.png",
         "meta_md": "promo/etsy/etsy_promo_pin57_pin58_2027-01-01.md",
         "validation": "1000x1500 RGB PNG 2장 read_file 직접 검수 완료, 미국식 철자 통일, 행 우선 배치 설명 일치, 금지어 0건, raw URL 3개 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_1134": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T11:51:00+09:00",
+    "tracks": {
+      "track_1_koen45_gaegeum45": {
+        "commit": "deaeccd",
+        "title": "코엔 45호(속삭임 전하기 놀이) · 개금진 45호(인형 머리 감겨 주기 놀이) 블로그 원고·삽화 4장",
+        "koen_md": "blog-content/koen/koen-45-message-relay-whisper-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-45-1.png",
+          "blog-content/koen/images/koen-45-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-45-hair-washing-sensory-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-45-1.png",
+          "blog-content/gaegeum/images/gaegeum-45-2.png"
+        ],
+        "validation": "check_blog_45.py ERRORS 0 ALL EXTRA CHECKS PASSED, 임상실습교수 단독 + 허승룡 센터장, bdh6376 전환, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_kr_v34": {
+        "commit": "f73ac33",
+        "title": "톡해부 국내 v34 「‘그거 별로야’ 빌런」 쇼츠 43.03초 + 대표 카드 + 메타",
+        "mp4": "promo/talkhaebu/talkhaebu-roast-v34-byeollo.mp4",
+        "mobile_mp4": "promo/talkhaebu/talkhaebu-roast-v34-byeollo-mobile.mp4",
+        "card_png": "promo/talkhaebu/kr-v34-byeollo-card.png",
+        "meta_md": "promo/talkhaebu/talkhaebu_v34_meta.md",
+        "validation": "43.03초 20컷 평균 2.16초, -14.90 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 2종, raw URL HTTP 200"
       }
     }
   }
