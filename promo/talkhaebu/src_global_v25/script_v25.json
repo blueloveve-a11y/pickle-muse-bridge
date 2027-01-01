@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "name": "tiktok-global-roast-v25-onedrink",
+  "concept": "The “ONE DRINK” NEVER-LEAVER — in the fictional The Firepit Club (5 friends) group chat, Ari, Sana, Dev and You plan a Friday 8 PM firepit night. Milo says at 4:15 PM “ok but ONE drink only. then i'm gone. i have a 7 am shift” and then says it again at 8:58 PM, 9:34 PM, 10:11 PM (leaving at 10:30), 10:52 PM (10:30 was a lie), 11:47 PM, 12:38 AM and 1:26 AM — EIGHT “one drink” promises in one night: 10:30 PM comes and goes, 2:14 AM he asks “where are we going next?? i'm not even tired”, 3:02 AM he's STILL THERE and asks “so next friday same time??” — 8 promises · 6 hours 4 minutes since he arrived (8:58 PM → 3:02 AM) · 4 hours 32 minutes past his 10:30 PM curfew · 3 hours 58 minutes until his 7 AM shift · 0 times left on time · 0 exits (35-45s single-villain roast short, global 20-42)",
+  "rules": [
+   "no percentage or message-count statistics lists (only the night's score: 8 promises · 6 hours 4 minutes · 0 exits · 3h 58m to the 7 am shift)",
+   "no explanatory service introduction (end card URL line only)",
+   "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+   "price only as $9.90 once per report",
+   "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE FIREPIT CLUB / MILO / ARI / SANA / DEV / You)",
+   "no 3-type list — one single villain from start to finish",
+   "virtual reconstruction of one report archetype; all chats fictional"
+  ],
+  "tempo_min": 1.18,
+  "tempo_max": 1.24,
+  "target_sec": 42.2,
+  "gap": 0.05,
+  "tail": 1.4,
+  "voice_main": "Puck",
+  "voice_judge": "Charon"
+ },
+ "lines": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Every chat has a one-drink never-leaver.",
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Friday: firepit at eight. One drink only.",
+   "cap": [
+    "FRIDAY · 4:12 PM",
+    "MILO: “{ONE DRINK} ONLY”"
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "voice": "judge",
+   "spoken": "Promise one. One drink.",
+   "cap": [
+    "PROMISE #1 · {ONE DRINK ONLY}",
+    "MILO · FRI 4:15 PM"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Eight fifty-eight. One drink, then out.",
+   "cap": [
+    "FRIDAY · 8:58 PM",
+    "“{ONE DRINK} THEN I'M OUT”"
+   ],
+   "hold": 0.15
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Nine thirty-four. One more. Then I'm gone.",
+   "cap": [
+    "FRIDAY · 9:34 PM",
+    "“OK {ONE MORE} THEN I'M GONE”"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Ten eleven. Out at ten thirty.",
+   "cap": [
+    "FRIDAY · 10:11 PM",
+    "“{LAST ONE} — LEAVING AT 10:30”"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Ten fifty-two. That was a lie.",
+   "cap": [
+    "FRIDAY · 10:52 PM",
+    "“{10:30 WAS A LIE} — ONE MORE”"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Eleven forty-seven. One more. Then leaving.",
+   "cap": [
+    "FRIDAY · 11:47 PM",
+    "“{ONE MORE} THEN I'M ACTUALLY LEAVING”"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Twelve thirty-eight. One more. I swear.",
+   "cap": [
+    "SATURDAY · 12:38 AM",
+    "“{ONE MORE} THEN HOME. I SWEAR.”"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "Promised out at ten thirty. Still here.",
+   "cap": [
+    "PROMISED OUT: {10:30 PM}",
+    "STATUS: {STILL HERE}"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "One twenty-six. Final one. For real.",
+   "cap": [
+    "SATURDAY · 1:26 AM",
+    "“{FINAL ONE} — GONE FOR REAL”"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Two fourteen. Where next? Not even tired.",
+   "cap": [
+    "SATURDAY · 2:14 AM",
+    "“{WHERE ARE WE GOING NEXT??}”"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Three oh two. One drink at four fifteen?",
+   "cap": [
+    "SATURDAY · 3:02 AM",
+    "“{ONE DRINK AT 4:15 PM}” — [IT'S 3:02 AM]"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "Eight one-drinks. Six hours.",
+   "cap": [
+    "{8} “ONE DRINK”S · {6H 04M}",
+    "STILL THERE · {0 EXITS}"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr6",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "Night log. Eight promises. Zero exits.",
+   "cap": [
+    "THE NIGHT LOG · {8 PROMISES}",
+    "8 PROMISES · {0} EXITS"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr7",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "The score: zero exits.",
+   "cap": [
+    "THE ONE-DRINK LEDGER",
+    "8 PROMISES · {0} EXITS"
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "That's the one-drink never-leaver.",
+   "cap": [
+    "THAT'S THE",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Eight one-drinks. Zero exits.",
+   "cap": [
+    "{8} “ONE DRINK”S",
+    "0 {EXITS}"
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Six hours. Still not home.",
+   "cap": [
+    "{6 HOURS 4 MINUTES}",
+    "{STILL NOT HOME}"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Four fifteen. Three oh two. Next Friday?",
+   "cap": [
+    "FRI 4:15 PM: {“ONE DRINK ONLY”}",
+    "SAT 3:02 AM: [“SO NEXT FRIDAY SAME TIME??”]"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "One-drink never-leaver. Roast certified.",
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "voice": "judge",
+   "spoken": "Talkhaebu.",
+   "cap": [],
+   "hold": 0.25
+  }
+ ]
+}

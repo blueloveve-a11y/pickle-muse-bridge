@@ -1,0 +1,338 @@
+{
+ "name": "tiktok-global-roast-v25-onedrink",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.4,
+ "duration": 43.946,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.781,
+   "hold": 0.2,
+   "span": 1.981,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "line": 0
+  },
+  {
+   "id": "sp1",
+   "sec": "open",
+   "audio": "tts/sp1.wav",
+   "start": 2.031,
+   "dur": 1.8636,
+   "hold": 0.25,
+   "span": 2.1136,
+   "cap": [
+    "FRIDAY · 4:12 PM",
+    "MILO: “{ONE DRINK} ONLY”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "sp2",
+   "sec": "open",
+   "audio": "tts/sp2.wav",
+   "start": 4.1945,
+   "dur": 1.6866,
+   "hold": 0.2,
+   "span": 1.8866,
+   "cap": [
+    "PROMISE #1 · {ONE DRINK ONLY}",
+    "MILO · FRI 4:15 PM"
+   ],
+   "line": 2
+  },
+  {
+   "id": "sp3",
+   "sec": "open",
+   "audio": "tts/sp3.wav",
+   "start": 6.1311,
+   "dur": 1.767,
+   "hold": 0.15,
+   "span": 1.917,
+   "cap": [
+    "FRIDAY · 8:58 PM",
+    "“{ONE DRINK} THEN I'M OUT”"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ch1",
+   "sec": "chain",
+   "audio": "tts/ch1.wav",
+   "start": 8.0981,
+   "dur": 1.8079,
+   "hold": 0.12,
+   "span": 1.9279,
+   "cap": [
+    "FRIDAY · 9:34 PM",
+    "“OK {ONE MORE} THEN I'M GONE”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "ch2",
+   "sec": "chain",
+   "audio": "tts/ch2.wav",
+   "start": 10.076,
+   "dur": 1.599,
+   "hold": 0.17,
+   "span": 1.769,
+   "cap": [
+    "FRIDAY · 10:11 PM",
+    "“{LAST ONE} — LEAVING AT 10:30”"
+   ],
+   "line": 5
+  },
+  {
+   "id": "ch3",
+   "sec": "chain",
+   "audio": "tts/ch3.wav",
+   "start": 11.895,
+   "dur": 1.6004,
+   "hold": 0.17,
+   "span": 1.7704,
+   "cap": [
+    "FRIDAY · 10:52 PM",
+    "“{10:30 WAS A LIE} — ONE MORE”"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ch4",
+   "sec": "chain",
+   "audio": "tts/ch4.wav",
+   "start": 13.7154,
+   "dur": 2.0692,
+   "hold": 0.12,
+   "span": 2.1892,
+   "cap": [
+    "FRIDAY · 11:47 PM",
+    "“{ONE MORE} THEN I'M ACTUALLY LEAVING”"
+   ],
+   "line": 7
+  },
+  {
+   "id": "ch5",
+   "sec": "chain",
+   "audio": "tts/ch5.wav",
+   "start": 15.9547,
+   "dur": 1.7928,
+   "hold": 0.12,
+   "span": 1.9128,
+   "cap": [
+    "SATURDAY · 12:38 AM",
+    "“{ONE MORE} THEN HOME. I SWEAR.”"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 17.9175,
+   "dur": 1.6897,
+   "hold": 0.18,
+   "span": 1.8697,
+   "cap": [
+    "PROMISED OUT: {10:30 PM}",
+    "STATUS: {STILL HERE}"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 19.8372,
+   "dur": 1.6109,
+   "hold": 0.17,
+   "span": 1.7809,
+   "cap": [
+    "SATURDAY · 1:26 AM",
+    "“{FINAL ONE} — GONE FOR REAL”"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 21.6681,
+   "dur": 1.7905,
+   "hold": 0.12,
+   "span": 1.9105,
+   "cap": [
+    "SATURDAY · 2:14 AM",
+    "“{WHERE ARE WE GOING NEXT??}”"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 23.6286,
+   "dur": 1.8758,
+   "hold": 0.12,
+   "span": 1.9958,
+   "cap": [
+    "SATURDAY · 3:02 AM",
+    "“{ONE DRINK AT 4:15 PM}” — [IT'S 3:02 AM]"
+   ],
+   "line": 12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "audio": "tts/sr5.wav",
+   "start": 25.6744,
+   "dur": 1.7863,
+   "hold": 0.18,
+   "span": 1.9663,
+   "cap": [
+    "{8} “ONE DRINK”S · {6H 04M}",
+    "STILL THERE · {0 EXITS}"
+   ],
+   "line": 13
+  },
+  {
+   "id": "sr6",
+   "sec": "search",
+   "audio": "tts/sr6.wav",
+   "start": 27.6907,
+   "dur": 1.7017,
+   "hold": 0.18,
+   "span": 1.8817,
+   "cap": [
+    "THE NIGHT LOG · {8 PROMISES}",
+    "8 PROMISES · {0} EXITS"
+   ],
+   "line": 14
+  },
+  {
+   "id": "sr7",
+   "sec": "search",
+   "audio": "tts/sr7.wav",
+   "start": 29.6224,
+   "dur": 1.6638,
+   "hold": 0.25,
+   "span": 1.9138,
+   "cap": [
+    "THE ONE-DRINK LEDGER",
+    "8 PROMISES · {0} EXITS"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 31.5862,
+   "dur": 1.4873,
+   "hold": 0.4,
+   "span": 1.8873,
+   "cap": [
+    "THAT'S THE",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 33.5235,
+   "dur": 1.5781,
+   "hold": 0.45,
+   "span": 2.0281,
+   "cap": [
+    "{8} “ONE DRINK”S",
+    "0 {EXITS}"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 35.6016,
+   "dur": 1.6315,
+   "hold": 0.22,
+   "span": 1.8515,
+   "cap": [
+    "{6 HOURS 4 MINUTES}",
+    "{STILL NOT HOME}"
+   ],
+   "line": 18
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 37.503,
+   "dur": 1.6983,
+   "hold": 0.22,
+   "span": 1.9183,
+   "cap": [
+    "FRI 4:15 PM: {“ONE DRINK ONLY”}",
+    "SAT 3:02 AM: [“SO NEXT FRIDAY SAME TIME??”]"
+   ],
+   "line": 19
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 39.4713,
+   "dur": 1.8946,
+   "hold": 0.2,
+   "span": 2.0946,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“ONE DRINK”} NEVER-LEAVER"
+   ],
+   "line": 20
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 41.616,
+   "dur": 0.6802,
+   "hold": 0.25,
+   "span": 0.9302,
+   "cap": [],
+   "line": 21
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "sp1": 2.031,
+  "sp2": 4.1945,
+  "sp3": 6.1311,
+  "ch1": 8.0981,
+  "ch2": 10.076,
+  "ch3": 11.895,
+  "ch4": 13.7154,
+  "ch5": 15.9547,
+  "sr1": 17.9175,
+  "sr2": 19.8372,
+  "sr3": 21.6681,
+  "sr4": 23.6286,
+  "sr5": 25.6744,
+  "sr6": 27.6907,
+  "sr7": 29.6224,
+  "verdict1": 31.5862,
+  "verdict2": 33.5235,
+  "verdict3": 35.6016,
+  "verdict4": 37.503,
+  "verdict5": 39.4713,
+  "end": 41.616
+ }
+}
