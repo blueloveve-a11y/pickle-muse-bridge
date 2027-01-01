@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T17:55:00+09:00",
+  "updated_at": "2027-01-01T20:56:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3713,6 +3713,36 @@
         "pin_60": "promo/etsy/pin-60-korean-hanok-eight-features-guide.png",
         "meta_md": "promo/etsy/etsy_promo_pin59_pin60_2027-01-01.md",
         "validation": "미국식 철자 통일, 행 우선 배치 설명 100% 일치, 금지어 0건, 두 PNG 직접 검수 완료, raw URL 3개 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_2034": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T20:56:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan52_haeoreum49": {
+        "commit": "61c6c15",
+        "title": "정관 52호(고운 말 놀이) · 해오름 49호(손·입 감각 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-52-kind-words-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-52-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-52-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-49-hand-mouth-sensory-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-49-1.png",
+          "blog-content/haeoreum/images/haeoreum-49-2.png"
+        ],
+        "validation": "check_blog_52_49.py ERRORS 0 ALL CHECKS PASSED, 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수·alt 1:1 일치 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_talkhaebu_kr_v35": {
+        "commit": "aaa8352",
+        "title": "톡해부 국내 v35 '언제든 말해' 빌런 쇼츠 43.41초 + 모바일 + 대표 카드 + 메타",
+        "video_mp4": "promo/talkhaebu/talkhaebu-roast-v35-eonjedeun.mp4",
+        "video_mobile_mp4": "promo/talkhaebu/talkhaebu-roast-v35-eonjedeun-mobile.mp4",
+        "card_png": "promo/talkhaebu/kr-v35-eonjedeun-card.png",
+        "meta_md": "promo/talkhaebu/talkhaebu_v35_meta.md",
+        "validation": "43.41초 20컷 콘텐츠 평균 2.18초, -15.0 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 2종, raw URL 15개 HTTP 200"
       }
     }
   }
