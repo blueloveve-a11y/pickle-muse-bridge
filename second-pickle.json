@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T14:51:00+09:00",
+  "updated_at": "2027-01-01T17:55:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3684,6 +3684,35 @@
         "card_png": "promo/talkhaebu/global-v25-onedrink-card.png",
         "meta_md": "promo/talkhaebu/global_roast_v25_meta.md",
         "validation": "43.93초 22컷 1.82~2.33초, -14.9 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 3종, raw URL 7종 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_1734": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T17:55:00+09:00",
+    "tracks": {
+      "track_1_koen46_gaegeum46": {
+        "commit": "8a0b3da",
+        "title": "코엔 46호(허락 구하기 놀이) · 개금진 46호(인형에게 보습제 발라 주기 놀이) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-46-asking-permission-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-46-1.png",
+          "blog-content/koen/images/koen-46-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-46-lotion-moisturizer-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-46-1.png",
+          "blog-content/gaegeum/images/gaegeum-46-2.png"
+        ],
+        "validation": "check_blog_46.py ERRORS 0 ALL EXTRA CHECKS PASSED, 임상실습교수 단독 + 허승룡 센터장, bdh6376 전환, 금지어 0건, 삽화 4장 직접 검수·alt 1:1 일치 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_etsy_pins_59_60": {
+        "commit": "7e19ea1",
+        "title": "Etsy SeoulWeddingPaper Pinterest 핀 #59(결혼기념일 8가지) · #60(한옥의 여덟 구조) + 메타 420줄",
+        "pin_59": "promo/etsy/pin-59-korean-wedding-anniversaries-paper-to-diamond-guide.png",
+        "pin_60": "promo/etsy/pin-60-korean-hanok-eight-features-guide.png",
+        "meta_md": "promo/etsy/etsy_promo_pin59_pin60_2027-01-01.md",
+        "validation": "미국식 철자 통일, 행 우선 배치 설명 100% 일치, 금지어 0건, 두 PNG 직접 검수 완료, raw URL 3개 HTTP 200"
       }
     }
   }
