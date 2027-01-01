@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T20:56:00+09:00",
+  "updated_at": "2027-01-02T02:20:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3743,6 +3743,36 @@
         "card_png": "promo/talkhaebu/kr-v35-eonjedeun-card.png",
         "meta_md": "promo/talkhaebu/talkhaebu_v35_meta.md",
         "validation": "43.41초 20컷 콘텐츠 평균 2.18초, -15.0 LUFS, 무음 0건, 대표 카드 직접 검수 완료, 금지어 0건, 필수 표기 2종, raw URL 15개 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_02_0210": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-02T02:20:00+09:00",
+    "tracks": {
+      "track_1_koen47_gaegeum47": {
+        "commit": "768262e",
+        "title": "코엔 47호(합쳐진 낱말 놀이) · 개금진 47호(겨울 방한용품 착용 감각 적응) 블로그 원고·고품질 삽화 4장",
+        "koen_md": "blog-content/koen/koen-47-compound-word-play.md",
+        "koen_images": [
+          "blog-content/koen/images/koen-47-1.png",
+          "blog-content/koen/images/koen-47-2.png"
+        ],
+        "gaegeum_md": "blog-content/gaegeum/gaegeum-47-winter-gear-sensory-play.md",
+        "gaegeum_images": [
+          "blog-content/gaegeum/images/gaegeum-47-1.png",
+          "blog-content/gaegeum/images/gaegeum-47-2.png"
+        ],
+        "validation": "check_blog_47.py ERRORS 0 ALL EXTRA CHECKS PASSED, 임상실습교수 단독 + 허승룡 센터장 + bdh6376 전환, 금지어 0건, 삽화 4장 직접 검수·alt 1:1 일치 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_momcafe_brain_wake_9_10": {
+        "commit": "b8ec349",
+        "title": "개금진(부경맘) 맘카페 뇌를 깨우는 시리즈 9·10편(물·거품 놀이 / 설날·전통 놀이) + 삽화 2장",
+        "ep09_md": "momcafe/brain-wake-09-gaegeum-momcafe.md",
+        "ep09_image": "momcafe/images/brain-wake-09-gaegeum.png",
+        "ep10_md": "momcafe/brain-wake-10-gaegeum-momcafe.md",
+        "ep10_image": "momcafe/images/brain-wake-10-gaegeum.png",
+        "validation": "validate_brain_wake_910.py 125 PASS ERROR 0, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 2장 직접 검수 완료(참고: 10편 윷가락 5개로 보임), raw URL 4개 HTTP 200"
       }
     }
   }
