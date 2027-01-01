@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-01T02:20:00+09:00",
+  "updated_at": "2027-01-01T09:01:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3595,6 +3595,35 @@
         "ep8_md": "momcafe/brain-wake-08-gaegeum-momcafe.md",
         "ep8_img": "momcafe/images/brain-wake-08-gaegeum.png",
         "validation": "validate_brain_wake_78.py 122 PASS / ERROR 0, 월령 4구간 16활동씩, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 2장 직접 검수 완료, raw URL 4개 HTTP 200"
+      }
+    }
+  },
+  "batch_2027_01_01_0834": {
+    "status": "completed_stocked_only",
+    "generated_at": "2027-01-01T09:01:00+09:00",
+    "tracks": {
+      "track_1_jeonggwan50_haeoreum47": {
+        "commit": "2f3afdb",
+        "title": "정관 50호(높임말 놀이) · 해오름 47호(콧물 닦기·코 풀기 놀이) 블로그 원고·삽화 4장",
+        "jeonggwan_md": "blog-content/jeonggwan/jeonggwan-50-honorific-words-play.md",
+        "jeonggwan_images": [
+          "blog-content/jeonggwan/images/jeonggwan-50-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-50-2.png"
+        ],
+        "haeoreum_md": "blog-content/haeoreum/haeoreum-47-nose-wipe-blow-play.md",
+        "haeoreum_images": [
+          "blog-content/haeoreum/images/haeoreum-47-1.png",
+          "blog-content/haeoreum/images/haeoreum-47-2.png"
+        ],
+        "validation": "check_blog_50_47.py ERRORS 0 ALL CHECKS PASSED, 임상실습교수 단독 + 기장군 우수상담센터 포함, 금지어 0건, 삽화 4장 직접 검수 완료, raw URL 6개 HTTP 200"
+      },
+      "track_2_etsy_pin57_pin58": {
+        "commit": "54ecd61",
+        "title": "Etsy SeoulWeddingPaper Pinterest 핀 #57(세시풍속)·#58(전통 옷감)",
+        "pin57_png": "promo/etsy/pin-57-korean-seasonal-customs-sesi-pungsok-guide.png",
+        "pin58_png": "promo/etsy/pin-58-korean-traditional-fabrics-eight-weaves-guide.png",
+        "meta_md": "promo/etsy/etsy_promo_pin57_pin58_2027-01-01.md",
+        "validation": "1000x1500 RGB PNG 2장 read_file 직접 검수 완료, 미국식 철자 통일, 행 우선 배치 설명 일치, 금지어 0건, raw URL 3개 HTTP 200"
       }
     }
   }
