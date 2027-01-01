@@ -1,0 +1,11 @@
+tts/
+tts_test/
+build/
+qc/
+fonts/
+mix_v34.wav
+mix_v34_norm.wav
+mix_v34_final.wav
+__pycache__/
+*.pyc
+ffmpeg2pass-*
