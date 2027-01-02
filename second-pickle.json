@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T14:51:00+09:00",
+  "updated_at": "2027-01-02T17:56:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3857,6 +3857,29 @@
         "pin_62_topic": "Korean Traditional Music — Eight Materials (팔음 금~목)",
         "meta": "promo/etsy/etsy_promo_pin61_pin62_2027-01-02.md",
         "checks": "행 우선 배치 100% 일치, 미국식 철자 통일, 금지어 0건, 직접 육안 검수 완료"
+      }
+    }
+  },
+  "batch_2027_01_02_1740": {
+    "time": "2027-01-02T17:40:15+09:00",
+    "status": "completed",
+    "tracks": {
+      "koen_49_gaegeum_49": {
+        "commit": "5edeb92",
+        "koen_49": "blog-content/koen/koen-49-voice-recording-self-listen-play.md",
+        "koen_49_topic": "아이 목소리 10초 녹음해 듣고 스스로 다시 말하기 놀이",
+        "gaegeum_49": "blog-content/gaegeum/gaegeum-49-hair-combing-sensory-play.md",
+        "gaegeum_49_topic": "인형 머리 빗겨 주기 감각 적응 놀이",
+        "checks": "ALL EXTRA CHECKS PASSED / ERRORS 0, 임상실습교수 단독, 허승룡 센터장, bdh6376, 금지어 0건"
+      },
+      "talkhaebu_global_v27": {
+        "commit": "8198dfd",
+        "video": "promo/talkhaebu/tiktok-global-roast-v27-thumbsup.mp4",
+        "mobile": "promo/talkhaebu/tiktok-global-roast-v27-thumbsup-mobile.mp4",
+        "card": "promo/talkhaebu/global-v27-thumbsup-card.png",
+        "meta": "promo/talkhaebu/global_roast_v27_meta.md",
+        "topic": "THE THUMBS-UP MACHINE (The Bowling Club, 13 thumbs-ups, 0 words, 4h38m, 1 removal)",
+        "checks": "41.49s, 20 cuts avg 2.07s, -15.3 LUFS, 무음 0건, 금지어 0건, 필수 표기 3종 확인"
       }
     }
   }
