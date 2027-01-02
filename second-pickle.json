@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T12:11:00+09:00",
+  "updated_at": "2027-01-02T14:51:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3834,6 +3834,29 @@
         "cuts": 20,
         "lufs": -14.8,
         "checks": "질문 26개·받은 답 0개·밝힌 것 0개·캐묻기 3명 검산 일치, 무음 0건, 금지어 0건"
+      }
+    }
+  },
+  "batch_2027_01_02_1440": {
+    "time": "2027-01-02T14:40:09+09:00",
+    "status": "completed",
+    "tracks": {
+      "jeonggwan_54_haeoreum_51": {
+        "commit": "1c7a356",
+        "jeonggwan_54": "blog-content/jeonggwan/jeonggwan-54-imitation-copy-play.md",
+        "jeonggwan_54_topic": "따라 하기(모방) 놀이",
+        "haeoreum_51": "blog-content/haeoreum/haeoreum-51-handwashing-play.md",
+        "haeoreum_51_topic": "손 씻기 감각 놀이",
+        "checks": "ALL CHECKS PASSED / ERRORS 0, 임상실습교수 단독, 기장군 우수상담센터 포함, 허승룡 원장, 금지어 0건"
+      },
+      "etsy_pin_61_62": {
+        "commit": "b991ef4",
+        "pin_61": "promo/etsy/pin-61-korean-traditional-patterns-auspicious-motifs-guide.png",
+        "pin_61_topic": "Korean Traditional Patterns — Eight Motifs (수자문~봉황문)",
+        "pin_62": "promo/etsy/pin-62-korean-traditional-music-pareum-eight-materials-guide.png",
+        "pin_62_topic": "Korean Traditional Music — Eight Materials (팔음 금~목)",
+        "meta": "promo/etsy/etsy_promo_pin61_pin62_2027-01-02.md",
+        "checks": "행 우선 배치 100% 일치, 미국식 철자 통일, 금지어 0건, 직접 육안 검수 완료"
       }
     }
   }
