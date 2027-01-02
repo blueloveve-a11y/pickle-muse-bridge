@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T02:20:00+09:00",
+  "updated_at": "2027-01-02T09:18:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3775,5 +3775,39 @@
         "validation": "validate_brain_wake_910.py 125 PASS ERROR 0, 임상실습교수 단독 + 허승룡 센터장, 금지어 0건, 삽화 2장 직접 검수 완료(참고: 10편 윷가락 5개로 보임), raw URL 4개 HTTP 200"
       }
     }
+  },
+  "batch_2027_01_02_0840": {
+    "status": "completed_stockpile_only",
+    "tracks": [
+      {
+        "track": "blog_jeonggwan_53_haeoreum_50",
+        "commit": "1af4c54",
+        "files": [
+          "blog-content/jeonggwan/jeonggwan-53-fact-imagination-story-play.md",
+          "blog-content/jeonggwan/images/jeonggwan-53-1.png",
+          "blog-content/jeonggwan/images/jeonggwan-53-2.png",
+          "blog-content/haeoreum/haeoreum-50-safe-walking-play.md",
+          "blog-content/haeoreum/images/haeoreum-50-1.png",
+          "blog-content/haeoreum/images/haeoreum-50-2.png"
+        ],
+        "topics": [
+          "정관 53호: 사실·상상 이야기 놀이",
+          "해오름 50호: 안전 보행 놀이"
+        ],
+        "verified": "check_blog_53_50.py ALL CHECKS PASSED (ERRORS 0), read_file 4 images OK, raw HTTP 200"
+      },
+      {
+        "track": "talkhaebu_global_v26_typing_mirage",
+        "commit": "2a901b0",
+        "files": [
+          "promo/talkhaebu/tiktok-global-roast-v26-typing.mp4",
+          "promo/talkhaebu/tiktok-global-roast-v26-typing-mobile.mp4",
+          "promo/talkhaebu/global-v26-typing-card.png",
+          "promo/talkhaebu/global_roast_v26_meta.md"
+        ],
+        "topic": "The \"TYPING...\" MIRAGE (The Waffle Club: 11 typing sessions, 13m 8s, 6 messages, 0 answers, 15h 4m)",
+        "verified": "42.26s 20cuts 1.85-2.47s -15.4 LUFS, silence>=0.55s 0, forbidden words 0, read_file card OK, raw HTTP 200"
+      }
+    ]
   }
 }
