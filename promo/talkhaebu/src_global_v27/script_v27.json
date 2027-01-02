@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "name": "tiktok-global-roast-v27-thumbsup",
+  "concept": "THE “THUMBS-UP” MACHINE — in the fictional The Bowling Club (5 friends) group chat, Mara asks at Fri 7:14 PM “saturday. my birthday dinner. 7 pm. rosie's. who's in?” — You, Ivy and Soren answer “in”, while Tate only ever reacts with a thumbs-up (👍): 13 thumbs-ups, 0 words typed, over 4 hours 38 minutes (Fri 7:14 PM → Fri 11:52 PM), the last thumb landing on the notice that Mara removed him from the group (35-45s single-villain roast short, global 20-42)",
+  "rules": [
+   "no percentage or message-count statistics lists (only the story's score: 13 thumbs-ups · 0 words typed · 4H 38M span)",
+   "no explanatory service introduction (end card URL line only)",
+   "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+   "price only as $9.90 once per report",
+   "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE BOWLING CLUB / TATE / MARA / SOREN / IVY / You)",
+   "no 3-type list — one single villain from start to finish",
+   "virtual reconstruction of one report archetype; all chats fictional"
+  ],
+  "tempo_min": 1.18,
+  "tempo_max": 1.24,
+  "target_sec": 41.0,
+  "gap": 0.05,
+  "tail": 1.4,
+  "voice_main": "Puck",
+  "voice_judge": "Charon"
+ },
+ "lines": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Every group chat has a thumbs-up machine.",
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "q1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Friday, seven fourteen. Birthday dinner. Who's in?",
+   "cap": [
+    "FRIDAY · 7:14 PM",
+    "MARA: “{BIRTHDAY DINNER. 7 PM.}”"
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "q2",
+   "sec": "open",
+   "voice": "judge",
+   "spoken": "Three in. One thumbs-up. Zero words.",
+   "cap": [
+    "THE ASK · {FRI 7:14 PM}",
+    "3 IN · 1 {THUMBS-UP} · 0 WORDS"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "q3",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Seven fifteen. Tate? In? He thumbs-ups both.",
+   "cap": [
+    "FRIDAY · 7:15 PM",
+    "THUMB #2 → “{IS THAT A YES?}” → THUMB #3"
+   ],
+   "hold": 0.15
+  },
+  {
+   "id": "c1",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Seven eighteen. Seven or eight? Just one thumb.",
+   "cap": [
+    "FRIDAY · 7:18 PM",
+    "“{7 OR 8?}” → THUMB #4 · “{BOOK FOR 8}” → THUMB #5"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "c2",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Eight oh three. Can you bring the cake? Thumbs-up.",
+   "cap": [
+    "FRIDAY · 8:03 PM",
+    "“{CAN YOU BRING THE CAKE?}” → THUMB #6 → THUMB #7"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "c3",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Ten oh two. Your order? Then: don't thumbs-up this.",
+   "cap": [
+    "FRIDAY · 10:02 PM",
+    "“{WHAT'S YOUR ORDER?}” → THUMB #8 → THUMB #9"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "c4",
+   "sec": "chain",
+   "voice": "judge",
+   "spoken": "Ten oh four. Nine thumbs-ups. Zero words.",
+   "cap": [
+    "FRI 10:04 PM · {THE REACTION CARD}",
+    "9 THUMBS-UPS · {0} WORDS"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "c5",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Ten forty. Type coming. Another thumb. Then another.",
+   "cap": [
+    "FRIDAY · 10:40 PM",
+    "“{TYPE ‘COMING’}” → THUMB #10 → THUMB #11"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Eleven forty-eight. Where are you? Another thumb.",
+   "cap": [
+    "FRIDAY · 11:48 PM",
+    "“{WHERE ARE YOU?}” → THUMB #12"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Eleven fifty-two. Removed from the group. Thumbs-up.",
+   "cap": [
+    "FRIDAY · 11:52 PM",
+    "“{REMOVED}” → THUMB #13 → [0 WORDS]"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "Thirteen thumbs. Four hours. Zero words.",
+   "cap": [
+    "{13} THUMBS-UPS / {4H 38M} OF SILENCE",
+    "0 {WORDS TYPED}"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "The thumb log. Zero words.",
+   "cap": [
+    "THE THUMB LOG · {13 THUMBS-UPS}",
+    "4H 38M · {0} WORDS TYPED"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "The ledger: zero words.",
+   "cap": [
+    "THE THUMB LEDGER",
+    "13 THUMBS-UPS · {0} WORDS"
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "So that's the thumbs-up machine.",
+   "cap": [
+    "THAT'S THE",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Thirteen thumbs-ups. Zero words.",
+   "cap": [
+    "{13} THUMBS-UPS",
+    "0 {WORDS}"
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Four hours thirty-eight minutes. Zero words.",
+   "cap": [
+    "{4H 38M} · {13} THUMBS-UPS",
+    "{ZERO WORDS}"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Seven fourteen. Eleven fifty-two. Not one word.",
+   "cap": [
+    "FRI 7:14 PM: {“WHO'S IN?”}",
+    "FRI 11:52 PM: [REMOVED]"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Thumbs-up machine. Roast certified.",
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "voice": "judge",
+   "spoken": "Talkhaebu.",
+   "cap": [],
+   "hold": 0.25
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "name": "tiktok-global-roast-v27-thumbsup",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.4,
+ "duration": 41.489,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.7027,
+   "hold": 0.3,
+   "span": 2.0027,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "line": 0
+  },
+  {
+   "id": "q1",
+   "sec": "open",
+   "audio": "tts/q1.wav",
+   "start": 2.0527,
+   "dur": 1.5944,
+   "hold": 0.25,
+   "span": 1.8444,
+   "cap": [
+    "FRIDAY · 7:14 PM",
+    "MARA: “{BIRTHDAY DINNER. 7 PM.}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "q2",
+   "sec": "open",
+   "audio": "tts/q2.wav",
+   "start": 3.947,
+   "dur": 1.7524,
+   "hold": 0.2,
+   "span": 1.9524,
+   "cap": [
+    "THE ASK · {FRI 7:14 PM}",
+    "3 IN · 1 {THUMBS-UP} · 0 WORDS"
+   ],
+   "line": 2
+  },
+  {
+   "id": "q3",
+   "sec": "open",
+   "audio": "tts/q3.wav",
+   "start": 5.9494,
+   "dur": 1.6539,
+   "hold": 0.15,
+   "span": 1.8039,
+   "cap": [
+    "FRIDAY · 7:15 PM",
+    "THUMB #2 → “{IS THAT A YES?}” → THUMB #3"
+   ],
+   "line": 3
+  },
+  {
+   "id": "c1",
+   "sec": "chain",
+   "audio": "tts/c1.wav",
+   "start": 7.8033,
+   "dur": 1.8011,
+   "hold": 0.12,
+   "span": 1.9211,
+   "cap": [
+    "FRIDAY · 7:18 PM",
+    "“{7 OR 8?}” → THUMB #4 · “{BOOK FOR 8}” → THUMB #5"
+   ],
+   "line": 4
+  },
+  {
+   "id": "c2",
+   "sec": "chain",
+   "audio": "tts/c2.wav",
+   "start": 9.7744,
+   "dur": 1.6467,
+   "hold": 0.17,
+   "span": 1.8167,
+   "cap": [
+    "FRIDAY · 8:03 PM",
+    "“{CAN YOU BRING THE CAKE?}” → THUMB #6 → THUMB #7"
+   ],
+   "line": 5
+  },
+  {
+   "id": "c3",
+   "sec": "chain",
+   "audio": "tts/c3.wav",
+   "start": 11.6411,
+   "dur": 2.1679,
+   "hold": 0.12,
+   "span": 2.2879,
+   "cap": [
+    "FRIDAY · 10:02 PM",
+    "“{WHAT'S YOUR ORDER?}” → THUMB #8 → THUMB #9"
+   ],
+   "line": 6
+  },
+  {
+   "id": "c4",
+   "sec": "chain",
+   "audio": "tts/c4.wav",
+   "start": 13.9789,
+   "dur": 1.7202,
+   "hold": 0.18,
+   "span": 1.9002,
+   "cap": [
+    "FRI 10:04 PM · {THE REACTION CARD}",
+    "9 THUMBS-UPS · {0} WORDS"
+   ],
+   "line": 7
+  },
+  {
+   "id": "c5",
+   "sec": "search",
+   "audio": "tts/c5.wav",
+   "start": 15.9291,
+   "dur": 1.6178,
+   "hold": 0.17,
+   "span": 1.7878,
+   "cap": [
+    "FRIDAY · 10:40 PM",
+    "“{TYPE ‘COMING’}” → THUMB #10 → THUMB #11"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 17.767,
+   "dur": 2.1842,
+   "hold": 0.12,
+   "span": 2.3042,
+   "cap": [
+    "FRIDAY · 11:48 PM",
+    "“{WHERE ARE YOU?}” → THUMB #12"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 20.1212,
+   "dur": 1.8142,
+   "hold": 0.12,
+   "span": 1.9342,
+   "cap": [
+    "FRIDAY · 11:52 PM",
+    "“{REMOVED}” → THUMB #13 → [0 WORDS]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 22.1054,
+   "dur": 2.1903,
+   "hold": 0.18,
+   "span": 2.3703,
+   "cap": [
+    "{13} THUMBS-UPS / {4H 38M} OF SILENCE",
+    "0 {WORDS TYPED}"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 24.5256,
+   "dur": 1.7686,
+   "hold": 0.18,
+   "span": 1.9486,
+   "cap": [
+    "THE THUMB LOG · {13 THUMBS-UPS}",
+    "4H 38M · {0} WORDS TYPED"
+   ],
+   "line": 12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "audio": "tts/sr5.wav",
+   "start": 26.5243,
+   "dur": 1.4338,
+   "hold": 0.35,
+   "span": 1.7837,
+   "cap": [
+    "THE THUMB LEDGER",
+    "13 THUMBS-UPS · {0} WORDS"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.358,
+   "dur": 1.548,
+   "hold": 0.4,
+   "span": 1.948,
+   "cap": [
+    "THAT'S THE",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.356,
+   "dur": 1.5461,
+   "hold": 0.45,
+   "span": 1.9961,
+   "cap": [
+    "{13} THUMBS-UPS",
+    "0 {WORDS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 32.4021,
+   "dur": 1.9556,
+   "hold": 0.22,
+   "span": 2.1756,
+   "cap": [
+    "{4H 38M} · {13} THUMBS-UPS",
+    "{ZERO WORDS}"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 34.6278,
+   "dur": 2.0949,
+   "hold": 0.22,
+   "span": 2.3149,
+   "cap": [
+    "FRI 7:14 PM: {“WHO'S IN?”}",
+    "FRI 11:52 PM: [REMOVED]"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 36.9926,
+   "dur": 1.7246,
+   "hold": 0.2,
+   "span": 1.9246,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {THUMBS-UP} MACHINE"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 38.9673,
+   "dur": 0.8721,
+   "hold": 0.25,
+   "span": 1.1221,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "q1": 2.0527,
+  "q2": 3.947,
+  "q3": 5.9494,
+  "c1": 7.8033,
+  "c2": 9.7744,
+  "c3": 11.6411,
+  "c4": 13.9789,
+  "c5": 15.9291,
+  "sr1": 17.767,
+  "sr2": 20.1212,
+  "sr3": 22.1054,
+  "sr4": 24.5256,
+  "sr5": 26.5243,
+  "verdict1": 28.358,
+  "verdict2": 30.356,
+  "verdict3": 32.4021,
+  "verdict4": 34.6278,
+  "verdict5": 36.9926,
+  "end": 38.9673
+ }
+}
