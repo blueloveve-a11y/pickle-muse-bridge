@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T17:56:00+09:00",
+  "updated_at": "2027-01-02T20:58:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3880,6 +3880,29 @@
         "meta": "promo/talkhaebu/global_roast_v27_meta.md",
         "topic": "THE THUMBS-UP MACHINE (The Bowling Club, 13 thumbs-ups, 0 words, 4h38m, 1 removal)",
         "checks": "41.49s, 20 cuts avg 2.07s, -15.3 LUFS, 무음 0건, 금지어 0건, 필수 표기 3종 확인"
+      }
+    }
+  },
+  "batch_2027_01_02_2040": {
+    "time": "2027-01-02T20:40:17+09:00",
+    "status": "completed",
+    "tracks": {
+      "jeonggwan_55_haeoreum_52": {
+        "commit": "93f16ba",
+        "jeonggwan_55": "blog-content/jeonggwan/jeonggwan-55-personal-info-safety-play.md",
+        "jeonggwan_55_topic": "내 정보 말하기 놀이",
+        "haeoreum_52": "blog-content/haeoreum/haeoreum-52-toy-tidy-up-play.md",
+        "haeoreum_52_topic": "장난감 정리 놀이",
+        "checks": "ALL CHECKS PASSED / ERRORS 0, 임상실습교수 단독, 허승룡 원장, 기장군 우수상담센터 포함, 금지어 0건"
+      },
+      "talkhaebu_kr_v37": {
+        "commit": "98c670f",
+        "video": "promo/talkhaebu/talkhaebu-roast-v37-nadomalharyeo.mp4",
+        "mobile": "promo/talkhaebu/talkhaebu-roast-v37-nadomalharyeo-mobile.mp4",
+        "card": "promo/talkhaebu/kr-v37-nadomalharyeo-card.png",
+        "meta": "promo/talkhaebu/talkhaebu_v37_meta.md",
+        "topic": "나도 말하려고 빌런 (동네 테니스 모임 5인방, 6회 · 제안 0 · 맡은 일 0 · 설명 0)",
+        "checks": "44.03s, 20 cuts avg 2.215s, -15.03 LUFS, 무음 0건, 금지어 0건, 필수 표기 2종 확인"
       }
     }
   }
