@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T20:58:00+09:00",
+  "updated_at": "2027-01-03T02:16:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3904,6 +3904,57 @@
         "topic": "나도 말하려고 빌런 (동네 테니스 모임 5인방, 6회 · 제안 0 · 맡은 일 0 · 설명 0)",
         "checks": "44.03s, 20 cuts avg 2.215s, -15.03 LUFS, 무음 0건, 금지어 0건, 필수 표기 2종 확인"
       }
+    }
+  },
+  "batch_2027_01_03_0209": {
+    "ran_at": "2027-01-03T02:09:02+09:00",
+    "mode": "scheduled_stockpile_only",
+    "track_1_blog": {
+      "commit": "b671c05",
+      "items": [
+        {
+          "center": "koen",
+          "issue": 50,
+          "topic": "동요 끝말 채워 부르기 놀이",
+          "file": "blog-content/koen/koen-50-nursery-song-last-word-play.md",
+          "images": [
+            "blog-content/koen/images/koen-50-1.png",
+            "blog-content/koen/images/koen-50-2.png"
+          ],
+          "blog_url": "https://blog.naver.com/bdh6376"
+        },
+        {
+          "center": "gaegeum",
+          "issue": 50,
+          "topic": "인형 코 닦아 주기 감각 놀이",
+          "file": "blog-content/gaegeum/gaegeum-50-nose-wiping-sensory-play.md",
+          "images": [
+            "blog-content/gaegeum/images/gaegeum-50-1.png",
+            "blog-content/gaegeum/images/gaegeum-50-2.png"
+          ]
+        }
+      ],
+      "validation": "check_blog_50.py ALL EXTRA CHECKS PASSED / ERRORS 0"
+    },
+    "track_2_momcafe": {
+      "commit": "561f9ef",
+      "items": [
+        {
+          "series": "brain-wake",
+          "no": 11,
+          "topic": "뇌를 깨우는 겨울 눈·얼음 놀이",
+          "file": "momcafe/brain-wake-11-gaegeum-momcafe.md",
+          "image": "momcafe/images/brain-wake-11-gaegeum.png"
+        },
+        {
+          "series": "brain-wake",
+          "no": 12,
+          "topic": "뇌를 깨우는 동물 흉내 놀이",
+          "file": "momcafe/brain-wake-12-gaegeum-momcafe.md",
+          "image": "momcafe/images/brain-wake-12-gaegeum.png"
+        }
+      ],
+      "validation": "validate_brain_wake_1112.py ALL CHECKS PASSED / ERROR 0"
     }
   }
 }
