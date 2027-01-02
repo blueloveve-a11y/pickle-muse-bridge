@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "name": "tiktok-global-roast-v26-typing",
+  "concept": "The “TYPING…” MIRAGE — in the fictional The Corner Table (5 friends) group chat, Nia asks at Fri 7:02 PM “saturday brunch. 10 am. corner place. who's in?” — Cam, Rae and You answer “in”, while Theo opens a “typing…” bubble that never lands: 0:47 → nothing, 1:12 → nothing, 2:04 → “lol”, 0:58 → “wait”, 1:31 → “ok”, 1:44 → nothing, 0:38 → nothing, 0:52 → nothing. Friday night: 8 typing sessions, 9 minutes 46 seconds of typing, 0 answers. Saturday 9:56 AM: 2:07 of typing → “what time is brunch??” / “10 am. it's 9:58.”; 10:02 AM: 0:31 → “oh. i thought 11”; 10:06 AM: 0:44 → “can we do 11?” / “we're already here.” — 11 typing sessions · 13 minutes 8 seconds spent typing · 6 messages sent · 0 answers · 15 hours 4 minutes from the ask (Fri 7:02 PM) to the last typing (Sat 10:06 AM) (35-45s single-villain roast short, global 20-42)",
+  "rules": [
+   "no percentage or message-count statistics lists (only the story's score: 11 typing sessions · 13 minutes 8 seconds · 6 messages · 0 answers · 15 hours 4 minutes)",
+   "no explanatory service introduction (end card URL line only)",
+   "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
+   "price only as $9.90 once per report",
+   "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CORNER TABLE / THEO / NIA / CAM / RAE / You)",
+   "no 3-type list — one single villain from start to finish",
+   "virtual reconstruction of one report archetype; all chats fictional"
+  ],
+  "tempo_min": 1.18,
+  "tempo_max": 1.24,
+  "target_sec": 41.0,
+  "gap": 0.05,
+  "tail": 1.4,
+  "voice_main": "Puck",
+  "voice_judge": "Charon"
+ },
+ "lines": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Every chat has a typing mirage.",
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "q1",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Friday, seven oh two. Brunch at ten. Who's in?",
+   "cap": [
+    "FRIDAY · 7:02 PM",
+    "NIA: “{SATURDAY BRUNCH. 10 AM.}”"
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "q2",
+   "sec": "open",
+   "voice": "judge",
+   "spoken": "Three in. One question mark. Theo is typing.",
+   "cap": [
+    "THE ASK · {FRI 7:02 PM}",
+    "3 IN · 1 {“TYPING…”} · 0 ANSWERS"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "q3",
+   "sec": "open",
+   "voice": "main",
+   "spoken": "Seven oh nine. He types twice. Then: lol.",
+   "cap": [
+    "FRIDAY · 7:09 PM",
+    "TYPING {1:12} → TYPING {2:04} → [“LOL”]"
+   ],
+   "hold": 0.15
+  },
+  {
+   "id": "c1",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Fifty-eight seconds. Then: wait. Then: ok.",
+   "cap": [
+    "FRIDAY · 7:26 PM",
+    "TYPING {0:58} → “{WAIT}” → TYPING {1:31} → “[OK]”"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "c2",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "In or out? One minute forty-four. Then nothing.",
+   "cap": [
+    "FRIDAY · 7:44 PM",
+    "NIA: “{IN OR OUT?}” → TYPING {1:44} → —"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "c3",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Eleven forty-seven. Two more rounds of typing. Still nothing.",
+   "cap": [
+    "FRIDAY · 11:47 PM",
+    "TYPING {0:38} · TYPING {0:52} · [NOTHING SENT]"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "c4",
+   "sec": "chain",
+   "voice": "judge",
+   "spoken": "Friday night. Eight sessions. Zero answers.",
+   "cap": [
+    "FRI 11:48 PM · {THE TYPING CARD}",
+    "8 TYPING…S · {0} ANSWERS"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "c5",
+   "sec": "chain",
+   "voice": "main",
+   "spoken": "Saturday. Two minutes of typing. What time's brunch?",
+   "cap": [
+    "SATURDAY · 9:56 AM",
+    "2:07 OF TYPING → {“WHAT TIME IS BRUNCH??”}"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Ten oh two. Theo thought eleven.",
+   "cap": [
+    "SATURDAY · 10:02 AM",
+    "TYPING {0:31} → [“OH. I THOUGHT 11”]"
+   ],
+   "hold": 0.17
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "voice": "main",
+   "spoken": "Ten oh six. Can we do eleven? We're already here.",
+   "cap": [
+    "SATURDAY · 10:06 AM",
+    "“{CAN WE DO 11?}” — [WE'RE ALREADY HERE]"
+   ],
+   "hold": 0.12
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "Eleven typing sessions. Thirteen minutes eight seconds.",
+   "cap": [
+    "{11} “TYPING…”S / {13M 08S} OF TYPING",
+    "6 MESSAGES · {0} ANSWERS"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "The typing log. Zero answers.",
+   "cap": [
+    "THE TYPING LOG · {11 SESSIONS}",
+    "13M 08S TYPED · {0} ANSWERS"
+   ],
+   "hold": 0.18
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "voice": "judge",
+   "spoken": "The score: zero answers.",
+   "cap": [
+    "THE TYPING LEDGER",
+    "11 SESSIONS · {0} ANSWERS"
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "That's the typing mirage.",
+   "cap": [
+    "THAT'S THE",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Eleven typing sessions. Zero answers.",
+   "cap": [
+    "{11} “TYPING…”S",
+    "0 {ANSWERS}"
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Thirteen minutes eight seconds. For nothing.",
+   "cap": [
+    "{13 MIN 8 SEC} OF “TYPING…”",
+    "{ZERO ANSWERS}"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Seven oh two. Ten oh six. Still no answer.",
+   "cap": [
+    "FRI 7:02 PM: {“WHO'S IN?”}",
+    "SAT 10:06 AM: [“CAN WE DO 11?”]"
+   ],
+   "hold": 0.22
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "voice": "judge",
+   "spoken": "Typing mirage. Roast certified.",
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "voice": "judge",
+   "spoken": "Talkhaebu.",
+   "cap": [],
+   "hold": 0.25
+  }
+ ]
+}

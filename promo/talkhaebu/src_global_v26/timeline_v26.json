@@ -1,0 +1,308 @@
+{
+ "name": "tiktok-global-roast-v26-typing",
+ "tempo": 1.24,
+ "gap": 0.05,
+ "tail": 1.4,
+ "duration": 42.11,
+ "segments": [
+  {
+   "id": "hook1",
+   "sec": "open",
+   "audio": "tts/hook1.wav",
+   "start": 0.0,
+   "dur": 1.5019,
+   "hold": 0.3,
+   "span": 1.8019,
+   "cap": [
+    "EVERY GROUP CHAT HAS ONE",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "line": 0
+  },
+  {
+   "id": "q1",
+   "sec": "open",
+   "audio": "tts/q1.wav",
+   "start": 1.8519,
+   "dur": 1.6516,
+   "hold": 0.25,
+   "span": 1.9016,
+   "cap": [
+    "FRIDAY · 7:02 PM",
+    "NIA: “{SATURDAY BRUNCH. 10 AM.}”"
+   ],
+   "line": 1
+  },
+  {
+   "id": "q2",
+   "sec": "open",
+   "audio": "tts/q2.wav",
+   "start": 3.8035,
+   "dur": 1.8395,
+   "hold": 0.2,
+   "span": 2.0395,
+   "cap": [
+    "THE ASK · {FRI 7:02 PM}",
+    "3 IN · 1 {“TYPING…”} · 0 ANSWERS"
+   ],
+   "line": 2
+  },
+  {
+   "id": "q3",
+   "sec": "open",
+   "audio": "tts/q3.wav",
+   "start": 5.8929,
+   "dur": 1.8335,
+   "hold": 0.15,
+   "span": 1.9835,
+   "cap": [
+    "FRIDAY · 7:09 PM",
+    "TYPING {1:12} → TYPING {2:04} → [“LOL”]"
+   ],
+   "line": 3
+  },
+  {
+   "id": "c1",
+   "sec": "chain",
+   "audio": "tts/c1.wav",
+   "start": 7.9265,
+   "dur": 1.9754,
+   "hold": 0.12,
+   "span": 2.0954,
+   "cap": [
+    "FRIDAY · 7:26 PM",
+    "TYPING {0:58} → “{WAIT}” → TYPING {1:31} → “[OK]”"
+   ],
+   "line": 4
+  },
+  {
+   "id": "c2",
+   "sec": "chain",
+   "audio": "tts/c2.wav",
+   "start": 10.0719,
+   "dur": 1.831,
+   "hold": 0.17,
+   "span": 2.001,
+   "cap": [
+    "FRIDAY · 7:44 PM",
+    "NIA: “{IN OR OUT?}” → TYPING {1:44} → —"
+   ],
+   "line": 5
+  },
+  {
+   "id": "c3",
+   "sec": "chain",
+   "audio": "tts/c3.wav",
+   "start": 12.1229,
+   "dur": 2.2033,
+   "hold": 0.17,
+   "span": 2.3733,
+   "cap": [
+    "FRIDAY · 11:47 PM",
+    "TYPING {0:38} · TYPING {0:52} · [NOTHING SENT]"
+   ],
+   "line": 6
+  },
+  {
+   "id": "c4",
+   "sec": "chain",
+   "audio": "tts/c4.wav",
+   "start": 14.5462,
+   "dur": 2.0125,
+   "hold": 0.18,
+   "span": 2.1925,
+   "cap": [
+    "FRI 11:48 PM · {THE TYPING CARD}",
+    "8 TYPING…S · {0} ANSWERS"
+   ],
+   "line": 7
+  },
+  {
+   "id": "c5",
+   "sec": "chain",
+   "audio": "tts/c5.wav",
+   "start": 16.7887,
+   "dur": 1.8994,
+   "hold": 0.12,
+   "span": 2.0194,
+   "cap": [
+    "SATURDAY · 9:56 AM",
+    "2:07 OF TYPING → {“WHAT TIME IS BRUNCH??”}"
+   ],
+   "line": 8
+  },
+  {
+   "id": "sr1",
+   "sec": "search",
+   "audio": "tts/sr1.wav",
+   "start": 18.8581,
+   "dur": 1.6991,
+   "hold": 0.17,
+   "span": 1.8691,
+   "cap": [
+    "SATURDAY · 10:02 AM",
+    "TYPING {0:31} → [“OH. I THOUGHT 11”]"
+   ],
+   "line": 9
+  },
+  {
+   "id": "sr2",
+   "sec": "search",
+   "audio": "tts/sr2.wav",
+   "start": 20.7772,
+   "dur": 1.676,
+   "hold": 0.12,
+   "span": 1.796,
+   "cap": [
+    "SATURDAY · 10:06 AM",
+    "“{CAN WE DO 11?}” — [WE'RE ALREADY HERE]"
+   ],
+   "line": 10
+  },
+  {
+   "id": "sr3",
+   "sec": "search",
+   "audio": "tts/sr3.wav",
+   "start": 22.6231,
+   "dur": 2.1235,
+   "hold": 0.18,
+   "span": 2.3035,
+   "cap": [
+    "{11} “TYPING…”S / {13M 08S} OF TYPING",
+    "6 MESSAGES · {0} ANSWERS"
+   ],
+   "line": 11
+  },
+  {
+   "id": "sr4",
+   "sec": "search",
+   "audio": "tts/sr4.wav",
+   "start": 24.9766,
+   "dur": 1.6852,
+   "hold": 0.18,
+   "span": 1.8652,
+   "cap": [
+    "THE TYPING LOG · {11 SESSIONS}",
+    "13M 08S TYPED · {0} ANSWERS"
+   ],
+   "line": 12
+  },
+  {
+   "id": "sr5",
+   "sec": "search",
+   "audio": "tts/sr5.wav",
+   "start": 26.8918,
+   "dur": 1.4749,
+   "hold": 0.35,
+   "span": 1.8249,
+   "cap": [
+    "THE TYPING LEDGER",
+    "11 SESSIONS · {0} ANSWERS"
+   ],
+   "line": 13
+  },
+  {
+   "id": "verdict1",
+   "sec": "verdict",
+   "audio": "tts/verdict1.wav",
+   "start": 28.7667,
+   "dur": 1.4593,
+   "hold": 0.4,
+   "span": 1.8593,
+   "cap": [
+    "THAT'S THE",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "line": 14
+  },
+  {
+   "id": "verdict2",
+   "sec": "verdict",
+   "audio": "tts/verdict2.wav",
+   "start": 30.676,
+   "dur": 1.9698,
+   "hold": 0.45,
+   "span": 2.4198,
+   "cap": [
+    "{11} “TYPING…”S",
+    "0 {ANSWERS}"
+   ],
+   "line": 15
+  },
+  {
+   "id": "verdict3",
+   "sec": "verdict",
+   "audio": "tts/verdict3.wav",
+   "start": 33.1458,
+   "dur": 1.9325,
+   "hold": 0.22,
+   "span": 2.1525,
+   "cap": [
+    "{13 MIN 8 SEC} OF “TYPING…”",
+    "{ZERO ANSWERS}"
+   ],
+   "line": 16
+  },
+  {
+   "id": "verdict4",
+   "sec": "verdict",
+   "audio": "tts/verdict4.wav",
+   "start": 35.3483,
+   "dur": 2.1018,
+   "hold": 0.22,
+   "span": 2.3218,
+   "cap": [
+    "FRI 7:02 PM: {“WHO'S IN?”}",
+    "SAT 10:06 AM: [“CAN WE DO 11?”]"
+   ],
+   "line": 17
+  },
+  {
+   "id": "verdict5",
+   "sec": "verdict",
+   "audio": "tts/verdict5.wav",
+   "start": 37.72,
+   "dur": 1.742,
+   "hold": 0.2,
+   "span": 1.942,
+   "cap": [
+    "TALKHAEBU VERDICT",
+    "THE {“TYPING…”} MIRAGE"
+   ],
+   "line": 18
+  },
+  {
+   "id": "end",
+   "sec": "end",
+   "audio": "tts/end.wav",
+   "start": 39.712,
+   "dur": 0.7479,
+   "hold": 0.25,
+   "span": 0.9979,
+   "cap": [],
+   "line": 19
+  }
+ ],
+ "marks": {
+  "hook1": 0.0,
+  "q1": 1.8519,
+  "q2": 3.8035,
+  "q3": 5.8929,
+  "c1": 7.9265,
+  "c2": 10.0719,
+  "c3": 12.1229,
+  "c4": 14.5462,
+  "c5": 16.7887,
+  "sr1": 18.8581,
+  "sr2": 20.7772,
+  "sr3": 22.6231,
+  "sr4": 24.9766,
+  "sr5": 26.8918,
+  "verdict1": 28.7667,
+  "verdict2": 30.676,
+  "verdict3": 33.1458,
+  "verdict4": 35.3483,
+  "verdict5": 37.72,
+  "end": 39.712
+ }
+}
