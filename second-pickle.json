@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "pickle-second",
-  "updated_at": "2027-01-02T09:18:00+09:00",
+  "updated_at": "2027-01-02T12:11:00+09:00",
   "hub": "blueloveve-a11y/pickle-muse-bridge",
   "hub_handoff": "https://raw.githubusercontent.com/blueloveve-a11y/pickle-muse-bridge/main/handoff.json",
   "hub_index": "https://blueloveve-a11y.github.io/pickle-muse-bridge/",
@@ -3809,5 +3809,32 @@
         "verified": "42.26s 20cuts 1.85-2.47s -15.4 LUFS, silence>=0.55s 0, forbidden words 0, read_file card OK, raw HTTP 200"
       }
     ]
+  },
+  "batch_2027_01_02_1140": {
+    "time": "2027-01-02T11:40:18+09:00",
+    "status": "completed",
+    "tracks": {
+      "koen_48_gaegeum_48": {
+        "commit": "a5806b0",
+        "koen_48": "blog-content/koen/koen-48-command-question-distinction-play.md",
+        "koen_48_topic": "시키는 말·묻는 말·부탁하는 말 말 끝 구분 듣기 놀이",
+        "gaegeum_48": "blog-content/gaegeum/gaegeum-48-wound-care-bandage-sensory-play.md",
+        "gaegeum_48_topic": "상처 돌보기(소독 솜·반창고·붕대) 촉감 적응",
+        "checks": "ALL EXTRA CHECKS PASSED / ERRORS 0, 임상실습교수 단독, 허승룡 센터장, bdh6376 전환, 금지어 0건"
+      },
+      "talkhaebu_kr_v36": {
+        "commit": "704a30e",
+        "title": "‘누구야?’ 빌런",
+        "room": "동네 클라이밍 모임 5인방 (예원·하담·원준·유찬·다연)",
+        "video": "promo/talkhaebu/talkhaebu-roast-v36-nugunya.mp4",
+        "mobile": "promo/talkhaebu/talkhaebu-roast-v36-nugunya-mobile.mp4",
+        "card": "promo/talkhaebu/kr-v36-nugunya-card.png",
+        "meta": "promo/talkhaebu/talkhaebu_v36_meta.md",
+        "duration_s": 43.41,
+        "cuts": 20,
+        "lufs": -14.8,
+        "checks": "질문 26개·받은 답 0개·밝힌 것 0개·캐묻기 3명 검산 일치, 무음 0건, 금지어 0건"
+      }
+    }
   }
 }
