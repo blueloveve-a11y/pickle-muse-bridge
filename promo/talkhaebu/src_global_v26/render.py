@@ -7,7 +7,7 @@ v10/v11 단일 결 집중형 표준을 글로벌 영문판에 적용
 - 자막: 하단 단일 자막존(1~2줄) — Anton 대문자 + 노란 마커/코랄 강조
 - 구성: 한 가지 결('The “TYPING…” MIRAGE')을 4개 코스(THE ASK → THE LOOP → THE TYPING LEDGER → THE VERDICT)로 관통
 - 컷 길이 1.8~2.5초, 총 20컷, 약 42.1초
-- 목업은 가상 단톡방 'The Corner Table' (가상 인물 Theo / Nia / Cam / Rae / You)
+- 목업은 가상 단톡방 'The Waffle Club' (가상 인물 Jules / Wren / Quinn / Faye / You)
 
 사용:
   python3 render.py stills 0.5,3.0,...
@@ -478,7 +478,7 @@ def make_voice(dur_text, name=None, fs=46):
 
 
 def chat_drawer(room, sub, items, fs=50, maxw=640, panel=PANEL, at=None, hl=None, gap=24, top_pad=26,
-                typing_name="Theo", sys_fs=33):
+                typing_name="Jules", sys_fs=33):
     """items: list of (side, name, text). side: in/out/sys/typing"""
     hl = hl or {}
     x0, y0, x1, y1 = panel
@@ -662,7 +662,7 @@ def make_typing_badge(text, fs=31):
 
 
 def _typing_card(kind, when, quote, rows, footer, accent=CYAN, status="TYPING 1",
-                 status_col=LIME, team="THE CORNER TABLE · SAT BRUNCH"):
+                 status_col=LIME, team="THE WAFFLE CLUB · SAT BRUNCH"):
     """가상 ‘타이핑 카드’ (940×576). rows: [(label, value), ...] 4행."""
     CW, CH = 940, 576
     lay = Image.new("RGBA", (CW + 60, CH + 60), (0, 0, 0, 0))
@@ -758,10 +758,10 @@ def _typing_ledger():
     bd = ImageDraw.Draw(body)
     bd.rounded_rectangle([0, 0, CW - 1, CH - 1], 44, fill=CARD_BG + (255,))
     bd.text((44, 24), "THE TYPING LEDGER", font=F(32, 800), fill=(240, 244, 252), anchor="la")
-    bd.text((CW - 44, 29), "THE CORNER TABLE · 5 FRIENDS", font=F(24, 700), fill=CARD_SUB, anchor="ra")
+    bd.text((CW - 44, 29), "THE WAFFLE CLUB · 5 FRIENDS", font=F(24, 700), fill=CARD_SUB, anchor="ra")
     bd.line([(36, 80), (CW - 36, 80)], fill=CARD_LINE + (255,), width=2)
     rows = [
-        ("THE ASK", "SAT · BRUNCH · 10 AM · CORNER PLACE", "1", YELLOW),
+        ("THE ASK", "SAT · BRUNCH · 10 AM · OUR USUAL SPOT", "1", YELLOW),
         ("TYPING SESSIONS", "8 ON FRIDAY · 3 ON SATURDAY", "11", CYAN),
         ("TIME SPENT TYPING", "FRI 9M 46S + SAT 3M 22S", "13M 08S", CYAN),
         ("MESSAGES SENT", "“lol” · “wait” · “ok” · +3 ON SATURDAY", "6", PINK),
@@ -822,13 +822,13 @@ def sc_hook1(cap):
 
 def sc_q1(cap):
     items = [("sys", None, "FRIDAY · 7:02 PM"),
-             ("in", "Nia", "saturday brunch. 10 am. corner place. who's in?"),
+             ("in", "Wren", "saturday brunch. 10 am. our usual spot. who's in?"),
              ("out", "You", "in"),
-             ("in", "Cam", "in"),
-             ("in", "Rae", "in"),
-             ("typing", "Theo", "0:47"),
+             ("in", "Quinn", "in"),
+             ("in", "Faye", "in"),
+             ("typing", "Jules", "0:47"),
              ("badge", None, "TYPING #1 · 0:47")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=34, gap=10, maxw=720,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=34, gap=10, maxw=720,
                        at=[0.03, 0.06, 0.24, 0.34, 0.42, 0.50, 0.72])
     return with_cap(base, cap)
 
@@ -839,9 +839,9 @@ def sc_q2(cap):
     q = _big("“WHO'S IN?”", 146, WHITE, 1020, shadow=(16, 180, 10))
     card = _typing_card("THE ASK CARD 01", "FRI 7:02 PM", "“WHO'S IN?”",
                         [("THE PLAN", "BRUNCH · SAT 10 AM"),
-                         ("ASKED BY", "NIA · FRI 7:02 PM"),
-                         ("ALREADY IN", "CAM · RAE · YOU"),
-                         ("THEO", "TYPING… 0:47")],
+                         ("ASKED BY", "WREN · FRI 7:02 PM"),
+                         ("ALREADY IN", "QUINN · FAYE · YOU"),
+                         ("JULES", "TYPING… 0:47")],
                         "3 IN · 1 “TYPING…” · 0 ANSWERS", CYAN, "ASK #1", LIME)
     res = _big("3 IN · 1 TYPING… →", 112, CORAL, 1000, shadow=(16, 180, 10))
 
@@ -858,12 +858,12 @@ def sc_q2(cap):
 
 def sc_q3(cap):
     items = [("sys", None, "FRIDAY · 7:09 PM"),
-             ("in", "Nia", "theo?"),
-             ("typing", "Theo", "1:12"),
-             ("typing", "Theo", "2:04"),
-             ("in", "Theo", "lol"),
+             ("in", "Wren", "jules?"),
+             ("typing", "Jules", "1:12"),
+             ("typing", "Jules", "2:04"),
+             ("in", "Jules", "lol"),
              ("badge", None, "TYPING #3 · 2:04")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=38, gap=12, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=38, gap=12, maxw=700,
                        at=[0.03, 0.06, 0.22, 0.44, 0.66, 0.82])
     return with_cap(base, cap)
 
@@ -871,36 +871,36 @@ def sc_q3(cap):
 # ---------------------------------------------------------------- COURSE 02 · THE LOOP
 def sc_c1(cap):
     items = [("sys", None, "FRIDAY · 7:26 PM"),
-             ("in", "Cam", "that's not an answer"),
-             ("typing", "Theo", "0:58"),
-             ("in", "Theo", "wait"),
-             ("typing", "Theo", "1:31"),
-             ("in", "Theo", "ok"),
+             ("in", "Quinn", "that's not an answer"),
+             ("typing", "Jules", "0:58"),
+             ("in", "Jules", "wait"),
+             ("typing", "Jules", "1:31"),
+             ("in", "Jules", "ok"),
              ("badge", None, "TYPING #5 · 1:31")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=34, gap=10, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=34, gap=10, maxw=700,
                        at=[0.03, 0.06, 0.20, 0.40, 0.50, 0.70, 0.84])
     return with_cap(base, cap)
 
 
 def sc_c2(cap):
     items = [("sys", None, "FRIDAY · 7:44 PM"),
-             ("in", "Nia", "ok. in or out?"),
-             ("typing", "Theo", "1:44"),
-             ("in", "Cam", "he's doing it again"),
+             ("in", "Wren", "ok. in or out?"),
+             ("typing", "Jules", "1:44"),
+             ("in", "Quinn", "he's doing it again"),
              ("badge", None, "TYPING #6 · 1:44")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=38, gap=12, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=38, gap=12, maxw=700,
                        at=[0.03, 0.06, 0.28, 0.62, 0.82])
     return with_cap(base, cap)
 
 
 def sc_c3(cap):
     items = [("sys", None, "FRIDAY · 11:47 PM"),
-             ("in", "Rae", "he's been typing since 7"),
-             ("typing", "Theo", "0:38"),
-             ("in", "Rae", "theo. it's 11:47."),
-             ("typing", "Theo", "0:52"),
+             ("in", "Faye", "he's been typing since 7"),
+             ("typing", "Jules", "0:38"),
+             ("in", "Faye", "jules. it's 11:47."),
+             ("typing", "Jules", "0:52"),
              ("badge", None, "TYPING #8 · 0:52")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=36, gap=11, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=36, gap=11, maxw=700,
                        at=[0.03, 0.06, 0.26, 0.46, 0.66, 0.86])
     return with_cap(base, cap)
 
@@ -911,7 +911,7 @@ def sc_c4(cap):
     q = _big("“TYPING…”", 160, WHITE, 1020, shadow=(16, 180, 10))
     card = _typing_card("TYPING CARD", "FRI 11:48 PM", "“TYPING…”",
                         [("THE ASK", "BRUNCH · SAT 10 AM"),
-                         ("ASKED", "FRI 7:02 PM · NIA"),
+                         ("ASKED", "FRI 7:02 PM · WREN"),
                          ("TYPING SESSIONS", "8"),
                          ("ANSWERS", "0")],
                         "THE QUESTION IS STILL OPEN · 9M 46S OF TYPING", CYAN, "TYPING 8", LIME)
@@ -931,34 +931,34 @@ def sc_c4(cap):
 # ---------------------------------------------------------------- COURSE 03 · THE TYPING LEDGER
 def sc_c5(cap):
     items = [("sys", None, "SATURDAY · 9:56 AM"),
-             ("typing", "Theo", "2:07"),
-             ("in", "Theo", "what time is brunch??"),
-             ("in", "Nia", "10 am. it's 9:58."),
+             ("typing", "Jules", "2:07"),
+             ("in", "Jules", "what time is brunch??"),
+             ("in", "Wren", "10 am. it's 9:58."),
              ("badge", None, "TYPING #9 · 2:07")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=38, gap=12, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=38, gap=12, maxw=700,
                        at=[0.03, 0.10, 0.46, 0.70, 0.86])
     return with_cap(base, cap)
 
 
 def sc_sr1(cap):
     items = [("sys", None, "SATURDAY · 10:02 AM"),
-             ("in", "Cam", "we're at the table."),
-             ("typing", "Theo", "0:31"),
-             ("in", "Theo", "oh. i thought 11"),
+             ("in", "Quinn", "we're at the table."),
+             ("typing", "Jules", "0:31"),
+             ("in", "Jules", "oh. i thought 11"),
              ("badge", None, "TYPING #10 · 0:31")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=38, gap=12, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=38, gap=12, maxw=700,
                        at=[0.03, 0.08, 0.26, 0.48, 0.78])
     return with_cap(base, cap)
 
 
 def sc_sr2(cap):
     items = [("sys", None, "SATURDAY · 10:06 AM"),
-             ("typing", "Theo", "0:44"),
-             ("in", "Theo", "can we do 11?"),
-             ("in", "Nia", "we're already here."),
-             ("in", "Cam", "it's 10:06."),
+             ("typing", "Jules", "0:44"),
+             ("in", "Jules", "can we do 11?"),
+             ("in", "Wren", "we're already here."),
+             ("in", "Quinn", "it's 10:06."),
              ("badge", None, "TYPING #11 · 0:44")]
-    base = chat_drawer("The Corner Table", "5 friends", items, fs=36, gap=11, maxw=700,
+    base = chat_drawer("The Waffle Club", "5 friends", items, fs=36, gap=11, maxw=700,
                        at=[0.03, 0.10, 0.42, 0.62, 0.78, 0.90])
     return with_cap(base, cap)
 
@@ -1076,13 +1076,13 @@ def sc_verdict4(cap):
     top = Image.new("RGBA", (900, 100), (0, 0, 0, 0))
     ImageDraw.Draw(top).text((450, 50), "THE THREAD", font=F(40, 800), fill=GREY, anchor="mm")
     l1 = _big("“WHO'S IN?”", 116, YELLOW, 1020, shadow=(16, 180, 10))
-    l2 = _big("FRI · 7:02 PM · NIA", 76, WHITE, 1000, shadow=(16, 180, 10))
+    l2 = _big("FRI · 7:02 PM · WREN", 76, WHITE, 1000, shadow=(16, 180, 10))
     arrow = Image.new("RGBA", (140, 80), (0, 0, 0, 0))
     ad = ImageDraw.Draw(arrow)
     ad.polygon([(48, 6), (92, 6), (70, 46)], fill=GREY)
     ad.rounded_rectangle([62, 40, 78, 74], 6, fill=GREY)
     l3 = _big("“CAN WE DO 11?”", 116, CORAL, 1020, shadow=(16, 180, 10))
-    sub = _sub("SAT · 10:06 AM · THEO · 11 TYPING SESSIONS LATER · STILL 0 ANSWERS", 48, GREY, 1000)
+    sub = _sub("SAT · 10:06 AM · JULES · 11 TYPING SESSIONS LATER · STILL 0 ANSWERS", 48, GREY, 1000)
 
     def f(fr, lt, dur):
         p0 = ease_out(clamp01(lt / 0.16))

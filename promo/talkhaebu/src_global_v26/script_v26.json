@@ -1,13 +1,13 @@
 {
  "meta": {
   "name": "tiktok-global-roast-v26-typing",
-  "concept": "The “TYPING…” MIRAGE — in the fictional The Corner Table (5 friends) group chat, Nia asks at Fri 7:02 PM “saturday brunch. 10 am. corner place. who's in?” — Cam, Rae and You answer “in”, while Theo opens a “typing…” bubble that never lands: 0:47 → nothing, 1:12 → nothing, 2:04 → “lol”, 0:58 → “wait”, 1:31 → “ok”, 1:44 → nothing, 0:38 → nothing, 0:52 → nothing. Friday night: 8 typing sessions, 9 minutes 46 seconds of typing, 0 answers. Saturday 9:56 AM: 2:07 of typing → “what time is brunch??” / “10 am. it's 9:58.”; 10:02 AM: 0:31 → “oh. i thought 11”; 10:06 AM: 0:44 → “can we do 11?” / “we're already here.” — 11 typing sessions · 13 minutes 8 seconds spent typing · 6 messages sent · 0 answers · 15 hours 4 minutes from the ask (Fri 7:02 PM) to the last typing (Sat 10:06 AM) (35-45s single-villain roast short, global 20-42)",
+  "concept": "The “TYPING…” MIRAGE — in the fictional The Waffle Club (5 friends) group chat, Wren asks at Fri 7:02 PM “saturday brunch. 10 am. our usual spot. who's in?” — Quinn, Faye and You answer “in”, while Jules opens a “typing…” bubble that never lands: 0:47 → nothing, 1:12 → nothing, 2:04 → “lol”, 0:58 → “wait”, 1:31 → “ok”, 1:44 → nothing, 0:38 → nothing, 0:52 → nothing. Friday night: 8 typing sessions, 9 minutes 46 seconds of typing, 0 answers. Saturday 9:56 AM: 2:07 of typing → “what time is brunch??” / “10 am. it's 9:58.”; 10:02 AM: 0:31 → “oh. i thought 11”; 10:06 AM: 0:44 → “can we do 11?” / “we're already here.” — 11 typing sessions · 13 minutes 8 seconds spent typing · 6 messages sent · 0 answers · 15 hours 4 minutes from the ask (Fri 7:02 PM) to the last typing (Sat 10:06 AM) (35-45s single-villain roast short, global 20-42)",
   "rules": [
    "no percentage or message-count statistics lists (only the story's score: 11 typing sessions · 13 minutes 8 seconds · 6 messages · 0 answers · 15 hours 4 minutes)",
    "no explanatory service introduction (end card URL line only)",
    "no zero-cost wording anywhere (including the substring) — never use the word starting with f-r-e-e; no Korean zero-cost wording either",
    "price only as $9.90 once per report",
-   "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE CORNER TABLE / THEO / NIA / CAM / RAE / You)",
+   "no real names, no real chat rooms, no child/patient cases (fictional characters only: THE WAFFLE CLUB / JULES / WREN / QUINN / FAYE / You)",
    "no 3-type list — one single villain from start to finish",
    "virtual reconstruction of one report archetype; all chats fictional"
   ],
@@ -38,7 +38,7 @@
    "spoken": "Friday, seven oh two. Brunch at ten. Who's in?",
    "cap": [
     "FRIDAY · 7:02 PM",
-    "NIA: “{SATURDAY BRUNCH. 10 AM.}”"
+    "WREN: “{SATURDAY BRUNCH. 10 AM.}”"
    ],
    "hold": 0.25
   },
@@ -46,7 +46,7 @@
    "id": "q2",
    "sec": "open",
    "voice": "judge",
-   "spoken": "Three in. One question mark. Theo is typing.",
+   "spoken": "Three in. One question mark. Jules is typing.",
    "cap": [
     "THE ASK · {FRI 7:02 PM}",
     "3 IN · 1 {“TYPING…”} · 0 ANSWERS"
@@ -82,7 +82,7 @@
    "spoken": "In or out? One minute forty-four. Then nothing.",
    "cap": [
     "FRIDAY · 7:44 PM",
-    "NIA: “{IN OR OUT?}” → TYPING {1:44} → —"
+    "WREN: “{IN OR OUT?}” → TYPING {1:44} → —"
    ],
    "hold": 0.17
   },
@@ -123,7 +123,7 @@
    "id": "sr1",
    "sec": "search",
    "voice": "main",
-   "spoken": "Ten oh two. Theo thought eleven.",
+   "spoken": "Ten oh two. Jules thought eleven.",
    "cap": [
     "SATURDAY · 10:02 AM",
     "TYPING {0:31} → [“OH. I THOUGHT 11”]"

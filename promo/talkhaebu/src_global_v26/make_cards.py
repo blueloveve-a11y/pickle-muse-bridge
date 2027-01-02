@@ -80,7 +80,7 @@ def main():
     # 4코스 요약
     rows = [
         ("01", "THE ASK",
-         "Fri 7:02 PM: “saturday brunch. 10 am. corner place. who's in?” → Cam · Rae · You: in → Theo: typing… 0:47",
+         "Fri 7:02 PM: “saturday brunch. 10 am. our usual spot. who's in?” → Quinn · Faye · You: in → Jules: typing… 0:47",
          YELLOW, False),
         ("02", "THE LOOP",
          "7:09 · 7:26 · 7:44 · 11:47 PM: 1:12 · 2:04→“lol” · 0:58→“wait” · 1:31→“ok” · 1:44 · 0:38 · 0:52→nothing",
